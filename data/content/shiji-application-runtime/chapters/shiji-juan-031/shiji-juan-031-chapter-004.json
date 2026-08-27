@@ -1,0 +1,1529 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-031-chapter-004",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-031-sentence-179"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 6,
+              "entity_id": "candidate-shiji-person-xujun",
+              "mention_id": "shiji-juan-031-sentence-179-mention-001",
+              "start": 4,
+              "status": "candidate",
+              "surface": "徐君"
+            }
+          ],
+          "raw_ocr": "使上國未獻還至",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 129,
+            "start": 122
+          },
+          "section_ids": [
+            "shiji-juan-031-chapter-004-commentary"
+          ],
+          "sentence_id": "shiji-juan-031-sentence-179",
+          "simplified": "索隐曰：徐君名起。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5"
+          ],
+          "traditional": "索隱曰：徐君名起。",
+          "translation": "索隐说明，徐君名叫起。"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "索隐曰：徐君名起。",
+        "preview_traditional": "索隱曰：徐君名起。",
+        "sentence_ids": [
+          "shiji-juan-031-sentence-179"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-031-chapter-004-body",
+          "preview_simplified": "去鲁，遂使齐。",
+          "preview_traditional": "去魯，遂使齊。",
+          "sentence_ids": [
+            "shiji-juan-031-sentence-067",
+            "shiji-juan-031-sentence-068",
+            "shiji-juan-031-sentence-069",
+            "shiji-juan-031-sentence-070",
+            "shiji-juan-031-sentence-071",
+            "shiji-juan-031-sentence-072",
+            "shiji-juan-031-sentence-073",
+            "shiji-juan-031-sentence-074",
+            "shiji-juan-031-sentence-075",
+            "shiji-juan-031-sentence-076",
+            "shiji-juan-031-sentence-077",
+            "shiji-juan-031-sentence-078",
+            "shiji-juan-031-sentence-079",
+            "shiji-juan-031-sentence-080"
+          ],
+          "source_span_ids": [
+            "shiji-span-031-baina-ia-mirror-183f1876a2163232",
+            "shiji-span-031-siku-quanshu-ia-zju-b0668f34ea7b1976",
+            "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+            "shiji-span-031-siku-quanshu-ia-zju-888085b65f36301e",
+            "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5",
+            "shiji-span-031-siku-quanshu-ia-zju-2ab3e9bd72fd4ef7",
+            "shiji-span-031-baina-ia-mirror-205815ebb2033c5a",
+            "shiji-span-031-siku-quanshu-ia-zju-a75483789942c96c"
+          ],
+          "title_simplified": "正文候选层",
+          "title_traditional": "正文候选层"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-031-chapter-004-commentary",
+          "preview_simplified": "索隐曰：徐君名起。",
+          "preview_traditional": "索隱曰：徐君名起。",
+          "sentence_ids": [
+            "shiji-juan-031-sentence-179"
+          ],
+          "source_span_ids": [
+            "shiji-span-031-baina-ia-mirror-183f1876a2163232",
+            "shiji-span-031-siku-quanshu-ia-zju-b0668f34ea7b1976",
+            "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+            "shiji-span-031-siku-quanshu-ia-zju-888085b65f36301e",
+            "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5",
+            "shiji-span-031-siku-quanshu-ia-zju-2ab3e9bd72fd4ef7",
+            "shiji-span-031-baina-ia-mirror-205815ebb2033c5a",
+            "shiji-span-031-siku-quanshu-ia-zju-a75483789942c96c"
+          ],
+          "title_simplified": "注文/考证候选层",
+          "title_traditional": "注文/考证候选层"
+        }
+      ],
+      "preview_simplified": "去鲁，遂使齐。",
+      "preview_traditional": "去魯，遂使齊。",
+      "title_simplified": "季札出使与徐君义剑",
+      "title_traditional": "季札出使与徐君义剑"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-031.json",
+        "sha256": "39442f6b0c97b5088188d0a127333ad8419d408e0194feccf7bb3e0cc179e3c5"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "person-shuxiang-v2",
+        "person-zichan-v2",
+        "shiji-person-chenhuanzi",
+        "shiji-person-jizha",
+        "shiji-person-xujun",
+        "shiji-person-yanpingzhong",
+        "shiji-place-jin",
+        "shiji-place-qi",
+        "shiji-place-xu",
+        "shiji-place-zheng"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-166794cc2ecf142dba3c51f1",
+        "mention-1681bd644d38c34d96ff6be8",
+        "mention-1b4e4479231f522ca070654c",
+        "mention-58d048157652f7f773595309",
+        "mention-6b73548153c5c560b7b647d7",
+        "mention-72b736e20b9c3db732b1e2ae",
+        "mention-746b02e968dc4efe1733a9f4",
+        "mention-8790e429bfb6b05e6c09b7e9",
+        "mention-89852ee5237ac664ffab0cf2",
+        "mention-a67d1bdfe88052d4296aee5c",
+        "mention-b829a7b45ba56a4d87bcafea",
+        "mention-e2feacc069664aa10c3e2e48",
+        "mention-e89a58e9a23cb134e5390d11",
+        "mention-f2d981a09fc64ec0e02b85e1",
+        "mention-f562221cfcbbc78ecd53df51"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "去鲁，遂使齐。",
+        "preview_traditional": "去魯，遂使齊。",
+        "section_id": "shiji-juan-031-chapter-004-body",
+        "section_type": "正文候选层",
+        "sentence_ids": [
+          "shiji-juan-031-sentence-067",
+          "shiji-juan-031-sentence-068",
+          "shiji-juan-031-sentence-069",
+          "shiji-juan-031-sentence-070",
+          "shiji-juan-031-sentence-071",
+          "shiji-juan-031-sentence-072",
+          "shiji-juan-031-sentence-073",
+          "shiji-juan-031-sentence-074",
+          "shiji-juan-031-sentence-075",
+          "shiji-juan-031-sentence-076",
+          "shiji-juan-031-sentence-077",
+          "shiji-juan-031-sentence-078",
+          "shiji-juan-031-sentence-079",
+          "shiji-juan-031-sentence-080"
+        ],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-183f1876a2163232",
+          "shiji-span-031-siku-quanshu-ia-zju-b0668f34ea7b1976",
+          "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+          "shiji-span-031-siku-quanshu-ia-zju-888085b65f36301e",
+          "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5",
+          "shiji-span-031-siku-quanshu-ia-zju-2ab3e9bd72fd4ef7",
+          "shiji-span-031-baina-ia-mirror-205815ebb2033c5a",
+          "shiji-span-031-siku-quanshu-ia-zju-a75483789942c96c"
+        ],
+        "title_simplified": "正文候选层",
+        "title_traditional": "正文候选层"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-031-sentence-179"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-031-chapter-004-commentary",
+        "section_type": "注文/考证候选层",
+        "sentence_ids": [
+          "shiji-juan-031-sentence-179"
+        ],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-183f1876a2163232",
+          "shiji-span-031-siku-quanshu-ia-zju-b0668f34ea7b1976",
+          "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+          "shiji-span-031-siku-quanshu-ia-zju-888085b65f36301e",
+          "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5",
+          "shiji-span-031-siku-quanshu-ia-zju-2ab3e9bd72fd4ef7",
+          "shiji-span-031-baina-ia-mirror-205815ebb2033c5a",
+          "shiji-span-031-siku-quanshu-ia-zju-a75483789942c96c"
+        ],
+        "title_simplified": "注文/考证候选层",
+        "title_traditional": "注文/考证候选层"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "不\n敢請\n齊號",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 138,
+          "start": 131
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-067",
+        "simplified": "去鲁，遂使齐。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-183f1876a2163232"
+        ],
+        "traditional": "去魯，遂使齊。",
+        "translation": "季札离开鲁国，随后出使齐国。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-jizha",
+            "mention_id": "shiji-juan-031-sentence-068-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "季札"
+          },
+          {
+            "end": 6,
+            "entity_id": "candidate-shiji-person-yanpingzhong",
+            "mention_id": "shiji-juan-031-sentence-068-mention-002",
+            "start": 3,
+            "status": "candidate",
+            "surface": "晏平仲"
+          }
+        ],
+        "raw_ocr": "\n齊號晏平仲曰子速納邑與政\n無邑無政乃免於難齊國之",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 160,
+          "start": 135
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-068",
+        "simplified": "季札说晏平仲曰：子速纳邑与政。无邑无政，乃免于难。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-183f1876a2163232"
+        ],
+        "traditional": "季札說晏平仲曰：子速納邑與政。無邑無政，乃免於難。",
+        "translation": "季札对晏平仲说：您赶快交出封邑和政权；没有封邑和政权，反而可以免除祸患。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-place-qi",
+            "mention_id": "shiji-juan-031-sentence-069-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "齊國"
+          }
+        ],
+        "raw_ocr": "國之政将有所歸未\n得所歸難未息也故晏子因",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 178,
+          "start": 158
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-069",
+        "simplified": "齐国之政将有所归，未得所归，难未息也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-183f1876a2163232",
+          "shiji-span-031-siku-quanshu-ia-zju-b0668f34ea7b1976"
+        ],
+        "traditional": "齊國之政將有所歸，未得所歸，難未息也。",
+        "translation": "齐国的政权将有所归属，在归属尚未确定之前，祸难不会平息。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-person-chenhuanzi",
+            "mention_id": "shiji-juan-031-sentence-070-mention-002",
+            "start": 4,
+            "status": "candidate",
+            "surface": "陳桓子"
+          }
+        ],
+        "raw_ocr": "c\n長恭部\n之執政難將至矣政必及子子為政慎以禮\n服",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 25,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-070",
+        "simplified": "故晏子因陈桓子以纳政与邑，免于难。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+          "shiji-span-031-baina-ia-mirror-183f1876a2163232"
+        ],
+        "traditional": "故晏子因陳桓子以納政與邑，免於難。",
+        "translation": "所以晏子借陈桓子的力量交出政权和封邑，因而免于祸难。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "candidate-shiji-person-zichan",
+            "mention_id": "shiji-juan-031-sentence-071-mention-002",
+            "start": 8,
+            "status": "candidate",
+            "surface": "子產"
+          },
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-quqi",
+            "mention_id": "shiji-juan-031-sentence-071-person-link-quqi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "去齊"
+          },
+          {
+            "end": 18,
+            "entity_id": "candidate-shiji-person-zichan",
+            "mention_id": "shiji-juan-031-sentence-071-person-alias-0016-0013",
+            "start": 16,
+            "status": "candidate",
+            "surface": "子產"
+          }
+        ],
+        "raw_ocr": "c\n長恭部\n之執政難將至矣政必及子子為政慎以禮\n服麦旧禮所以經",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 31,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-071",
+        "simplified": "去齐，使于郑，见子产，如旧交。谓子产曰：郑之执政侈，难将至矣，政必及子，子为政，慎之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53"
+        ],
+        "traditional": "去齊，使於鄭，見子產，如舊交。謂子產曰：鄭之執政侈，難將至矣，政必及子，子為政，慎之。",
+        "translation": "季札离开齐国出使郑国，见到子产，像见到旧交一样。他对子产说：郑国的执政者奢侈，灾难将要来了，政权必然会落到您身上；您执政时，要谨慎。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "candidate-shiji-place-zheng",
+            "mention_id": "shiji-juan-031-sentence-072-mention-002",
+            "start": 3,
+            "status": "candidate",
+            "surface": "鄭國"
+          }
+        ],
+        "raw_ocr": "服麦旧禮所以經\n不然鄭國將敗去鄭適衛說蘧瑗\n國家利社也\n史",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 53,
+          "start": 24
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-072",
+        "simplified": "不然，郑国将败。去郑，适卫，说蘧瑗、史狗、史公子荆、公叔发、公子朝。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+          "shiji-span-031-siku-quanshu-ia-zju-888085b65f36301e"
+        ],
+        "traditional": "不然，鄭國將敗。去鄭，適衛，說蘧瑗、史狗、史公子荊、公叔發、公子朝。",
+        "translation": "如果不这样，郑国将要败亡。季札离开郑国前往卫国，结交并赞许蘧瑗、史狗、史公子荆、公叔发、公子朝。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "公子朝曰衛多君子\n字替",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 72,
+          "start": 61
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-073",
+        "simplified": "曰：卫多君子，未有患也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53"
+        ],
+        "traditional": "曰：衛多君子，未有患也。",
+        "translation": "他说：卫国有很多君子，暂时不会有祸患。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "不足而又可以畔乎\n夫子之在此猶燕之巢于幕\n其義耳\n公棺在",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 28,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-074",
+        "simplified": "自卫如晋，将宿于戚，闻钟声焉。夫子之在此，犹燕之巢于幕；君在殡而可以乐乎？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5"
+        ],
+        "traditional": "自衛如晉，將宿於戚，聞鐘聲焉。夫子之在此，猶燕之巢於幕；君在殯而可以樂乎？",
+        "translation": "季札从卫国前往晋国，准备在戚地住宿时听到了钟声。他说：先生身在这里，犹如燕子把巢筑在帷幕上；国君还在殡中，怎么可以奏乐呢？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 50,
+            "entity_id": "candidate-shiji-person-shuxiang",
+            "mention_id": "shiji-juan-031-sentence-075-mention-001",
+            "start": 48,
+            "status": "candidate",
+            "surface": "叔向"
+          },
+          {
+            "end": 36,
+            "entity_id": "candidate-shiji-place-jin",
+            "mention_id": "shiji-juan-031-sentence-075-mention-002",
+            "start": 34,
+            "status": "candidate",
+            "surface": "晉國"
+          }
+        ],
+        "raw_ocr": "體\n名武\n日晉國其萃於三家乎\n集於三家\n叔向曰吾子勉之君侈而多良大夫皆富政將\n必思\n故政在三家地\n自免於難季札之初使",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 101,
+          "start": 43
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-075",
+        "simplified": "遂去之。文子闻之，终身不听琴瑟；适晋，说赵文子、韩宣子、魏献子曰：「晋国其萃于三家乎？」将去，谓叔向曰：「吾子勉之。君侈而多良大夫，皆富，政将在三家也。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5"
+        ],
+        "traditional": "遂去之。文子聞之，終身不聽琴瑟；適晉，說趙文子、韓宣子、魏獻子曰：「晉國其萃於三家乎？」將去，謂叔向曰：「吾子勉之。君侈而多良大夫，皆富，政將在三家也。」",
+        "translation": "于是离开了。文子听说后，终身不再听琴瑟；季札到晋国，劝说赵文子、韩宣子、魏献子：晋国恐怕要归于三家了吧？将要离开时，他对叔向说：您要勉力。国君奢侈，而贤能的大夫又多又富，政权将归于三家。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-jizha",
+            "mention_id": "shiji-juan-031-sentence-076-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "季札"
+          },
+          {
+            "end": 10,
+            "entity_id": "candidate-shiji-person-xujun",
+            "mention_id": "shiji-juan-031-sentence-076-mention-002",
+            "start": 8,
+            "status": "candidate",
+            "surface": "徐君"
+          },
+          {
+            "end": 13,
+            "entity_id": "candidate-shiji-person-xujun",
+            "mention_id": "shiji-juan-031-sentence-076-person-alias-0011-0014",
+            "start": 11,
+            "status": "candidate",
+            "surface": "徐君"
+          },
+          {
+            "end": 16,
+            "entity_id": "candidate-shiji-person-jizha",
+            "mention_id": "shiji-juan-031-sentence-076-person-alias-0014-0015",
+            "start": 14,
+            "status": "candidate",
+            "surface": "季札"
+          },
+          {
+            "end": 25,
+            "entity_id": "candidate-shiji-person-jizha",
+            "mention_id": "shiji-juan-031-sentence-076-person-alias-0023-0016",
+            "start": 23,
+            "status": "candidate",
+            "surface": "季札"
+          }
+        ],
+        "raw_ocr": "使此過徐君徐君好季札\n劍口弗敢言季札心知之為使",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 123,
+          "start": 100
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-076",
+        "simplified": "季札之初使，北过徐君。徐君好季札剑，口弗敢言，季札心知之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5"
+        ],
+        "traditional": "季札之初使，北過徐君。徐君好季札劍，口弗敢言，季札心知之。",
+        "translation": "季札第一次出使时，向北经过徐国。徐君喜欢季札的宝剑，嘴上不敢说，季札心里却知道。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "candidate-shiji-person-xujun",
+            "mention_id": "shiji-juan-031-sentence-077-mention-002",
+            "start": 12,
+            "status": "candidate",
+            "surface": "徐君"
+          }
+        ],
+        "raw_ocr": "之為使上國未獻還至",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 129,
+          "start": 120
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-077",
+        "simplified": "为使上国，未献。还至徐，徐君已死。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5",
+          "shiji-span-031-siku-quanshu-ia-zju-2ab3e9bd72fd4ef7"
+        ],
+        "traditional": "為使上國，未獻。還至徐，徐君已死。",
+        "translation": "季札还要出使中原诸国，所以没有把剑献出；等他返回徐国时，徐君已经去世。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 12,
+            "entity_id": "candidate-shiji-person-xujun",
+            "mention_id": "shiji-juan-031-sentence-078-mention-002",
+            "start": 10,
+            "status": "candidate",
+            "surface": "徐君"
+          }
+        ],
+        "raw_ocr": "君已死於是乃解其寶劍繫之徐君家樹\n君已",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 21,
+          "start": 2
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-078",
+        "simplified": "于是乃解其宝剑，系之徐君家树而去。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-205815ebb2033c5a",
+          "shiji-span-031-siku-quanshu-ia-zju-a75483789942c96c"
+        ],
+        "traditional": "於是乃解其寶劍，繫之徐君家樹而去。",
+        "translation": "于是季札解下自己的宝剑，把它系在徐君家的一棵树上，然后离去。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "candidate-shiji-person-xujun",
+            "mention_id": "shiji-juan-031-sentence-079-mention-002",
+            "start": 4,
+            "status": "candidate",
+            "surface": "徐君"
+          }
+        ],
+        "raw_ocr": "其寶劍繫之徐君家樹\n君已死尚誰予乎季子曰不然始吾心巳許之\n崔以死倍吾心",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 44,
+          "start": 9
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-079",
+        "simplified": "从者曰：徐君已死，尚谁予乎？季子曰：不然，始吾心已许之，岂以死倍吾心哉！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-205815ebb2033c5a",
+          "shiji-span-031-siku-quanshu-ia-zju-a75483789942c96c"
+        ],
+        "traditional": "從者曰：徐君已死，尚誰予乎？季子曰：不然，始吾心已許之，豈以死倍吾心哉！",
+        "translation": "随从说：徐君已经去世，还能送给谁呢？季札说：不能这样想。我当初心里已经答应把剑给他，难道能因为他去世就背弃自己的心意吗！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "冬十有\n而還入問王疾盛而科之孫卿曰以冠絞之遂殺",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 113,
+          "start": 90
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-080",
+        "simplified": "七年，楚公子围弑其君夹敖。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-205815ebb2033c5a",
+          "shiji-span-031-siku-quanshu-ia-zju-a75483789942c96c"
+        ],
+        "traditional": "七年，楚公子圍弒其君夾敖。",
+        "translation": "七年，楚国公子围弑杀他的国君夹敖。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "candidate-shiji-person-xujun",
+            "mention_id": "shiji-juan-031-sentence-179-mention-001",
+            "start": 4,
+            "status": "candidate",
+            "surface": "徐君"
+          }
+        ],
+        "raw_ocr": "使上國未獻還至",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 129,
+          "start": 122
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-004-commentary"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-179",
+        "simplified": "索隐曰：徐君名起。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5"
+        ],
+        "traditional": "索隱曰：徐君名起。",
+        "translation": "索隐说明，徐君名叫起。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "d0123ed89e4cb921ff44ff9672abb1dc5022158f1ddb01089a1dfc0fc79bf423",
+        "page_id": "shiji--baina-ia-mirror--86c9bec0822d--p0016",
+        "raw_text_sha256": "bec05d628d16c72ae878a6206d31173f3f1445683b36df82b37bc359f240cebf",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000154-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-baina-ia-mirror-183f1876a2163232",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "76b9d0b76513fefd62915c71b60d2611e4f2d8bd6b566698718b13ae209a19a5",
+        "page_id": "shiji--siku-quanshu-ia-zju--e5dd25b47612--p0022",
+        "raw_text_sha256": "bcd57ad9d25885c11100204de44bee1eae08f6de9aa26aabe94959db123580ae",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000225-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-siku-quanshu-ia-zju-b0668f34ea7b1976",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "593d31e640782f0300b8ea4aaec5af75ff511d4b355042d6ff13c836744c0f31",
+        "page_id": "shiji--baina-ia-mirror--86c9bec0822d--p0017",
+        "raw_text_sha256": "ac54bc4e241df32a8133f6fb6d6911ef033c29ebdb94643d7180aabea81d30bb",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000154-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "9f77ee31939c0f82b50448cb7c51c5bf7bb90b15f5a47588d9a1fe2383d175c9",
+        "page_id": "shiji--siku-quanshu-ia-zju--e5dd25b47612--p0023",
+        "raw_text_sha256": "e85d628246f10a09ad62ce5488c5d61ac09c7337023aa1135ab6d806feb589e1",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000225-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-siku-quanshu-ia-zju-888085b65f36301e",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "8c6c8d5b8abb595ec8e4aacc916f4e6331ff6364c9b66d217364301a855fc10f",
+        "page_id": "shiji--baina-ia-mirror--86c9bec0822d--p0018",
+        "raw_text_sha256": "1b3d9e42e14fa09bb01d7a4a8ee7c52bf1cbc67596cd0512cbe1109ca587141a",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000154-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "1bd1d90c381d0df95c4856a32a424ab7f6db589ba8835e7e6fa050542873959c",
+        "page_id": "shiji--siku-quanshu-ia-zju--e5dd25b47612--p0024",
+        "raw_text_sha256": "b819daf3d781908013fb78fde78e58ff5e565c1a8ee30d5fa5aef7cc21841633",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000225-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-siku-quanshu-ia-zju-2ab3e9bd72fd4ef7",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "6be14858a0dbc330a849b86838218b35c6866522b48fd47d4b7ac8e24974ecc8",
+        "page_id": "shiji--baina-ia-mirror--86c9bec0822d--p0019",
+        "raw_text_sha256": "5014a24bea45a62c266f49829143bcd68d36c96095bcd4d03cf97eb652d6c921",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000154-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-baina-ia-mirror-205815ebb2033c5a",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "db969d24bceba8b57838ff3bc5d6bb0a13ef84b13b7b6a7d1df8caf5515a11c5",
+        "page_id": "shiji--siku-quanshu-ia-zju--e5dd25b47612--p0025",
+        "raw_text_sha256": "517b7964ab6c2ca82691c357adab8d81fc055e7aa49fc36732b7e9f08c89dee6",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000225-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-siku-quanshu-ia-zju-a75483789942c96c",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "季札出使诸国、识政局与不负徐君之约",
+    "title_simplified": "季札出使与徐君义剑",
+    "title_traditional": "季札出使与徐君义剑"
+  },
+  "chapter_id": "shiji-juan-031-chapter-004",
+  "chapter_sha256": "04ba0c88d9618a8ae6a01c3c244072ac7dc5fb94f27a7be3f429b9ef0ddfe882",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-shuxiang-v2",
+      "fact_count": 1,
+      "facts": [
+        {
+          "confidence": 0.98,
+          "field": "identity_or_candidate_mapping",
+          "note": "Directly opened the Chinese Wikipedia canonical page and verified fixed revision metadata; this remains an AI-screened record and is not human confirmation.",
+          "source_ref_ids": [
+            "source-wiki-bba075a8fad4f5df02d6"
+          ],
+          "status": "confirmed_candidate",
+          "value": "The surface is a specific historical name and the direct page is a matching person page."
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "叔向",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--9ba293f70a47--p0158",
+        "shiji-juan-046-primary-shiji-baina-ia-mirror-9ba293f70a47-p0158",
+        "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5",
+        "shiji-span-032-baina-ia-mirror-564e2b8bbd91ec2f",
+        "shiji-span-032-siku-quanshu-ia-zju-49860ab12a2d8633",
+        "source-wiki-bba075a8fad4f5df02d6",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-032-e1b8d1be5104bff7"
+      ],
+      "summary": "The surface is a specific historical name and the direct page is a matching person page.",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-zichan-v2",
+      "fact_count": 2,
+      "facts": [
+        {
+          "confidence": 0.98,
+          "field": "identity_or_candidate_mapping",
+          "note": "Directly opened the Chinese Wikipedia canonical page and verified fixed revision metadata; this remains an AI-screened record and is not human confirmation.",
+          "source_ref_ids": [
+            "source-wiki-0e718cec33794dacea3b"
+          ],
+          "status": "confirmed_candidate",
+          "value": "The surface is a specific historical name and the direct page is a matching person page."
+        },
+        {
+          "confidence": 0.84,
+          "field": "identity_or_candidate_mapping",
+          "note": "Directly opened canonical page and verified fixed revision metadata; this is a candidate or direct surface mapping, not human confirmation.",
+          "source_ref_ids": [
+            "source-wiki-0e718cec33794dacea3b"
+          ],
+          "status": "confirmed_candidate",
+          "value": "子产人物页与冻结候选表面直接对应。"
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "子产",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+        "source-wiki-0e718cec33794dacea3b",
+        "volume-input-014-edf9d05b8b901b64",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "子产人物页与冻结候选表面直接对应。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-chenhuanzi",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "陳桓子",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+        "shiji-span-031-baina-ia-mirror-183f1876a2163232",
+        "volume-input-031-2cc3392f8927b8c2"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-jizha",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "季札",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-f9a1a27ace00f4fe",
+        "volume-input-031-2cc3392f8927b8c2"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-xujun",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "徐君",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5",
+        "volume-input-031-2cc3392f8927b8c2"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-yanpingzhong",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "晏平仲",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-183f1876a2163232",
+        "volume-input-031-2cc3392f8927b8c2"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-jin",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "晉國",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-7f27e43dc832267a",
+        "shiji-span-43-baina-ia-mirror-793e2fc286d5fbee",
+        "shiji-span-43-siku-quanshu-ia-zju-5e28914bbf55ccef",
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-043-70097f04bcf73268",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-qi",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊國",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0005",
+        "shiji-juan-062:span:0007",
+        "shiji-juan-062:span:0008",
+        "shiji-span-031-baina-ia-mirror-99c9f13b7640937e",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-062-f1de2dc5757defd7",
+        "volume-input-070-464edaeba1904a3d",
+        "volume-input-087-040bcbd9d08e30a3"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-xu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "徐國",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5",
+        "volume-input-031-2cc3392f8927b8c2"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-zheng",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "鄭國",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-47b1a623ccd22f59",
+        "shiji-span-031-siku-quanshu-ia-zju-a6645bbdc174fec8",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [
+        "去齊"
+      ],
+      "candidate_id": "candidate-shiji-person-quqi",
+      "entity_id": "shiji-person-quqi",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-b563f97b48f6fea7"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-019",
+      "status": "candidate",
+      "surface": "去齊",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "晉國"
+      ],
+      "candidate_id": "candidate-shiji-place-jin",
+      "entity_id": "shiji-place-jin",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-7f27e43dc832267a"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-022",
+      "status": "candidate",
+      "surface": "晉國",
+      "type": "place"
+    },
+    {
+      "aliases": [
+        "季札"
+      ],
+      "candidate_id": "candidate-shiji-person-jizha",
+      "entity_id": "shiji-person-jizha",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-f9a1a27ace00f4fe"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-028",
+      "status": "candidate",
+      "surface": "季札",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "齊國"
+      ],
+      "candidate_id": "candidate-shiji-place-qi",
+      "entity_id": "shiji-place-qi",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-99c9f13b7640937e"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-038",
+      "status": "candidate",
+      "surface": "齊國",
+      "type": "place"
+    },
+    {
+      "aliases": [
+        "鄭國"
+      ],
+      "candidate_id": "candidate-shiji-place-zheng",
+      "entity_id": "shiji-place-zheng",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-47b1a623ccd22f59",
+          "shiji-span-031-siku-quanshu-ia-zju-a6645bbdc174fec8"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-047",
+      "status": "candidate",
+      "surface": "鄭國",
+      "type": "place"
+    },
+    {
+      "aliases": [
+        "晏平仲"
+      ],
+      "candidate_id": "candidate-shiji-person-yanpingzhong",
+      "entity_id": "shiji-person-yanpingzhong",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-183f1876a2163232"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-068",
+      "status": "candidate",
+      "surface": "晏平仲",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "陳桓子"
+      ],
+      "candidate_id": "candidate-shiji-person-chenhuanzi",
+      "entity_id": "shiji-person-chenhuanzi",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53",
+          "shiji-span-031-baina-ia-mirror-183f1876a2163232"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-070",
+      "status": "candidate",
+      "surface": "陳桓子",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "子產"
+      ],
+      "candidate_id": "candidate-shiji-person-zichan",
+      "entity_id": "shiji-person-zichan",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-001e5cac51d0cc53"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-071",
+      "status": "candidate",
+      "surface": "子產",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "叔向"
+      ],
+      "candidate_id": "candidate-shiji-person-shuxiang",
+      "entity_id": "shiji-person-shuxiang",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-075",
+      "status": "candidate",
+      "surface": "叔向",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "徐君"
+      ],
+      "candidate_id": "candidate-shiji-person-xujun",
+      "entity_id": "shiji-person-xujun",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-6ecacdb9ed0031b5"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-076",
+      "status": "candidate",
+      "surface": "徐君",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "d4b41804ff4a51d0f7d4baea774fb3d9d8e6a6cc5a88c097db4485074a84bd4b",
+    "volume_runtime_sha256": "b20d34d0c327b938c94d0e703f0789b12c98ec03f0a2602feccb3bdbf4e968ec"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "hereditary-house",
+      "category_sort_order": 4,
+      "category_title_simplified": "世家",
+      "category_title_traditional": "世家",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-031-chapter-001",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐曰：伯、仲、季是兄弟次第之字，雍若表德之字，…",
+            "preview_traditional": "索隱曰：伯、仲、季是兄弟次第之字，雍若表德之字，…",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-171",
+              "shiji-juan-031-sentence-173",
+              "shiji-juan-031-sentence-174"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "吴太伯，太伯弟仲雍，皆周太王之子，而王季历之兄也…",
+          "preview_traditional": "吳太伯，太伯弟仲雍，皆周太王之子，而王季歷之兄也…",
+          "title_simplified": "太伯仲雍与吴国先世",
+          "title_traditional": "太伯仲雍与吴国先世"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-002",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "应劭曰：常在水中，故断其发。",
+            "preview_traditional": "應劭曰：常在水中，故斷其髮。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-172",
+              "shiji-juan-031-sentence-175"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "楚之亡大夫申公巫臣怨楚将子反而奔晋。",
+          "preview_traditional": "楚之亡大夫申公巫臣怨楚將子反而奔晉。",
+          "title_simplified": "吴通中国与四子继立",
+          "title_traditional": "吴通中国与四子继立"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "服虔曰：王室当在微弱，而列在《风》，国人为之别，…",
+            "preview_traditional": "服虔曰：王室當在微弱，而列在《風》，國人為之別，…",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-176",
+              "shiji-juan-031-sentence-177",
+              "shiji-juan-031-sentence-178",
+              "shiji-juan-031-sentence-211"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "季札观周乐。",
+          "preview_traditional": "季札觀周樂。",
+          "title_simplified": "季札观周乐",
+          "title_traditional": "季札观周乐"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐曰：徐君名起。",
+            "preview_traditional": "索隱曰：徐君名起。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-179"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "去鲁，遂使齐。",
+          "preview_traditional": "去魯，遂使齊。",
+          "title_simplified": "季札出使与徐君义剑",
+          "title_traditional": "季札出使与徐君义剑"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-005",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "越子大败之，灵姑浮以戈击阖庐，阖庐伤将指，还卒。",
+            "preview_traditional": "越子大敗之，靈姑浮以戈擊闔廬，闔廬傷將指，還卒。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-128",
+              "shiji-juan-031-sentence-180",
+              "shiji-juan-031-sentence-181",
+              "shiji-juan-031-sentence-182"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "十年，楚灵王会诸侯，因伐吴之朱方以诛齐庆封；吴亦…",
+          "preview_traditional": "十年，楚靈王會諸侯，因伐吳之朱方以誅齊慶封；吳亦…",
+          "title_simplified": "王僚、阖庐与吴国用兵",
+          "title_traditional": "王僚、阖庐与吴国用兵"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-006",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "考证曰：监本“子胥”讹作“子齐”，今改正。",
+            "preview_traditional": "考證曰：監本“子胥”訛作“子齊”，今改正。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-183"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王夫差元年。",
+          "preview_traditional": "王夫差元年。",
+          "title_simplified": "夫差、勾践与吴亡",
+          "title_traditional": "夫差、勾践与吴亡"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-007",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "王肃曰：太伯弟季历贤，又生圣子昌，必有天下，故太…",
+            "preview_traditional": "王肅曰：太伯弟季歷賢，又生聖子昌，必有天下，故太…",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-165",
+              "shiji-juan-031-sentence-168",
+              "shiji-juan-031-sentence-169",
+              "shiji-juan-031-sentence-170"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：孔子言太伯可谓至德矣，三以天下让，民无…",
+          "preview_traditional": "太史公曰：孔子言太伯可謂至德矣，三以天下讓，民無…",
+          "title_simplified": "太史公论赞",
+          "title_traditional": "太史公论赞"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-008",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "君子曰：能守节矣。",
+            "preview_traditional": "君子曰：能守節矣。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-184",
+              "shiji-juan-031-sentence-185",
+              "shiji-juan-031-sentence-186",
+              "shiji-juan-031-sentence-187",
+              "shiji-juan-031-sentence-188",
+              "shiji-juan-031-sentence-189",
+              "shiji-juan-031-sentence-190",
+              "shiji-juan-031-sentence-191",
+              "shiji-juan-031-sentence-192",
+              "shiji-juan-031-sentence-193",
+              "shiji-juan-031-sentence-194",
+              "shiji-juan-031-sentence-195",
+              "shiji-juan-031-sentence-196",
+              "shiji-juan-031-sentence-197",
+              "shiji-juan-031-sentence-198",
+              "shiji-juan-031-sentence-199",
+              "shiji-juan-031-sentence-200",
+              "shiji-juan-031-sentence-201",
+              "shiji-juan-031-sentence-202",
+              "shiji-juan-031-sentence-203",
+              "shiji-juan-031-sentence-204",
+              "shiji-juan-031-sentence-205",
+              "shiji-juan-031-sentence-206",
+              "shiji-juan-031-sentence-207",
+              "shiji-juan-031-sentence-208",
+              "shiji-juan-031-sentence-209",
+              "shiji-juan-031-sentence-210"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "君子曰：能守节矣。",
+          "preview_traditional": "君子曰：能守節矣。",
+          "title_simplified": "卷末考证",
+          "title_traditional": "卷末考證"
+        }
+      ],
+      "preview_simplified": "吴太伯，太伯弟仲雍，皆周太王之子，而王季历之兄也…",
+      "preview_traditional": "吳太伯，太伯弟仲雍，皆周太王之子，而王季歷之兄也…",
+      "volume_title_simplified": "吴太伯世家",
+      "volume_title_traditional": "吳太伯世家"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 31,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "吴太伯世家",
+    "title_traditional": "吳太伯世家",
+    "volume_id": "shiji-juan-031",
+    "work_type": "hereditary-house"
+  }
+}

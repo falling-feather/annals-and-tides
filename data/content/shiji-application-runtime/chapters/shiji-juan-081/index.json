@@ -1,0 +1,47 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-081:chapter:001",
+      "chapter_sha256": "5efbceb96c4b397dd7110dd088e2da8de5298f9007aa6058e203056676039176",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "徐广曰惠文。",
+        "preview_traditional": "徐廣曰惠文。",
+        "sentence_ids": [
+          "shiji-juan-081:sentence:0067",
+          "shiji-juan-081:sentence:0105",
+          "shiji-juan-081:sentence:0107",
+          "shiji-juan-081:sentence:0111",
+          "shiji-juan-081:sentence:0113",
+          "shiji-juan-081:sentence:0141",
+          "shiji-juan-081:sentence:0149",
+          "shiji-juan-081:sentence:0229",
+          "shiji-juan-081:sentence:0234"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "廉颇者，赵之良将也。",
+      "preview_traditional": "廉頗者，趙之良將也。",
+      "runtime_path": "chapters/shiji-juan-081/shiji-juan-081%3Achapter%3A001.json",
+      "title_simplified": "廉颇蔺相如列传第二十一",
+      "title_traditional": "廉頗藺相如列傳第二十一"
+    }
+  ],
+  "index_sha256": "d65ea87280809d944deb48b7ae2e9f5aa4a8877fc6185ced4ae8a24dfe2e1a72",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "115c6fed0bcc6d599378e4a356fbc538b283d73e95c4e1efda5c87baedf06d56"
+  },
+  "volume_id": "shiji-juan-081"
+}

@@ -1,0 +1,1123 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-042-chapter-018",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-042-chapter-018-body",
+          "preview_simplified": "𦈡公十五年，韩景侯伐郑，取雍丘。",
+          "preview_traditional": "繻公十五年，韓景侯伐鄭，取雍丘。",
+          "sentence_ids": [
+            "shiji-juan-042-sentence-0329",
+            "shiji-juan-042-sentence-0330",
+            "shiji-juan-042-sentence-0331",
+            "shiji-juan-042-sentence-0332",
+            "shiji-juan-042-sentence-0333",
+            "shiji-juan-042-sentence-0334",
+            "shiji-juan-042-sentence-0335",
+            "shiji-juan-042-sentence-0336",
+            "shiji-juan-042-sentence-0337",
+            "shiji-juan-042-sentence-0338"
+          ],
+          "source_span_ids": [
+            "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+            "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a",
+            "shiji-span-42-baina-ia-mirror-62e0ae258960170d"
+          ],
+          "title_simplified": "正文候选层",
+          "title_traditional": "正文候选层"
+        }
+      ],
+      "preview_simplified": "𦈡公十五年，韩景侯伐郑，取雍丘。",
+      "preview_traditional": "繻公十五年，韓景侯伐鄭，取雍丘。",
+      "title_simplified": "郑𦈡公",
+      "title_traditional": "鄭繻公"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-042.json",
+        "sha256": "7767a839586fa7318d1b160004a3ddf4ba7b4cfd18346d9c6894f767828f9ecd"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [],
+      "human_status": "人类待检查",
+      "mention_ids": [],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "𦈡公十五年，韩景侯伐郑，取雍丘。",
+        "preview_traditional": "繻公十五年，韓景侯伐鄭，取雍丘。",
+        "section_id": "shiji-juan-042-chapter-018-body",
+        "section_type": "正文候选层",
+        "sentence_ids": [
+          "shiji-juan-042-sentence-0329",
+          "shiji-juan-042-sentence-0330",
+          "shiji-juan-042-sentence-0331",
+          "shiji-juan-042-sentence-0332",
+          "shiji-juan-042-sentence-0333",
+          "shiji-juan-042-sentence-0334",
+          "shiji-juan-042-sentence-0335",
+          "shiji-juan-042-sentence-0336",
+          "shiji-juan-042-sentence-0337",
+          "shiji-juan-042-sentence-0338"
+        ],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a",
+          "shiji-span-42-baina-ia-mirror-62e0ae258960170d"
+        ],
+        "title_simplified": "正文候选层",
+        "title_traditional": "正文候选层"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "韓景侯伐鄭取雍丘",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 65,
+          "start": 57
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0329",
+        "simplified": "𦈡公十五年，韩景侯伐郑，取雍丘。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "繻公十五年，韓景侯伐鄭，取雍丘。",
+        "translation": "繻公十五年，韩景侯攻打郑国，夺取雍丘。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "鄭城京",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 68,
+          "start": 65
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0330",
+        "simplified": "郑城京。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "鄭城京。",
+        "translation": "郑国修筑京城。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "十六年鄭伐韓敗",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 75,
+          "start": 68
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0331",
+        "simplified": "十六年，郑伐韩，败韩兵-{于}-负黍。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "十六年，鄭伐韓，敗韓兵-{於}-負黍。",
+        "translation": "十六年，郑国攻打韩国，在负黍击败韩军。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "二十年韓趙魏列",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 83,
+          "start": 76
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0332",
+        "simplified": "二十年，韩、赵、魏列为诸侯。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "二十年，韓、趙、魏列爲諸侯。",
+        "translation": "二十年，韩、赵、魏被列为诸侯。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "二十三年鄭圍韓之\n陽翟",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 97,
+          "start": 86
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0333",
+        "simplified": "二十三年，郑围韩之阳翟。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "二十三年，鄭圍韓之陽翟。",
+        "translation": "二十三年，郑国包围韩国的阳翟。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "二十五年鄭君殺其相子陽",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 108,
+          "start": 97
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0334",
+        "simplified": "二十五年，郑君杀其相子阳。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "二十五年，鄭君殺其相子陽。",
+        "translation": "二十五年，郑君杀死宰相子阳。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "而立幽公弟乙",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 128,
+          "start": 122
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0335",
+        "simplified": "二十七，子阳之党共弑𦈡公骀而立幽公弟乙为君，是为郑君。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "二十七，子陽之黨共弒繻公駘而立幽公弟乙爲君，是爲鄭君。",
+        "translation": "二十七年，子阳的党羽共同杀死繻公駘，拥立幽公的弟弟乙为君，这就是郑君。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "/\n年韓代鄭取陽城二十一年",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 13,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0336",
+        "simplified": "郑君乙立二年，郑负黍反，-{复}-归韩。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-62e0ae258960170d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "鄭君乙立二年，鄭負黍反，-{復}-歸韓。",
+        "translation": "郑君乙即位两年，郑国的负黍反叛，又归属韩国。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "十一年韓",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 14,
+          "start": 10
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0337",
+        "simplified": "十一年，韩伐郑，取阳城。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-62e0ae258960170d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "十一年，韓伐鄭，取陽城。",
+        "translation": "十一年，韩国攻打郑国，夺取阳城。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "二十一年韓哀侯滅鄭并\n其國",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 22,
+          "start": 9
+        },
+        "section_ids": [
+          "shiji-juan-042-chapter-018-body"
+        ],
+        "sentence_id": "shiji-juan-042-sentence-0338",
+        "simplified": "二十一年，韩哀侯灭郑，并其国。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-42-baina-ia-mirror-62e0ae258960170d",
+          "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a"
+        ],
+        "traditional": "二十一年，韓哀侯滅鄭，并其國。",
+        "translation": "二十一年，韩哀侯灭掉郑国，兼并了郑国的土地。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "cf957167efd131fe3618a2ad557f78e42a5c1b14a9af1dd691deb9afa12927bf",
+        "page_id": "shiji--baina-ia-mirror--0f77eca3a05a--p0138",
+        "raw_text_sha256": "8784586b57e89adf6945b70588cff2fb223d703ea8bcf211f79fbfe34c9b9ab0",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000193-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-42-baina-ia-mirror-683544a3b555392d",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "637943b76a096ae847488480cc955328fd76f4d3c21402ca8a865bed24245951",
+        "page_id": "shiji--siku-quanshu-ia-zju--5baaf6e8c769--p0037",
+        "raw_text_sha256": "b4632d829cd23f547ba0c643f162209ccefb811b13883aab8defceff9edbc994",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000279-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-42-siku-quanshu-ia-zju-3227c0978c2ddb8a",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "2b512cf62d54f7d7d45d4c62bd7b996a8ea1650787685499072e8451b29b0d54",
+        "page_id": "shiji--baina-ia-mirror--0f77eca3a05a--p0139",
+        "raw_text_sha256": "22af0786b7ae644863200027675c79bbfc9ca7820caa0de72f17a560fbd2b8ed",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000193-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-42-baina-ia-mirror-62e0ae258960170d",
+        "version_id": "baina-ia-mirror"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "正文候选层",
+    "title_simplified": "郑𦈡公",
+    "title_traditional": "鄭繻公"
+  },
+  "chapter_id": "shiji-juan-042-chapter-018",
+  "chapter_sha256": "dc070b42666619edfa2308de81da179b9b54aefb7fbc8845eac9e549c8fe165c",
+  "entities": [],
+  "entity_candidates": [],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "99dc6391fa7a26895306c7561aec4dc0d0ed65a1c7c9af313c9ca648f967baa4",
+    "volume_runtime_sha256": "c1e67674a31e2fc35f237cda19570d4a0f4d9379f73fa893c18498630c0adf65"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "hereditary-house",
+      "category_sort_order": 4,
+      "category_title_simplified": "世家",
+      "category_title_traditional": "世家",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-042-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "郑桓公友者，周厉王少子而宣王庶弟也。",
+          "preview_traditional": "鄭桓公友者，周厲王少子而宣王庶弟也。",
+          "title_simplified": "郑桓公",
+          "title_traditional": "鄭桓公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武公十年，娶申侯女为夫人，曰武-{姜}-。",
+          "preview_traditional": "武公十年，娶申侯女爲夫人，曰武-{姜}-。",
+          "title_simplified": "郑武公",
+          "title_traditional": "鄭武公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "庄公元年，封弟段-{于}-京，号太叔。",
+          "preview_traditional": "莊公元年，封弟段-{於}-京，號太叔。",
+          "title_simplified": "郑庄公",
+          "title_traditional": "鄭莊公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "厉公四年，祭仲专国政。",
+          "preview_traditional": "厲公四年，祭仲專國政。",
+          "title_simplified": "郑厉公",
+          "title_traditional": "鄭厲公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "昭公二年，自昭公为太子时，父庄公欲以髙渠弥为卿，…",
+          "preview_traditional": "昭公二年，自昭公爲太子時，父莊公欲以髙渠彌爲卿，…",
+          "title_simplified": "郑昭公",
+          "title_traditional": "鄭昭公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "秋，厉公卒，子文公踕立。",
+          "preview_traditional": "秋，厲公卒，子文公踕立。",
+          "title_simplified": "郑文公",
+          "title_traditional": "鄭文公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "缪公元年春，秦缪公使三将将兵欲袭郑，至滑，逢郑贾…",
+          "preview_traditional": "繆公元年春，秦繆公使三將將兵欲襲鄭，至滑，逢鄭賈…",
+          "title_simplified": "郑缪公",
+          "title_traditional": "鄭繆公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "灵公元年春，楚献鼋-{于}-灵公。",
+          "preview_traditional": "靈公元年春，楚獻黿-{於}-靈公。",
+          "title_simplified": "郑灵公",
+          "title_traditional": "鄭靈公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-009",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "襄公立，将尽去缪氏。",
+          "preview_traditional": "襄公立，將盡去繆氏。",
+          "title_simplified": "郑襄公",
+          "title_traditional": "鄭襄公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-010",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "悼公元年，鄦公恶郑-{于}-楚，悼公使弟睔-{于…",
+          "preview_traditional": "悼公元年，鄦公惡鄭-{於}-楚，悼公使弟睔-{於…",
+          "title_simplified": "郑悼公",
+          "title_traditional": "鄭悼公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-011",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "成公三年，楚共王曰「郑成公孤有德焉」，使人来与盟…",
+          "preview_traditional": "成公三年，楚共王曰「鄭成公孤有德焉」，使人來與盟…",
+          "title_simplified": "郑成公",
+          "title_traditional": "鄭成公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-012",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "厘公五年，郑相子驷朝厘公，厘公不礼。",
+          "preview_traditional": "釐公五年，鄭相子駟朝釐公，釐公不禮。",
+          "title_simplified": "郑厘公",
+          "title_traditional": "鄭釐公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-013",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "简公元年，诸公子谋欲诛相子驷，子驷觉之，反尽诛诸…",
+          "preview_traditional": "簡公元年，諸公子謀欲誅相子駟，子駟覺之，反盡誅諸…",
+          "title_simplified": "郑简公",
+          "title_traditional": "鄭簡公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-014",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "定公元年，楚公子弃疾弑其君灵王而自立，为平王。",
+          "preview_traditional": "定公元年，楚公子棄疾弒其君靈王而自立，爲平王。",
+          "title_simplified": "郑定公",
+          "title_traditional": "鄭定公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-015",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "献公十三年卒，子声公胜立。",
+          "preview_traditional": "獻公十三年卒，子聲公勝立。",
+          "title_simplified": "郑献公",
+          "title_traditional": "鄭獻公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-016",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "声公五年，郑相子产卒，郑人皆哭泣，悲之如亡亲戚。",
+          "preview_traditional": "聲公五年，鄭相子産卒，鄭人皆哭泣，悲之如亡親戚。",
+          "title_simplified": "郑声公",
+          "title_traditional": "鄭聲公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-017",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "哀公八年，郑人弑哀公而立声公弟-{丑}-，是为共…",
+          "preview_traditional": "哀公八年，鄭人弒哀公而立聲公弟-{丑}-，是爲共…",
+          "title_simplified": "郑哀公",
+          "title_traditional": "鄭哀公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-018",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "𦈡公十五年，韩景侯伐郑，取雍丘。",
+          "preview_traditional": "繻公十五年，韓景侯伐鄭，取雍丘。",
+          "title_simplified": "郑𦈡公",
+          "title_traditional": "鄭繻公"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-019",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：语有之，「以权利合者，权利尽而交疎」，…",
+          "preview_traditional": "太史公曰：語有之，「以權利合者，權利盡而交疎」，…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-042-chapter-020",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "厉王之子，得封-{于}-郑。",
+          "preview_traditional": "厲王之子，得封-{於}-鄭。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-042-commentary",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记四十一 郑世家第十二 广目 郑桓公友者周厉王…",
+            "preview_traditional": "史記四十一 鄭世家第十二 廣目 鄭桓公友者周厲王…",
+            "sentence_ids": [
+              "shiji-juan-042-commentary-0001",
+              "shiji-juan-042-commentary-0002",
+              "shiji-juan-042-commentary-0003",
+              "shiji-juan-042-commentary-0004",
+              "shiji-juan-042-commentary-0005",
+              "shiji-juan-042-commentary-0006",
+              "shiji-juan-042-commentary-0007",
+              "shiji-juan-042-commentary-0008",
+              "shiji-juan-042-commentary-0009",
+              "shiji-juan-042-commentary-0010",
+              "shiji-juan-042-commentary-0011",
+              "shiji-juan-042-commentary-0012",
+              "shiji-juan-042-commentary-0013",
+              "shiji-juan-042-commentary-0014",
+              "shiji-juan-042-commentary-0015",
+              "shiji-juan-042-commentary-0016",
+              "shiji-juan-042-commentary-0017",
+              "shiji-juan-042-commentary-0018",
+              "shiji-juan-042-commentary-0019",
+              "shiji-juan-042-commentary-0020",
+              "shiji-juan-042-commentary-0021",
+              "shiji-juan-042-commentary-0022",
+              "shiji-juan-042-commentary-0023",
+              "shiji-juan-042-commentary-0024",
+              "shiji-juan-042-commentary-0025",
+              "shiji-juan-042-commentary-0026",
+              "shiji-juan-042-commentary-0027",
+              "shiji-juan-042-commentary-0029",
+              "shiji-juan-042-commentary-0030"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记四十一 郑世家第十二 广目 郑桓公友者周厉王…",
+          "preview_traditional": "史記四十一 鄭世家第十二 廣目 鄭桓公友者周厲王…",
+          "title_simplified": "注文候选层",
+          "title_traditional": "注文候选层"
+        },
+        {
+          "chapter_id": "shiji-juan-042-research",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷四十二考证 臣 郑世家郑桓公友者周厉王少子…",
+            "preview_traditional": "史記卷四十二考證 臣 鄭世家鄭桓公友者周厲王少子…",
+            "sentence_ids": [
+              "shiji-juan-042-commentary-0028",
+              "shiji-juan-042-commentary-0031",
+              "shiji-juan-042-commentary-0032",
+              "shiji-juan-042-commentary-0033"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷四十二考证 臣 郑世家郑桓公友者周厉王少子…",
+          "preview_traditional": "史記卷四十二考證 臣 鄭世家鄭桓公友者周厲王少子…",
+          "title_simplified": "卷内考证候选层",
+          "title_traditional": "卷内考证候选层"
+        }
+      ],
+      "preview_simplified": "郑桓公友者，周厉王少子而宣王庶弟也。",
+      "preview_traditional": "鄭桓公友者，周厲王少子而宣王庶弟也。",
+      "volume_title_simplified": "郑世家",
+      "volume_title_traditional": "鄭世家"
+    },
+    "entity_alias_groups": [
+      {
+        "alias_group_id": "shiji-juan-042-alias-zhuang-gong",
+        "aliases": [
+          "太子寤",
+          "寤生",
+          "庄公",
+          "莊公",
+          "郑庄公",
+          "鄭莊公"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-233e0901067f37dc",
+        "canonical_name_simplified": "郑庄公",
+        "canonical_name_traditional": "鄭莊公",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-042-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-233e0901067f37dc",
+          "candidate-shiji-person-95323dbfc1192c1d",
+          "candidate-shiji-person-39d3cf184f5e79b8"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-042-alias-shu-duan",
+        "aliases": [
+          "叔段",
+          "太叔",
+          "段"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-45ba095a570634e1",
+        "canonical_name_simplified": "叔段",
+        "canonical_name_traditional": "叔段",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-042-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-45ba095a570634e1",
+          "candidate-shiji-person-0477dbbdee99b5b3",
+          "candidate-shiji-person-259bf3e2914d5d0d"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-042-alias-chu-zhuang-wang",
+        "aliases": [
+          "君王",
+          "庄王",
+          "楚庄王",
+          "楚王",
+          "楚莊王",
+          "莊王"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-753c959c5aee12e6",
+        "canonical_name_simplified": "楚庄王",
+        "canonical_name_traditional": "楚莊王",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-042-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-753c959c5aee12e6",
+          "candidate-shiji-person-b3fd6d431809f5f6",
+          "candidate-shiji-person-6a62d6afc3ef82de",
+          "candidate-shiji-person-28ab4319ac2148b9"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-042-alias-zheng-xiang-gong",
+        "aliases": [
+          "襄公",
+          "郑襄公",
+          "鄭襄公"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-ecf0d8094c95d5d5",
+        "canonical_name_simplified": "郑襄公",
+        "canonical_name_traditional": "鄭襄公",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-042-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-ecf0d8094c95d5d5",
+          "candidate-shiji-person-1eb01f543401afc9"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-042-alias-zheng-cheng-gong",
+        "aliases": [
+          "成公",
+          "郑成公",
+          "鄭成公"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-5688cae3e45e4b2a",
+        "canonical_name_simplified": "郑成公",
+        "canonical_name_traditional": "鄭成公",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-042-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-5688cae3e45e4b2a",
+          "candidate-shiji-person-d02302bd77410518"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-042-alias-zheng-ai-gong",
+        "aliases": [
+          "哀公",
+          "易",
+          "郑哀公",
+          "鄭哀公"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-f5e5907133290feb",
+        "canonical_name_simplified": "郑哀公",
+        "canonical_name_traditional": "鄭哀公",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-042-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-f5e5907133290feb",
+          "candidate-shiji-person-fb1b844eed8a242e"
+        ],
+        "status": "explicit-merge-recorded"
+      }
+    ],
+    "juan_no": 42,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "郑世家",
+    "title_traditional": "鄭世家",
+    "volume_id": "shiji-juan-042",
+    "work_type": "hereditary-house"
+  }
+}

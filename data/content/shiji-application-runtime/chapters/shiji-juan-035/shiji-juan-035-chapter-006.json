@@ -1,0 +1,1011 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-035-chapter-006",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-035-chapter-006-body",
+          "preview_simplified": "缪侯以其女弟为齐桓公夫人。",
+          "preview_traditional": "繆侯以其女弟爲齊桓公夫人。",
+          "sentence_ids": [
+            "shiji-juan-035-sentence-0049",
+            "shiji-juan-035-sentence-0050",
+            "shiji-juan-035-sentence-0051",
+            "shiji-juan-035-sentence-0052",
+            "shiji-juan-035-sentence-0053",
+            "shiji-juan-035-sentence-0054"
+          ],
+          "source_span_ids": [
+            "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+            "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057"
+          ],
+          "title_simplified": "正文候选层",
+          "title_traditional": "正文候选层"
+        }
+      ],
+      "preview_simplified": "缪侯以其女弟为齐桓公夫人。",
+      "preview_traditional": "繆侯以其女弟爲齊桓公夫人。",
+      "title_simplified": "缪侯",
+      "title_traditional": "繆侯"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-035.json",
+        "sha256": "81565a48e82a9020850f4c0d6954d5d7613067d181bd2943ad369b4db1aed5f5"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "shiji-person-14ae1b0e8b45c1ad",
+        "shiji-person-64809253ca9ab62b",
+        "shiji-person-73d5e76a62a06fee",
+        "shiji-place-ef92ec745d90bba7"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0adadffc437b5383274534cb",
+        "mention-5d3eaf8a9e3c6bae6801637b",
+        "mention-b046d1ba33da94a6aa137f11",
+        "mention-ca3e56d8b13080a822c0713d",
+        "mention-f57535c480dbde6c743a589c"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "缪侯以其女弟为齐桓公夫人。",
+        "preview_traditional": "繆侯以其女弟爲齊桓公夫人。",
+        "section_id": "shiji-juan-035-chapter-006-body",
+        "section_type": "正文候选层",
+        "sentence_ids": [
+          "shiji-juan-035-sentence-0049",
+          "shiji-juan-035-sentence-0050",
+          "shiji-juan-035-sentence-0051",
+          "shiji-juan-035-sentence-0052",
+          "shiji-juan-035-sentence-0053",
+          "shiji-juan-035-sentence-0054"
+        ],
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+          "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057"
+        ],
+        "title_simplified": "正文候选层",
+        "title_traditional": "正文候选层"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "侯膠侯以其女弟為齊",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 91,
+          "start": 82
+        },
+        "section_ids": [
+          "shiji-juan-035-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-035-sentence-0049",
+        "simplified": "缪侯以其女弟为齐桓公夫人。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+          "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057"
+        ],
+        "traditional": "繆侯以其女弟爲齊桓公夫人。",
+        "translation": "缪侯把自己的妹妹嫁给齐桓公，做齐桓公的夫人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "察女戲船中夫人万",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 110,
+          "start": 102
+        },
+        "section_ids": [
+          "shiji-juan-035-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-035-sentence-0050",
+        "simplified": "十八年，齐桓公与蔡女戏船中，夫人荡舟，桓公止之，不止，公怒，归蔡女，而不绝也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+          "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057"
+        ],
+        "traditional": "十八年，齊桓公與蔡女戲船中，夫人蕩舟，桓公止之，不止，公怒，歸蔡女，而不絶也。",
+        "translation": "十八年，齐桓公与蔡女在船中嬉戏，夫人摇船，桓公让她停止，她不停止，桓公发怒，把蔡女送回蔡国，却没有断绝关系。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-73d5e76a62a06fee",
+            "mention_id": "shiji-juan-035-sentence-0051-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "蔡侯"
+          }
+        ],
+        "raw_ocr": "舟柏公上之\n娜齊相公怒代",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 122,
+          "start": 110
+        },
+        "section_ids": [
+          "shiji-juan-035-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-035-sentence-0051",
+        "simplified": "蔡侯怒，嫁其弟。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206"
+        ],
+        "traditional": "蔡侯怒，嫁其弟。",
+        "translation": "蔡侯发怒，把她改嫁给自己的弟弟。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 21,
+            "entity_id": "candidate-shiji-place-ef92ec745d90bba7",
+            "mention_id": "shiji-juan-035-sentence-0052-mention-001",
+            "start": 19,
+            "status": "candidate",
+            "surface": "邵陵"
+          }
+        ],
+        "raw_ocr": "清遂富侯南至\n蕩舟之姫\n",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 136,
+          "start": 124
+        },
+        "section_ids": [
+          "shiji-juan-035-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-035-sentence-0052",
+        "simplified": "齐桓公怒，伐蔡；蔡溃，遂虏缪侯，南至楚邵陵。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+          "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057"
+        ],
+        "traditional": "齊桓公怒，伐蔡；蔡潰，遂虜繆侯，南至楚邵陵。",
+        "translation": "齐桓公发怒，攻打蔡国；蔡国溃败，于是俘虏缪侯，向南把他带到楚国的召陵。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "candidate-shiji-person-73d5e76a62a06fee",
+            "mention_id": "shiji-juan-035-sentence-0053-mention-001",
+            "start": 12,
+            "status": "candidate",
+            "surface": "蔡侯"
+          },
+          {
+            "end": 4,
+            "entity_id": "candidate-shiji-person-64809253ca9ab62b",
+            "mention_id": "shiji-juan-035-sentence-0053-mention-002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "諸侯"
+          }
+        ],
+        "raw_ocr": "蔡謝齊齊侯歸蔡侯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 152,
+          "start": 144
+        },
+        "section_ids": [
+          "shiji-juan-035-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-035-sentence-0053",
+        "simplified": "已而诸侯为蔡谢齐，齐侯归蔡侯。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+          "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057"
+        ],
+        "traditional": "已而諸侯爲蔡謝齊，齊侯歸蔡侯。",
+        "translation": "后来诸侯替蔡国向齐国求情，齐侯便放回蔡侯。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 12,
+            "entity_id": "candidate-shiji-person-14ae1b0e8b45c1ad",
+            "mention_id": "shiji-juan-035-sentence-0054-mention-001",
+            "start": 10,
+            "status": "candidate",
+            "surface": "莊侯"
+          }
+        ],
+        "raw_ocr": "二十\n九年繆侯卒子莊侯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 163,
+          "start": 152
+        },
+        "section_ids": [
+          "shiji-juan-035-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-035-sentence-0054",
+        "simplified": "二十九年，缪侯卒，子庄侯果立。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+          "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057"
+        ],
+        "traditional": "二十九年，繆侯卒，子莊侯果立。",
+        "translation": "二十九年，缪侯去世，他的儿子庄侯果即位。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "51c15c6e8e0f666a9040adbf60bdc2954ef2f44193774ace25cf224c574d7732",
+        "page_id": "shiji--baina-ia-mirror--86c9bec0822d--p0167",
+        "raw_text_sha256": "0c2b96b5c0130f50a624f884a191bc522c655a0b40b9edf1d822e66deb2fa499",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000166-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "3e6b6987481591c47d6d89c137c2f9ec5ada305b306c36b27a645f28dcb368da",
+        "page_id": "shiji--siku-quanshu-ia-zju--a1250b9f8cb7--p0098",
+        "raw_text_sha256": "f910d1c7ef5b9326821b41478c89d9f363719d78305dc0823ec4df5ac5829095",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000242-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "正文候选层",
+    "title_simplified": "缪侯",
+    "title_traditional": "繆侯"
+  },
+  "chapter_id": "shiji-juan-035-chapter-006",
+  "chapter_sha256": "9c3a2d3cf252a1c4d01930769be2b3d122205d96e71b0d1d4cb3a26bb38960eb",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-14ae1b0e8b45c1ad",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "莊侯",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+        "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057",
+        "volume-input-035-c8ec0640dbb8e490"
+      ],
+      "summary": "依据冻结《史记》卷35实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-64809253ca9ab62b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "諸侯",
+      "source_ref_count": 523,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0015",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0016",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0030",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0031",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0032"
+      ],
+      "summary": "依据冻结《史记》卷32实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-73d5e76a62a06fee",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "蔡侯",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+        "volume-input-035-c8ec0640dbb8e490"
+      ],
+      "summary": "依据冻结《史记》卷35实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-ef92ec745d90bba7",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "邵陵",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+        "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057",
+        "volume-input-035-c8ec0640dbb8e490"
+      ],
+      "summary": "依据冻结《史记》卷35实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [
+        "諸侯"
+      ],
+      "candidate_id": "candidate-shiji-person-64809253ca9ab62b",
+      "classification": "contextual-nonperson",
+      "classification_ledger": "data/reference/shiji-text-review/volumes/shiji-juan-035-entity-classifications-001.json",
+      "classification_reason": "諸侯是群体称谓，不是单一人物。",
+      "entity_id": "shiji-person-64809253ca9ab62b",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-bb6820c2ab354cf4",
+          "shiji-span-35-siku-quanshu-ia-zju-699e21a9f825a73a"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7035"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-035-sentence-0029",
+      "status": "contextual-nonperson",
+      "surface": "諸侯",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "蔡侯"
+      ],
+      "candidate_id": "candidate-shiji-person-73d5e76a62a06fee",
+      "entity_id": "shiji-person-73d5e76a62a06fee",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7035"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-035-sentence-0043",
+      "status": "candidate",
+      "surface": "蔡侯",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "邵陵"
+      ],
+      "candidate_id": "candidate-shiji-place-ef92ec745d90bba7",
+      "entity_id": "shiji-place-ef92ec745d90bba7",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+          "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7035"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-035-sentence-0052",
+      "status": "candidate",
+      "surface": "邵陵",
+      "type": "place",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "莊侯"
+      ],
+      "candidate_id": "candidate-shiji-person-14ae1b0e8b45c1ad",
+      "entity_id": "shiji-person-14ae1b0e8b45c1ad",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-35-baina-ia-mirror-0d5db9810809d206",
+          "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7035"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-035-sentence-0054",
+      "status": "candidate",
+      "surface": "莊侯",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "15242c12be99e653f6099eaf6e385278949bb8d7c1eade034d9695d680270920",
+    "volume_runtime_sha256": "27873d08b93e7cc3a5c6e3d0a9e997d5ab915160e649ab93d7d3dff4cb9589ee"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "hereditary-house",
+      "category_sort_order": 4,
+      "category_title_simplified": "世家",
+      "category_title_traditional": "世家",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-035-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "管叔鲜、蔡叔度者，周文王子而武王弟也。",
+          "preview_traditional": "管叔鮮、蔡叔度者，周文王子而武王弟也。",
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武王已克殷纣，平天下，封功臣昆弟。",
+          "preview_traditional": "武王已克殷紂，平天下，封功臣昆弟。",
+          "title_simplified": "管叔鲜",
+          "title_traditional": "管叔鮮"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "蔡叔度既迁而死。",
+          "preview_traditional": "蔡叔度既遷而死。",
+          "title_simplified": "蔡叔度",
+          "title_traditional": "蔡叔度"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "宣侯二十八年，鲁隐公初立。",
+          "preview_traditional": "宣侯二十八年，魯隱公初立。",
+          "title_simplified": "宣侯",
+          "title_traditional": "宣侯"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "哀侯十一年，初，哀侯娶陈，息侯亦娶陈。",
+          "preview_traditional": "哀侯十一年，初，哀侯娶陳，息侯亦娶陳。",
+          "title_simplified": "哀侯",
+          "title_traditional": "哀侯"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "缪侯以其女弟为齐桓公夫人。",
+          "preview_traditional": "繆侯以其女弟爲齊桓公夫人。",
+          "title_simplified": "缪侯",
+          "title_traditional": "繆侯"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "庄侯三年，齐桓公卒。",
+          "preview_traditional": "莊侯三年，齊桓公卒。",
+          "title_simplified": "庄侯",
+          "title_traditional": "莊侯"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "文侯十四年，楚庄王伐陈，杀夏征舒。",
+          "preview_traditional": "文侯十四年，楚莊王伐陳，殺夏徵舒。",
+          "title_simplified": "文侯",
+          "title_traditional": "文侯"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-009",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "景侯元年，楚庄王卒。",
+          "preview_traditional": "景侯元年，楚莊王卒。",
+          "title_simplified": "景侯",
+          "title_traditional": "景侯"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-010",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "灵侯二年，楚公子围弑其王郏敖而自立，为灵王。",
+          "preview_traditional": "靈侯二年，楚公子圍弒其王郟敖而自立，為靈王。",
+          "title_simplified": "灵侯",
+          "title_traditional": "靈侯"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-011",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "楚灭蔡三岁，楚公子弃疾弑其君灵王代立，为平王。",
+          "preview_traditional": "楚滅蔡三歲，楚公子棄疾弒其君靈王代立，為平王。",
+          "title_simplified": "复蔡",
+          "title_traditional": "復蔡"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-012",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "伯邑考，其后不知所封。",
+          "preview_traditional": "伯邑考，其後不知所封。",
+          "title_simplified": "伯邑考",
+          "title_traditional": "伯邑考"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-013",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "曹叔振铎者，周武王弟也。",
+          "preview_traditional": "曹叔振鐸者，周武王弟也。",
+          "title_simplified": "曹叔振铎",
+          "title_traditional": "曹叔振鐸"
+        },
+        {
+          "chapter_id": "shiji-juan-035-chapter-014",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《史记三家注》〔汉〕司马迁撰〔宋〕裴骃集解〔唐〕…",
+            "preview_traditional": "《史記三家註》〔漢〕司馬遷撰〔宋〕裴駰集解〔唐〕…",
+            "sentence_ids": [
+              "shiji-juan-035-sentence-0181"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "《史记三家注》〔汉〕司马迁撰〔宋〕裴骃集解〔唐〕…",
+          "preview_traditional": "《史記三家註》〔漢〕司馬遷撰〔宋〕裴駰集解〔唐〕…",
+          "title_simplified": "注释本",
+          "title_traditional": "注釋本"
+        },
+        {
+          "chapter_id": "shiji-juan-035-commentary",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "管蔡世家第五 史记三十五 管叔鲜 陵 , 母曰太…",
+            "preview_traditional": "管蔡世家第五 史記三十五 管叔鲜 陵 , 母曰太…",
+            "sentence_ids": [
+              "shiji-juan-035-commentary-0001",
+              "shiji-juan-035-commentary-0002",
+              "shiji-juan-035-commentary-0003",
+              "shiji-juan-035-commentary-0004",
+              "shiji-juan-035-commentary-0005",
+              "shiji-juan-035-commentary-0006",
+              "shiji-juan-035-commentary-0007",
+              "shiji-juan-035-commentary-0008",
+              "shiji-juan-035-commentary-0009",
+              "shiji-juan-035-commentary-0010",
+              "shiji-juan-035-commentary-0011",
+              "shiji-juan-035-commentary-0012",
+              "shiji-juan-035-commentary-0013",
+              "shiji-juan-035-commentary-0014",
+              "shiji-juan-035-commentary-0015",
+              "shiji-juan-035-commentary-0017",
+              "shiji-juan-035-commentary-0018"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "管蔡世家第五 史记三十五 管叔鲜 陵 , 母曰太…",
+          "preview_traditional": "管蔡世家第五 史記三十五 管叔鲜 陵 , 母曰太…",
+          "title_simplified": "注文候选层",
+          "title_traditional": "注文候选层"
+        },
+        {
+          "chapter_id": "shiji-juan-035-research",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷三十五考证 管蔡世家其长子曰伯邑考次曰武王…",
+            "preview_traditional": "史記卷三十五考證 管蔡世家其長子曰伯邑考次曰武王…",
+            "sentence_ids": [
+              "shiji-juan-035-commentary-0016",
+              "shiji-juan-035-commentary-0019"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷三十五考证 管蔡世家其长子曰伯邑考次曰武王…",
+          "preview_traditional": "史記卷三十五考證 管蔡世家其長子曰伯邑考次曰武王…",
+          "title_simplified": "卷内考证候选层",
+          "title_traditional": "卷内考证候选层"
+        }
+      ],
+      "preview_simplified": "管叔鲜、蔡叔度者，周文王子而武王弟也。",
+      "preview_traditional": "管叔鮮、蔡叔度者，周文王子而武王弟也。",
+      "volume_title_simplified": "管蔡世家",
+      "volume_title_traditional": "管蔡世家"
+    },
+    "entity_alias_groups": [
+      {
+        "alias_group_id": "shiji-juan-035-person-cai-shu",
+        "aliases": [
+          "蔡叔",
+          "蔡叔度"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-a0925112037f8aa5",
+        "canonical_name_simplified": "蔡叔度",
+        "canonical_name_traditional": "蔡叔度",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-035-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-a0925112037f8aa5",
+          "candidate-shiji-person-fb41e1b6b852865f"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-035-person-qiji",
+        "aliases": [
+          "弃疾",
+          "棄疾",
+          "楚公子弃疾",
+          "楚公子棄疾"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-0e9bb1d45ff6f90a",
+        "canonical_name_simplified": "楚公子弃疾",
+        "canonical_name_traditional": "楚公子棄疾",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-035-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-0e9bb1d45ff6f90a",
+          "candidate-shiji-person-7bacc3e53cbaafe2"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-035-person-zhou-gong",
+        "aliases": [
+          "叔旦",
+          "周公",
+          "周公旦"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-4988da8466317d3d",
+        "canonical_name_simplified": "周公旦",
+        "canonical_name_traditional": "周公旦",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-035-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-4988da8466317d3d",
+          "candidate-shiji-person-35aeffb1e07d7d6f"
+        ],
+        "status": "explicit-merge-recorded"
+      }
+    ],
+    "juan_no": 35,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "管蔡世家",
+    "title_traditional": "管蔡世家",
+    "volume_id": "shiji-juan-035",
+    "work_type": "hereditary-house"
+  }
+}

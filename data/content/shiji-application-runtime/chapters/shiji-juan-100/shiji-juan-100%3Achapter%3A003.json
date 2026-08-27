@@ -1,0 +1,412 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-100:chapter:003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-100:chapter:003:section:001",
+          "preview_simplified": "季布、季心，有声梁、楚。百金然诺，十万致距。出守…",
+          "preview_traditional": "季布、季心，有聲梁、楚。百金然諾，十萬致距。出守…",
+          "sentence_ids": [
+            "shiji-juan-100:sentence:0012"
+          ],
+          "source_span_ids": [
+            "shiji-juan-100:span:baina-ia-mirror:p0012",
+            "shiji-juan-100:span:baina-ia-mirror:p0013"
+          ],
+          "title_simplified": "述赞",
+          "title_traditional": "述贊"
+        }
+      ],
+      "preview_simplified": "季布、季心，有声梁、楚。百金然诺，十万致距。出守…",
+      "preview_traditional": "季布、季心，有聲梁、楚。百金然諾，十萬致距。出守…",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-100.json",
+        "sha256": "4f3f624c62cf3c462e40386e282be5eadb68474c24d0fa0adaf93adac7695322"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-place-71c02a1d00e6578a2cec"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-6a009106f6ceab6ca28cf090"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "季布、季心，有声梁、楚。百金然诺，十万致距。出守…",
+        "preview_traditional": "季布、季心，有聲梁、楚。百金然諾，十萬致距。出守…",
+        "section_id": "shiji-juan-100:chapter:003:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-100:sentence:0012"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0012",
+          "shiji-juan-100:span:baina-ia-mirror:p0013"
+        ],
+        "title_simplified": "述赞",
+        "title_traditional": "述贊"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-100:entity:0001",
+            "mention_id": "shiji-juan-100:sentence:0012:mention:001",
+            "start": 10,
+            "status": "candidate",
+            "surface": "楚"
+          }
+        ],
+        "raw_ocr": "有聲染楚\n百金然諾\n季布季心\n股肤是與\n出守河東\n十萬致距\n-\n---\n把林見膚 鼎养宽\n樂市吳越\n誠知所愿",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-100:chapter:003:section:001"
+        ],
+        "sentence_id": "shiji-juan-100:sentence:0012",
+        "simplified": "季布、季心，有声梁、楚。百金然诺，十万致距。出守河东，股肱是与。栾布哭越，犯禁见虏。赴鼎非冤，诚知所处。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0012",
+          "shiji-juan-100:span:baina-ia-mirror:p0013"
+        ],
+        "traditional": "季布、季心，有聲梁、楚。百金然諾，十萬致距。出守河東，股肱是與。欒布哭越，犯禁見虜。赴鼎非冤，誠知所處。",
+        "translation": "季布、季心的声名在梁、楚之间传扬。百金也不如季布的一诺，声名远播十万里。出任河东太守，成为股肱。欒布为彭越哭泣，触犯禁令而被捕；赴鼎受死并非冤屈，他确实知道自己所处的境地。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0012/page.webp",
+        "image_sha256": "c613b4625b63a2fb21ea983a4174dc927831a117bc37004f071c9d883d217a39",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "raw_text_sha256": "a3bef9ea40b10206291a61e7f278b7ee43c09ece6bff55b1eff9b46067213705",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0012/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:baina-ia-mirror:p0012",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0013/page.webp",
+        "image_sha256": "1f82c1984e6c6a598154ab007284f68de5e53f592d5f20c19fcea30409718622",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0013",
+        "raw_text_sha256": "0d4377e9c9ba2095ec3bea67435e86d671aad9a51ff13c0b49aa5ca12848ebc7",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0013/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:baina-ia-mirror:p0013",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0038/page.webp",
+        "image_sha256": "32d619b4a8cfcc7ef6a5e0838a793dd21d81b6a3e34db5d1786b12fe9aed1a24",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0038",
+        "raw_text_sha256": "c035dd6545ad6d8a0255673f6fc8b7348ce7705c67931280238400a153e6c8d9",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0038/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0038",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0039/page.webp",
+        "image_sha256": "871332d7eb5dfd04fd8f6d66bce2768145bfccd998c102b1fe5cd65c6628fb4a",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0039",
+        "raw_text_sha256": "ff81ef015efd0854212f7e5f7e2695111b65ff3a61833a75d6095cb9c29ec644",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0039/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0039",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0040/page.webp",
+        "image_sha256": "785b43fae6cca936926c300f876b2af0beba510f84ba2357c73ab4c5c136cca5",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0040",
+        "raw_text_sha256": "733bf5151b2817ef7c17ef07c41ef45b3ffb271fedeaedf505885a544867db90",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0040/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0040",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0041/page.webp",
+        "image_sha256": "4af46da719bcf3f106f650e74c73468f43f5220904f1b77badfa8e7cfbce2879",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0041",
+        "raw_text_sha256": "e599b327969563fd2464169f63e705d7ec060ca7a70098884003b1c333b34b90",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0041/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0041",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0042/page.webp",
+        "image_sha256": "137f7fc8c4974ec87e34af16dca90f99f19000937f5f611e008f6bd596ce4c49",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0042",
+        "raw_text_sha256": "c586e091f4941ffbc175b7ee418d6671a3ad14c727fd46dfea06055a5b1c88c1",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0042/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0042",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《季布欒布列傳》索隱述贊：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-100:chapter:003",
+  "chapter_sha256": "5327d9dec5270beeaf8064ac3c91630f4b27d264dfe69cf34e81190cc7023583",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-100:entity:0001",
+      "mention_count": 14,
+      "mention_ids": [
+        "shiji-juan-100:sentence:0001:mention:001",
+        "shiji-juan-100:sentence:0001:mention:002",
+        "shiji-juan-100:sentence:0004:mention:001",
+        "shiji-juan-100:sentence:0004:mention:004",
+        "shiji-juan-100:sentence:0004:mention:005",
+        "shiji-juan-100:sentence:0004:mention:006",
+        "shiji-juan-100:sentence:0004:mention:007",
+        "shiji-juan-100:sentence:0006:mention:001",
+        "shiji-juan-100:sentence:0008:mention:005",
+        "shiji-juan-100:sentence:0008:mention:006",
+        "shiji-juan-100:sentence:0008:mention:009",
+        "shiji-juan-100:sentence:0009:mention:003",
+        "shiji-juan-100:sentence:0011:mention:003",
+        "shiji-juan-100:sentence:0012:mention:001"
+      ],
+      "sentence_id": "shiji-juan-100:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0013"
+      ],
+      "source_span_ids": [
+        "shiji-juan-100:span:baina-ia-mirror:p0002",
+        "shiji-juan-100:span:baina-ia-mirror:p0003",
+        "shiji-juan-100:span:baina-ia-mirror:p0006",
+        "shiji-juan-100:span:baina-ia-mirror:p0007",
+        "shiji-juan-100:span:baina-ia-mirror:p0008",
+        "shiji-juan-100:span:baina-ia-mirror:p0009",
+        "shiji-juan-100:span:baina-ia-mirror:p0010",
+        "shiji-juan-100:span:baina-ia-mirror:p0011",
+        "shiji-juan-100:span:baina-ia-mirror:p0012",
+        "shiji-juan-100:span:baina-ia-mirror:p0013"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "171bf56aa1c681d662c7ff1e6deb52073e412dc6b9c1aaf17929fef52bc2ba6f",
+    "volume_runtime_sha256": "7e7bf21680262f273b2634f8374f29e5689329a297443634a7b341628ef68661"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-100:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "季布者，楚人也。",
+          "preview_traditional": "季布者，楚人也。",
+          "title_simplified": "季布",
+          "title_traditional": "季布"
+        },
+        {
+          "chapter_id": "shiji-juan-100:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "栾布者，梁人也。",
+          "preview_traditional": "欒布者，梁人也。",
+          "title_simplified": "栾布",
+          "title_traditional": "欒布"
+        },
+        {
+          "chapter_id": "shiji-juan-100:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "季布、季心，有声梁、楚。百金然诺，十万致距。出守…",
+          "preview_traditional": "季布、季心，有聲梁、楚。百金然諾，十萬致距。出守…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "季布者，楚人也。",
+      "preview_traditional": "季布者，楚人也。",
+      "volume_title_simplified": "季布栾布列传",
+      "volume_title_traditional": "季布欒布列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 100,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "季布栾布列传",
+    "title_traditional": "季布欒布列傳",
+    "volume_id": "shiji-juan-100",
+    "work_type": "biography"
+  }
+}

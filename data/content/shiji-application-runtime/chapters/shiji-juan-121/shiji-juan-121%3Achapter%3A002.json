@@ -1,0 +1,1765 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-121:chapter:002",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-121:chapter:002:section:body-overview",
+          "preview_simplified": "申公者，鲁人也。",
+          "preview_traditional": "申公者，魯人也。",
+          "sentence_ids": [
+            "shiji-juan-121:sentence:0007-split-01",
+            "shiji-juan-121:sentence:0007-split-02",
+            "shiji-juan-121:sentence:0007-split-03",
+            "shiji-juan-121:sentence:0007-split-04",
+            "shiji-juan-121:sentence:0007-split-05",
+            "shiji-juan-121:sentence:0007-split-06",
+            "shiji-juan-121:sentence:0007-split-07",
+            "shiji-juan-121:sentence:0007-split-08",
+            "shiji-juan-121:sentence:0007-split-09",
+            "shiji-juan-121:sentence:0008-split-01",
+            "shiji-juan-121:sentence:0008-split-02",
+            "shiji-juan-121:sentence:0008-split-03",
+            "shiji-juan-121:sentence:0008-split-04",
+            "shiji-juan-121:sentence:0008-split-05",
+            "shiji-juan-121:sentence:0008-split-06",
+            "shiji-juan-121:sentence:0008-split-07",
+            "shiji-juan-121:sentence:0008-split-08",
+            "shiji-juan-121:sentence:0008-split-09",
+            "shiji-juan-121:sentence:0008-split-10",
+            "shiji-juan-121:sentence:0008-split-11",
+            "shiji-juan-121:sentence:0008-split-12",
+            "shiji-juan-121:sentence:0008-split-13",
+            "shiji-juan-121:sentence:0008-split-14",
+            "shiji-juan-121:sentence:0008-split-15"
+          ],
+          "source_span_ids": [
+            "shiji-juan-121:span:baina-ia-mirror:p0011",
+            "shiji-juan-121:span:baina-ia-mirror:p0012",
+            "shiji-juan-121:span:baina-ia-mirror:p0013",
+            "shiji-juan-121:span:baina-ia-mirror:p0014"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "申公者，鲁人也。",
+      "preview_traditional": "申公者，魯人也。",
+      "title_simplified": "申公",
+      "title_traditional": "申公"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-121.json",
+        "sha256": "26440491140bd77ee4199e993503f280321ae77e7f748a1b238229554bf29e5a"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-23c31d165c840299b44a",
+        "keyword-office-4ed217b6ada835126820",
+        "keyword-office-7827107527bf7235781d",
+        "keyword-person-6555defbc21c0d6a41d8",
+        "keyword-person-a925592dbb102390808f",
+        "keyword-place-02a8abaac7e8dad382a8",
+        "keyword-place-03404982ccb8b241e3e7",
+        "keyword-place-71c02a1d00e6578a2cec",
+        "shiji-office-dafu",
+        "shiji-person-64809253ca9ab62b"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0573d6daf229d27734eaef50",
+        "mention-0adf3a4381e4b729fc408b5f",
+        "mention-0ce9515ec78c3b2ecd5977f1",
+        "mention-1c48220ecc78691b0c3e2f98",
+        "mention-1f4bb521246ee5a58dcdd300",
+        "mention-2ab230a77b350e3208ee76f6",
+        "mention-57532be9844d72135eed19ca",
+        "mention-5fc128db00f5776e8beba5e1",
+        "mention-683de712c7cabced9c60cd98",
+        "mention-7df5238ec217260995cd382e",
+        "mention-96cb8f5582a1607d7297a3ab",
+        "mention-9ec0ec9486bdc063887edca7",
+        "mention-dca50deceec3cdf742b0b0d7",
+        "mention-dfebe2b8c363224b317b4e78",
+        "mention-e02ca3242b2f9b29f9b55f15",
+        "mention-f5123069de928e1622b8c48d",
+        "mention-fd53a6fa4870763b0bb66a7b"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "申公者，鲁人也。",
+        "preview_traditional": "申公者，魯人也。",
+        "section_id": "shiji-juan-121:chapter:002:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-121:sentence:0007-split-01",
+          "shiji-juan-121:sentence:0007-split-02",
+          "shiji-juan-121:sentence:0007-split-03",
+          "shiji-juan-121:sentence:0007-split-04",
+          "shiji-juan-121:sentence:0007-split-05",
+          "shiji-juan-121:sentence:0007-split-06",
+          "shiji-juan-121:sentence:0007-split-07",
+          "shiji-juan-121:sentence:0007-split-08",
+          "shiji-juan-121:sentence:0007-split-09",
+          "shiji-juan-121:sentence:0008-split-01",
+          "shiji-juan-121:sentence:0008-split-02",
+          "shiji-juan-121:sentence:0008-split-03",
+          "shiji-juan-121:sentence:0008-split-04",
+          "shiji-juan-121:sentence:0008-split-05",
+          "shiji-juan-121:sentence:0008-split-06",
+          "shiji-juan-121:sentence:0008-split-07",
+          "shiji-juan-121:sentence:0008-split-08",
+          "shiji-juan-121:sentence:0008-split-09",
+          "shiji-juan-121:sentence:0008-split-10",
+          "shiji-juan-121:sentence:0008-split-11",
+          "shiji-juan-121:sentence:0008-split-12",
+          "shiji-juan-121:sentence:0008-split-13",
+          "shiji-juan-121:sentence:0008-split-14",
+          "shiji-juan-121:sentence:0008-split-15"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "曾人也高祖過售中公以平子從師入\n王俱事齊人浮丘伯受詩正義\n旧地志云半高在充州曲阜縣西南二百里爵城\n品太\n索隐曰案漢書\n后時申公游學長安與劉郢同師\n云品太后時游\n阳在長安申公與阮王\n已而郢意楚王令申公傅\n子郢俱鄙卿郢客\n除廣曰樊元王劉交以丈帝元年蒙子夷王\n其太子戊\n郢立四歳莞子戊元部以吕后一年封上邦\n正為楚王\n徐廣日\n申公取之歸唐退居家\n捷王靡申公\n腐刑\n申公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 210,
+          "start": 30
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0007-split-01",
+        "simplified": "申公者，鲁人也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "申公者，魯人也。",
+        "translation": "申公，是鲁国人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-121:entity:0020",
+            "mention_id": "shiji-juan-121:sentence:0007-split-02-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "高祖"
+          },
+          {
+            "end": 16,
+            "entity_id": "shiji-juan-121:entity:0020",
+            "mention_id": "shiji-juan-121:sentence:0007-split-02-person-link-0013",
+            "start": 14,
+            "status": "candidate",
+            "surface": "高祖"
+          }
+        ],
+        "raw_ocr": "曾人也高祖過售中公以平子從師入\n王俱事齊人浮丘伯受詩正義\n旧地志云半高在充州曲阜縣西南二百里爵城\n品太\n索隐曰案漢書\n后時申公游學長安與劉郢同師\n云品太后時游\n阳在長安申公與阮王\n已而郢意楚王令申公傅\n子郢俱鄙卿郢客\n除廣曰樊元王劉交以丈帝元年蒙子夷王\n其太子戊\n郢立四歳莞子戊元部以吕后一年封上邦\n正為楚王\n徐廣日\n申公取之歸唐退居家\n捷王靡申公\n腐刑\n申公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 210,
+          "start": 30
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0007-split-02",
+        "simplified": "高祖过鲁，申公以弟子从师入见高祖于鲁南宫。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "高祖過魯，申公以弟子從師入見高祖于魯南宮。",
+        "translation": "高祖经过鲁国，申公以弟子身分跟着老师到鲁国南宫去拜见他。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-121:entity:0021",
+            "mention_id": "shiji-juan-121:sentence:0007-split-03-person-link-0008",
+            "start": 9,
+            "status": "candidate",
+            "surface": "長安"
+          }
+        ],
+        "raw_ocr": "曾人也高祖過售中公以平子從師入\n王俱事齊人浮丘伯受詩正義\n旧地志云半高在充州曲阜縣西南二百里爵城\n品太\n索隐曰案漢書\n后時申公游學長安與劉郢同師\n云品太后時游\n阳在長安申公與阮王\n已而郢意楚王令申公傅\n子郢俱鄙卿郢客\n除廣曰樊元王劉交以丈帝元年蒙子夷王\n其太子戊\n郢立四歳莞子戊元部以吕后一年封上邦\n正為楚王\n徐廣日\n申公取之歸唐退居家\n捷王靡申公\n腐刑\n申公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 210,
+          "start": 30
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0007-split-03",
+        "simplified": "吕太后时，申公游学长安，与刘郢同师。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "呂太后時，申公游學長安，與劉郢同師。",
+        "translation": "吕太后时，申公到长安交游求学，和刘郢同在老师浮丘伯门下受业。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-121:entity:0007",
+            "mention_id": "shiji-juan-121:sentence:0007-split-04-person-link-0004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "楚"
+          }
+        ],
+        "raw_ocr": "曾人也高祖過售中公以平子從師入\n王俱事齊人浮丘伯受詩正義\n旧地志云半高在充州曲阜縣西南二百里爵城\n品太\n索隐曰案漢書\n后時申公游學長安與劉郢同師\n云品太后時游\n阳在長安申公與阮王\n已而郢意楚王令申公傅\n子郢俱鄙卿郢客\n除廣曰樊元王劉交以丈帝元年蒙子夷王\n其太子戊\n郢立四歳莞子戊元部以吕后一年封上邦\n正為楚王\n徐廣日\n申公取之歸唐退居家\n捷王靡申公\n腐刑\n申公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 210,
+          "start": 30
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0007-split-04",
+        "simplified": "已而郢为楚王，令申公傅其太子戊。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "已而郢為楚王，令申公傅其太子戊。",
+        "translation": "毕业后刘郢封为楚王，便让申公当他的太子刘戊的老师。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "曾人也高祖過售中公以平子從師入\n王俱事齊人浮丘伯受詩正義\n旧地志云半高在充州曲阜縣西南二百里爵城\n品太\n索隐曰案漢書\n后時申公游學長安與劉郢同師\n云品太后時游\n阳在長安申公與阮王\n已而郢意楚王令申公傅\n子郢俱鄙卿郢客\n除廣曰樊元王劉交以丈帝元年蒙子夷王\n其太子戊\n郢立四歳莞子戊元部以吕后一年封上邦\n正為楚王\n徐廣日\n申公取之歸唐退居家\n捷王靡申公\n腐刑\n申公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 210,
+          "start": 30
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0007-split-05",
+        "simplified": "戊不好学，疾申公。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "戊不好學，疾申公。",
+        "translation": "刘戊不好学习，憎恨申公，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-121:entity:0007",
+            "mention_id": "shiji-juan-121:sentence:0007-split-06-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "楚"
+          }
+        ],
+        "raw_ocr": "曾人也高祖過售中公以平子從師入\n王俱事齊人浮丘伯受詩正義\n旧地志云半高在充州曲阜縣西南二百里爵城\n品太\n索隐曰案漢書\n后時申公游學長安與劉郢同師\n云品太后時游\n阳在長安申公與阮王\n已而郢意楚王令申公傅\n子郢俱鄙卿郢客\n除廣曰樊元王劉交以丈帝元年蒙子夷王\n其太子戊\n郢立四歳莞子戊元部以吕后一年封上邦\n正為楚王\n徐廣日\n申公取之歸唐退居家\n捷王靡申公\n腐刑\n申公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 210,
+          "start": 30
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0007-split-06",
+        "simplified": "及王郢卒，戊立为楚王，胥靡申公。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "及王郢卒，戊立為楚王，胥靡申公。",
+        "translation": "等到楚王刘郢去世，刘戊立为楚王，就把申公禁锢起来。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "曾人也高祖過售中公以平子從師入\n王俱事齊人浮丘伯受詩正義\n旧地志云半高在充州曲阜縣西南二百里爵城\n品太\n索隐曰案漢書\n后時申公游學長安與劉郢同師\n云品太后時游\n阳在長安申公與阮王\n已而郢意楚王令申公傅\n子郢俱鄙卿郢客\n除廣曰樊元王劉交以丈帝元年蒙子夷王\n其太子戊\n郢立四歳莞子戊元部以吕后一年封上邦\n正為楚王\n徐廣日\n申公取之歸唐退居家\n捷王靡申公\n腐刑\n申公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 210,
+          "start": 30
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0007-split-07",
+        "simplified": "申公耻之，归鲁，退居家教，终身不出门，复谢绝宾客，独王命召之乃往。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "申公恥之，歸魯，退居家教，終身不出門，復謝絕賓客，獨王命召之乃往。",
+        "translation": "申公感到耻辱，就回到鲁国，隐退在家中教书，终身不出家门，又谢绝一切宾客，唯有鲁恭王刘余招请他才前往。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "曾人也高祖過售中公以平子從師入\n王俱事齊人浮丘伯受詩正義\n旧地志云半高在充州曲阜縣西南二百里爵城\n品太\n索隐曰案漢書\n后時申公游學長安與劉郢同師\n云品太后時游\n阳在長安申公與阮王\n已而郢意楚王令申公傅\n子郢俱鄙卿郢客\n除廣曰樊元王劉交以丈帝元年蒙子夷王\n其太子戊\n郢立四歳莞子戊元部以吕后一年封上邦\n正為楚王\n徐廣日\n申公取之歸唐退居家\n捷王靡申公\n腐刑\n申公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 210,
+          "start": 30
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0007-split-08",
+        "simplified": "弟子自远方至受业者百余人。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "弟子自遠方至受業者百餘人。",
+        "translation": "从远方慕名而来向他求学的弟子有百余人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "曾人也高祖過售中公以平子從師入\n王俱事齊人浮丘伯受詩正義\n旧地志云半高在充州曲阜縣西南二百里爵城\n品太\n索隐曰案漢書\n后時申公游學長安與劉郢同師\n云品太后時游\n阳在長安申公與阮王\n已而郢意楚王令申公傅\n子郢俱鄙卿郢客\n除廣曰樊元王劉交以丈帝元年蒙子夷王\n其太子戊\n郢立四歳莞子戊元部以吕后一年封上邦\n正為楚王\n徐廣日\n申公取之歸唐退居家\n捷王靡申公\n腐刑\n申公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 210,
+          "start": 30
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0007-split-09",
+        "simplified": "申公独以诗经为训以教，无传（疑），疑者则阙不传。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "申公獨以詩經為訓以教，無傳（疑），疑者則闕不傳。",
+        "translation": "申公教授《诗经》，只讲解词义，而无阐发经义的著述，凡有疑惑处，便阙而存之，不强作传授。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 12,
+            "entity_id": "shiji-juan-121:entity:0014",
+            "mention_id": "shiji-juan-121:sentence:0008-split-01-person-link-0009",
+            "start": 10,
+            "status": "candidate",
+            "surface": "孝景"
+          }
+        ],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-01",
+        "simplified": "兰陵王臧既受诗，以事孝景帝为太子少傅，免去。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "蘭陵王臧既受詩，以事孝景帝為太子少傅，免去。",
+        "translation": "申公弟子中拜为博士者有十几人："
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-02",
+        "simplified": "今上初即位，臧乃上书宿卫上，累迁，一岁中为郎中令。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "今上初即位，臧乃上書宿衛上，累遷，一歲中為郎中令。",
+        "translation": "孔安国官至临淮太守，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-121:entity:0015",
+            "mention_id": "shiji-juan-121:sentence:0008-split-03-person-link-0002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-121:entity:0022",
+            "mention_id": "shiji-juan-121:sentence:0008-split-03-person-link-0012",
+            "start": 13,
+            "status": "candidate",
+            "surface": "御史大夫"
+          },
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-121:entity:0006",
+            "mention_id": "shiji-juan-121:sentence:0008-split-03-person-link-0014",
+            "start": 15,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-03",
+        "simplified": "及代赵绾亦尝受诗申公，绾为御史大夫。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "及代趙綰亦嘗受詩申公，綰為御史大夫。",
+        "translation": "周霸官至胶西内史，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 15,
+            "entity_id": "shiji-juan-121:entity:0002",
+            "mention_id": "shiji-juan-121:sentence:0008-split-04-person-link-0011",
+            "start": 13,
+            "status": "candidate",
+            "surface": "諸侯"
+          }
+        ],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-04",
+        "simplified": "绾、臧请天子，欲立明堂以朝诸侯，不能就其事，乃言师申公。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "綰、臧請天子，欲立明堂以朝諸侯，不能就其事，乃言師申公。",
+        "translation": "夏宽官至城阳内史，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-05",
+        "simplified": "于是天子使使束帛加璧安车驷马迎申公，弟子二人乘轺传从。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "於是天子使使束帛加璧安車駟馬迎申公，弟子二人乘軺傳從。",
+        "translation": "砀鲁赐官至东海太守，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-06",
+        "simplified": "至，见天子。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "至，見天子。",
+        "translation": "兰陵人缪生官至长沙内史，徐偃官至胶西中尉，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-07",
+        "simplified": "天子问治乱之事，申公时已八十余，老，对曰：「为治者不在多言，顾力行何如耳。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "天子問治亂之事，申公時已八十餘，老，對曰：「為治者不在多言，顧力行何如耳。",
+        "translation": "邹人阙门庆忌官至胶东内史。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-08",
+        "simplified": "是时天子方好文词，见申公对，默然。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "是時天子方好文詞，見申公對，默然。",
+        "translation": "他们管理官吏和百姓都廉洁有节操，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 12,
+            "entity_id": "shiji-juan-121:entity:0006",
+            "mention_id": "shiji-juan-121:sentence:0008-split-09-person-link-0009",
+            "start": 10,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-09",
+        "simplified": "然已招致，则以为太中大夫，舍鲁邸，议明堂事。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "然已招致，則以為太中大夫，舍魯邸，議明堂事。",
+        "translation": "人们称赞他们好学。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-121:entity:0015",
+            "mention_id": "shiji-juan-121:sentence:0008-split-10-person-link-0014",
+            "start": 16,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 37,
+            "entity_id": "shiji-juan-121:entity:0015",
+            "mention_id": "shiji-juan-121:sentence:0008-split-10-person-link-0031",
+            "start": 36,
+            "status": "candidate",
+            "surface": "趙"
+          }
+        ],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-10",
+        "simplified": "太皇窦太后好老子言，不说儒术，得赵绾、王臧之过以让上，上因废明堂事，尽下赵绾、王臧吏，后皆自杀。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "太皇竇太后好老子言，不說儒術，得趙綰、王臧之過以讓上，上因廢明堂事，盡下趙綰、王臧吏，後皆自殺。",
+        "translation": "其他的学官弟子，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-11",
+        "simplified": "申公亦疾免以归，数年卒。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "申公亦疾免以歸，數年卒。",
+        "translation": "品行虽不完美，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-121:entity:0010",
+            "mention_id": "shiji-juan-121:sentence:0008-split-12-person-link-0003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "博士"
+          },
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-121:entity:0019",
+            "mention_id": "shiji-juan-121:sentence:0008-split-12-person-link-0015",
+            "start": 16,
+            "status": "candidate",
+            "surface": "太守"
+          },
+          {
+            "end": 43,
+            "entity_id": "shiji-juan-121:entity:0019",
+            "mention_id": "shiji-juan-121:sentence:0008-split-12-person-link-0037",
+            "start": 41,
+            "status": "candidate",
+            "surface": "太守"
+          }
+        ],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-12",
+        "simplified": "弟子为博士者十余人：孔安国至临淮太守，周霸至胶西内史，夏宽至城阳内史，砀鲁赐至东海太守，兰陵缪生至长沙内史，徐偃为胶西中尉，邹人阙门庆忌为胶东内史。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "弟子為博士者十餘人：孔安國至臨淮太守，周霸至膠西內史，夏寬至城陽內史，碭魯賜至東海太守，蘭陵繆生至長沙內史，徐偃為膠西中尉，鄒人闕門慶忌為膠東內史。",
+        "translation": "但是官至大夫、"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-13",
+        "simplified": "其治官民皆有廉节，称其好学。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "其治官民皆有廉節，稱其好學。",
+        "translation": "郎中和掌故的人也有百余。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-121:entity:0006",
+            "mention_id": "shiji-juan-121:sentence:0008-split-14-person-link-0011",
+            "start": 12,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-14",
+        "simplified": "学官弟子行虽不备，而至于大夫、郎中、掌故以百数。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "學官弟子行雖不備，而至於大夫、郎中、掌故以百數。",
+        "translation": "他们讲解《诗经》虽然有所不同。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "蘭陵王臧受詩以事孝景帝為\n授有疑則闕耳\n太子少傅免去今上初即位臧上書宿衡上\n累遷一歲中為郎中今及代趙縮亦掌受詩申\n公縮為御史大夫縮臧請天子欲立明堂以朝\n諸侯不能就其事方言師申公於是天子使使\n東帛加壁安車馬迎申公年子二人乗韩傳\n---\n八十餘老對曰為治者不至多言顧力行何如\n耳是時天子方好文詞見申公對默然然已招\ni\n太后好老子言不說儒術得趙綰王臧之遇以\n12\n徐廣曰孔之弟子襄稱\n惠帝博士遷為長沙太傅\n賦稱安霸至膠夏實至\n國為博士臨准太守\n城陽内史碼雪賜至東海大宇蘭陵繆生至長\n内史\n音穆所謂穆生為楚元王所禮也\n中公\n---\n漢書音義曰姓\n西中尉娜人闞門慶爸\n為膠東内\n關門名慶思\n史其治官民皆有廉節稱其好學學官弟子行\n多本於申公",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0008-split-15",
+        "simplified": "言诗虽殊，多本于申公。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0011",
+          "shiji-juan-121:span:baina-ia-mirror:p0012",
+          "shiji-juan-121:span:baina-ia-mirror:p0013",
+          "shiji-juan-121:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "言詩雖殊，多本於申公。",
+        "translation": "但是大多都依循申公的见解。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0011/page.webp",
+        "image_sha256": "8cf1f7ce4e3e74af7eb94273bb19253393122359401cbe8b490fb20d8d127a38",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0011",
+        "raw_text_sha256": "c9574be0d247c607abf78a4f51e647c56afa1735265ee8a18995d550d3d0e0fe",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0011/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0012/page.webp",
+        "image_sha256": "fa4cb1be02551b3d5f172e5d608d93f7793d66db3ad501be1e2ec6f84e1807d6",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "raw_text_sha256": "c4bd3bd40d98b48a0f8f5a757e6f59ef9c8974ab708e38cb0a7e5e575de0f8c2",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0012/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0013/page.webp",
+        "image_sha256": "fcd32496e1f5df51c8d9806ce18d18afb3e12611b4b30683d08dc1726dbc024a",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "raw_text_sha256": "6f6d49fc94e69ae30ca98c376f401af1c32d6534086d0f6edba97958eec7977a",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0013/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0014/page.webp",
+        "image_sha256": "064d2e1778a5bbf5dbfd95a3a2630332558ba29f4c5bfab591dbd255a3b365ad",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "raw_text_sha256": "59e1357bf0b05870b2bab171a3db992a17857fcaec924f2000d2d87112f8f5ab",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0014/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0097/page.webp",
+        "image_sha256": "f8f49b3a244f67e818f0485cbdcea22f2dcd812488dc6c7d3782ce2bd5e64f09",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0097",
+        "raw_text_sha256": "3fe2a8bef745c79913a0c428fc781c82b363e884816f58ed668147b539e151eb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0097/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0097",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0098/page.webp",
+        "image_sha256": "a2990d10664892864b5731ebac883cd8b74a2f45fe3d88d637bfb09aa910e5ca",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0098",
+        "raw_text_sha256": "33bbd06bb5ab612481022cbda6cd0db0a6f03961c2d42e733a2eb8c9b3543df0",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0098/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0098",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0099/page.webp",
+        "image_sha256": "590de089c2f592155ee9b2413c1ffafa424ca01c7591d10b191db11c9ae5016d",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0099",
+        "raw_text_sha256": "c8fd2ad0a5e8c1709695df0f4654755682ce5d4bc313d41b3515277d44b3161e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0099/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0099",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0100/page.webp",
+        "image_sha256": "97cddee6cd49caa1a24f96dcf8a50639af22d181209648b0c3ade1b22fe3fdcc",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0100",
+        "raw_text_sha256": "ead5b57c6bda24f4e41e105c19b71e035fe8f6935eb168c765216499a756114f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0100/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0100",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《儒林列傳》申公：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "申公",
+    "title_traditional": "申公"
+  },
+  "chapter_id": "shiji-juan-121:chapter:002",
+  "chapter_sha256": "b5f0ea88ea0894ee22c408aad012463d8ba53f70177242913188a7d8aea96b3f",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-23c31d165c840299b44a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "御史大夫",
+      "source_ref_count": 207,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0030",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0055",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-4ed217b6ada835126820",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太守",
+      "source_ref_count": 209,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0079",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0080",
+        "shiji--baina-ia-mirror--3719efec2d54--p0005",
+        "shiji--baina-ia-mirror--3719efec2d54--p0014",
+        "shiji--baina-ia-mirror--3719efec2d54--p0015",
+        "shiji--baina-ia-mirror--3719efec2d54--p0027",
+        "shiji--baina-ia-mirror--3719efec2d54--p0028",
+        "shiji--baina-ia-mirror--3719efec2d54--p0029"
+      ],
+      "summary": "依据冻结《史记》卷95实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-7827107527bf7235781d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "博士",
+      "source_ref_count": 105,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--3719efec2d54--p0044",
+        "shiji--baina-ia-mirror--3719efec2d54--p0045",
+        "shiji--baina-ia-mirror--676ec47041f1--p0146",
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0006"
+      ],
+      "summary": "依据冻结《史记》卷95实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-6555defbc21c0d6a41d8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孝景",
+      "source_ref_count": 163,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0051",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0052",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0058",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0059",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0060",
+        "shiji--baina-ia-mirror--3719efec2d54--p0082"
+      ],
+      "summary": "依据冻结《史记》卷19实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a925592dbb102390808f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "高祖",
+      "source_ref_count": 195,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0068",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0069",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0002",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0007",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0010",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0074"
+      ],
+      "summary": "依据冻结《史记》卷9实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-02a8abaac7e8dad382a8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙",
+      "source_ref_count": 441,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-03404982ccb8b241e3e7",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "長安",
+      "source_ref_count": 242,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0050",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0068",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0069",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0075"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-dafu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "大夫",
+      "source_ref_count": 489,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-64809253ca9ab62b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "諸侯",
+      "source_ref_count": 523,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0015",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0016",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0030",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0031",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0032"
+      ],
+      "summary": "依据冻结《史记》卷32实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-121:entity:0002",
+      "mention_count": 4,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0001:mention:002",
+        "shiji-juan-121:sentence:0002:mention:002",
+        "shiji-juan-121:sentence:0008:mention:005",
+        "shiji-juan-121:sentence:0023:mention:001"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0002",
+        "shiji--baina-ia-mirror--a9a90d097805--p0003",
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0024",
+        "shiji--baina-ia-mirror--a9a90d097805--p0025"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0002",
+        "shiji-juan-121:span:baina-ia-mirror:p0003",
+        "shiji-juan-121:span:baina-ia-mirror:p0004",
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0024",
+        "shiji-juan-121:span:baina-ia-mirror:p0025"
+      ],
+      "status": "candidate",
+      "surface": "諸侯",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0006",
+      "mention_count": 14,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0002:mention:003",
+        "shiji-juan-121:sentence:0006:mention:008",
+        "shiji-juan-121:sentence:0008:mention:004",
+        "shiji-juan-121:sentence:0008:mention:006",
+        "shiji-juan-121:sentence:0008:mention:012",
+        "shiji-juan-121:sentence:0014:mention:003",
+        "shiji-juan-121:sentence:0014:mention:005",
+        "shiji-juan-121:sentence:0017:mention:002",
+        "shiji-juan-121:sentence:0017:mention:004",
+        "shiji-juan-121:sentence:0017:mention:006",
+        "shiji-juan-121:sentence:0018:mention:005",
+        "shiji-juan-121:sentence:0018:mention:007",
+        "shiji-juan-121:sentence:0019:mention:005",
+        "shiji-juan-121:sentence:0023:mention:003"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0003",
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0008",
+        "shiji--baina-ia-mirror--a9a90d097805--p0009",
+        "shiji--baina-ia-mirror--a9a90d097805--p0010",
+        "shiji--baina-ia-mirror--a9a90d097805--p0011",
+        "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0018",
+        "shiji--baina-ia-mirror--a9a90d097805--p0019",
+        "shiji--baina-ia-mirror--a9a90d097805--p0020",
+        "shiji--baina-ia-mirror--a9a90d097805--p0021",
+        "shiji--baina-ia-mirror--a9a90d097805--p0022",
+        "shiji--baina-ia-mirror--a9a90d097805--p0023",
+        "shiji--baina-ia-mirror--a9a90d097805--p0024",
+        "shiji--baina-ia-mirror--a9a90d097805--p0025"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0003",
+        "shiji-juan-121:span:baina-ia-mirror:p0004",
+        "shiji-juan-121:span:baina-ia-mirror:p0008",
+        "shiji-juan-121:span:baina-ia-mirror:p0009",
+        "shiji-juan-121:span:baina-ia-mirror:p0010",
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0018",
+        "shiji-juan-121:span:baina-ia-mirror:p0019",
+        "shiji-juan-121:span:baina-ia-mirror:p0020",
+        "shiji-juan-121:span:baina-ia-mirror:p0021",
+        "shiji-juan-121:span:baina-ia-mirror:p0022",
+        "shiji-juan-121:span:baina-ia-mirror:p0023",
+        "shiji-juan-121:span:baina-ia-mirror:p0024",
+        "shiji-juan-121:span:baina-ia-mirror:p0025"
+      ],
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0007",
+      "mention_count": 4,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0002:mention:004",
+        "shiji-juan-121:sentence:0003:mention:003",
+        "shiji-juan-121:sentence:0007:mention:004",
+        "shiji-juan-121:sentence:0007:mention:005"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0003",
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0011"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0003",
+        "shiji-juan-121:span:baina-ia-mirror:p0004",
+        "shiji-juan-121:span:baina-ia-mirror:p0005",
+        "shiji-juan-121:span:baina-ia-mirror:p0011"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0010",
+      "mention_count": 15,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0003:mention:002",
+        "shiji-juan-121:sentence:0004:mention:008",
+        "shiji-juan-121:sentence:0006:mention:003",
+        "shiji-juan-121:sentence:0006:mention:004",
+        "shiji-juan-121:sentence:0006:mention:005",
+        "shiji-juan-121:sentence:0006:mention:006",
+        "shiji-juan-121:sentence:0008:mention:009",
+        "shiji-juan-121:sentence:0009:mention:003",
+        "shiji-juan-121:sentence:0012:mention:003",
+        "shiji-juan-121:sentence:0012:mention:007",
+        "shiji-juan-121:sentence:0013:mention:002",
+        "shiji-juan-121:sentence:0014:mention:001",
+        "shiji-juan-121:sentence:0014:mention:006",
+        "shiji-juan-121:sentence:0019:mention:003",
+        "shiji-juan-121:sentence:0021:mention:003"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0006",
+        "shiji--baina-ia-mirror--a9a90d097805--p0008",
+        "shiji--baina-ia-mirror--a9a90d097805--p0009",
+        "shiji--baina-ia-mirror--a9a90d097805--p0010",
+        "shiji--baina-ia-mirror--a9a90d097805--p0011",
+        "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0015",
+        "shiji--baina-ia-mirror--a9a90d097805--p0017",
+        "shiji--baina-ia-mirror--a9a90d097805--p0018",
+        "shiji--baina-ia-mirror--a9a90d097805--p0019",
+        "shiji--baina-ia-mirror--a9a90d097805--p0022",
+        "shiji--baina-ia-mirror--a9a90d097805--p0023",
+        "shiji--baina-ia-mirror--a9a90d097805--p0024"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0004",
+        "shiji-juan-121:span:baina-ia-mirror:p0005",
+        "shiji-juan-121:span:baina-ia-mirror:p0006",
+        "shiji-juan-121:span:baina-ia-mirror:p0007",
+        "shiji-juan-121:span:baina-ia-mirror:p0008",
+        "shiji-juan-121:span:baina-ia-mirror:p0009",
+        "shiji-juan-121:span:baina-ia-mirror:p0010",
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0015",
+        "shiji-juan-121:span:baina-ia-mirror:p0016",
+        "shiji-juan-121:span:baina-ia-mirror:p0017",
+        "shiji-juan-121:span:baina-ia-mirror:p0018",
+        "shiji-juan-121:span:baina-ia-mirror:p0019",
+        "shiji-juan-121:span:baina-ia-mirror:p0021",
+        "shiji-juan-121:span:baina-ia-mirror:p0022",
+        "shiji-juan-121:span:baina-ia-mirror:p0023",
+        "shiji-juan-121:span:baina-ia-mirror:p0024"
+      ],
+      "status": "candidate",
+      "surface": "博士",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0014",
+      "mention_count": 5,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0004:mention:007",
+        "shiji-juan-121:sentence:0008:mention:001",
+        "shiji-juan-121:sentence:0009:mention:002",
+        "shiji-juan-121:sentence:0019:mention:002",
+        "shiji-juan-121:sentence:0021:mention:002"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0004",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0006",
+        "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0015",
+        "shiji--baina-ia-mirror--a9a90d097805--p0022",
+        "shiji--baina-ia-mirror--a9a90d097805--p0023",
+        "shiji--baina-ia-mirror--a9a90d097805--p0024"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0005",
+        "shiji-juan-121:span:baina-ia-mirror:p0006",
+        "shiji-juan-121:span:baina-ia-mirror:p0007",
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0015",
+        "shiji-juan-121:span:baina-ia-mirror:p0016",
+        "shiji-juan-121:span:baina-ia-mirror:p0021",
+        "shiji-juan-121:span:baina-ia-mirror:p0022",
+        "shiji-juan-121:span:baina-ia-mirror:p0023",
+        "shiji-juan-121:span:baina-ia-mirror:p0024"
+      ],
+      "status": "candidate",
+      "surface": "孝景",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0015",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0005:mention:001",
+        "shiji-juan-121:sentence:0005:mention:006",
+        "shiji-juan-121:sentence:0008:mention:002",
+        "shiji-juan-121:sentence:0008:mention:007",
+        "shiji-juan-121:sentence:0008:mention:008",
+        "shiji-juan-121:sentence:0012:mention:006"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0005",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0007",
+        "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0017"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0007",
+        "shiji-juan-121:span:baina-ia-mirror:p0008",
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0017"
+      ],
+      "status": "candidate",
+      "surface": "趙",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0019",
+      "mention_count": 4,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0006:mention:007",
+        "shiji-juan-121:sentence:0008:mention:010",
+        "shiji-juan-121:sentence:0008:mention:011",
+        "shiji-juan-121:sentence:0017:mention:007"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0006",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0008",
+        "shiji--baina-ia-mirror--a9a90d097805--p0009",
+        "shiji--baina-ia-mirror--a9a90d097805--p0010",
+        "shiji--baina-ia-mirror--a9a90d097805--p0011",
+        "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0020"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0008",
+        "shiji-juan-121:span:baina-ia-mirror:p0009",
+        "shiji-juan-121:span:baina-ia-mirror:p0010",
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0020"
+      ],
+      "status": "candidate",
+      "surface": "太守",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0020",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0007:mention:001",
+        "shiji-juan-121:sentence:0007:mention:002"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0007",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0011"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0011"
+      ],
+      "status": "candidate",
+      "surface": "高祖",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0021",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0007:mention:003"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0007",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0011"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0011"
+      ],
+      "status": "candidate",
+      "surface": "長安",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0022",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0008:mention:003",
+        "shiji-juan-121:sentence:0014:mention:002",
+        "shiji-juan-121:sentence:0014:mention:004"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0008",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0018",
+        "shiji--baina-ia-mirror--a9a90d097805--p0019"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0018",
+        "shiji-juan-121:span:baina-ia-mirror:p0019"
+      ],
+      "status": "candidate",
+      "surface": "御史大夫",
+      "type": "office"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "ce9366db9fb36b4b778c6f77c4256bd5f24c4ebfd314ef7ddc3cf2bd9fc13dea",
+    "volume_runtime_sha256": "d732017161c01824fb9c01a787d7238cb6636e1802e404c9b1b7af60eb9d00be"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-121:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：余读功令，至于广厉学官之路，未尝不废书…",
+          "preview_traditional": "太史公曰：余讀功令，至於廣厲學官之路，未嘗不廢書…",
+          "title_simplified": "儒林列传",
+          "title_traditional": "儒林列傳"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "申公者，鲁人也。",
+          "preview_traditional": "申公者，魯人也。",
+          "title_simplified": "申公",
+          "title_traditional": "申公"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "清河王太傅辕固生者，齐人也。",
+          "preview_traditional": "清河王太傅轅固生者，齊人也。",
+          "title_simplified": "辕固生",
+          "title_traditional": "轅固生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "韩生者，燕人也。孝文帝时为博士，景帝时为常山王太…",
+          "preview_traditional": "韓生者，燕人也。孝文帝時為博士，景帝時為常山王太…",
+          "title_simplified": "韩生",
+          "title_traditional": "韓生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "伏生者，济南人也。",
+          "preview_traditional": "伏生者，濟南人也。",
+          "title_simplified": "伏生",
+          "title_traditional": "伏生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "董仲舒，广川人也。",
+          "preview_traditional": "董仲舒，廣川人也。",
+          "title_simplified": "董仲舒",
+          "title_traditional": "董仲舒"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "胡毋生，齐人也。孝景时为博士，以老归教授。齐之言…",
+          "preview_traditional": "胡毋生，齊人也。孝景時為博士，以老歸教授。齊之言…",
+          "title_simplified": "胡毋生",
+          "title_traditional": "胡毋生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孔氏之衰，经书绪乱。言诸六学，始自炎汉。著令立官…",
+          "preview_traditional": "孔氏之衰，經書緒亂。言諸六學，始自炎漢。著令立官…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "太史公曰：余读功令，至于广厉学官之路，未尝不废书…",
+      "preview_traditional": "太史公曰：余讀功令，至於廣厲學官之路，未嘗不廢書…",
+      "volume_title_simplified": "儒林列传",
+      "volume_title_traditional": "儒林列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 121,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "儒林列传",
+    "title_traditional": "儒林列傳",
+    "volume_id": "shiji-juan-121",
+    "work_type": "biography"
+  }
+}

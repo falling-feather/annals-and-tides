@@ -1,0 +1,406 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-127:chapter:003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-127:chapter:003:section:001",
+          "preview_simplified": "太史公曰：古者卜人所以不载者，多不见于篇。及至司…",
+          "preview_traditional": "太史公曰：古者卜人所以不載者，多不見于篇。及至司…",
+          "sentence_ids": [
+            "shiji-juan-127:sentence:0019"
+          ],
+          "source_span_ids": [
+            "shiji-juan-127:span:baina-ia-mirror:p0014"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "preview_simplified": "太史公曰：古者卜人所以不载者，多不见于篇。及至司…",
+      "preview_traditional": "太史公曰：古者卜人所以不載者，多不見于篇。及至司…",
+      "title_simplified": "太史公曰",
+      "title_traditional": "太史公曰"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-127.json",
+        "sha256": "7f5593d35a58264296f341f3359a82193a3b13dfec73fba27bf548e44e718d34"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-3a962f200c19d667144a"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-f8e375a4da665572037c3dda"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：古者卜人所以不载者，多不见于篇。及至司…",
+        "preview_traditional": "太史公曰：古者卜人所以不載者，多不見于篇。及至司…",
+        "section_id": "shiji-juan-127:chapter:003:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-127:sentence:0019"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014"
+        ],
+        "title_simplified": "评论",
+        "title_traditional": "評論"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-127:entity:0009",
+            "mention_id": "shiji-juan-127:sentence:0019:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "太史公曰古者卜人所以不載者多不見于篇\n及至司馬季主",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 36,
+          "start": 11
+        },
+        "section_ids": [
+          "shiji-juan-127:chapter:003:section:001"
+        ],
+        "sentence_id": "shiji-juan-127:sentence:0019",
+        "simplified": "太史公曰：古者卜人所以不载者，多不见于篇。及至司马季主，",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014"
+        ],
+        "traditional": "太史公曰：古者卜人所以不載者，多不見于篇。及至司馬季主，",
+        "translation": "太史公说：古时候的卜者，所以不被记载的原因，是因为他们的事迹多不见于文献。待到司马季主，我便将其言行记述成篇。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0014/page.webp",
+        "image_sha256": "1b833d3885455fc2160dcda1f729cd4cbff63cfb942c8558f50040a2543ff2ec",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0014",
+        "raw_text_sha256": "e0d71ea3b8299276a1bddc042517e5642bade0d5290360d08862955bf6bf7939",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0014/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:baina-ia-mirror:p0014",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0140/page.webp",
+        "image_sha256": "4a6e0735dac7442d8532e4516aa449a050cfe6d65dc9f6ab63ec9d3862c0c6bb",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0140",
+        "raw_text_sha256": "3a5a0f3e180991b3e6216b026f063b1069b2c9466551e92871827c96a402d2cc",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0140/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0140",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0141/page.webp",
+        "image_sha256": "a346ab82d6bff2c74fb070dbc7b049ad0535d989dba5c2aa42aef2baf26b0da7",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0141",
+        "raw_text_sha256": "0b88cf81a6a03bf84da9789800db3d316ca5513393a8e49d153d869f7ac7fb34",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0141/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0141",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0142/page.webp",
+        "image_sha256": "08f19dd1fd90b6f5de2552eb32f461c9149c6bb0ca56c93d9688eff0b9997f35",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0142",
+        "raw_text_sha256": "c5d66d19ac6795c34133edb981c66089f6975c5864010bcada0a678485464a42",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0142/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0142",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0143/page.webp",
+        "image_sha256": "871a5e721890184ce18234f5ea690ff1485f21ca51f542d9f5105438f47a25b3",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0143",
+        "raw_text_sha256": "058ab2f414153765e324a6417a5d3ef4cd2f02b9ea394d84010aa59e719e484b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0143/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0143",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《日者列傳》太史公曰：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "太史公曰",
+    "title_traditional": "太史公曰"
+  },
+  "chapter_id": "shiji-juan-127:chapter:003",
+  "chapter_sha256": "f76f9e0375442c8b1e7cb4986a54b3e77e3a4e1c96fe5352d27c28257e2906af",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-3a962f200c19d667144a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0014",
+        "shiji-juan-127:span:baina-ia-mirror:p0014",
+        "volume-input-127-01c9a6d7bef95f6b"
+      ],
+      "summary": "依据冻结《史记》卷127实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-127:entity:0009",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0019:mention:001"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0019",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0014"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0014"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "4b73e9c24b8240e6e76e72a6a90dec766aef5e39391d03a7862c9b74a1933ba9",
+    "volume_runtime_sha256": "d343bae911891d1c89b2925ab062a58f6f509c8bb5af569128fea9cc5ff46173"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-127:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+          "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "司马季主者，楚人也。卜于长安东市。",
+          "preview_traditional": "司馬季主者，楚人也。卜於長安東市。",
+          "title_simplified": "司马季主",
+          "title_traditional": "司馬季主"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：古者卜人所以不载者，多不见于篇。及至司…",
+          "preview_traditional": "太史公曰：古者卜人所以不載者，多不見于篇。及至司…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "褚先生曰：臣为郎时，游观长安中，见卜筮之贤大夫，…",
+            "preview_traditional": "褚先生曰：臣爲郎時，游觀長安中，見卜筮之賢大夫，…",
+            "sentence_ids": [
+              "shiji-juan-127:sentence:0020-split-01"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "见性好解妇来卜，对之颜色严振，未尝见齿而笑也。",
+          "preview_traditional": "見性好解婦來卜，對之顏色嚴振，未嘗見齒而笑也。",
+          "title_simplified": "褚先生曰",
+          "title_traditional": "褚先生曰"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "日者之名，有自来矣。吉凶占候，著于墨子。齐楚异法…",
+          "preview_traditional": "日者之名，有自來矣。吉凶占候，著於墨子。齊楚異法…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+      "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+      "volume_title_simplified": "日者列传",
+      "volume_title_traditional": "日者列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 127,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "日者列传",
+    "title_traditional": "日者列傳",
+    "volume_id": "shiji-juan-127",
+    "work_type": "biography"
+  }
+}

@@ -1,0 +1,648 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-119:chapter:006",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-119:chapter:006:section:body-overview",
+          "preview_simplified": "李离者，晋文公之理也。",
+          "preview_traditional": "李離者，晉文公之理也。",
+          "sentence_ids": [
+            "shiji-juan-119:sentence:0012-split-01",
+            "shiji-juan-119:sentence:0012-split-02",
+            "shiji-juan-119:sentence:0012-split-03",
+            "shiji-juan-119:sentence:0012-split-04",
+            "shiji-juan-119:sentence:0012-split-05",
+            "shiji-juan-119:sentence:0012-split-06",
+            "shiji-juan-119:sentence:0012-split-07",
+            "shiji-juan-119:sentence:0012-split-08",
+            "shiji-juan-119:sentence:0012-split-09",
+            "shiji-juan-119:sentence:0012-split-10",
+            "shiji-juan-119:sentence:0012-split-11",
+            "shiji-juan-119:sentence:0012-split-12"
+          ],
+          "source_span_ids": [
+            "shiji-juan-119:span:baina-ia-mirror:p0147",
+            "shiji-juan-119:span:baina-ia-mirror:p0148"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "李离者，晋文公之理也。",
+      "preview_traditional": "李離者，晉文公之理也。",
+      "title_simplified": "李离",
+      "title_traditional": "李離"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-119.json",
+        "sha256": "5b6a9d6fc8d029c5039749f657e995b9f5a8a514e1b211ba5d8a40eaf648c196"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [],
+      "human_status": "人类待检查",
+      "mention_ids": [],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "李离者，晋文公之理也。",
+        "preview_traditional": "李離者，晉文公之理也。",
+        "section_id": "shiji-juan-119:chapter:006:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-119:sentence:0012-split-01",
+          "shiji-juan-119:sentence:0012-split-02",
+          "shiji-juan-119:sentence:0012-split-03",
+          "shiji-juan-119:sentence:0012-split-04",
+          "shiji-juan-119:sentence:0012-split-05",
+          "shiji-juan-119:sentence:0012-split-06",
+          "shiji-juan-119:sentence:0012-split-07",
+          "shiji-juan-119:sentence:0012-split-08",
+          "shiji-juan-119:sentence:0012-split-09",
+          "shiji-juan-119:sentence:0012-split-10",
+          "shiji-juan-119:sentence:0012-split-11",
+          "shiji-juan-119:sentence:0012-split-12"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-01",
+        "simplified": "李离者，晋文公之理也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "李離者，晉文公之理也。",
+        "translation": "李离，是晋文公的法官。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-02",
+        "simplified": "过听杀人，自拘当死。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "過聽殺人，自拘當死。",
+        "translation": "他听察案情有误而枉杀人命，发觉后就把自己拘禁起来判以死罪。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-03",
+        "simplified": "文公曰：「官有贵贱，罚有轻重。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "文公曰：「官有貴賤，罰有輕重。",
+        "translation": "文公说：“官职贵*不一，刑罚也轻重有别。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-04",
+        "simplified": "下吏有过，非子之罪也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "下吏有過，非子之罪也。",
+        "translation": "这是你手下官吏有过失，不是你的罪责。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-05",
+        "simplified": "李离曰：「臣居官为长，不与吏让位；受禄为多，不与下分利。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "李離曰：「臣居官爲長，不與吏讓位；受祿爲多，不與下分利。",
+        "translation": "”李离说：“臣担当的官职是长官，不曾把高位让给下属；我领取的官俸很多，也不曾把好处分给他们。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-06",
+        "simplified": "今过听杀人，傅其罪下吏，非所闻也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "今過聽殺人，傅其罪下吏，非所聞也。",
+        "translation": "如今我听察案情有误而枉杀人命，却要把罪责推诿（ｗěｉ，伟）于下级，这种道理我没有听过。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-07",
+        "simplified": "辞不受令。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "辭不受令。",
+        "translation": "”他拒绝接受文公的命令。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-08",
+        "simplified": "文公曰：「子则自以为有罪，寡人亦有罪邪？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "文公曰：「子則自以爲有罪，寡人亦有罪邪？",
+        "translation": "文公说：“你认定自己有罪，那么我也有罪吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-09",
+        "simplified": "李离曰：「理有法，失刑则刑，失死则死。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "李離曰：「理有法，失刑則刑，失死則死。",
+        "translation": "”李离说：“法官断案有法规，错判刑就要亲自受刑，错杀人就要以死偿命。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-10",
+        "simplified": "公以臣能听微决疑，故使为理。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "公以臣能聽微決疑，故使爲理。",
+        "translation": "您因为臣能听察细微隐情事理，决断疑难案件，才让我做法官。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-11",
+        "simplified": "今过听杀人，罪当死。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "今過聽殺人，罪當死。",
+        "translation": "现在我听察案情有误而枉杀人命，应该判处死罪。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李離者晉文公之理也議\n當死文公曰官有貴賤罰有輕重下吏有過非\n子之罪也李離曰臣居官為長不與吏讓位受\n禄為多不與下分利今過聽殺人傳其罪下吏\n非所聞也辭不受令文公曰子則自以為有罪\n公儀休石奢李離\n---\n寡人亦有罪邪李離曰理有法失刑則刑失死\n則死公以能聽微疑雕教\n使為今過聽\n日服念五六日至于旬時是也\n人罪當死遂不受令伏劍而死",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-119:sentence:0012-split-12",
+        "simplified": "遂不受令，伏剑",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0147",
+          "shiji-juan-119:span:baina-ia-mirror:p0148"
+        ],
+        "traditional": "遂不受令，伏劍",
+        "translation": "”于是不接受晋文公的赦令，伏剑自刎而死。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0147/page.webp",
+        "image_sha256": "d3313bfa452451cd1a97b6e6823f9be4cc5ca9fa55f873b2dbad1efe9b97a2e5",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0147",
+        "raw_text_sha256": "31e6d6e9c3525ffa9352b03f1e647458b7ab773394ca7b95c6b04d5e3cc01435",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0147/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:baina-ia-mirror:p0147",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0148/page.webp",
+        "image_sha256": "61a963c398a7b12efdd12e8efe6b0e20c0356acef5565763969d59c156efd2af",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0148",
+        "raw_text_sha256": "35853f98d8fa90acbc0b5744e11f2374446deb8cfb5b561c30d22c28d0e4de37",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0148/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:baina-ia-mirror:p0148",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0067/page.webp",
+        "image_sha256": "8ae4d2ad411d832dfe098f201993014f061cce4b37c66d935ce5c0d880aa3186",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0067",
+        "raw_text_sha256": "022ee4e97ed3fb342edd9964b3bef59262d0908cc331f2cf09c6b2f0eee031e8",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0067/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:siku-quanshu-ia-zju:p0067",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0068/page.webp",
+        "image_sha256": "025482fd5fa079a13728e65ab52f9748f3c357af5c49df76ef67b70c3de1acfc",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0068",
+        "raw_text_sha256": "1f1f6899689efd14080a58b7df85eb590f14d014c221296a555518d39f2bc1d7",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0068/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:siku-quanshu-ia-zju:p0068",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0069/page.webp",
+        "image_sha256": "41f5c8a4e51d39be7a33347d56a49a43237eae41e571e830af0ff78dd7905bfb",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0069",
+        "raw_text_sha256": "179c98cbc6b2532e9286a1a0d29cb516ae73f67055e8b61a31af426fdc66856a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0069/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:siku-quanshu-ia-zju:p0069",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《循吏列傳》李離：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "李离",
+    "title_traditional": "李離"
+  },
+  "chapter_id": "shiji-juan-119:chapter:006",
+  "chapter_sha256": "08fc65d5611177dd304e3497d4ad36eb7088751fe0bfd65f605218d8f0a878c9",
+  "entities": [],
+  "entity_candidates": [],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "e4ca8229bc3bd9490ef986877745582010ab1adf96cd6d934e5031fb6afc52c2",
+    "volume_runtime_sha256": "5e9f79b9864b16f4b0bcd9207f785a817c931fc77142e546411311e9c5220aac"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-119:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：法令所以导民也，刑罚所以禁奸也。文武不…",
+          "preview_traditional": "太史公曰：法令所以導民也，刑罰所以禁姦也。文武不…",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孙叔敖者，楚之处士也。虞丘相进之于楚庄王，以自代…",
+          "preview_traditional": "孫叔敖者，楚之處士也。虞丘相進之於楚莊王，以自代…",
+          "title_simplified": "孙叔敖",
+          "title_traditional": "孫叔敖"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "子产者，郑之列大夫也。郑昭君之时，以所爱徐贽为相…",
+          "preview_traditional": "子産者，鄭之列大夫也。鄭昭君之時，以所愛徐贄爲相…",
+          "title_simplified": "子产",
+          "title_traditional": "子産"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "公仪休者，鲁博士也。以髙弟为鲁相。奉法循理，无所…",
+          "preview_traditional": "公儀休者，魯博士也。以髙弟爲魯相。奉法循理，無所…",
+          "title_simplified": "公仪休",
+          "title_traditional": "公儀休"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "石奢者，楚昭王相也。",
+          "preview_traditional": "石奢者，楚昭王相也。",
+          "title_simplified": "石奢",
+          "title_traditional": "石奢"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "李离者，晋文公之理也。",
+          "preview_traditional": "李離者，晉文公之理也。",
+          "title_simplified": "李离",
+          "title_traditional": "李離"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：孙叔敖出一言，郢市复。子产病死，郑民号…",
+          "preview_traditional": "太史公曰：孫叔敖出一言，郢市復。子産病死，鄭民號…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        }
+      ],
+      "preview_simplified": "太史公曰：法令所以导民也，刑罚所以禁奸也。文武不…",
+      "preview_traditional": "太史公曰：法令所以導民也，刑罰所以禁姦也。文武不…",
+      "volume_title_simplified": "循吏列传",
+      "volume_title_traditional": "循吏列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 119,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "循吏列传",
+    "title_traditional": "循吏列傳",
+    "volume_id": "shiji-juan-119",
+    "work_type": "biography"
+  }
+}

@@ -1,0 +1,2753 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-045-chapter-003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-045-chapter-003-body",
+          "preview_simplified": "晋平公十四年，吴季札使晋，曰：「晋国之政卒归-{…",
+          "preview_traditional": "晉平公十四年，吳季札使晉，曰：「晉國之政卒歸-{…",
+          "sentence_ids": [
+            "shiji-juan-045-sentence-0021",
+            "shiji-juan-045-sentence-0022",
+            "shiji-juan-045-sentence-0023",
+            "shiji-juan-045-sentence-0024",
+            "shiji-juan-045-sentence-0025",
+            "shiji-juan-045-sentence-0026",
+            "shiji-juan-045-sentence-0027",
+            "shiji-juan-045-sentence-0028",
+            "shiji-juan-045-sentence-0029",
+            "shiji-juan-045-sentence-0030",
+            "shiji-juan-045-sentence-0031",
+            "shiji-juan-045-sentence-0032"
+          ],
+          "source_span_ids": [
+            "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+            "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+            "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+            "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402",
+            "shiji-span-45-siku-quanshu-ia-zju-40c415191571ceb0"
+          ],
+          "title_simplified": "正文候选层",
+          "title_traditional": "正文候选层"
+        }
+      ],
+      "preview_simplified": "晋平公十四年，吴季札使晋，曰：「晋国之政卒归-{…",
+      "preview_traditional": "晉平公十四年，吳季札使晉，曰：「晉國之政卒歸-{…",
+      "title_simplified": "韩宣子至武子",
+      "title_traditional": "韓宣子至武子"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-045.json",
+        "sha256": "97d4b8908646a06f8461cb02fe93ae4cdbad210b5d6c782a353184077f8be8b0"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-place-07615112277759f243c1",
+        "shiji-concept-653c9ac3cef7c227",
+        "shiji-concept-697b01ad95453423",
+        "shiji-concept-7df9b75b28667d6b",
+        "shiji-concept-b6a993c256ef577a",
+        "shiji-concept-e8ad866144d592be",
+        "shiji-concept-f283c347e112f287",
+        "shiji-person-38e9def540a12e54",
+        "shiji-person-6bfbda2a53af45e2",
+        "shiji-person-7d982c2c18f0d902",
+        "shiji-person-9aa67f8ca2f17c01",
+        "shiji-person-b9e2deead0643716",
+        "shiji-person-c1bf4f4fb0bd0b8a",
+        "shiji-person-ce1e0bd2fb930125",
+        "shiji-person-d351687cbcc3638d",
+        "shiji-person-e308df51ff07cf7e",
+        "shiji-person-efa4b1010c8ed1bd",
+        "shiji-place-64809253ca9ab62b",
+        "shiji-place-b9e2deead0643716",
+        "shiji-place-jin",
+        "shiji-time-02372869d9fe44c1",
+        "shiji-time-119409c5567811c8",
+        "shiji-time-34c3b301582d3bdc",
+        "shiji-time-3708e5cc16f938e2",
+        "shiji-time-4883a350059a1ff2",
+        "shiji-time-a0d228ee1ef64534"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-15da12ac0b83d27d122d52f6",
+        "mention-1cd8f3f1db827c550a483008",
+        "mention-214b356a412b701196eed296",
+        "mention-2587d0e6ff5ac3f7a616394e",
+        "mention-32039cdb43434b0ece8e97cd",
+        "mention-353c24a7b9c4ea7cbde5a128",
+        "mention-37dfbd9516ec1a1584a61b94",
+        "mention-3efa82fde1fa4fc8be6a4e9b",
+        "mention-54a893e1d03b27588fff7e85",
+        "mention-705afb43bbe6e6c1079a54a2",
+        "mention-791a5d3a710a72042d6f8881",
+        "mention-7e3d0e7a2cb1fce32da794c3",
+        "mention-863bd55f6895c6c47c86acb7",
+        "mention-94be3399c379cdc82c59fc84",
+        "mention-970e18da670fb0df12c0283d",
+        "mention-a89fbc8307adbc4a6f264ac6",
+        "mention-a8dcebaec5e5bb7d8c06757b",
+        "mention-b6231ed21891728023446092",
+        "mention-bb86db133e898ac214055ca7",
+        "mention-bbe0df4efe96ca81be21d34b",
+        "mention-c5b2b307565afea2a4cef245",
+        "mention-ca6c0e620380c38312c601ed",
+        "mention-ca6c51bf79c403236551dcd1",
+        "mention-cd0ca812ed571d6b26e8a9e0",
+        "mention-cd4a7ce2ab072cc479dea61c",
+        "mention-d1520771880f820aa017c5f1",
+        "mention-da21230ff18d59bea3b113aa",
+        "mention-ddcf2ffcdfe56efcb229a62c",
+        "mention-e831e915f312a8084b6009d1",
+        "mention-ec68e9f64db80f2da78fbd1f",
+        "mention-ed5d3d084f5a758429bd1d79",
+        "mention-ef7a5e3cf784f95fd36baa8e",
+        "mention-f8fcc522c330febf562bd21e",
+        "mention-fb58d454cd8e143a2df9d292"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "晋平公十四年，吴季札使晋，曰：「晋国之政卒归-{…",
+        "preview_traditional": "晉平公十四年，吳季札使晉，曰：「晉國之政卒歸-{…",
+        "section_id": "shiji-juan-045-chapter-003-body",
+        "section_type": "正文候选层",
+        "sentence_ids": [
+          "shiji-juan-045-sentence-0021",
+          "shiji-juan-045-sentence-0022",
+          "shiji-juan-045-sentence-0023",
+          "shiji-juan-045-sentence-0024",
+          "shiji-juan-045-sentence-0025",
+          "shiji-juan-045-sentence-0026",
+          "shiji-juan-045-sentence-0027",
+          "shiji-juan-045-sentence-0028",
+          "shiji-juan-045-sentence-0029",
+          "shiji-juan-045-sentence-0030",
+          "shiji-juan-045-sentence-0031",
+          "shiji-juan-045-sentence-0032"
+        ],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402",
+          "shiji-span-45-siku-quanshu-ia-zju-40c415191571ceb0"
+        ],
+        "title_simplified": "正文候选层",
+        "title_traditional": "正文候选层"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "candidate-shiji-person-e308df51ff07cf7e",
+            "mention_id": "shiji-juan-045-sentence-0021-mention-001",
+            "start": 7,
+            "status": "candidate",
+            "surface": "吳季札"
+          },
+          {
+            "end": 32,
+            "entity_id": "candidate-shiji-person-d351687cbcc3638d",
+            "mention_id": "shiji-juan-045-sentence-0021-mention-002",
+            "start": 31,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 30,
+            "entity_id": "candidate-shiji-person-b9e2deead0643716",
+            "mention_id": "shiji-juan-045-sentence-0021-mention-003",
+            "start": 29,
+            "status": "candidate",
+            "surface": "魏"
+          },
+          {
+            "end": 18,
+            "entity_id": "candidate-shiji-place-0b4980f2058750fa",
+            "mention_id": "shiji-juan-045-sentence-0021-mention-004",
+            "start": 16,
+            "status": "candidate",
+            "surface": "晉國"
+          },
+          {
+            "end": 6,
+            "entity_id": "candidate-shiji-time-34c3b301582d3bdc",
+            "mention_id": "shiji-juan-045-sentence-0021-mention-005",
+            "start": 3,
+            "status": "candidate",
+            "surface": "十四年"
+          },
+          {
+            "end": 21,
+            "entity_id": "candidate-shiji-concept-e8ad866144d592be",
+            "mention_id": "shiji-juan-045-sentence-0021-mention-006",
+            "start": 20,
+            "status": "candidate",
+            "surface": "卒"
+          },
+          {
+            "end": 3,
+            "entity_id": "candidate-shiji-person-jin-ping-gong-045",
+            "mention_id": "shiji-juan-045-sentence-0021-person-link-045-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "晉平公"
+          }
+        ],
+        "raw_ocr": "平\n公十四年吳季札使晉曰晉國之政卒歸",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 38,
+          "start": 20
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0021",
+        "simplified": "晋平公十四年，吴季札使晋，曰：「晋国之政卒归-{于}-韩、魏、赵矣。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "traditional": "晉平公十四年，吳季札使晉，曰：「晉國之政卒歸-{於}-韓、魏、趙矣。",
+        "translation": "晋平公十四年，吴季札出使晋国，说：‘晋国的政权最终将归于韩、魏、赵三家。’"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 11,
+            "entity_id": "candidate-shiji-person-6bfbda2a53af45e2",
+            "mention_id": "shiji-juan-045-sentence-0022-mention-001",
+            "start": 9,
+            "status": "candidate",
+            "surface": "宣子"
+          },
+          {
+            "end": 13,
+            "entity_id": "candidate-shiji-person-d351687cbcc3638d",
+            "mention_id": "shiji-juan-045-sentence-0022-mention-002",
+            "start": 12,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 15,
+            "entity_id": "candidate-shiji-person-b9e2deead0643716",
+            "mention_id": "shiji-juan-045-sentence-0022-mention-003",
+            "start": 14,
+            "status": "candidate",
+            "surface": "魏"
+          },
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-time-4883a350059a1ff2",
+            "mention_id": "shiji-juan-045-sentence-0022-mention-004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "十二年"
+          },
+          {
+            "end": 17,
+            "entity_id": "candidate-shiji-concept-b6a993c256ef577a",
+            "mention_id": "shiji-juan-045-sentence-0022-mention-005",
+            "start": 16,
+            "status": "candidate",
+            "surface": "分"
+          },
+          {
+            "end": 17,
+            "entity_id": "candidate-shiji-concept-653c9ac3cef7c227",
+            "mention_id": "shiji-juan-045-sentence-0022-mention-006",
+            "start": 15,
+            "status": "candidate",
+            "surface": "共分"
+          },
+          {
+            "end": 4,
+            "entity_id": "candidate-shiji-person-jin-qing-gong-045",
+            "mention_id": "shiji-juan-045-sentence-0022-person-link-045-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "晉頃公"
+          }
+        ],
+        "raw_ocr": "晉頃公十二年韓宣子與趙魏共分",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 58,
+          "start": 44
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0022",
+        "simplified": "」晋顷公十二年，韩宣子与赵、魏共分祁氏、羊舌氏十县。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "traditional": "」晉頃公十二年，韓宣子與趙、魏共分祁氏、羊舌氏十縣。",
+        "translation": "晋顷公十二年，韩宣子与赵、魏共同瓜分祁氏、羊舌氏的土地，设置十个县。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "candidate-shiji-person-6bfbda2a53af45e2",
+            "mention_id": "shiji-juan-045-sentence-0023-mention-001",
+            "start": 7,
+            "status": "candidate",
+            "surface": "宣子"
+          },
+          {
+            "end": 11,
+            "entity_id": "candidate-shiji-person-d351687cbcc3638d",
+            "mention_id": "shiji-juan-045-sentence-0023-mention-002",
+            "start": 10,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 13,
+            "entity_id": "candidate-shiji-person-efa4b1010c8ed1bd",
+            "mention_id": "shiji-juan-045-sentence-0023-mention-003",
+            "start": 11,
+            "status": "candidate",
+            "surface": "簡子"
+          },
+          {
+            "end": 6,
+            "entity_id": "candidate-shiji-time-a0d228ee1ef64534",
+            "mention_id": "shiji-juan-045-sentence-0023-mention-004",
+            "start": 3,
+            "status": "candidate",
+            "surface": "十五年"
+          },
+          {
+            "end": 15,
+            "entity_id": "candidate-shiji-concept-697b01ad95453423",
+            "mention_id": "shiji-juan-045-sentence-0023-mention-005",
+            "start": 13,
+            "status": "candidate",
+            "surface": "侵伐"
+          },
+          {
+            "end": 3,
+            "entity_id": "candidate-shiji-person-jin-ding-gong-045",
+            "mention_id": "shiji-juan-045-sentence-0023-person-link-045-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "晉定公"
+          }
+        ],
+        "raw_ocr": "晉定公十五年宣子與趙簡子\n侵伐",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 81,
+          "start": 66
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0023",
+        "simplified": "晋定公十五年，宣子与赵简子侵伐-{范}-、中行氏。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "traditional": "晉定公十五年，宣子與趙簡子侵伐-{范}-、中行氏。",
+        "translation": "晋定公十五年，韩宣子与赵简子攻打范氏、中行氏。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-6bfbda2a53af45e2",
+            "mention_id": "shiji-juan-045-sentence-0024-person-link-6bfbda2a53af45e2-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "宣子"
+          }
+        ],
+        "raw_ocr": "共敗知伯分其地地益大大於諸侯康子卒",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 18,
+          "start": 1
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0024",
+        "simplified": "宣子卒，子贞子代立。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "traditional": "宣子卒，子貞子代立。",
+        "translation": "韩宣子去世，儿子贞子继立。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "隱曰武\n素隱日年及\n具侯\n十六年武",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 37,
+          "start": 20
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0025",
+        "simplified": "贞子徙居平阳。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "traditional": "貞子徙居平陽。",
+        "translation": "贞子迁居平阳。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-person-han-jianzi-045",
+            "mention_id": "shiji-juan-045-sentence-0026-person-link-045-0005",
+            "start": 5,
+            "status": "candidate",
+            "surface": "簡子"
+          }
+        ],
+        "raw_ocr": "子景侯立\n本皆作景子名處\n元年代鄭",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 56,
+          "start": 39
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0026",
+        "simplified": "贞子卒，子简子代。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "traditional": "貞子卒，子簡子代。",
+        "translation": "贞子去世，儿子简子继立。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-han-jianzi-045",
+            "mention_id": "shiji-juan-045-sentence-0027-person-link-045-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "簡子"
+          }
+        ],
+        "raw_ocr": "二年鄭敗我黍六年典\n趙魏俱得列為諸",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 76,
+          "start": 59
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0027",
+        "simplified": "简子卒，子庄子代。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "traditional": "簡子卒，子莊子代。",
+        "translation": "简子去世，儿子庄子继立。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-person-9aa67f8ca2f17c01",
+            "mention_id": "shiji-juan-045-sentence-0028-mention-001",
+            "start": 4,
+            "status": "candidate",
+            "surface": "子康子"
+          },
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-person-7d982c2c18f0d902",
+            "mention_id": "shiji-juan-045-sentence-0028-mention-002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "康子"
+          }
+        ],
+        "raw_ocr": "年鄭圍我陽程景侯率\n情本列侯二年政",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 95,
+          "start": 78
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0028",
+        "simplified": "庄子卒，子康子代。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "traditional": "莊子卒，子康子代。",
+        "translation": "庄子去世，儿子康子继立。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "candidate-shiji-person-ce1e0bd2fb930125",
+            "mention_id": "shiji-juan-045-sentence-0029-mention-001",
+            "start": 12,
+            "status": "candidate",
+            "surface": "知伯"
+          },
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-7d982c2c18f0d902",
+            "mention_id": "shiji-juan-045-sentence-0029-mention-002",
+            "start": 0,
+            "status": "candidate",
+            "surface": "康子"
+          },
+          {
+            "end": 8,
+            "entity_id": "candidate-shiji-place-b9e2deead0643716",
+            "mention_id": "shiji-juan-045-sentence-0029-mention-003",
+            "start": 7,
+            "status": "candidate",
+            "surface": "魏"
+          },
+          {
+            "end": 31,
+            "entity_id": "candidate-shiji-place-64809253ca9ab62b",
+            "mention_id": "shiji-juan-045-sentence-0029-mention-004",
+            "start": 29,
+            "status": "candidate",
+            "surface": "諸侯"
+          },
+          {
+            "end": 12,
+            "entity_id": "candidate-shiji-concept-f283c347e112f287",
+            "mention_id": "shiji-juan-045-sentence-0029-mention-005",
+            "start": 11,
+            "status": "candidate",
+            "surface": "敗"
+          },
+          {
+            "end": 6,
+            "entity_id": "candidate-shiji-person-zhao-xiangzi-045",
+            "mention_id": "shiji-juan-045-sentence-0029-person-link-045-0003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "趙襄子"
+          },
+          {
+            "end": 10,
+            "entity_id": "candidate-shiji-person-wei-huanzi-045",
+            "mention_id": "shiji-juan-045-sentence-0029-person-link-045-0007",
+            "start": 7,
+            "status": "candidate",
+            "surface": "魏桓子"
+          }
+        ],
+        "raw_ocr": "子共敗知伯分其地地益大大",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 12,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0029",
+        "simplified": "康子与赵襄子、魏桓子共败知伯，分其地，地益大，大-{于}-诸侯。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402"
+        ],
+        "traditional": "康子與趙襄子、魏桓子共敗知伯，分其地，地益大，大-{於}-諸侯。",
+        "translation": "康子与赵襄子、魏桓子共同击败智伯，瓜分他的土地；韩氏的土地更加广大，超过诸侯的封地。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-7d982c2c18f0d902",
+            "mention_id": "shiji-juan-045-sentence-0030-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "康子"
+          },
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-person-38e9def540a12e54",
+            "mention_id": "shiji-juan-045-sentence-0030-mention-002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "武子"
+          }
+        ],
+        "raw_ocr": "邑十三年列侯卒子文侯立\n年無文侯\n",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 134,
+          "start": 117
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0030",
+        "simplified": "康子卒，子武子代。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "traditional": "康子卒，子武子代。",
+        "translation": "康子去世，儿子武子继立。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-38e9def540a12e54",
+            "mention_id": "shiji-juan-045-sentence-0031-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "武子"
+          },
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-place-a9a2935dcb4db301",
+            "mention_id": "shiji-juan-045-sentence-0031-mention-002",
+            "start": 6,
+            "status": "candidate",
+            "surface": "鄭"
+          },
+          {
+            "end": 4,
+            "entity_id": "candidate-shiji-time-3708e5cc16f938e2",
+            "mention_id": "shiji-juan-045-sentence-0031-mention-003",
+            "start": 2,
+            "status": "candidate",
+            "surface": "二年"
+          },
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-concept-7df9b75b28667d6b",
+            "mention_id": "shiji-juan-045-sentence-0031-mention-004",
+            "start": 5,
+            "status": "candidate",
+            "surface": "伐鄭"
+          },
+          {
+            "end": 13,
+            "entity_id": "candidate-shiji-person-zheng-you-gong-045",
+            "mention_id": "shiji-juan-045-sentence-0031-person-link-045-0011",
+            "start": 11,
+            "status": "candidate",
+            "surface": "幽公"
+          }
+        ],
+        "raw_ocr": "魏文侯卒文侯二年代鄭取陽城伐\n例侠",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 153,
+          "start": 136
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0031",
+        "simplified": "武子二年，伐郑，杀其君幽公。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-40c415191571ceb0"
+        ],
+        "traditional": "武子二年，伐鄭，殺其君幽公。",
+        "translation": "武子二年，攻打郑国，杀死郑君幽公。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "candidate-shiji-person-38e9def540a12e54",
+            "mention_id": "shiji-juan-045-sentence-0032-mention-001",
+            "start": 4,
+            "status": "candidate",
+            "surface": "武子"
+          },
+          {
+            "end": 11,
+            "entity_id": "candidate-shiji-person-c1bf4f4fb0bd0b8a",
+            "mention_id": "shiji-juan-045-sentence-0032-mention-002",
+            "start": 9,
+            "status": "candidate",
+            "surface": "景侯"
+          },
+          {
+            "end": 3,
+            "entity_id": "candidate-shiji-time-02372869d9fe44c1",
+            "mention_id": "shiji-juan-045-sentence-0032-mention-003",
+            "start": 0,
+            "status": "candidate",
+            "surface": "十六年"
+          },
+          {
+            "end": 3,
+            "entity_id": "candidate-shiji-time-119409c5567811c8",
+            "mention_id": "shiji-juan-045-sentence-0032-mention-004",
+            "start": 1,
+            "status": "candidate",
+            "surface": "六年"
+          }
+        ],
+        "raw_ocr": "十六年武子卒子景侯立",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 43,
+          "start": 33
+        },
+        "section_ids": [
+          "shiji-juan-045-chapter-003-body"
+        ],
+        "sentence_id": "shiji-juan-045-sentence-0032",
+        "simplified": "十六年，武子卒，子景侯立。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "traditional": "十六年，武子卒，子景侯立。",
+        "translation": "十六年，武子去世，儿子景侯即位。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "0d918bee681326559c1f38348eda495c7291610058f004a1095e62c9669b9ad4",
+        "page_id": "shiji--baina-ia-mirror--9ba293f70a47--p0134",
+        "raw_text_sha256": "5c06083f841d1b3d2bdd9d817587d3059efe1d97853faeace0e336f541b9db83",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000204-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "61b197e52c6e6dd2b827969621a66f3e2f4647db2c462e4bf4642a8fee29dece",
+        "page_id": "shiji--siku-quanshu-ia-zju--dec95de5a05e--p0061",
+        "raw_text_sha256": "5dc5a2ee60acbe483f5a4da65b94058d350e3239762cc55d28dd7cf42e4c6864",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000294-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "0802b87fd8ecba51b0e4f322c5ed8fb3584556f5dd2744bd3372e21b5282cfa7",
+        "page_id": "shiji--baina-ia-mirror--9ba293f70a47--p0135",
+        "raw_text_sha256": "7222bd3fea319f5cc092dcd4063bed92fa8e579611e89f1a6c00a168388ef404",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000204-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "bdf7bb0a2720e6e15f3fd7b318c733ff2f3964b406beffd04263a8e7a67fc630",
+        "page_id": "shiji--siku-quanshu-ia-zju--dec95de5a05e--p0062",
+        "raw_text_sha256": "10134272056511c1738afd85b1af01c15409724ea8e8db03986051297c3fa9fa",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000294-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "9d43230059aa296fac482f30de668f03a6773862326ea2ded167232134cd6492",
+        "page_id": "shiji--siku-quanshu-ia-zju--dec95de5a05e--p0063",
+        "raw_text_sha256": "6bfe9eee1db8937014c7b791ba55321f481cd5e99d80a57719e04e76d643584f",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000294-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-45-siku-quanshu-ia-zju-40c415191571ceb0",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "正文候选层",
+    "title_simplified": "韩宣子至武子",
+    "title_traditional": "韓宣子至武子"
+  },
+  "chapter_id": "shiji-juan-045-chapter-003",
+  "chapter_sha256": "9aa210699d3f34a859a66c33cff9348278b3752633d0f2ff58292a5cdf40fe75",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-07615112277759f243c1",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "鄭",
+      "source_ref_count": 25,
+      "source_ref_ids": [
+        "shiji-span-33-baina-ia-mirror-b9f7ac638d46b15e",
+        "shiji-span-33-siku-quanshu-ia-zju-3397235319572d11",
+        "shiji-span-35-baina-ia-mirror-6809681bbfb1374b",
+        "shiji-span-35-siku-quanshu-ia-zju-568350e071d2a584",
+        "shiji-span-38-baina-ia-mirror-0f7bf1e621b51d5c",
+        "shiji-span-38-siku-quanshu-ia-zju-46e303f3cc8d8559",
+        "shiji-span-40-baina-ia-mirror-495af7942580e20d",
+        "shiji-span-40-siku-quanshu-ia-zju-6f8002b6861a22df"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-653c9ac3cef7c227",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "共分",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷45实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-697b01ad95453423",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "侵伐",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷45实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-7df9b75b28667d6b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "伐鄭",
+      "source_ref_count": 6,
+      "source_ref_ids": [
+        "shiji-span-42-baina-ia-mirror-90dc5797aa0bf5be",
+        "shiji-span-42-siku-quanshu-ia-zju-3d3f4e68f0b2f45e",
+        "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+        "shiji-span-45-siku-quanshu-ia-zju-40c415191571ceb0",
+        "volume-input-042-0c6398725804b81a",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷42实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-b6a993c256ef577a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "分",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷45实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-e8ad866144d592be",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "卒",
+      "source_ref_count": 6,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-c3029a3752330f26",
+        "shiji-span-43-siku-quanshu-ia-zju-48ae994e4a933ce6",
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-043-70097f04bcf73268",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-f283c347e112f287",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "敗",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-c300a470ad207447",
+        "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+        "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402",
+        "volume-input-043-70097f04bcf73268",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-38e9def540a12e54",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "武子",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji-span-44-baina-ia-mirror-adf874809ad754c7",
+        "shiji-span-44-siku-quanshu-ia-zju-ec636c27d892cf46",
+        "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+        "volume-input-044-b9ce53c5ef7b4ff3",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷44实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-6bfbda2a53af45e2",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "宣子",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷45实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-7d982c2c18f0d902",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "康子",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷45实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-9aa67f8ca2f17c01",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "子康子",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷45实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-b9e2deead0643716",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "魏",
+      "source_ref_count": 10,
+      "source_ref_ids": [
+        "shiji-span-40-baina-ia-mirror-6eca185982abe410",
+        "shiji-span-40-siku-quanshu-ia-zju-2add2ad8560ae85a",
+        "shiji-span-43-baina-ia-mirror-edd26ecbb32b0fa2",
+        "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc",
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-040-0aa0c2c7e1924be7",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷40实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-c1bf4f4fb0bd0b8a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "景侯",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+        "volume-input-045-1612f87a033514e9",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷45实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-ce1e0bd2fb930125",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "知伯",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--9ba293f70a47--p0164",
+        "shiji-juan-046-primary-shiji-baina-ia-mirror-9ba293f70a47-p0164",
+        "shiji-span-42-baina-ia-mirror-556fee2360d1de13",
+        "shiji-span-42-siku-quanshu-ia-zju-4780d09fb2bbc2b7",
+        "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+        "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402",
+        "volume-input-042-0c6398725804b81a",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷42实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-d351687cbcc3638d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji-span-40-baina-ia-mirror-e3c437e208a0be6b",
+        "shiji-span-40-siku-quanshu-ia-zju-ee8bfad72ee417e0",
+        "shiji-span-43-baina-ia-mirror-33ca90dcd0d66f87",
+        "shiji-span-43-siku-quanshu-ia-zju-24a2654ae396a189",
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-2d24bbad6a7c714b",
+        "volume-input-040-0aa0c2c7e1924be7",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷40实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-e308df51ff07cf7e",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "吳季札",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷45实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-efa4b1010c8ed1bd",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "簡子",
+      "source_ref_count": 7,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-793e2fc286d5fbee",
+        "shiji-span-43-siku-quanshu-ia-zju-5e28914bbf55ccef",
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-043-70097f04bcf73268",
+        "volume-input-045-1612f87a033514e9",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-64809253ca9ab62b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "諸侯",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+        "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402",
+        "volume-input-045-1612f87a033514e9",
+        "volume-input-079-76829bbd6918a006"
+      ],
+      "summary": "依据冻结《史记》卷45实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-b9e2deead0643716",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "魏",
+      "source_ref_count": 281,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--3719efec2d54--p0042",
+        "shiji--baina-ia-mirror--3719efec2d54--p0043",
+        "shiji--baina-ia-mirror--3719efec2d54--p0086",
+        "shiji--baina-ia-mirror--3719efec2d54--p0087"
+      ],
+      "summary": "依据冻结《史记》卷34实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-jin",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "晉國",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-7f27e43dc832267a",
+        "shiji-span-43-baina-ia-mirror-793e2fc286d5fbee",
+        "shiji-span-43-siku-quanshu-ia-zju-5e28914bbf55ccef",
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-043-70097f04bcf73268",
+        "volume-input-045-1612f87a033514e9"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-time-02372869d9fe44c1",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "十六年",
+      "source_ref_count": 13,
+      "source_ref_ids": [
+        "shiji-span-33-baina-ia-mirror-de7a2711c35d5628",
+        "shiji-span-33-siku-quanshu-ia-zju-594faf1c5e14a30d",
+        "shiji-span-37-baina-ia-mirror-5a74ae9b76b6f2d3",
+        "shiji-span-37-siku-quanshu-ia-zju-918c6f2778d17730",
+        "shiji-span-40-baina-ia-mirror-f49e5fd437cf9e32",
+        "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc",
+        "shiji-span-44-siku-quanshu-ia-zju-dfda6a841d3ac236",
+        "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+      ],
+      "summary": "依据冻结《史记》卷33实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-time-119409c5567811c8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "六年",
+      "source_ref_count": 21,
+      "source_ref_ids": [
+        "shiji-span-33-baina-ia-mirror-de7a2711c35d5628",
+        "shiji-span-33-siku-quanshu-ia-zju-594faf1c5e14a30d",
+        "shiji-span-36-baina-ia-mirror-01da24d8980eaa79",
+        "shiji-span-36-siku-quanshu-ia-zju-ffd701bc3070fe15",
+        "shiji-span-40-baina-ia-mirror-e3a42fb0c0ab9b96",
+        "shiji-span-40-siku-quanshu-ia-zju-659e7807089b55d4",
+        "shiji-span-42-baina-ia-mirror-90dc5797aa0bf5be",
+        "shiji-span-42-siku-quanshu-ia-zju-3d3f4e68f0b2f45e"
+      ],
+      "summary": "依据冻结《史记》卷33实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-time-34c3b301582d3bdc",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "十四年",
+      "source_ref_count": 22,
+      "source_ref_ids": [
+        "shiji-span-33-baina-ia-mirror-b4c4edc451976d70",
+        "shiji-span-35-baina-ia-mirror-2d31635de51d6def",
+        "shiji-span-35-siku-quanshu-ia-zju-cddcdfb4fdd21057",
+        "shiji-span-38-baina-ia-mirror-4331dfc47aa3e6bd",
+        "shiji-span-38-siku-quanshu-ia-zju-0c54b70bc827b63c",
+        "shiji-span-39-baina-ia-mirror-0c8c3735b994360a",
+        "shiji-span-39-siku-quanshu-ia-zju-57c11077461858e6",
+        "shiji-span-40-baina-ia-mirror-3abb9f3af1400181"
+      ],
+      "summary": "依据冻结《史记》卷33实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-time-3708e5cc16f938e2",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "二年",
+      "source_ref_count": 39,
+      "source_ref_ids": [
+        "shiji-span-33-baina-ia-mirror-ee2777c734a66164",
+        "shiji-span-33-siku-quanshu-ia-zju-51cbd2a4bacd4550",
+        "shiji-span-35-baina-ia-mirror-bb6820c2ab354cf4",
+        "shiji-span-35-siku-quanshu-ia-zju-26a21fe471b83143",
+        "shiji-span-37-baina-ia-mirror-5a74ae9b76b6f2d3",
+        "shiji-span-37-siku-quanshu-ia-zju-a059169d4286f59a",
+        "shiji-span-40-baina-ia-mirror-7c29e4eaa0df5eaf",
+        "shiji-span-40-siku-quanshu-ia-zju-6d8d1539c5446fdb"
+      ],
+      "summary": "依据冻结《史记》卷33实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-time-4883a350059a1ff2",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "十二年",
+      "source_ref_count": 20,
+      "source_ref_ids": [
+        "shiji-span-35-baina-ia-mirror-7adaf22fb2eaec94",
+        "shiji-span-36-baina-ia-mirror-01da24d8980eaa79",
+        "shiji-span-36-siku-quanshu-ia-zju-ffd701bc3070fe15",
+        "shiji-span-39-baina-ia-mirror-480581f0f4b7e1c1",
+        "shiji-span-39-siku-quanshu-ia-zju-310da103923da4ad",
+        "shiji-span-40-baina-ia-mirror-e412c9174139f454",
+        "shiji-span-43-baina-ia-mirror-bb3ee17fda29471c",
+        "shiji-span-44-baina-ia-mirror-0f8dff969827291d"
+      ],
+      "summary": "依据冻结《史记》卷35实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-time-a0d228ee1ef64534",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "十五年",
+      "source_ref_count": 23,
+      "source_ref_ids": [
+        "shiji-span-33-baina-ia-mirror-497bd575168f1ffb",
+        "shiji-span-33-siku-quanshu-ia-zju-6987c09f8dd1a6a4",
+        "shiji-span-35-baina-ia-mirror-045b835c712ae36e",
+        "shiji-span-35-siku-quanshu-ia-zju-eb67eca77b5aa2bd",
+        "shiji-span-36-baina-ia-mirror-01da24d8980eaa79",
+        "shiji-span-36-siku-quanshu-ia-zju-ffd701bc3070fe15",
+        "shiji-span-38-baina-ia-mirror-0f7bf1e621b51d5c",
+        "shiji-span-38-siku-quanshu-ia-zju-46e303f3cc8d8559"
+      ],
+      "summary": "依据冻结《史记》卷33实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [
+        "趙"
+      ],
+      "candidate_id": "candidate-shiji-person-d351687cbcc3638d",
+      "classification": "state-polity",
+      "classification_ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-entity-classifications-001.json",
+      "classification_reason": "‘趙’在本卷相关句中指赵国或赵氏政权，不指向单一人物。",
+      "entity_id": "shiji-person-d351687cbcc3638d",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-2d24bbad6a7c714b"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0015",
+      "status": "contextual-nonperson",
+      "surface": "趙",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "宣子"
+      ],
+      "candidate_id": "candidate-shiji-person-6bfbda2a53af45e2",
+      "entity_id": "shiji-person-6bfbda2a53af45e2",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0019",
+      "status": "candidate",
+      "surface": "宣子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "卒"
+      ],
+      "candidate_id": "candidate-shiji-concept-e8ad866144d592be",
+      "entity_id": "shiji-concept-e8ad866144d592be",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0019",
+      "status": "candidate",
+      "surface": "卒",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "吳季札"
+      ],
+      "candidate_id": "candidate-shiji-person-e308df51ff07cf7e",
+      "entity_id": "shiji-person-e308df51ff07cf7e",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0021",
+      "status": "candidate",
+      "surface": "吳季札",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "魏"
+      ],
+      "candidate_id": "candidate-shiji-person-b9e2deead0643716",
+      "classification": "state-polity",
+      "classification_ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-entity-classifications-001.json",
+      "classification_reason": "‘魏’在本卷相关句中指魏国，不指向单一人物。",
+      "entity_id": "shiji-person-b9e2deead0643716",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0021",
+      "status": "contextual-nonperson",
+      "surface": "魏",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "晉國"
+      ],
+      "candidate_id": "candidate-shiji-place-0b4980f2058750fa",
+      "entity_id": "shiji-place-0b4980f2058750fa",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0021",
+      "status": "candidate",
+      "surface": "晉國",
+      "type": "place",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "十四年"
+      ],
+      "candidate_id": "candidate-shiji-time-34c3b301582d3bdc",
+      "entity_id": "shiji-time-34c3b301582d3bdc",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0021",
+      "status": "candidate",
+      "surface": "十四年",
+      "type": "time",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "十二年"
+      ],
+      "candidate_id": "candidate-shiji-time-4883a350059a1ff2",
+      "entity_id": "shiji-time-4883a350059a1ff2",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0022",
+      "status": "candidate",
+      "surface": "十二年",
+      "type": "time",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "分"
+      ],
+      "candidate_id": "candidate-shiji-concept-b6a993c256ef577a",
+      "entity_id": "shiji-concept-b6a993c256ef577a",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0022",
+      "status": "candidate",
+      "surface": "分",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "共分"
+      ],
+      "candidate_id": "candidate-shiji-concept-653c9ac3cef7c227",
+      "entity_id": "shiji-concept-653c9ac3cef7c227",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0022",
+      "status": "candidate",
+      "surface": "共分",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "簡子"
+      ],
+      "candidate_id": "candidate-shiji-person-efa4b1010c8ed1bd",
+      "entity_id": "shiji-person-efa4b1010c8ed1bd",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0023",
+      "status": "candidate",
+      "surface": "簡子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "十五年"
+      ],
+      "candidate_id": "candidate-shiji-time-a0d228ee1ef64534",
+      "entity_id": "shiji-time-a0d228ee1ef64534",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0023",
+      "status": "candidate",
+      "surface": "十五年",
+      "type": "time",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "侵伐"
+      ],
+      "candidate_id": "candidate-shiji-concept-697b01ad95453423",
+      "entity_id": "shiji-concept-697b01ad95453423",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0023",
+      "status": "candidate",
+      "surface": "侵伐",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "子康子"
+      ],
+      "candidate_id": "candidate-shiji-person-9aa67f8ca2f17c01",
+      "classification": "kinship-phrase",
+      "classification_ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-entity-classifications-001.json",
+      "classification_reason": "‘子康子’是‘其子康子’的句法组合，前一‘子’为亲属词；真正的人物关键词是‘康子’。",
+      "entity_id": "shiji-person-9aa67f8ca2f17c01",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0028",
+      "status": "contextual-nonperson",
+      "surface": "子康子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "康子"
+      ],
+      "candidate_id": "candidate-shiji-person-7d982c2c18f0d902",
+      "entity_id": "shiji-person-7d982c2c18f0d902",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0028",
+      "status": "candidate",
+      "surface": "康子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "知伯"
+      ],
+      "candidate_id": "candidate-shiji-person-ce1e0bd2fb930125",
+      "entity_id": "shiji-person-ce1e0bd2fb930125",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0029",
+      "status": "candidate",
+      "surface": "知伯",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "魏"
+      ],
+      "candidate_id": "candidate-shiji-place-b9e2deead0643716",
+      "entity_id": "shiji-place-b9e2deead0643716",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0029",
+      "status": "candidate",
+      "surface": "魏",
+      "type": "place",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "諸侯"
+      ],
+      "candidate_id": "candidate-shiji-place-64809253ca9ab62b",
+      "entity_id": "shiji-place-64809253ca9ab62b",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0029",
+      "status": "candidate",
+      "surface": "諸侯",
+      "type": "place",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "敗"
+      ],
+      "candidate_id": "candidate-shiji-concept-f283c347e112f287",
+      "entity_id": "shiji-concept-f283c347e112f287",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0029",
+      "status": "candidate",
+      "surface": "敗",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "武子"
+      ],
+      "candidate_id": "candidate-shiji-person-38e9def540a12e54",
+      "entity_id": "shiji-person-38e9def540a12e54",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0030",
+      "status": "candidate",
+      "surface": "武子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "鄭"
+      ],
+      "candidate_id": "candidate-shiji-place-a9a2935dcb4db301",
+      "entity_id": "shiji-place-a9a2935dcb4db301",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-40c415191571ceb0"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0031",
+      "status": "candidate",
+      "surface": "鄭",
+      "type": "place",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "二年"
+      ],
+      "candidate_id": "candidate-shiji-time-3708e5cc16f938e2",
+      "entity_id": "shiji-time-3708e5cc16f938e2",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-40c415191571ceb0"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0031",
+      "status": "candidate",
+      "surface": "二年",
+      "type": "time",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "伐鄭"
+      ],
+      "candidate_id": "candidate-shiji-concept-7df9b75b28667d6b",
+      "entity_id": "shiji-concept-7df9b75b28667d6b",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-40c415191571ceb0"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0031",
+      "status": "candidate",
+      "surface": "伐鄭",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "景侯"
+      ],
+      "candidate_id": "candidate-shiji-person-c1bf4f4fb0bd0b8a",
+      "entity_id": "shiji-person-c1bf4f4fb0bd0b8a",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0032",
+      "status": "candidate",
+      "surface": "景侯",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "十六年"
+      ],
+      "candidate_id": "candidate-shiji-time-02372869d9fe44c1",
+      "entity_id": "shiji-time-02372869d9fe44c1",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0032",
+      "status": "candidate",
+      "surface": "十六年",
+      "type": "time",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "六年"
+      ],
+      "candidate_id": "candidate-shiji-time-119409c5567811c8",
+      "entity_id": "shiji-time-119409c5567811c8",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7045"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0032",
+      "status": "candidate",
+      "surface": "六年",
+      "type": "time",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "晉平公",
+        "晋平公"
+      ],
+      "candidate_id": "candidate-shiji-person-jin-ping-gong-045",
+      "entity_id": "shiji-person-045-jin-ping-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記/卷045"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0021",
+      "status": "candidate",
+      "surface": "晉平公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "晉頃公",
+        "晋顷公"
+      ],
+      "candidate_id": "candidate-shiji-person-jin-qing-gong-045",
+      "entity_id": "shiji-person-045-jin-qing-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記/卷045"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0022",
+      "status": "candidate",
+      "surface": "晉頃公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "晉定公",
+        "晋定公"
+      ],
+      "candidate_id": "candidate-shiji-person-jin-ding-gong-045",
+      "entity_id": "shiji-person-045-jin-ding-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+          "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記/卷045"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0023",
+      "status": "candidate",
+      "surface": "晉定公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "赵襄子",
+        "趙襄子"
+      ],
+      "candidate_id": "candidate-shiji-person-zhao-xiangzi-045",
+      "entity_id": "shiji-person-045-zhao-xiangzi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記/卷045"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0029",
+      "status": "candidate",
+      "surface": "趙襄子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "魏桓子"
+      ],
+      "candidate_id": "candidate-shiji-person-wei-huanzi-045",
+      "entity_id": "shiji-person-045-wei-huanzi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-c602b6d4782c0402"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記/卷045"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0029",
+      "status": "candidate",
+      "surface": "魏桓子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "简子",
+        "簡子",
+        "韩简子"
+      ],
+      "candidate_id": "candidate-shiji-person-han-jianzi-045",
+      "entity_id": "shiji-person-045-han-jianzi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記/卷045"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0026",
+      "status": "candidate",
+      "surface": "簡子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "幽公",
+        "郑幽公"
+      ],
+      "candidate_id": "candidate-shiji-person-zheng-you-gong-045",
+      "entity_id": "shiji-person-045-zheng-you-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-span-45-baina-ia-mirror-ee8a2e87c05420b4",
+          "shiji-span-45-siku-quanshu-ia-zju-40c415191571ceb0"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記/卷045"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-045-sentence-0031",
+      "status": "candidate",
+      "surface": "幽公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "e44754b533157b9eb46369a3a78d4462f6baa19819e6b5555c597134460c76b0",
+    "volume_runtime_sha256": "591c39a92a71e74beeffbc15baa961b46adcfb63be7f01cfe1e6ec29b1e61dc3"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "hereditary-house",
+      "category_sort_order": 4,
+      "category_title_simplified": "世家",
+      "category_title_traditional": "世家",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-045-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "韩之先与周同姓，姓姬氏。",
+          "preview_traditional": "韓之先與周同姓，姓姬氏。",
+          "title_simplified": "韩先祖",
+          "title_traditional": "韓先祖"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "韩厥，晋景公之三年，晋司寇屠岸贾将作乱，诛灵公之…",
+          "preview_traditional": "韓厥，晉景公之三年，晉司寇屠岸賈將作亂，誅靈公之…",
+          "title_simplified": "韩献子",
+          "title_traditional": "韓獻子"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "晋平公十四年，吴季札使晋，曰：「晋国之政卒归-{…",
+          "preview_traditional": "晉平公十四年，吳季札使晉，曰：「晉國之政卒歸-{…",
+          "title_simplified": "韩宣子至武子",
+          "title_traditional": "韓宣子至武子"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "景侯虔元年，伐郑，取雍丘。",
+          "preview_traditional": "景侯虔元年，伐鄭，取雍丘。",
+          "title_simplified": "韩景侯",
+          "title_traditional": "韓景侯"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "列侯三年，聂政杀韩相侠累。",
+          "preview_traditional": "列侯三年，聶政殺韓相俠累。",
+          "title_simplified": "韩列侯",
+          "title_traditional": "韓列侯"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "文侯二年，伐郑，取阳城。",
+          "preview_traditional": "文侯二年，伐鄭，取陽城。",
+          "title_simplified": "韩文侯",
+          "title_traditional": "韓文侯"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "哀侯元年，与赵、魏分晋国。",
+          "preview_traditional": "哀侯元年，與趙、魏分晉國。",
+          "title_simplified": "韩哀侯",
+          "title_traditional": "韓哀侯"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "懿侯二年，魏败我马陵。",
+          "preview_traditional": "懿侯二年，魏敗我馬陵。",
+          "title_simplified": "韩懿侯",
+          "title_traditional": "韓懿侯"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-009",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "昭侯元年，秦败我西山。",
+          "preview_traditional": "昭侯元年，秦敗我西山。",
+          "title_simplified": "韩昭侯",
+          "title_traditional": "韓昭侯"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-010",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "宣惠王五年，张仪相秦。",
+          "preview_traditional": "宣惠王五年，張儀相秦。",
+          "title_simplified": "韩宣惠王",
+          "title_traditional": "韓宣惠王"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-011",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "襄王四年，与秦武王会临晋。",
+          "preview_traditional": "襄王四年，與秦武王會臨晉。",
+          "title_simplified": "韩襄王",
+          "title_traditional": "韓襄王"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-012",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "厘王三年，使公孙喜率周、魏攻秦。",
+          "preview_traditional": "釐王三年，使公孫喜率周、魏攻秦。",
+          "title_simplified": "韩厘王",
+          "title_traditional": "韓釐王"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-013",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "桓惠王元年，伐燕。",
+          "preview_traditional": "桓惠王元年，伐燕。",
+          "title_simplified": "韩桓惠王",
+          "title_traditional": "韓桓惠王"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-014",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王安五年，秦攻韩，韩急，使韩非使秦，秦留非，因杀…",
+          "preview_traditional": "王安五年，秦攻韓，韓急，使韓非使秦，秦留非，因殺…",
+          "title_simplified": "韩王安",
+          "title_traditional": "韓王安"
+        },
+        {
+          "chapter_id": "shiji-juan-045-chapter-015",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：韩厥之感晋景公，绍赵孤之子武，以成程婴…",
+          "preview_traditional": "太史公曰：韓厥之感晉景公，紹趙孤之子武，以成程嬰…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-045-commentary",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记四十五 人先典周同性姓姬氏其其后苗商事晋得封…",
+            "preview_traditional": "史記四十五 人先典周同性姓姬氏其其後苗商事晋得封…",
+            "sentence_ids": [
+              "shiji-juan-045-commentary-0001",
+              "shiji-juan-045-commentary-0002",
+              "shiji-juan-045-commentary-0003",
+              "shiji-juan-045-commentary-0004",
+              "shiji-juan-045-commentary-0005",
+              "shiji-juan-045-commentary-0006",
+              "shiji-juan-045-commentary-0007",
+              "shiji-juan-045-commentary-0008",
+              "shiji-juan-045-commentary-0009",
+              "shiji-juan-045-commentary-0010",
+              "shiji-juan-045-commentary-0011",
+              "shiji-juan-045-commentary-0012",
+              "shiji-juan-045-commentary-0013",
+              "shiji-juan-045-commentary-0014",
+              "shiji-juan-045-commentary-0015",
+              "shiji-juan-045-commentary-0016",
+              "shiji-juan-045-commentary-0017",
+              "shiji-juan-045-commentary-0018",
+              "shiji-juan-045-commentary-0019",
+              "shiji-juan-045-commentary-0020",
+              "shiji-juan-045-commentary-0021",
+              "shiji-juan-045-commentary-0022",
+              "shiji-juan-045-commentary-0023",
+              "shiji-juan-045-commentary-0024",
+              "shiji-juan-045-commentary-0025",
+              "shiji-juan-045-commentary-0026",
+              "shiji-juan-045-commentary-0029",
+              "shiji-juan-045-commentary-0030",
+              "shiji-juan-045-commentary-0032"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记四十五 人先典周同性姓姬氏其其后苗商事晋得封…",
+          "preview_traditional": "史記四十五 人先典周同性姓姬氏其其後苗商事晋得封…",
+          "title_simplified": "注文候选层",
+          "title_traditional": "注文候选层"
+        },
+        {
+          "chapter_id": "shiji-juan-045-research",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷四十五考证 韩世家曰韩武子索隐国语叔向谓韩…",
+            "preview_traditional": "史記卷四十五考證 韓世家曰韓武子索隱國語叔向謂韓…",
+            "sentence_ids": [
+              "shiji-juan-045-commentary-0027",
+              "shiji-juan-045-commentary-0028",
+              "shiji-juan-045-commentary-0031"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷四十五考证 韩世家曰韩武子索隐国语叔向谓韩…",
+          "preview_traditional": "史記卷四十五考證 韓世家曰韓武子索隱國語叔向謂韓…",
+          "title_simplified": "卷内考证候选层",
+          "title_traditional": "卷内考证候选层"
+        }
+      ],
+      "preview_simplified": "韩之先与周同姓，姓姬氏。",
+      "preview_traditional": "韓之先與周同姓，姓姬氏。",
+      "volume_title_simplified": "韩世家",
+      "volume_title_traditional": "韓世家"
+    },
+    "entity_alias_groups": [
+      {
+        "alias_group_id": "shiji-juan-045-alias-han-jue",
+        "aliases": [
+          "献子",
+          "獻子",
+          "韓厥",
+          "韓獻子",
+          "韩厥",
+          "韩献子"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-53bd324f24765173",
+        "canonical_name_simplified": "韩厥",
+        "canonical_name_traditional": "韓厥",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-53bd324f24765173",
+          "candidate-shiji-person-ed4932c3b5cae2f6"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-045-alias-zhao-wu",
+        "aliases": [
+          "赵孤",
+          "赵武",
+          "趙孤",
+          "趙武"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-72703560cf3750d4",
+        "canonical_name_simplified": "赵武",
+        "canonical_name_traditional": "趙武",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-72703560cf3750d4",
+          "candidate-shiji-person-efeea1ede861bc2f"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-045-alias-han-jiu",
+        "aliases": [
+          "公子咎",
+          "咎",
+          "韓咎",
+          "韩咎"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-351e40af8945bd19",
+        "canonical_name_simplified": "韩咎",
+        "canonical_name_traditional": "韓咎",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-351e40af8945bd19",
+          "candidate-shiji-person-8d66df4cc81761be"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-045-alias-huan-hui-wang",
+        "aliases": [
+          "桓惠",
+          "桓惠王"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-3eb5ff80be8bf79f",
+        "canonical_name_simplified": "桓惠王",
+        "canonical_name_traditional": "桓惠王",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-3eb5ff80be8bf79f",
+          "candidate-shiji-person-d94ad847a6c4dacd"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-045-alias-wei-hui-wang",
+        "aliases": [
+          "惠王",
+          "魏惠王"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-wei-huiwang-045",
+        "canonical_name_simplified": "魏惠王",
+        "canonical_name_traditional": "魏惠王",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-wei-huiwang-045",
+          "candidate-shiji-person-d7e4dcee4d76185e"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-045-alias-han-xuan-hui-wang",
+        "aliases": [
+          "宣惠王",
+          "韓王",
+          "韩王"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-4a74ae1a6e1ece2e",
+        "canonical_name_simplified": "宣惠王",
+        "canonical_name_traditional": "宣惠王",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-4a74ae1a6e1ece2e",
+          "candidate-shiji-person-e5807f02dcf62ea5"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-045-alias-qin-zhao-wang",
+        "aliases": [
+          "秦昭王",
+          "秦王"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-qin-zhao-wang-045",
+        "canonical_name_simplified": "秦昭王",
+        "canonical_name_traditional": "秦昭王",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-045-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-qin-zhao-wang-045",
+          "candidate-shiji-person-c098443d54b180c7"
+        ],
+        "status": "explicit-merge-recorded"
+      }
+    ],
+    "juan_no": 45,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "韩世家",
+    "title_traditional": "韓世家",
+    "volume_id": "shiji-juan-045",
+    "work_type": "hereditary-house"
+  }
+}

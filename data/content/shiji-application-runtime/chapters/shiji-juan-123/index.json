@@ -1,0 +1,64 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-123:chapter:001",
+      "chapter_sha256": "21ee1f76e723055bec5e94094216d3ed635689c296da719f55cf0fddc9104a0a",
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "大宛之迹，见自张骞。",
+      "preview_traditional": "大宛之跡，見自張騫。",
+      "runtime_path": "chapters/shiji-juan-123/shiji-juan-123%3Achapter%3A001.json",
+      "title_simplified": "大宛列传",
+      "title_traditional": "大宛列傳"
+    },
+    {
+      "chapter_id": "shiji-juan-123:chapter:002",
+      "chapter_sha256": "89dd5a0ba30df84dea88ce1197b47927bc9bf171997431d03ede494971706296",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "太史公曰：《禹本纪》言「河出昆仑。昆仑其高二千五…",
+        "preview_traditional": "太史公曰：《禹本紀》言「河出崑崙。崑崙其高二千五…",
+        "sentence_ids": [
+          "shiji-juan-123:sentence:0036"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "张骞，汉中人。",
+      "preview_traditional": "張騫，漢中人。",
+      "runtime_path": "chapters/shiji-juan-123/shiji-juan-123%3Achapter%3A002.json",
+      "title_simplified": "张骞",
+      "title_traditional": "張騫"
+    }
+  ],
+  "index_sha256": "a2b178a3a6c2157a9589541e4d30f04e65933d970f1ce54b7039832427b121a3",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "b71fdd88f2f2a465e749dd18f3cfe7b0841cc6931d8f50002eab498e88877f42"
+  },
+  "volume_id": "shiji-juan-123"
+}

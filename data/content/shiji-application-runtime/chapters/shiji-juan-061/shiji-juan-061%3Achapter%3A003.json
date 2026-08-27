@@ -1,0 +1,1903 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-061:chapter:003",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-061:sentence:0049",
+        "shiji-juan-061:sentence:0050",
+        "shiji-juan-061:sentence:0052"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 27,
+              "entity_id": "shiji-juan-061:entity:0049:003",
+              "mention_id": "shiji-juan-061:sentence:0049--mention-001",
+              "start": 25,
+              "status": "AI初筛完成",
+              "surface": "周易"
+            },
+            {
+              "end": 73,
+              "entity_id": "shiji-juan-061:entity:0049:004",
+              "mention_id": "shiji-juan-061:sentence:0049--mention-002",
+              "start": 71,
+              "status": "AI初筛完成",
+              "surface": "史記"
+            }
+          ],
+          "raw_ocr": "人起而居位則万物之情皆得翻見做己会\n是周易乾象群也大史公引此等相感者欲見述作之意\n合万物有也流子破後五百歲而已當之故作史記使萬\n↓",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-061:chapter:003:section:fame"
+          ],
+          "sentence_id": "shiji-juan-061:sentence:0049",
+          "simplified": "《索隐》曰：圣人起而居位，则万物之情皆得覩见。此《周易·乾卦》象辞也。太史公引此等相感之说，欲见述作之意。孔子没后五百岁，而太史公当之，故作《史记》，使万物之情得以覩见。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-061:span:0020"
+          ],
+          "traditional": "《索隱》曰：聖人起而居位，則萬物之情皆得覩見。此《周易·乾卦》象辭也。太史公引此等相感之說，欲見述作之意。孔子沒後五百歲，而太史公當之，故作《史記》，使萬物之情得以覩見。",
+          "translation": "《索隐》说：圣人兴起并居于位，万物的情状就都能看见。这是《周易·乾卦》的象辞。太史公引用这类相互感应的话，是想表明著述的意义。孔子去世五百年后，太史公正当其时，所以作《史记》，使万物的情状得以显现。"
+        },
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 26,
+              "entity_id": "shiji-juan-061:entity:0050:002",
+              "mention_id": "shiji-juan-061:sentence:0050--mention-001",
+              "start": 25,
+              "status": "AI初筛完成",
+              "surface": "禮"
+            },
+            {
+              "end": 40,
+              "entity_id": "shiji-juan-061:entity:0050:003",
+              "mention_id": "shiji-juan-061:sentence:0050--mention-002",
+              "start": 38,
+              "status": "AI初筛完成",
+              "surface": "春秋"
+            }
+          ],
+          "raw_ocr": "著天地陰勝四時五行\n故長禮經纪人倫故長坎\n春秋以道義撥亂世反之正莫近於春秋按述作而萬物睹見",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-061:chapter:003:section:fame"
+          ],
+          "sentence_id": "shiji-juan-061:sentence:0050",
+          "simplified": "《正义》曰：《易》著天地阴阳四时五行，故长于变；《礼》经纪人伦，故长于行；《春秋》以道义拨乱世反之正，莫近于《春秋》。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-061:span:0020"
+          ],
+          "traditional": "《正義》曰：《易》著天地陰陽四時五行，故長於變；《禮》經紀人倫，故長於行；《春秋》以道義撥亂世反之正，莫近於《春秋》。",
+          "translation": "《正义》说：《易》阐明天地阴阳、四时五行，所以长于说明变化；《礼》纲纪人伦，所以长于施行；《春秋》以道义拨乱反正，就拨乱反正而言，没有比《春秋》更接近的。"
+        },
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [],
+          "raw_ocr": "索隱述賛曰\n與善徒云\n賢而饿死\n天道平分\n盗且聚基\n吉凶伏\n報花糾紛\n子罕言命得自前聞嗟彼素士\n不附青雲",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-061:chapter:003:section:ending-commentary"
+          ],
+          "sentence_id": "shiji-juan-061:sentence:0052",
+          "simplified": "《索隐述赞》曰：天道平分，与善徒云；贤而饿死，盗且聚党；吉凶伏，报施纠纷。子罕言命，得自前闻；嗟彼素士，不附青云。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-061:span:0021",
+            "shiji-juan-061:span:0022"
+          ],
+          "traditional": "《索隱述贊》曰：天道平分，與善徒云；賢而餓死，盜且聚黨；吉凶伏，報施糾紛。子罕言命，得自前聞；嗟彼素士，不附青雲。",
+          "translation": "《索隐述赞》说：“天道平分，说天道佑善不过是空话；贤者反而饿死，盗跖却聚集党徒；吉凶相互潜伏，报应纷纭。孔子很少谈天命，我从前人的记载中听到这些，感慨那些不依附权势的清士。”"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "《索隐》曰：圣人起而居位，则万物之情皆得覩见。此…",
+        "preview_traditional": "《索隱》曰：聖人起而居位，則萬物之情皆得覩見。此…",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0049",
+          "shiji-juan-061:sentence:0050",
+          "shiji-juan-061:sentence:0052"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-061:chapter:003:section:heaven",
+          "preview_simplified": "或曰：「天道无亲，常与善人。」若伯夷、叔齐，可谓…",
+          "preview_traditional": "或曰：「天道無親，常與善人。」若伯夷、叔齊，可謂…",
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0037",
+            "shiji-juan-061:sentence:0038",
+            "shiji-juan-061:sentence:0039",
+            "shiji-juan-061:sentence:0040",
+            "shiji-juan-061:sentence:0041"
+          ],
+          "source_span_ids": [
+            "shiji-juan-061:span:0015",
+            "shiji-juan-061:span:0016",
+            "shiji-juan-061:span:0017",
+            "shiji-juan-061:span:0018"
+          ],
+          "title_simplified": "善人、盜跖與天道疑問",
+          "title_traditional": "善人、盜跖與天道疑問"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-061:chapter:003:section:ethics",
+          "preview_simplified": "子曰：「道不同，不相为谋。」亦各从其志也。故曰：…",
+          "preview_traditional": "子曰：「道不同，不相為謀。」亦各從其志也。故曰：…",
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0042",
+            "shiji-juan-061:sentence:0043",
+            "shiji-juan-061:sentence:0044"
+          ],
+          "source_span_ids": [
+            "shiji-juan-061:span:0018",
+            "shiji-juan-061:span:0019"
+          ],
+          "title_simplified": "各從其志與清士顯現",
+          "title_traditional": "各從其志與清士顯現"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-061:chapter:003:section:fame",
+          "preview_simplified": "君子疾没世而名不称焉。",
+          "preview_traditional": "君子疾沒世而名不稱焉。",
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0045",
+            "shiji-juan-061:sentence:0046",
+            "shiji-juan-061:sentence:0047",
+            "shiji-juan-061:sentence:0048",
+            "shiji-juan-061:sentence:0049",
+            "shiji-juan-061:sentence:0050"
+          ],
+          "source_span_ids": [
+            "shiji-juan-061:span:0019",
+            "shiji-juan-061:span:0020"
+          ],
+          "title_simplified": "名位、類聚與述作",
+          "title_traditional": "名位、類聚與述作"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-061:chapter:003:section:ending-body",
+          "preview_simplified": "伯夷叔齐虽贤，得夫子而名益彰；颜渊虽笃学，附骥尾…",
+          "preview_traditional": "伯夷叔齊雖賢，得夫子而名益彰；顏淵雖篤學，附驥尾…",
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0051"
+          ],
+          "source_span_ids": [
+            "shiji-juan-061:span:0021",
+            "shiji-juan-061:span:0022"
+          ],
+          "title_simplified": "伯夷行迹与述作",
+          "title_traditional": "伯夷行跡與述作"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-061:chapter:003:section:ending-commentary",
+          "preview_simplified": "《索隐述赞》曰：天道平分，与善徒云；贤而饿死，盗…",
+          "preview_traditional": "《索隱述贊》曰：天道平分，與善徒云；賢而餓死，盜…",
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0052"
+          ],
+          "source_span_ids": [
+            "shiji-juan-061:span:0021",
+            "shiji-juan-061:span:0022"
+          ],
+          "title_simplified": "注文／索隐述赞",
+          "title_traditional": "注文／索隱述贊"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-061:chapter:003:section:ending-paratext",
+          "preview_simplified": "史记卷六十一，老子伯夷列传第一。",
+          "preview_traditional": "史記卷六十一，老子伯夷列傳第一。",
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0053"
+          ],
+          "source_span_ids": [
+            "shiji-juan-061:span:0021",
+            "shiji-juan-061:span:0022"
+          ],
+          "title_simplified": "卷名题记",
+          "title_traditional": "卷名題記"
+        }
+      ],
+      "preview_simplified": "或曰：「天道无亲，常与善人。」若伯夷、叔齐，可谓…",
+      "preview_traditional": "或曰：「天道無親，常與善人。」若伯夷、叔齊，可謂…",
+      "title_simplified": "伯夷列传正文（下）：天道疑问与太史公述作",
+      "title_traditional": "伯夷列傳正文（下）：天道疑問與太史公述作"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-061.json",
+        "sha256": "5a2f36d4e61a0411ff0205c495bf08d3f2118b27089c8543bd6e47389cfc57ed"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-249c5a889e16403a7c43",
+        "keyword-concept-265e741622a308af5669",
+        "keyword-concept-59d4fa168f974e880f41",
+        "keyword-concept-7ac6558ee33db60c44a0",
+        "keyword-concept-810aeb6857665e7d34af",
+        "keyword-concept-f20fb030bdaa05aa5fcc",
+        "keyword-concept-f75507d3d6b1c7e77431",
+        "keyword-person-19a5437699870e3bf0f5",
+        "keyword-person-258b90e3b15b8634dfff",
+        "keyword-person-42cfdc871dde607b6028",
+        "keyword-person-dde39e6be9e409d8f360",
+        "keyword-person-f6695cbb9e13cd335b9f",
+        "shiji-concept-438341bd440510fd",
+        "shiji-concept-junzi",
+        "shiji-person-520d2f69339cbe50"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0130e856ea4c347c518a8fb0",
+        "mention-046e27f942a20a9689c90412",
+        "mention-110debf20d640e07df210c46",
+        "mention-1ec07376603ce4e914170bed",
+        "mention-27e5bb3663ca17a01ac70966",
+        "mention-51251d9c36ccfcc6dd990d15",
+        "mention-75879586965fdb147cc9c779",
+        "mention-7b782b5ad7bdef63985ceebc",
+        "mention-85f675e0d936961fc60fd9e4",
+        "mention-8b999e9bcd1899528ac645fd",
+        "mention-8c3b02e0d7f246a180b7210c",
+        "mention-a5c74b8012005d7907238ebe",
+        "mention-a637fb7cc6e9605fd9be9c09",
+        "mention-a87c13404c0162499c53f47c",
+        "mention-a95c3874be33a6b31e79cbc3",
+        "mention-cec208387fd0cfc661a50336",
+        "mention-da568fdce61eca8a3f3b710a",
+        "mention-dfbc2092195161d3d666e106",
+        "mention-f47985b0af9e87780e377959"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [
+        "shiji-juan-061:sentence:0053"
+      ],
+      "sentences": [
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-061:entity:0053:002",
+              "mention_id": "shiji-juan-061:sentence:0053--mention-001",
+              "start": 0,
+              "status": "AI初筛完成",
+              "surface": "史記"
+            },
+            {
+              "end": 13,
+              "entity_id": "shiji-juan-061:entity:0053:001",
+              "mention_id": "shiji-juan-061:sentence:0053--mention-002",
+              "start": 9,
+              "status": "AI初筛完成",
+              "surface": "伯夷列傳"
+            }
+          ],
+          "raw_ocr": "史記六十\n老子伯夷列傅第\n伯夷",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-061:chapter:003:section:ending-paratext"
+          ],
+          "sentence_id": "shiji-juan-061:sentence:0053",
+          "simplified": "史记卷六十一，老子伯夷列传第一。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-061:span:0022"
+          ],
+          "traditional": "史記卷六十一，老子伯夷列傳第一。",
+          "translation": "《史记》卷六十一，题名为《老子伯夷列传第一》。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "或曰：「天道无亲，常与善人。」若伯夷、叔齐，可谓…",
+        "preview_traditional": "或曰：「天道無親，常與善人。」若伯夷、叔齊，可謂…",
+        "section_id": "shiji-juan-061:chapter:003:section:heaven",
+        "section_type": "善人、盜跖與天道疑問",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0037",
+          "shiji-juan-061:sentence:0038",
+          "shiji-juan-061:sentence:0039",
+          "shiji-juan-061:sentence:0040",
+          "shiji-juan-061:sentence:0041"
+        ],
+        "source_span_ids": [
+          "shiji-juan-061:span:0015",
+          "shiji-juan-061:span:0016",
+          "shiji-juan-061:span:0017",
+          "shiji-juan-061:span:0018"
+        ],
+        "title_simplified": "善人、盜跖與天道疑問",
+        "title_traditional": "善人、盜跖與天道疑問"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "子曰：「道不同，不相为谋。」亦各从其志也。故曰：…",
+        "preview_traditional": "子曰：「道不同，不相為謀。」亦各從其志也。故曰：…",
+        "section_id": "shiji-juan-061:chapter:003:section:ethics",
+        "section_type": "各從其志與清士顯現",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0042",
+          "shiji-juan-061:sentence:0043",
+          "shiji-juan-061:sentence:0044"
+        ],
+        "source_span_ids": [
+          "shiji-juan-061:span:0018",
+          "shiji-juan-061:span:0019"
+        ],
+        "title_simplified": "各從其志與清士顯現",
+        "title_traditional": "各從其志與清士顯現"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0049",
+            "shiji-juan-061:sentence:0050"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "君子疾没世而名不称焉。",
+        "preview_traditional": "君子疾沒世而名不稱焉。",
+        "section_id": "shiji-juan-061:chapter:003:section:fame",
+        "section_type": "名位、類聚與述作",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0045",
+          "shiji-juan-061:sentence:0046",
+          "shiji-juan-061:sentence:0047",
+          "shiji-juan-061:sentence:0048",
+          "shiji-juan-061:sentence:0049",
+          "shiji-juan-061:sentence:0050"
+        ],
+        "source_span_ids": [
+          "shiji-juan-061:span:0019",
+          "shiji-juan-061:span:0020"
+        ],
+        "title_simplified": "名位、類聚與述作",
+        "title_traditional": "名位、類聚與述作"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "伯夷叔齐虽贤，得夫子而名益彰；颜渊虽笃学，附骥尾…",
+        "preview_traditional": "伯夷叔齊雖賢，得夫子而名益彰；顏淵雖篤學，附驥尾…",
+        "section_id": "shiji-juan-061:chapter:003:section:ending-body",
+        "section_type": "body",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0051"
+        ],
+        "source_span_ids": [
+          "shiji-juan-061:span:0021",
+          "shiji-juan-061:span:0022"
+        ],
+        "title_simplified": "伯夷行迹与述作",
+        "title_traditional": "伯夷行跡與述作"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0052"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-061:chapter:003:section:ending-commentary",
+        "section_type": "commentary",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0052"
+        ],
+        "source_span_ids": [
+          "shiji-juan-061:span:0021",
+          "shiji-juan-061:span:0022"
+        ],
+        "title_simplified": "注文／索隐述赞",
+        "title_traditional": "注文／索隱述贊"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "史记卷六十一，老子伯夷列传第一。",
+        "preview_traditional": "史記卷六十一，老子伯夷列傳第一。",
+        "section_id": "shiji-juan-061:chapter:003:section:ending-paratext",
+        "section_type": "paratext",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0053"
+        ],
+        "source_span_ids": [
+          "shiji-juan-061:span:0021",
+          "shiji-juan-061:span:0022"
+        ],
+        "title_simplified": "卷名题记",
+        "title_traditional": "卷名題記"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-061-person-boyi",
+            "mention_id": "shiji-juan-061:sentence:0037-person-link-boyi-0016",
+            "start": 16,
+            "status": "candidate",
+            "surface": "伯夷"
+          },
+          {
+            "end": 21,
+            "entity_id": "shiji-juan-061-person-shuqi",
+            "mention_id": "shiji-juan-061:sentence:0037-person-link-shuqi-0019",
+            "start": 19,
+            "status": "candidate",
+            "surface": "叔齊"
+          }
+        ],
+        "raw_ocr": "曰天道無親常與善人若伯夷叔齊可謂善人\n索隱曰又自起論云若之如此\n積仁索\n者非郵\n可善人者取又非善人者耶亦凝也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:heaven"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0037",
+        "simplified": "或曰：「天道无亲，常与善人。」若伯夷、叔齐，可谓善人者非邪？积仁絜行如此而饿死。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0015",
+          "shiji-juan-061:span:0016"
+        ],
+        "traditional": "或曰：「天道無親，常與善人。」若伯夷、叔齊，可謂善人者非邪？積仁絜行如此而餓死。",
+        "translation": "有人说：“天道没有亲疏，总是帮助善人。”像伯夷、叔齐这样的人，可以称为善人吗？他们积累仁德、保持清白品行到了这种地步，却还是饿死。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-061-person-yan-yuan",
+            "mention_id": "shiji-juan-061:sentence:0038-person-link-yuan-0018",
+            "start": 18,
+            "status": "candidate",
+            "surface": "回"
+          },
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-061-person-confucius",
+            "mention_id": "shiji-juan-061:sentence:0038-person-link-confucius-0007",
+            "start": 7,
+            "status": "candidate",
+            "surface": "仲尼"
+          },
+          {
+            "end": 13,
+            "entity_id": "shiji-juan-061-person-yan-yuan",
+            "mention_id": "shiji-juan-061:sentence:0038-person-link-yuan-0011",
+            "start": 11,
+            "status": "candidate",
+            "surface": "顏淵"
+          }
+        ],
+        "raw_ocr": "頤子一食飘未見有糟之文\n報善人其如哉盗日不與",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:heaven"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0038",
+        "simplified": "且七十子之徒，仲尼独荐颜渊为好学，然回也屡空，糟糠不厌，而卒蚤夭。天之报施善人，其何如哉？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0016"
+        ],
+        "traditional": "且七十子之徒，仲尼獨薦顏淵為好學，然回也屢空，糟糠不厭，而卒蚤夭。天之報施善人，其何如哉？",
+        "translation": "况且孔门七十弟子中，孔子唯独称赞颜渊好学。然而颜回常常贫困，连糟糠都吃不饱，最终早夭。上天报答善人的方式，究竟怎样呢？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-dao-zhi",
+            "mention_id": "shiji-juan-061:sentence:0039-person-link-zhi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "盜跖"
+          }
+        ],
+        "raw_ocr": "拓反盗下惠弟見莊子為篇名口正義曰按遮者董瑞\n以物下惠弟為天下大盗故世古之盗\n時大盗之名\n索隱曰劉氏云謂取\n人爲生肝排池莊\n暴\n肝人之肉\n子云弼方休卒太山\n音千餘反劉氏恣音如字睢音休季反恣睢謂恣\n新雌之院正義曰雄\n自目怒\n聚黨數千人\n貌也言盗光暴庆性怒白目也\n皇覽曰盜蹈家在河東大陽臨\n横行天下竟以壽终\n河曲直弘農華陰山鄉盗\n老子伯夷傳",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:heaven"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0039",
+        "simplified": "盗跖日杀不辜，肝人之肉，暴戾恣睢，聚党数千人，横行天下，竟以寿终。是遵何德哉？此其尤大彰明较著者也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0016"
+        ],
+        "traditional": "盜跖日殺不辜，肝人之肉，暴戾恣睢，聚黨數千人，橫行天下，竟以壽終。是遵何德哉？此其尤大彰明較著者也。",
+        "translation": "盗跖每天杀害无辜，剖取人的肝脏来吃，暴虐凶悍、任性妄为，聚集数千名党徒，横行天下，最后竟长寿而终。凭什么德行得到这样的结果？这正是最明显、最昭著的例子。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "潼音同按潼水名因為卿今之潼津關是亦為縣正義曰\n梧地志云盗跖家在陕州\n本漢大陽縣地又今齊州平陵縣有盗路家未地\n何德哉\n壽终是其人遭行何德而致此哉\n索隱曰較明也言伯夷有德而餓死盗\n彰明較著者也\n跖暴矣而壽終是賢不遇而熙道長忧\n索隱曰謂不仕不蓝泉足仙之真竄\n而蹈之\n跡禽洲之濱是也正義旧謂此郭駱焦等是\n時然後出言\n子時然後言\n臺减明之\n索\n隠",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:heaven"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0040",
+        "simplified": "若至近世操行不轨，专犯忌讳，而终身逸乐，富厚累世不绝。或择地而蹈之，时然后出言，行不由径，非公正不发愤，而遇祸灾者，不可胜数也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0017"
+        ],
+        "traditional": "若至近世操行不軌，專犯忌諱，而終身逸樂，富厚累世不絕。或擇地而蹈之，時然後出言，行不由徑，非公正不發憤，而遇禍災者，不可勝數也。",
+        "translation": "至于近世，品行不正、专门触犯禁忌的人，却终身安逸享乐，家产丰厚，几代相传不绝。反倒有些人选择合宜之地才落脚，等时机成熟才开口，不走小路，若非公正之事便不奋发作为；这样的人却遭逢祸灾，数也数不清。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "旧謂人之公正之事不感激發墳或出忠言或致身\n命而卒遇祸炎者不可勝戴謂龍逢比干屈平伍胥之比\n-\n索隱曰太史公\n余其惑焉黨所謂天道是耶非耶\n未之福故先達皆描珠之也\n0正義曰鸞音他蕩反\n子曰\n未定之詞也為天道不敢的言是非故云也\n正義曰太史公\n道不同不相為謀亦各從其志也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:heaven"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0041",
+        "simplified": "余甚惑焉，傥所谓天道，是邪非邪？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0017",
+          "shiji-juan-061:span:0018"
+        ],
+        "traditional": "余甚惑焉，儻所謂天道，是邪非邪？",
+        "translation": "我实在困惑：所谓天道，究竟是这样，还是不是这样呢？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 1,
+            "entity_id": "shiji-juan-061-person-confucius",
+            "mention_id": "shiji-juan-061:sentence:0042-person-link-confucius-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "子"
+          }
+        ],
+        "raw_ocr": "动子之言證\n径其運遇亦各從其志意也\n鄭玄曰富貴不可求而得之當脩德\n鞭之士吾亦為之\n以得之若於道可求而得之者雄執\n我如不可求從吾所好\n亦為之\n者古人之道",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:ethics"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0042",
+        "simplified": "子曰：「道不同，不相为谋。」亦各从其志也。故曰：「富贵如可求，虽执鞭之士，吾亦为之。如不可求，从吾所好。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0018"
+        ],
+        "traditional": "子曰：「道不同，不相為謀。」亦各從其志也。故曰：「富貴如可求，雖執鞭之士，吾亦為之。如不可求，從吾所好。」",
+        "translation": "孔子说：“道路不同，不能互相谋划。”人也各自遵循自己的志向。所以又说：“如果富贵可以求得，即使是替人执鞭驾车的差使，我也愿意去做；如果不能求得，就遵从我所喜好的道路。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "河晏曰大寒之歲衆木皆死狱後\n狄後知松柏之後调\n舉世混\n整與君子同在蜀然後知君子之正不苟容也\n濁清士乃見",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:ethics"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0043",
+        "simplified": "「岁寒，然后知松柏之后凋。」举世混浊，清士乃见。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0018"
+        ],
+        "traditional": "「歲寒，然後知松柏之後凋。」舉世混濁，清士乃見。",
+        "translation": "“到了寒冷的时节，才知道松柏是最后凋零的。天下混浊，清正之士才会显现。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "混濁則士之清潔者乃彰見故上丈城寒\n豈以其\n言天下眠情索之士不不苟合於盗地\n索隱曰謂伯夷讓德之重若彼采\n重若彼其輕若此哉\n薇而死之輕若此又一解云操\n坏富厚累代是其重若破公正發憤而遇禍災是其\n君\n軌若此也正義曰重謂盗临等也輕謂夷齊由光等也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:ethics"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0044",
+        "simplified": "岂以其重若彼，其轻若此哉？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0018",
+          "shiji-juan-061:span:0019"
+        ],
+        "traditional": "豈以其重若彼，其輕若此哉？",
+        "translation": "难道只是因为人们把某些事物看得重、把另一些事物看得轻，竟有如此差别吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061:entity:0045:001",
+            "mention_id": "shiji-juan-061:sentence:0045--mention-001",
+            "start": 0,
+            "status": "AI初筛完成",
+            "surface": "君子"
+          }
+        ],
+        "raw_ocr": "索隱曰自此巳下雄論伯夷\n子疾沒世而名不稱焉\n得夫子而名彰颜回附尾\n而行著盖亦欲微見记之著脏不已亦是疾没出而名不舞\n焉故引賈子食夫殉財弧士愉名是也\n繁行立名後代稱述亦",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:fame"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0045",
+        "simplified": "君子疾没世而名不称焉。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0019"
+        ],
+        "traditional": "君子疾沒世而名不稱焉。",
+        "translation": "君子所忧虑的，是一生终结之后，名声还不能被人称述。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-jia-yi",
+            "mention_id": "shiji-juan-061:sentence:0046-person-link-yi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "賈子"
+          }
+        ],
+        "raw_ocr": "索曰賈也作鳥賦云\n賈子曰\n貪夫徇財\n然故太史公引而稱之也\n瓚云\n勢以務李者至\n索隱归馬者特也音境言衆庶之\n死不休故\n眾庆馮生\n情盖媽特矜其生也雛誕生作海\n云死榷也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:fame"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0046",
+        "simplified": "贾子曰：「贪夫徇财，烈士徇名，夸者死权，众庶冯生。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0019"
+        ],
+        "traditional": "賈子曰：「貪夫徇財，烈士徇名，夸者死權，眾庶馮生。」",
+        "translation": "贾谊说：“贪婪的人为财而奔命，刚烈之士为名而奔命，夸耀的人为权势而死，普通人只求活着。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "生海者冒也冒即貪之義正美曰太史公引賈子壁作史\n同\n索隱曰巳下\n正義曰天致雨而柱\n同類相求\n明相照\n並擊辞云",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:fame"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0047",
+        "simplified": "同明相照，同类相求。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0020"
+        ],
+        "traditional": "同明相照，同類相求。",
+        "translation": "同样光明的彼此照耀，同类的彼此求取。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-061:entity:0048:001",
+            "mention_id": "shiji-juan-061:sentence:0048--mention-001",
+            "start": 2,
+            "status": "AI初筛完成",
+            "surface": "龍"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-061:entity:0048:002",
+            "mention_id": "shiji-juan-061:sentence:0048--mention-002",
+            "start": 6,
+            "status": "AI初筛完成",
+            "surface": "虎"
+          },
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-061:entity:0048:003",
+            "mention_id": "shiji-juan-061:sentence:0048--mention-003",
+            "start": 8,
+            "status": "AI初筛完成",
+            "surface": "聖人"
+          }
+        ],
+        "raw_ocr": "從龍風從虎\n興張番曰言龍從雲虎從風地\n馬融曰作地索隱曰又引此向者謂聖\n而万物靓",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:fame"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0048",
+        "simplified": "云从龙，风从虎，圣人作而万物睹。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0020"
+        ],
+        "traditional": "雲從龍，風從虎，聖人作而萬物睹。",
+        "translation": "云随龙而行，风随虎而起；圣人兴起，万物的真实情状便显现。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 27,
+            "entity_id": "shiji-juan-061:entity:0049:003",
+            "mention_id": "shiji-juan-061:sentence:0049--mention-001",
+            "start": 25,
+            "status": "AI初筛完成",
+            "surface": "周易"
+          },
+          {
+            "end": 73,
+            "entity_id": "shiji-juan-061:entity:0049:004",
+            "mention_id": "shiji-juan-061:sentence:0049--mention-002",
+            "start": 71,
+            "status": "AI初筛完成",
+            "surface": "史記"
+          }
+        ],
+        "raw_ocr": "人起而居位則万物之情皆得翻見做己会\n是周易乾象群也大史公引此等相感者欲見述作之意\n合万物有也流子破後五百歲而已當之故作史記使萬\n↓",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:fame"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0049",
+        "simplified": "《索隐》曰：圣人起而居位，则万物之情皆得覩见。此《周易·乾卦》象辞也。太史公引此等相感之说，欲见述作之意。孔子没后五百岁，而太史公当之，故作《史记》，使万物之情得以覩见。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0020"
+        ],
+        "traditional": "《索隱》曰：聖人起而居位，則萬物之情皆得覩見。此《周易·乾卦》象辭也。太史公引此等相感之說，欲見述作之意。孔子沒後五百歲，而太史公當之，故作《史記》，使萬物之情得以覩見。",
+        "translation": "《索隐》说：圣人兴起并居于位，万物的情状就都能看见。这是《周易·乾卦》的象辞。太史公引用这类相互感应的话，是想表明著述的意义。孔子去世五百年后，太史公正当其时，所以作《史记》，使万物的情状得以显现。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 26,
+            "entity_id": "shiji-juan-061:entity:0050:002",
+            "mention_id": "shiji-juan-061:sentence:0050--mention-001",
+            "start": 25,
+            "status": "AI初筛完成",
+            "surface": "禮"
+          },
+          {
+            "end": 40,
+            "entity_id": "shiji-juan-061:entity:0050:003",
+            "mention_id": "shiji-juan-061:sentence:0050--mention-002",
+            "start": 38,
+            "status": "AI初筛完成",
+            "surface": "春秋"
+          }
+        ],
+        "raw_ocr": "著天地陰勝四時五行\n故長禮經纪人倫故長坎\n春秋以道義撥亂世反之正莫近於春秋按述作而萬物睹見",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:fame"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0050",
+        "simplified": "《正义》曰：《易》著天地阴阳四时五行，故长于变；《礼》经纪人伦，故长于行；《春秋》以道义拨乱世反之正，莫近于《春秋》。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0020"
+        ],
+        "traditional": "《正義》曰：《易》著天地陰陽四時五行，故長於變；《禮》經紀人倫，故長於行；《春秋》以道義撥亂世反之正，莫近於《春秋》。",
+        "translation": "《正义》说：《易》阐明天地阴阳、四时五行，所以长于说明变化；《礼》纲纪人伦，所以长于施行；《春秋》以道义拨乱反正，就拨乱反正而言，没有比《春秋》更接近的。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-061-person-confucius",
+            "mention_id": "shiji-juan-061:sentence:0051-person-link-confucius-0008",
+            "start": 8,
+            "status": "candidate",
+            "surface": "夫子"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-boyi",
+            "mention_id": "shiji-juan-061:sentence:0051-person-link-boyi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "伯夷"
+          },
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-061-person-shuqi",
+            "mention_id": "shiji-juan-061:sentence:0051-person-link-shuqi-0002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "叔齊"
+          },
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-061-person-yan-yuan",
+            "mention_id": "shiji-juan-061:sentence:0051-person-link-yuan-0015",
+            "start": 15,
+            "status": "candidate",
+            "surface": "顏淵"
+          }
+        ],
+        "raw_ocr": "正義曰伯夷叔\n養之性得太史公作述而世事益暗見\n尾而行益顯\n尾而名曉達若滅不稱者亦可悲痛\n行立名者\n非附青雲之士延能施於後世哉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:ending-body"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0051",
+        "simplified": "伯夷叔齐虽贤，得夫子而名益彰；颜渊虽笃学，附骥尾而行益显；岩穴之士，趣舍有时，若此类名湮灭而不称，悲夫！闾巷之人欲砥行立名者，非附青云之士，恶能施于后世哉？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0021"
+        ],
+        "traditional": "伯夷叔齊雖賢，得夫子而名益彰；顏淵雖篤學，附驥尾而行益顯；巖穴之士，趣舍有時，若此類名湮滅而不稱，悲夫！閭巷之人欲砥行立名者，非附青雲之士，惡能施於後世哉？",
+        "translation": "伯夷、叔齐虽然贤能，因得到孔子的称述，名声更加显著；颜渊虽然笃实好学，如同攀附骏马的尾巴，行迹也更加显著；岩穴中的隐士，进退取舍自有时机，像这一类人，姓名湮没而无人称述，真可悲啊！闾巷中的人想砥砺品行、树立声名，如果不依附青云之士，怎么能流传到后世呢？"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [],
+        "raw_ocr": "索隱述賛曰\n與善徒云\n賢而饿死\n天道平分\n盗且聚基\n吉凶伏\n報花糾紛\n子罕言命得自前聞嗟彼素士\n不附青雲",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:ending-commentary"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0052",
+        "simplified": "《索隐述赞》曰：天道平分，与善徒云；贤而饿死，盗且聚党；吉凶伏，报施纠纷。子罕言命，得自前闻；嗟彼素士，不附青云。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0021",
+          "shiji-juan-061:span:0022"
+        ],
+        "traditional": "《索隱述贊》曰：天道平分，與善徒云；賢而餓死，盜且聚黨；吉凶伏，報施糾紛。子罕言命，得自前聞；嗟彼素士，不附青雲。",
+        "translation": "《索隐述赞》说：“天道平分，说天道佑善不过是空话；贤者反而饿死，盗跖却聚集党徒；吉凶相互潜伏，报应纷纭。孔子很少谈天命，我从前人的记载中听到这些，感慨那些不依附权势的清士。”"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061:entity:0053:002",
+            "mention_id": "shiji-juan-061:sentence:0053--mention-001",
+            "start": 0,
+            "status": "AI初筛完成",
+            "surface": "史記"
+          },
+          {
+            "end": 13,
+            "entity_id": "shiji-juan-061:entity:0053:001",
+            "mention_id": "shiji-juan-061:sentence:0053--mention-002",
+            "start": 9,
+            "status": "AI初筛完成",
+            "surface": "伯夷列傳"
+          }
+        ],
+        "raw_ocr": "史記六十\n老子伯夷列傅第\n伯夷",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:003:section:ending-paratext"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0053",
+        "simplified": "史记卷六十一，老子伯夷列传第一。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0022"
+        ],
+        "traditional": "史記卷六十一，老子伯夷列傳第一。",
+        "translation": "《史记》卷六十一，题名为《老子伯夷列传第一》。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "8627105720a31a757a3c1d6f427e49232725c8b1cefe3a80bb7cba9f1c26421e",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0016",
+        "raw_text_sha256": "d2a4468138ec7ebdbab389d93a39652af59fddd03376ace2671acb3c7d350122",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000239-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0015",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "f934efe8af1277506dbe8d2de030789ac0fe955bee765f2ad5662ea4c7e36824",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0017",
+        "raw_text_sha256": "64e56b1dcd494a10103422ef5de612c06b2eccd53ecc29cc027fe69ddff72034",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000239-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0016",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "8282c2e5c6681e3341ee33c03a343dc9f17761650fc75e96f291e5fba273fdcc",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0018",
+        "raw_text_sha256": "a008421c015b4282257e763667668a4e68e0de6e191bb34ce6dc4aca23e6877b",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000239-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0017",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "6a6f4ecc5633723e08e6eef5a0e165d62ab5bfd6d74c0d610073497af24e046a",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0019",
+        "raw_text_sha256": "b2adf6cd1702f2fdb4b5aa31905cafee8e3699f8a95c5c81095b4f48e2661286",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000239-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0018",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "525707fa55b2038c69b013aebd5dee92faf1387b123c382d4f130f684d2d3789",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0020",
+        "raw_text_sha256": "4c666352084c7614323a1e7e3c527b59aca4e49f32995b3f0229c553bef385e8",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000239-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0019",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "c25d2ca5a7ee84add73473485590fdb925ded557f4488d8001d23f77f10a4d60",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "raw_text_sha256": "0aeb230d9b1de55928d7b0d81290d28dd6ccc8f79f766ea4fd0797be87d144bf",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000239-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0020",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "5b860baef6da26d84ba628ff037b2e99328bd99148c5e1301aee23566114f2d9",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0022",
+        "raw_text_sha256": "1ebec0a54bbd98ff7f792b309b0926f7476a1b1d263fa79c1d14d854804595f5",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000240-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0021",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "3d29e765e79c3af7acee78b7af3c45c6ea585a5bfbad99ef8f2a870dcf4c9967",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0023",
+        "raw_text_sha256": "944fd7d9cdc17bd004d8464490e9f8f0cc35c8af71751d1c4b9b792d539c71ac",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000240-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0022",
+        "version_id": "baina-ia-mirror"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "语义分句与正文/注文分层的人工可读初筛单元；不是最终人类定稿。",
+    "title_simplified": "伯夷列传正文（下）：天道疑问与太史公述作",
+    "title_traditional": "伯夷列傳正文（下）：天道疑問與太史公述作"
+  },
+  "chapter_id": "shiji-juan-061:chapter:003",
+  "chapter_sha256": "9c86bfabd207cfdf4107c272ff1075be6c309f3824ab6fd166a43ab951771efc",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-249c5a889e16403a7c43",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "春秋",
+      "source_ref_count": 161,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0044",
+        "shiji--baina-ia-mirror--3719efec2d54--p0052",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0010",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0014",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0116",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0144",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0156",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0164"
+      ],
+      "summary": "依据冻结《史记》卷14实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-265e741622a308af5669",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "禮",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "volume-input-023-dc31b2e6c888ed8b",
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-061-c83d739caf0a9dc0",
+        "volume-input-067-65d9b17744017517",
+        "volume-input-079-76829bbd6918a006",
+        "volume-input-083-b0087a53585f18b9",
+        "volume-input-092-9c3ba2e46b977183"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-59d4fa168f974e880f41",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "周易",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-7ac6558ee33db60c44a0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "龍",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-810aeb6857665e7d34af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "史記",
+      "source_ref_count": 15,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0023",
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0135",
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0142",
+        "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0087",
+        "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0094",
+        "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0160",
+        "shiji-span-032-siku-quanshu-ia-zju-94c19804642aa55c"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-f20fb030bdaa05aa5fcc",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "伯夷列傳",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0023",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-f75507d3d6b1c7e77431",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "聖人",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-19a5437699870e3bf0f5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孔子",
+      "source_ref_count": 144,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0013",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0014",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "shiji--baina-ia-mirror--ddb01f191323--p0002"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-258b90e3b15b8634dfff",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "顏淵",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0017",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0022",
+        "volume-input-061-c83d739caf0a9dc0",
+        "volume-input-067-65d9b17744017517"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-42cfdc871dde607b6028",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-dde39e6be9e409d8f360",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "叔齊",
+      "source_ref_count": 6,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0014",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0015",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0016",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0017",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0022",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-f6695cbb9e13cd335b9f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "盜跖",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0017",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-438341bd440510fd",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "虎",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "shiji-span-40-baina-ia-mirror-874904b00dcae0b0",
+        "volume-input-040-0aa0c2c7e1924be7",
+        "volume-input-061-c83d739caf0a9dc0",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷40实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-junzi",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "君子",
+      "source_ref_count": 13,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0020",
+        "shiji-span-031-siku-quanshu-ia-zju-be0afabdf35afdb6",
+        "shiji-span-40-baina-ia-mirror-0508715fbb1ae491",
+        "shiji-span-40-siku-quanshu-ia-zju-772e2ae69c6ffc48",
+        "shiji-span-41-baina-ia-mirror-c050fdeb3106f9d0",
+        "shiji-span-41-siku-quanshu-ia-zju-6b6c1e573ab938f0",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-040-0aa0c2c7e1924be7"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-520d2f69339cbe50",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "伯夷",
+      "source_ref_count": 11,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0013",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0014",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0015",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0016",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0017",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0022",
+        "shiji-span-42-baina-ia-mirror-da2f7941a31ca5c8",
+        "shiji-span-42-siku-quanshu-ia-zju-b6ad45e624ea3af3"
+      ],
+      "summary": "依据冻结《史记》卷42实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-061:entity:0045:001",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "比喻/抽象称谓语境，按 concept 保留，不作为人物链接。",
+        "sentence_context": "0045",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 2,
+      "normalized_offset_start": 0,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0045",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0020"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "君子",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0048:001",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "比喻/抽象称谓语境，按 concept 保留，不作为人物链接。",
+        "sentence_context": "0048",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 3,
+      "normalized_offset_start": 2,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0048",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "龍",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0048:002",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "比喻/抽象称谓语境，按 concept 保留，不作为人物链接。",
+        "sentence_context": "0048",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 7,
+      "normalized_offset_start": 6,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0048",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "虎",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0048:003",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "比喻/抽象称谓语境，按 concept 保留，不作为人物链接。",
+        "sentence_context": "0048",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 10,
+      "normalized_offset_start": 8,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0048",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "聖人",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0049:003",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "典籍、篇名或学术概念语境，按 concept 保留。",
+        "sentence_context": "0049",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 27,
+      "normalized_offset_start": 25,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0049",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "周易",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0049:004",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "典籍、篇名或学术概念语境，按 concept 保留。",
+        "sentence_context": "0049",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 73,
+      "normalized_offset_start": 71,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0049",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "史記",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0050:002",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "典籍、篇名或学术概念语境，按 concept 保留。",
+        "sentence_context": "0050",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 26,
+      "normalized_offset_start": 25,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0050",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "禮",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0050:003",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "典籍、篇名或学术概念语境，按 concept 保留。",
+        "sentence_context": "0050",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 40,
+      "normalized_offset_start": 38,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0050",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "春秋",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0053:002",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "典籍、篇名或学术概念语境，按 concept 保留。",
+        "sentence_context": "0053",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 2,
+      "normalized_offset_start": 0,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0053",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0023"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "史記",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0053:001",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "典籍、篇名或学术概念语境，按 concept 保留。",
+        "sentence_context": "0053",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 13,
+      "normalized_offset_start": 9,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0053",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0023"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "伯夷列傳",
+      "type": "concept"
+    },
+    {
+      "aliases": [
+        "仲尼",
+        "夫子",
+        "子",
+        "孔子"
+      ],
+      "candidate_id": "shiji-juan-061-person-confucius",
+      "entity_id": "shiji-juan-061-person-confucius",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0004"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0009",
+      "status": "candidate",
+      "surface": "孔子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "伯夷"
+      ],
+      "candidate_id": "shiji-juan-061-person-boyi",
+      "entity_id": "shiji-juan-061-person-boyi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0013"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0029",
+      "status": "candidate",
+      "surface": "伯夷",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "叔齊"
+      ],
+      "candidate_id": "shiji-juan-061-person-shuqi",
+      "entity_id": "shiji-juan-061-person-shuqi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0013"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0029",
+      "status": "candidate",
+      "surface": "叔齊",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "回",
+        "顏回",
+        "顏淵"
+      ],
+      "candidate_id": "shiji-juan-061-person-yan-yuan",
+      "entity_id": "shiji-juan-061-person-yan-yuan",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0016"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0038",
+      "status": "candidate",
+      "surface": "顏淵",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "盜跖",
+        "盜蹠"
+      ],
+      "candidate_id": "shiji-juan-061-person-dao-zhi",
+      "entity_id": "shiji-juan-061-person-dao-zhi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0016"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0039",
+      "status": "candidate",
+      "surface": "盜跖",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "賈子",
+        "賈誼"
+      ],
+      "candidate_id": "shiji-juan-061-person-jia-yi",
+      "entity_id": "shiji-juan-061-person-jia-yi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0019"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0046",
+      "status": "candidate",
+      "surface": "賈子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "7ec7953e454a0fb24b0e2f4cf4cb1b12ca31b2af5d8ac9bbccf798cca098889c",
+    "volume_runtime_sha256": "227903e80c4df7f51120bf7234cb158782811e3982211c220373fdadb5c48863"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-061:chapter:001",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《索隐》曰：本伯夷传第一，老子、庄子、韩非同传第…",
+            "preview_traditional": "《索隱》曰：本伯夷傳第一，老子、莊子、韓非同傳第…",
+            "sentence_ids": [
+              "shiji-juan-061:sentence:0002",
+              "shiji-juan-061:sentence:0004",
+              "shiji-juan-061:sentence:0005",
+              "shiji-juan-061:sentence:0008",
+              "shiji-juan-061:sentence:0012"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "列传者，谓叙列人臣事迹，令可传于后世，故曰列传。…",
+          "preview_traditional": "列傳者，謂敘列人臣事蹟，令可傳於後世，故曰列傳。…",
+          "title_simplified": "卷首版本考证与老庄异置材料",
+          "title_traditional": "卷首版本考證與老莊異置材料"
+        },
+        {
+          "chapter_id": "shiji-juan-061:chapter:002",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "曰：悲其兄弟相让，又义不食周粟而饿死；「我安适归…",
+            "preview_traditional": "曰：悲其兄弟相讓，又義不食周粟而餓死；「我安適歸…",
+            "sentence_ids": [
+              "shiji-juan-061:sentence:0030"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "夫学者载籍极博，犹考信于六艺。诗书虽缺，然虞夏之…",
+          "preview_traditional": "夫學者載籍極博，猶考信於六藝。詩書雖缺，然虞夏之…",
+          "title_simplified": "伯夷列传正文（上）：古圣贤与伯夷叔齐",
+          "title_traditional": "伯夷列傳正文（上）：古聖賢與伯夷叔齊"
+        },
+        {
+          "chapter_id": "shiji-juan-061:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《索隐》曰：圣人起而居位，则万物之情皆得覩见。此…",
+            "preview_traditional": "《索隱》曰：聖人起而居位，則萬物之情皆得覩見。此…",
+            "sentence_ids": [
+              "shiji-juan-061:sentence:0049",
+              "shiji-juan-061:sentence:0050",
+              "shiji-juan-061:sentence:0052"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "或曰：「天道无亲，常与善人。」若伯夷、叔齐，可谓…",
+          "preview_traditional": "或曰：「天道無親，常與善人。」若伯夷、叔齊，可謂…",
+          "title_simplified": "伯夷列传正文（下）：天道疑问与太史公述作",
+          "title_traditional": "伯夷列傳正文（下）：天道疑問與太史公述作"
+        }
+      ],
+      "preview_simplified": "列传者，谓叙列人臣事迹，令可传于后世，故曰列传。…",
+      "preview_traditional": "列傳者，謂敘列人臣事蹟，令可傳於後世，故曰列傳。…",
+      "volume_title_simplified": "伯夷列传",
+      "volume_title_traditional": "伯夷列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 61,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "伯夷列传",
+    "title_traditional": "伯夷列傳",
+    "volume_id": "shiji-juan-061",
+    "work_type": "biography"
+  }
+}

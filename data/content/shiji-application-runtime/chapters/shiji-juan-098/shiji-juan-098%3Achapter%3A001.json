@@ -1,0 +1,1217 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-098:chapter:001",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-098:chapter:001:section:001",
+          "preview_simplified": "属淮阴，击破齐历下军，击田解。属相国参，残博，益…",
+          "preview_traditional": "屬淮陰，擊破齊歷下軍，擊田解。屬相國參，殘博，益…",
+          "sentence_ids": [
+            "shiji-juan-098:sentence:0002",
+            "shiji-juan-098:sentence:0003",
+            "shiji-juan-098:sentence:0004"
+          ],
+          "source_span_ids": [
+            "shiji-juan-098:span:baina-ia-mirror:p0124",
+            "shiji-juan-098:span:baina-ia-mirror:p0125",
+            "shiji-juan-098:span:baina-ia-mirror:p0126"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-098:chapter:001:section:body-overview",
+          "preview_simplified": "阳陵侯傅宽，以魏五大夫骑将从，为舍人，起横阳。",
+          "preview_traditional": "陽陵侯傅寬，以魏五大夫騎將從，為舍人，起横陽。",
+          "sentence_ids": [
+            "shiji-juan-098:sentence:0001-split-01",
+            "shiji-juan-098:sentence:0001-split-02",
+            "shiji-juan-098:sentence:0001-split-03",
+            "shiji-juan-098:sentence:0001-split-04",
+            "shiji-juan-098:sentence:0001-split-05",
+            "shiji-juan-098:sentence:0001-split-06",
+            "shiji-juan-098:sentence:0001-split-07",
+            "shiji-juan-098:sentence:0001-split-08"
+          ],
+          "source_span_ids": [
+            "shiji-juan-098:span:baina-ia-mirror:p0124",
+            "shiji-juan-098:span:baina-ia-mirror:p0125"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "阳陵侯傅宽，以魏五大夫骑将从，为舍人，起横阳。",
+      "preview_traditional": "陽陵侯傅寬，以魏五大夫騎將從，為舍人，起横陽。",
+      "title_simplified": "傅宽",
+      "title_traditional": "傅寬"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-098.json",
+        "sha256": "8ecf6481d0541aaad6c3a992c5c9a43262bb445b76a672d1944eab20df8b2c40"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-847a21676a70c9891ae9",
+        "keyword-place-015380448ea877187541",
+        "keyword-place-02a8abaac7e8dad382a8",
+        "keyword-place-1ef7309a44f2d8e5c6c6",
+        "keyword-place-eff15aafb0644ea400af",
+        "person-liubang",
+        "shiji-office-dafu",
+        "shiji-place-b9e2deead0643716"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0340d91886403b22957d501c",
+        "mention-0c003031fb4dead1eff6bdb5",
+        "mention-18e86ca89db36874ca172b5c",
+        "mention-201ee71db3f9e78ad38abc0b",
+        "mention-326c701ef86c8e42d1aefc2b",
+        "mention-46229d59de482d160d840f8b",
+        "mention-4b760ddd8824eaba1d0af786",
+        "mention-4e5f6715042ecb387c537164",
+        "mention-56ed5b7c790848feea5b0492",
+        "mention-579893067e74e99e7b0b50f7",
+        "mention-8714be66e59588d94ecc01e1",
+        "mention-999098f5f7542bee83be8054",
+        "mention-c9de25bbafb1147d76cb9236",
+        "mention-dc01f57b112cdda5d08b6f2d",
+        "mention-de168a9089c45b327fb55308"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "属淮阴，击破齐历下军，击田解。属相国参，残博，益…",
+        "preview_traditional": "屬淮陰，擊破齊歷下軍，擊田解。屬相國參，殘博，益…",
+        "section_id": "shiji-juan-098:chapter:001:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-098:sentence:0002",
+          "shiji-juan-098:sentence:0003",
+          "shiji-juan-098:sentence:0004"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125",
+          "shiji-juan-098:span:baina-ia-mirror:p0126"
+        ],
+        "title_simplified": "正文",
+        "title_traditional": "正文"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "阳陵侯傅宽，以魏五大夫骑将从，为舍人，起横阳。",
+        "preview_traditional": "陽陵侯傅寬，以魏五大夫騎將從，為舍人，起横陽。",
+        "section_id": "shiji-juan-098:chapter:001:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-098:sentence:0001-split-01",
+          "shiji-juan-098:sentence:0001-split-02",
+          "shiji-juan-098:sentence:0001-split-03",
+          "shiji-juan-098:sentence:0001-split-04",
+          "shiji-juan-098:sentence:0001-split-05",
+          "shiji-juan-098:sentence:0001-split-06",
+          "shiji-juan-098:sentence:0001-split-07",
+          "shiji-juan-098:sentence:0001-split-08"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-098:entity:0001",
+            "mention_id": "shiji-juan-098:sentence:0001-split-01-person-link-0006",
+            "start": 7,
+            "status": "candidate",
+            "surface": "魏"
+          },
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-098:entity:0002",
+            "mention_id": "shiji-juan-098:sentence:0001-split-01-person-link-0008",
+            "start": 9,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "傅靳前成列傅第三十八\n史記九十八\n傅寛以魏五大夫騎將從為\n人起横陽\n從攻安陽\n形志云巳氏有\n酒\n是丘縣西十里安陽故城是也\n正義曰曲立羽反遇牛恭反司瑪\n開封及擊楊熊曲遇\n彪郡國志云中牟有曲遇聚按鄭\n洲中牟陽武\n縣也\n霸上沛公立為漢王漢王賜寬封號共德君\n0正義曰廊州洛交縣三十里雕陰故\n---\n潮案地理志懷屬河內今懷\n騎將一人敖下",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-098:sentence:0001-split-01",
+        "simplified": "阳陵侯傅宽，以魏五大夫骑将从，为舍人，起横阳。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "traditional": "陽陵侯傅寬，以魏五大夫騎將從，為舍人，起横陽。",
+        "translation": "阳陵侯傅宽，以魏国五大夫爵位的骑将军官身份跟随沛公刘邦，曾做过家臣，起事于横阳。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-098:entity:0003",
+            "mention_id": "shiji-juan-098:sentence:0001-split-02-person-link-0007",
+            "start": 9,
+            "status": "candidate",
+            "surface": "趙"
+          }
+        ],
+        "raw_ocr": "傅靳前成列傅第三十八\n史記九十八\n傅寛以魏五大夫騎將從為\n人起横陽\n從攻安陽\n形志云巳氏有\n酒\n是丘縣西十里安陽故城是也\n正義曰曲立羽反遇牛恭反司瑪\n開封及擊楊熊曲遇\n彪郡國志云中牟有曲遇聚按鄭\n洲中牟陽武\n縣也\n霸上沛公立為漢王漢王賜寬封號共德君\n0正義曰廊州洛交縣三十里雕陰故\n---\n潮案地理志懷屬河內今懷\n騎將一人敖下",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-098:sentence:0001-split-02",
+        "simplified": "从攻安阳、杠里，击赵贲军于开封，及击杨熊曲遇、阳武，斩首十二级，赐爵卿。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "traditional": "從攻安陽、杠里，擊趙賁軍於開封，及擊楊熊曲遇、陽武，斬首十二級，賜爵卿。",
+        "translation": "他随沛公进攻安阳、杠里，在开封攻打秦将赵贲的军队，以及在曲遇、阳武击溃秦将杨熊的军队，曾斩获敌人十二首级，沛公赐给他卿的爵位。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "傅靳前成列傅第三十八\n史記九十八\n傅寛以魏五大夫騎將從為\n人起横陽\n從攻安陽\n形志云巳氏有\n酒\n是丘縣西十里安陽故城是也\n正義曰曲立羽反遇牛恭反司瑪\n開封及擊楊熊曲遇\n彪郡國志云中牟有曲遇聚按鄭\n洲中牟陽武\n縣也\n霸上沛公立為漢王漢王賜寬封號共德君\n0正義曰廊州洛交縣三十里雕陰故\n---\n潮案地理志懷屬河內今懷\n騎將一人敖下",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-098:sentence:0001-split-03",
+        "simplified": "从至霸上。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "traditional": "從至霸上。",
+        "translation": "后随从沛公进军到霸上。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-098:entity:0004",
+            "mention_id": "shiji-juan-098:sentence:0001-split-04-person-link-0004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "漢王"
+          },
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-098:entity:0004",
+            "mention_id": "shiji-juan-098:sentence:0001-split-04-person-link-0006",
+            "start": 7,
+            "status": "candidate",
+            "surface": "漢王"
+          }
+        ],
+        "raw_ocr": "傅靳前成列傅第三十八\n史記九十八\n傅寛以魏五大夫騎將從為\n人起横陽\n從攻安陽\n形志云巳氏有\n酒\n是丘縣西十里安陽故城是也\n正義曰曲立羽反遇牛恭反司瑪\n開封及擊楊熊曲遇\n彪郡國志云中牟有曲遇聚按鄭\n洲中牟陽武\n縣也\n霸上沛公立為漢王漢王賜寬封號共德君\n0正義曰廊州洛交縣三十里雕陰故\n---\n潮案地理志懷屬河內今懷\n騎將一人敖下",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-098:sentence:0001-split-04",
+        "simplified": "沛公立为汉王，汉王赐宽封号共德君。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "traditional": "沛公立為漢王，漢王賜寬封號共德君。",
+        "translation": "沛公立为汉王后，赐给傅宽共德君的封号。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-098:entity:0005",
+            "mention_id": "shiji-juan-098:sentence:0001-split-05-person-link-0002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "傅靳前成列傅第三十八\n史記九十八\n傅寛以魏五大夫騎將從為\n人起横陽\n從攻安陽\n形志云巳氏有\n酒\n是丘縣西十里安陽故城是也\n正義曰曲立羽反遇牛恭反司瑪\n開封及擊楊熊曲遇\n彪郡國志云中牟有曲遇聚按鄭\n洲中牟陽武\n縣也\n霸上沛公立為漢王漢王賜寬封號共德君\n0正義曰廊州洛交縣三十里雕陰故\n---\n潮案地理志懷屬河內今懷\n騎將一人敖下",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-098:sentence:0001-split-05",
+        "simplified": "从入汉中，迁为右骑将。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "traditional": "從入漢中，遷為右騎將。",
+        "translation": "随即跟着汉王进入汉中地区，升为右骑将。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-098:entity:0006",
+            "mention_id": "shiji-juan-098:sentence:0001-split-06-person-link-0003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "秦"
+          }
+        ],
+        "raw_ocr": "傅靳前成列傅第三十八\n史記九十八\n傅寛以魏五大夫騎將從為\n人起横陽\n從攻安陽\n形志云巳氏有\n酒\n是丘縣西十里安陽故城是也\n正義曰曲立羽反遇牛恭反司瑪\n開封及擊楊熊曲遇\n彪郡國志云中牟有曲遇聚按鄭\n洲中牟陽武\n縣也\n霸上沛公立為漢王漢王賜寬封號共德君\n0正義曰廊州洛交縣三十里雕陰故\n---\n潮案地理志懷屬河內今懷\n騎將一人敖下",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-098:sentence:0001-split-06",
+        "simplified": "从定三秦，赐食邑雕阴。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "traditional": "從定三秦，賜食邑雕陰。",
+        "translation": "不久又跟随汉王平定了三秦，汉王赐给他雕阴作为食邑。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "傅靳前成列傅第三十八\n史記九十八\n傅寛以魏五大夫騎將從為\n人起横陽\n從攻安陽\n形志云巳氏有\n酒\n是丘縣西十里安陽故城是也\n正義曰曲立羽反遇牛恭反司瑪\n開封及擊楊熊曲遇\n彪郡國志云中牟有曲遇聚按鄭\n洲中牟陽武\n縣也\n霸上沛公立為漢王漢王賜寬封號共德君\n0正義曰廊州洛交縣三十里雕陰故\n---\n潮案地理志懷屬河內今懷\n騎將一人敖下",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-098:sentence:0001-split-07",
+        "simplified": "从击项籍，待怀，赐爵通德侯。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "traditional": "從擊項籍，待懷，賜爵通德侯。",
+        "translation": "楚汉相争时，他随着汉王进击西楚霸王项羽，奉命在怀县接应汉王，汉王赐给他通德侯的爵位。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "傅靳前成列傅第三十八\n史記九十八\n傅寛以魏五大夫騎將從為\n人起横陽\n從攻安陽\n形志云巳氏有\n酒\n是丘縣西十里安陽故城是也\n正義曰曲立羽反遇牛恭反司瑪\n開封及擊楊熊曲遇\n彪郡國志云中牟有曲遇聚按鄭\n洲中牟陽武\n縣也\n霸上沛公立為漢王漢王賜寬封號共德君\n0正義曰廊州洛交縣三十里雕陰故\n---\n潮案地理志懷屬河內今懷\n騎將一人敖下",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-098:sentence:0001-split-08",
+        "simplified": "从击项冠、周兰、龙且，所将卒斩骑将一人敖下，益食邑。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0124",
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "traditional": "從擊項冠、周蘭、龍且，所將卒斬騎將一人敖下，益食邑。",
+        "translation": "在随汉王打击项羽部将项冠、周兰、龙且（ｊū，居）时，他率领的士兵在敖仓山下斩获敌骑将一人，因而增加了食邑。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-098:entity:0007",
+            "mention_id": "shiji-juan-098:sentence:0002:mention:001",
+            "start": 6,
+            "status": "candidate",
+            "surface": "齊"
+          },
+          {
+            "end": 30,
+            "entity_id": "shiji-juan-098:entity:0007",
+            "mention_id": "shiji-juan-098:sentence:0002:mention:002",
+            "start": 29,
+            "status": "candidate",
+            "surface": "齊"
+          },
+          {
+            "end": 58,
+            "entity_id": "shiji-juan-098:entity:0007",
+            "mention_id": "shiji-juan-098:sentence:0002:mention:003",
+            "start": 57,
+            "status": "candidate",
+            "surface": "齊"
+          },
+          {
+            "end": 61,
+            "entity_id": "shiji-juan-098:entity:0008",
+            "mention_id": "shiji-juan-098:sentence:0002:mention:004",
+            "start": 59,
+            "status": "candidate",
+            "surface": "丞相"
+          },
+          {
+            "end": 64,
+            "entity_id": "shiji-juan-098:entity:0007",
+            "mention_id": "shiji-juan-098:sentence:0002:mention:005",
+            "start": 63,
+            "status": "candidate",
+            "surface": "齊"
+          },
+          {
+            "end": 69,
+            "entity_id": "shiji-juan-098:entity:0007",
+            "mention_id": "shiji-juan-098:sentence:0002:mention:006",
+            "start": 68,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "屬國\n淮陰者终言之也\n地剖符世世勿絶封為陽陵侯二千六百戸滁\n張晏曰時田未降設\n前所食為齊右丞相備齊\n屯備0正義曰按為齊",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 85,
+          "start": 26
+        },
+        "section_ids": [
+          "shiji-juan-098:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-098:sentence:0002",
+        "simplified": "属淮阴，击破齐历下军，击田解。属相国参，残博，益食邑。因定齐地，剖符世世勿绝，封为阳陵侯，二千六百户，除前所食。为齐右丞相，备齐。五岁为齐相国。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0125"
+        ],
+        "traditional": "屬淮陰，擊破齊歷下軍，擊田解。屬相國參，殘博，益食邑。因定齊地，剖符世世勿絕，封為陽陵侯，二千六百户，除前所食。為齊右丞相，備齊。五歲為齊相國。",
+        "translation": "傅宽曾隶属于淮阴侯韩信的指挥，击败了齐国在历下的驻军，击垮了齐国守将田解。后来归属相国曹参指挥，攻破博县，又增加了食邑。因为平定齐地有功，汉王把表示凭证的符分成两半，交给他一半，以示信用，使他的爵位世代相传，封他为阳陵侯，食邑二千六百户，免掉他先前受封的食邑。后担任齐国右丞相，屯兵驻守防备田横作乱。在齐国任国相五年。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-098:entity:0008",
+            "mention_id": "shiji-juan-098:sentence:0003:mention:001",
+            "start": 16,
+            "status": "candidate",
+            "surface": "丞相"
+          },
+          {
+            "end": 41,
+            "entity_id": "shiji-juan-098:entity:0008",
+            "mention_id": "shiji-juan-098:sentence:0003:mention:002",
+            "start": 39,
+            "status": "candidate",
+            "surface": "丞相"
+          }
+        ],
+        "raw_ocr": "四月擊陳\n豨屬太尉勃以相國代丞相會擊豨一月徙為\n代相國將屯\n傅勒蒯成傳\n---\n漢初諸王官屬如漢朝故代有丞相案孔文云透\n二歳\n境有屯兵寬為代相國兼領屯後因置将屯將軍也\n為代丞相將屯孝惠五年卒謚為景矣子須矣",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-098:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-098:sentence:0003",
+        "simplified": "四月，击陈豨，属太尉勃，以相国代丞相哙击豨。一月，徙为代相国，将屯。二岁，为代丞相，将屯。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0125",
+          "shiji-juan-098:span:baina-ia-mirror:p0126"
+        ],
+        "traditional": "四月，擊陳豨，屬太尉勃，以相國代丞相哙擊豨。一月，徙為代相國，將屯。二歲，為代丞相，將屯。",
+        "translation": "汉高祖十一年（前196）四月，攻打叛汉自立为代王的陈豨，归属太尉周勃指挥，以相国的身份代替汉丞相樊哙击败陈豨。第二年一月，调任代国相国，带兵驻守边郡。两年后，担任代国丞相，继续带兵驻守边郡。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "矣子須矣\n精立二十四年卒子共侯則立十二年卒子侯\n偃立二十一年坐與淮南王謀反死國除\n信武侯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 102,
+          "start": 58
+        },
+        "section_ids": [
+          "shiji-juan-098:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-098:sentence:0004",
+        "simplified": "孝惠五年卒，谥为景侯。子顷侯精立，二十四年卒。子共侯则立，十二年卒。子侯偃立，三十一年，坐与淮南王谋反，死，国除。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-098:span:baina-ia-mirror:p0126"
+        ],
+        "traditional": "孝惠五年卒，謚為景侯。子頃侯精立，二十四年卒。子共侯則立，十二年卒。子侯偃立，三十一年，坐與淮南王謀反，死，國除。",
+        "translation": "汉惠帝五年（前190）傅宽去世，谥号为景侯。儿子顷侯傅精继承爵位，二十四年后（汉文帝前元十四年，即前166年）去世。傅精的儿子共侯傅则继承爵位，十二年后（汉景帝前元三年，即前154年）去世。傅则的儿子傅偃继承爵位，三十一年（汉武帝元朔六年，即前123年），因与淮南王刘安谋反，处死，封地同时废除。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0124/page.webp",
+        "image_sha256": "54c7ae5a60103ac52b0d6592f9cfc277fba13cc25f71a9ae94b2ca4d271cd316",
+        "page_id": "shiji--baina-ia-mirror--d3f46972b02d--p0124",
+        "raw_text_sha256": "8eb90702bdd0d864efbbda292b85ed39afa7a1a84a48f83167fc1ab38869b306",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0124/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-098:span:baina-ia-mirror:p0124",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0125/page.webp",
+        "image_sha256": "89a06a6af3f92e86b0cededf99065825ddb07e4dfedebcb57375a6732443fc08",
+        "page_id": "shiji--baina-ia-mirror--d3f46972b02d--p0125",
+        "raw_text_sha256": "9f0dd4a50c12a8815fed88f572487f2560b8a9f780392bbd2555e450aa0b488a",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0125/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-098:span:baina-ia-mirror:p0125",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0126/page.webp",
+        "image_sha256": "1152c761a1e2b149862ec34be66085594bd43105acd9c5da83a9e3e9585a255e",
+        "page_id": "shiji--baina-ia-mirror--d3f46972b02d--p0126",
+        "raw_text_sha256": "80caa4c432a579cf44a753222be0c73281178ac1b5902e7b18a44859fa4fd4ac",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0126/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-098:span:baina-ia-mirror:p0126",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e49d6640b0c/page-0137/page.webp",
+        "image_sha256": "080b5d9e1ef3640e91c130663eb0b6c4521063029d1e1f7b1470557ad4a44d5d",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e49d6640b0c--p0137",
+        "raw_text_sha256": "b963753773c1b10fc4331bda7c82d378417c1b787777869f1f2079ebb28c9a71",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e49d6640b0c/page-0137/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-098:span:siku-quanshu-ia-zju:p0137",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e49d6640b0c/page-0138/page.webp",
+        "image_sha256": "cca36a501e5f59df941a572eb5b4a9285ea270f80c34b1958782ec57f8f71172",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e49d6640b0c--p0138",
+        "raw_text_sha256": "5ab76481c4cd02897fc859b33faddbe7ba32fc6f9f87fdf0fdb20fe1f4764b61",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e49d6640b0c/page-0138/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-098:span:siku-quanshu-ia-zju:p0138",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e49d6640b0c/page-0139/page.webp",
+        "image_sha256": "f0a708324e21930bbf0875b85128a19659f8ba2a9dfbc473ae58e3d06b8fafc9",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e49d6640b0c--p0139",
+        "raw_text_sha256": "432f9b5dd1d9096eb54233a731b7139d19792d54d73a00b0eb01cce185619fb5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e49d6640b0c/page-0139/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-098:span:siku-quanshu-ia-zju:p0139",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e49d6640b0c/page-0140/page.webp",
+        "image_sha256": "973d0172d65d1508d1f78bbf9fae2637bbd7a468a5723f8c8b2ea0c3ed9dd9d9",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e49d6640b0c--p0140",
+        "raw_text_sha256": "d212c1e3abffecd4f4c8cc4a0d0a7a2b7380bedc5990d74e7664e43fab76676e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e49d6640b0c/page-0140/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-098:span:siku-quanshu-ia-zju:p0140",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《傅靳蒯成列傳》傅寬：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "傅宽",
+    "title_traditional": "傅寬"
+  },
+  "chapter_id": "shiji-juan-098:chapter:001",
+  "chapter_sha256": "dace2701fbb01719c7dea02ae03ae115f1eebb053dd9b0e512f6818f476e6518",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-847a21676a70c9891ae9",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "丞相",
+      "source_ref_count": 314,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0014",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0015",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0057"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-015380448ea877187541",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "秦",
+      "source_ref_count": 552,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0034",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0035",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0036",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-02a8abaac7e8dad382a8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙",
+      "source_ref_count": 441,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-liubang",
+      "fact_count": 14,
+      "facts": [
+        {
+          "confidence": 0.93,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-7f348af0e311b745",
+            "source-wiki-eb2bee76cbe13e664b6e"
+          ],
+          "status": "confirmed",
+          "value": "刘邦"
+        },
+        {
+          "confidence": 0.91,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-eb2bee76cbe13e664b6e"
+          ],
+          "status": "confirmed",
+          "value": "刘邦"
+        },
+        {
+          "confidence": 0.9,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-6430f14364d3da77",
+            "source-wiki-eb2bee76cbe13e664b6e"
+          ],
+          "status": "confirmed",
+          "value": "刘邦"
+        },
+        {
+          "confidence": 0.9,
+          "field": "canonical_name",
+          "note": "仅记录本批规范页标题对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-2ff1dd42c2d15fee",
+            "source-wiki-eb2bee76cbe13e664b6e"
+          ],
+          "status": "confirmed_candidate",
+          "value": "刘邦"
+        },
+        {
+          "confidence": 0.9,
+          "field": "canonical_name",
+          "note": "仅记录本批规范页标题对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-5c6cc15b604cea8a",
+            "source-wiki-eb2bee76cbe13e664b6e"
+          ],
+          "status": "confirmed_candidate",
+          "value": "刘邦"
+        },
+        {
+          "confidence": 0.93,
+          "field": "passage_aliases",
+          "note": "仅记录本包正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-7f348af0e311b745",
+            "source-wiki-eb2bee76cbe13e664b6e"
+          ],
+          "status": "confirmed",
+          "value": [
+            "沛公"
+          ]
+        },
+        {
+          "confidence": 0.91,
+          "field": "passage_aliases",
+          "note": "仅记录本包正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-eb2bee76cbe13e664b6e"
+          ],
+          "status": "confirmed",
+          "value": [
+            "漢王",
+            "劉邦"
+          ]
+        },
+        {
+          "confidence": 0.9,
+          "field": "passage_aliases",
+          "note": "仅记录本包正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-6430f14364d3da77",
+            "source-wiki-eb2bee76cbe13e664b6e"
+          ],
+          "status": "confirmed",
+          "value": [
+            "漢王"
+          ]
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "刘邦（沛公）",
+      "source_ref_count": 83,
+      "source_ref_ids": [
+        "input-24756319c2345353",
+        "input-2ff1dd42c2d15fee",
+        "input-5c6cc15b604cea8a",
+        "input-6430f14364d3da77",
+        "input-6c5e1fb7558eb102",
+        "input-7f348af0e311b745",
+        "input-8ad622d1511ec9d7",
+        "input-bc52e8cfafecac98"
+      ],
+      "summary": "秦末汉初人物；本段‘沛公’按上下文及人物条目消歧为刘邦。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-dafu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "大夫",
+      "source_ref_count": 489,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-b9e2deead0643716",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "魏",
+      "source_ref_count": 281,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--3719efec2d54--p0042",
+        "shiji--baina-ia-mirror--3719efec2d54--p0043",
+        "shiji--baina-ia-mirror--3719efec2d54--p0086",
+        "shiji--baina-ia-mirror--3719efec2d54--p0087"
+      ],
+      "summary": "依据冻结《史记》卷34实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-098:entity:0001",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-098:sentence:0001:mention:001"
+      ],
+      "sentence_id": "shiji-juan-098:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0124",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0125"
+      ],
+      "source_span_ids": [
+        "shiji-juan-098:span:baina-ia-mirror:p0124",
+        "shiji-juan-098:span:baina-ia-mirror:p0125"
+      ],
+      "status": "candidate",
+      "surface": "魏",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-098:entity:0002",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-098:sentence:0001:mention:002"
+      ],
+      "sentence_id": "shiji-juan-098:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0124",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0125"
+      ],
+      "source_span_ids": [
+        "shiji-juan-098:span:baina-ia-mirror:p0124",
+        "shiji-juan-098:span:baina-ia-mirror:p0125"
+      ],
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-098:entity:0003",
+      "mention_count": 5,
+      "mention_ids": [
+        "shiji-juan-098:sentence:0001:mention:003",
+        "shiji-juan-098:sentence:0007:mention:001",
+        "shiji-juan-098:sentence:0007:mention:002",
+        "shiji-juan-098:sentence:0007:mention:003",
+        "shiji-juan-098:sentence:0008:mention:002"
+      ],
+      "sentence_id": "shiji-juan-098:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0124",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0125",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0128",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0129",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0130"
+      ],
+      "source_span_ids": [
+        "shiji-juan-098:span:baina-ia-mirror:p0124",
+        "shiji-juan-098:span:baina-ia-mirror:p0125",
+        "shiji-juan-098:span:baina-ia-mirror:p0128",
+        "shiji-juan-098:span:baina-ia-mirror:p0129",
+        "shiji-juan-098:span:baina-ia-mirror:p0130"
+      ],
+      "status": "candidate",
+      "surface": "趙",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-098:entity:0004",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-098:sentence:0001:mention:004",
+        "shiji-juan-098:sentence:0001:mention:005",
+        "shiji-juan-098:sentence:0005:mention:002"
+      ],
+      "sentence_id": "shiji-juan-098:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0124",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0125",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0126"
+      ],
+      "source_span_ids": [
+        "shiji-juan-098:span:baina-ia-mirror:p0124",
+        "shiji-juan-098:span:baina-ia-mirror:p0125",
+        "shiji-juan-098:span:baina-ia-mirror:p0126"
+      ],
+      "status": "candidate",
+      "surface": "漢王",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-098:entity:0005",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-098:sentence:0001:mention:006",
+        "shiji-juan-098:sentence:0006:mention:003",
+        "shiji-juan-098:sentence:0010:mention:003"
+      ],
+      "sentence_id": "shiji-juan-098:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0124",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0125",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0127",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0130",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0131"
+      ],
+      "source_span_ids": [
+        "shiji-juan-098:span:baina-ia-mirror:p0124",
+        "shiji-juan-098:span:baina-ia-mirror:p0125",
+        "shiji-juan-098:span:baina-ia-mirror:p0126",
+        "shiji-juan-098:span:baina-ia-mirror:p0127",
+        "shiji-juan-098:span:baina-ia-mirror:p0128",
+        "shiji-juan-098:span:baina-ia-mirror:p0130",
+        "shiji-juan-098:span:baina-ia-mirror:p0131"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-098:entity:0006",
+      "mention_count": 5,
+      "mention_ids": [
+        "shiji-juan-098:sentence:0001:mention:007",
+        "shiji-juan-098:sentence:0005:mention:001",
+        "shiji-juan-098:sentence:0006:mention:001",
+        "shiji-juan-098:sentence:0010:mention:004",
+        "shiji-juan-098:sentence:0011:mention:001"
+      ],
+      "sentence_id": "shiji-juan-098:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0124",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0125",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0126",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0127",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0130",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0131"
+      ],
+      "source_span_ids": [
+        "shiji-juan-098:span:baina-ia-mirror:p0124",
+        "shiji-juan-098:span:baina-ia-mirror:p0125",
+        "shiji-juan-098:span:baina-ia-mirror:p0126",
+        "shiji-juan-098:span:baina-ia-mirror:p0127",
+        "shiji-juan-098:span:baina-ia-mirror:p0128",
+        "shiji-juan-098:span:baina-ia-mirror:p0130",
+        "shiji-juan-098:span:baina-ia-mirror:p0131"
+      ],
+      "status": "candidate",
+      "surface": "秦",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-098:entity:0007",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-098:sentence:0002:mention:001",
+        "shiji-juan-098:sentence:0002:mention:002",
+        "shiji-juan-098:sentence:0002:mention:003",
+        "shiji-juan-098:sentence:0002:mention:005",
+        "shiji-juan-098:sentence:0002:mention:006",
+        "shiji-juan-098:sentence:0008:mention:003"
+      ],
+      "sentence_id": "shiji-juan-098:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0125",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0129",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0130"
+      ],
+      "source_span_ids": [
+        "shiji-juan-098:span:baina-ia-mirror:p0125",
+        "shiji-juan-098:span:baina-ia-mirror:p0129",
+        "shiji-juan-098:span:baina-ia-mirror:p0130"
+      ],
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-098:entity:0008",
+      "mention_count": 4,
+      "mention_ids": [
+        "shiji-juan-098:sentence:0002:mention:004",
+        "shiji-juan-098:sentence:0003:mention:001",
+        "shiji-juan-098:sentence:0003:mention:002",
+        "shiji-juan-098:sentence:0008:mention:006"
+      ],
+      "sentence_id": "shiji-juan-098:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0125",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0126",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0129",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0130"
+      ],
+      "source_span_ids": [
+        "shiji-juan-098:span:baina-ia-mirror:p0125",
+        "shiji-juan-098:span:baina-ia-mirror:p0126",
+        "shiji-juan-098:span:baina-ia-mirror:p0129",
+        "shiji-juan-098:span:baina-ia-mirror:p0130"
+      ],
+      "status": "candidate",
+      "surface": "丞相",
+      "type": "office"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "3785363a37962aada9476e78c238ba8a77026ea3879525e67e18d94cff20361c",
+    "volume_runtime_sha256": "4d8001e6bf54c90a4fcafa27d85e4d27f8ae65deb4800667ba7be87b8e24e634"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-098:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "阳陵侯傅宽，以魏五大夫骑将从，为舍人，起横阳。",
+          "preview_traditional": "陽陵侯傅寬，以魏五大夫騎將從，為舍人，起横陽。",
+          "title_simplified": "傅宽",
+          "title_traditional": "傅寬"
+        },
+        {
+          "chapter_id": "shiji-juan-098:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "信武侯靳歙，以中涓从，起宛朐。攻济阳。破李由军。…",
+          "preview_traditional": "信武侯靳歙，以中涓從，起宛朐。攻濟陽。破李由軍。…",
+          "title_simplified": "靳歙",
+          "title_traditional": "靳歙"
+        },
+        {
+          "chapter_id": "shiji-juan-098:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "蒯成侯𫄬者，沛人也，姓周氏。常为高祖参乘，以舍人…",
+          "preview_traditional": "蒯成侯緤者，沛人也，姓周氏。常為高祖參乘，以舍人…",
+          "title_simplified": "周𫄬",
+          "title_traditional": "周緤"
+        }
+      ],
+      "preview_simplified": "阳陵侯傅宽，以魏五大夫骑将从，为舍人，起横阳。",
+      "preview_traditional": "陽陵侯傅寬，以魏五大夫騎將從，為舍人，起横陽。",
+      "volume_title_simplified": "傅靳蒯成列传",
+      "volume_title_traditional": "傅靳蒯成列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 98,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "傅靳蒯成列传",
+    "title_traditional": "傅靳蒯成列傳",
+    "volume_id": "shiji-juan-098",
+    "work_type": "biography"
+  }
+}

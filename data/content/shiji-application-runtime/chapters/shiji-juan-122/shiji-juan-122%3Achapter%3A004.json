@@ -1,0 +1,869 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-122:chapter:004",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-122:chapter:004:section:001",
+          "preview_simplified": "赵禹者，斄人。以佐史补中都官，用廉为令史，事太尉…",
+          "preview_traditional": "趙禹者，斄人。以佐史補中都官，用廉爲令史，事太尉…",
+          "sentence_ids": [
+            "shiji-juan-122:sentence:0011",
+            "shiji-juan-122:sentence:0012"
+          ],
+          "source_span_ids": [
+            "shiji-juan-122:span:baina-ia-mirror:p0033",
+            "shiji-juan-122:span:baina-ia-mirror:p0034"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        }
+      ],
+      "preview_simplified": "赵禹者，斄人。以佐史补中都官，用廉为令史，事太尉…",
+      "preview_traditional": "趙禹者，斄人。以佐史補中都官，用廉爲令史，事太尉…",
+      "title_simplified": "赵禹",
+      "title_traditional": "趙禹"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-122.json",
+        "sha256": "97a4e38ce066e44a315848dd15128ba74dcae650d906b69e81ae3348ec08fa5e"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-847a21676a70c9891ae9",
+        "keyword-place-02a8abaac7e8dad382a8",
+        "shiji-office-dafu"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-33b59f77c2adbc63f87eb597",
+        "mention-6b2c0336a33036df133abf11",
+        "mention-9ae5895d91ef3caf78013d06",
+        "mention-9d01f53b3aa6b2c71e8f7096"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "赵禹者，斄人。以佐史补中都官，用廉为令史，事太尉…",
+        "preview_traditional": "趙禹者，斄人。以佐史補中都官，用廉爲令史，事太尉…",
+        "section_id": "shiji-juan-122:chapter:004:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-122:sentence:0011",
+          "shiji-juan-122:sentence:0012"
+        ],
+        "source_span_ids": [
+          "shiji-juan-122:span:baina-ia-mirror:p0033",
+          "shiji-juan-122:span:baina-ia-mirror:p0034"
+        ],
+        "title_simplified": "正文",
+        "title_traditional": "正文"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 1,
+            "entity_id": "shiji-juan-122:entity:0014",
+            "mention_id": "shiji-juan-122:sentence:0011:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 32,
+            "entity_id": "shiji-juan-122:entity:0008",
+            "mention_id": "shiji-juan-122:sentence:0011:mention:002",
+            "start": 30,
+            "status": "candidate",
+            "surface": "丞相"
+          },
+          {
+            "end": 37,
+            "entity_id": "shiji-juan-122:entity:0008",
+            "mention_id": "shiji-juan-122:sentence:0011:mention:003",
+            "start": 35,
+            "status": "candidate",
+            "surface": "丞相"
+          }
+        ],
+        "raw_ocr": "用廉為令\n馨縣也\n史事大尉亞夫亞夫為丞相禹為丞相史府中\n皆稱其康平然亞夫弗任曰極知禹無害然文\n筆吏積勞稍遷為御史上以為能至太中大",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 103,
+          "start": 39
+        },
+        "section_ids": [
+          "shiji-juan-122:chapter:004:section:001"
+        ],
+        "sentence_id": "shiji-juan-122:sentence:0011",
+        "simplified": "赵禹者，斄人。以佐史补中都官，用廉为令史，事太尉亚夫。亚夫为丞相，禹为丞相史，府中皆称其廉平。然亚夫弗任，曰：「极知禹无害，然文深，不可以居大府。今上时，禹以刀笔吏积劳，稍迁为御史。上以为能，至太中",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-122:span:baina-ia-mirror:p0033",
+          "shiji-juan-122:span:baina-ia-mirror:p0034"
+        ],
+        "traditional": "趙禹者，斄人。以佐史補中都官，用廉爲令史，事太尉亞夫。亞夫爲丞相，禹爲丞相史，府中皆稱其廉平。然亞夫弗任，曰：「極知禹無害，然文深，不可以居大府。今上時，禹以刀筆吏積勞，稍遷爲御史。上以爲能，至太中",
+        "translation": "汉武帝即位，宁成改任为内史。外戚们多诽谤宁成的缺点，他被依法叛处剃发和以铁缚脖子的刑罚，这时九卿犯罪该处死的就处死，很少遭受一般刑罚，而宁成却遭受极重的刑罚，他自己认为朝廷不会再用他当官，于是就解脱刑具，私刻假的有关文件，出了函谷关回到家中。他杨言说；“当官做不到二千石一级的高官，经商挣不到一千万贯钱，怎能同别人相比呢？”于是他借钱买了一千多顷可灌溉的土地，出租给贫苦的百姓，给他种地受奴役的有几千家。几年以后，遇上大赦。他已有了几千斤黄金的家产，专好抱打不平，掌握官吏们的短处，出门时有几十个骑马的人跟随其后。他驱使百姓的权威比郡守还大。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-122:entity:0016",
+            "mention_id": "shiji-juan-122:sentence:0012:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "\n徐廣日論\n作見知吏傳\n夫與張湯論定諸律令\n一作编\n得相監司用法益刻盖自此始",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 141,
+          "start": 103
+        },
+        "section_ids": [
+          "shiji-juan-122:chapter:004:section:001"
+        ],
+        "sentence_id": "shiji-juan-122:sentence:0012",
+        "simplified": "大夫。与张汤论定诸律令，作见知，吏传得相监司。用法益刻，盖自此始。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-122:span:baina-ia-mirror:p0034"
+        ],
+        "traditional": "大夫。與張湯論定諸律令，作見知，吏傳得相監司。用法益刻，蓋自此始。",
+        "translation": "大夫。与张汤一起议定各项律令，创设“见知”之法，使官吏传递文书、互相监察。法律的使用更加严刻，大概从此开始。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0033/page.webp",
+        "image_sha256": "79657c092604ff54233b14c2352a876be8caf7496870c8bec9e43c7615be9f95",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0033",
+        "raw_text_sha256": "c08ec8c863d4ccc666350502864006f766ce07b81ae0d4b10197e1917835a334",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0033/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-122:span:baina-ia-mirror:p0033",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0034/page.webp",
+        "image_sha256": "e07fb8008fa0e34b69073a43b33fe4a28f47c682a3bcd8cb7f078a45624e1e5c",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0034",
+        "raw_text_sha256": "6a1aecfac01cd91ceff5f06e65d8de90c2359aaac20edeaf00f6e9af07ff5e00",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0034/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-122:span:baina-ia-mirror:p0034",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0138/page.webp",
+        "image_sha256": "2f27f8a569a52796e77d656b96c1d1050c3c2ea8f6bb8b40a145dbddf9b0f5ca",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0138",
+        "raw_text_sha256": "7f6f02e7e899b9308efb0e6afa50253fec83ee46856b1a9fd3cb26cd68f807b3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0138/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-122:span:siku-quanshu-ia-zju:p0138",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0139/page.webp",
+        "image_sha256": "b9656b8dd5addc3f9f4a4e05fedc0a85ad96821799984fe9cdd8631f779b8b36",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0139",
+        "raw_text_sha256": "eadd8470a3fec212c1d3a2c0bfdbcd9355bf8261ba3810a46ec2ef3b8f296a1c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0139/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-122:span:siku-quanshu-ia-zju:p0139",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0140/page.webp",
+        "image_sha256": "ca8ddcc6b9aeec9f1e5c0b8fe976a7d849259d29b27ff96c6c21b3f16e42f7d6",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0140",
+        "raw_text_sha256": "776c715fc876334daa158edf8cb3e90c024975da09db34b66adcfa63b64ef56d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0140/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-122:span:siku-quanshu-ia-zju:p0140",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0141/page.webp",
+        "image_sha256": "2156af4f7f2e5a779179b43ec650ebe3c1752ec7a997506a390fe2c210561089",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0141",
+        "raw_text_sha256": "e7c05fa78fd80ad2e287f38371f081e2367632a1ad4ae35b691e346192ba47cb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0141/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-122:span:siku-quanshu-ia-zju:p0141",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0142/page.webp",
+        "image_sha256": "5290c3af0f0a276773e244fde23ccdb4d5814b71b48f1b36160c7b7d0d83666e",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0142",
+        "raw_text_sha256": "3891eddbbe97f87dbb5aad1268c9b80cdf642480d1f8e2ccbe8d887059617694",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0142/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-122:span:siku-quanshu-ia-zju:p0142",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《酷吏列傳》趙禹：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "赵禹",
+    "title_traditional": "趙禹"
+  },
+  "chapter_id": "shiji-juan-122:chapter:004",
+  "chapter_sha256": "89f794dc86b590ae344777990eb4f13ff4c824998969ea95243f3106c5dc8632",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-847a21676a70c9891ae9",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "丞相",
+      "source_ref_count": 314,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0014",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0015",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0057"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-02a8abaac7e8dad382a8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙",
+      "source_ref_count": 441,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-dafu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "大夫",
+      "source_ref_count": 489,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-122:entity:0008",
+      "mention_count": 15,
+      "mention_ids": [
+        "shiji-juan-122:sentence:0006:mention:001",
+        "shiji-juan-122:sentence:0006:mention:002",
+        "shiji-juan-122:sentence:0011:mention:002",
+        "shiji-juan-122:sentence:0011:mention:003",
+        "shiji-juan-122:sentence:0014:mention:001",
+        "shiji-juan-122:sentence:0017:mention:001",
+        "shiji-juan-122:sentence:0018:mention:006",
+        "shiji-juan-122:sentence:0023:mention:001",
+        "shiji-juan-122:sentence:0023:mention:002",
+        "shiji-juan-122:sentence:0023:mention:003",
+        "shiji-juan-122:sentence:0023:mention:004",
+        "shiji-juan-122:sentence:0023:mention:005",
+        "shiji-juan-122:sentence:0025:mention:001",
+        "shiji-juan-122:sentence:0027:mention:001",
+        "shiji-juan-122:sentence:0040:mention:007"
+      ],
+      "sentence_id": "shiji-juan-122:sentence:0006",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0029",
+        "shiji--baina-ia-mirror--a9a90d097805--p0030",
+        "shiji--baina-ia-mirror--a9a90d097805--p0034",
+        "shiji--baina-ia-mirror--a9a90d097805--p0035",
+        "shiji--baina-ia-mirror--a9a90d097805--p0036",
+        "shiji--baina-ia-mirror--a9a90d097805--p0038",
+        "shiji--baina-ia-mirror--a9a90d097805--p0039",
+        "shiji--baina-ia-mirror--a9a90d097805--p0040",
+        "shiji--baina-ia-mirror--a9a90d097805--p0043",
+        "shiji--baina-ia-mirror--a9a90d097805--p0044",
+        "shiji--baina-ia-mirror--a9a90d097805--p0045",
+        "shiji--baina-ia-mirror--a9a90d097805--p0046",
+        "shiji--baina-ia-mirror--a9a90d097805--p0047",
+        "shiji--baina-ia-mirror--a9a90d097805--p0058",
+        "shiji--baina-ia-mirror--a9a90d097805--p0059",
+        "shiji--baina-ia-mirror--a9a90d097805--p0060"
+      ],
+      "source_span_ids": [
+        "shiji-juan-122:span:baina-ia-mirror:p0029",
+        "shiji-juan-122:span:baina-ia-mirror:p0030",
+        "shiji-juan-122:span:baina-ia-mirror:p0033",
+        "shiji-juan-122:span:baina-ia-mirror:p0034",
+        "shiji-juan-122:span:baina-ia-mirror:p0035",
+        "shiji-juan-122:span:baina-ia-mirror:p0036",
+        "shiji-juan-122:span:baina-ia-mirror:p0038",
+        "shiji-juan-122:span:baina-ia-mirror:p0039",
+        "shiji-juan-122:span:baina-ia-mirror:p0040",
+        "shiji-juan-122:span:baina-ia-mirror:p0043",
+        "shiji-juan-122:span:baina-ia-mirror:p0044",
+        "shiji-juan-122:span:baina-ia-mirror:p0045",
+        "shiji-juan-122:span:baina-ia-mirror:p0046",
+        "shiji-juan-122:span:baina-ia-mirror:p0047",
+        "shiji-juan-122:span:baina-ia-mirror:p0048",
+        "shiji-juan-122:span:baina-ia-mirror:p0058",
+        "shiji-juan-122:span:baina-ia-mirror:p0059",
+        "shiji-juan-122:span:baina-ia-mirror:p0060"
+      ],
+      "status": "candidate",
+      "surface": "丞相",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-122:entity:0014",
+      "mention_count": 15,
+      "mention_ids": [
+        "shiji-juan-122:sentence:0009:mention:001",
+        "shiji-juan-122:sentence:0011:mention:001",
+        "shiji-juan-122:sentence:0014:mention:003",
+        "shiji-juan-122:sentence:0014:mention:004",
+        "shiji-juan-122:sentence:0022:mention:001",
+        "shiji-juan-122:sentence:0022:mention:002",
+        "shiji-juan-122:sentence:0022:mention:003",
+        "shiji-juan-122:sentence:0022:mention:004",
+        "shiji-juan-122:sentence:0022:mention:005",
+        "shiji-juan-122:sentence:0026:mention:001",
+        "shiji-juan-122:sentence:0028:mention:001",
+        "shiji-juan-122:sentence:0031:mention:001",
+        "shiji-juan-122:sentence:0032:mention:002",
+        "shiji-juan-122:sentence:0040:mention:005",
+        "shiji-juan-122:sentence:0046:mention:002"
+      ],
+      "sentence_id": "shiji-juan-122:sentence:0009",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0032",
+        "shiji--baina-ia-mirror--a9a90d097805--p0033",
+        "shiji--baina-ia-mirror--a9a90d097805--p0034",
+        "shiji--baina-ia-mirror--a9a90d097805--p0035",
+        "shiji--baina-ia-mirror--a9a90d097805--p0036",
+        "shiji--baina-ia-mirror--a9a90d097805--p0043",
+        "shiji--baina-ia-mirror--a9a90d097805--p0046",
+        "shiji--baina-ia-mirror--a9a90d097805--p0047",
+        "shiji--baina-ia-mirror--a9a90d097805--p0048",
+        "shiji--baina-ia-mirror--a9a90d097805--p0051",
+        "shiji--baina-ia-mirror--a9a90d097805--p0052",
+        "shiji--baina-ia-mirror--a9a90d097805--p0053",
+        "shiji--baina-ia-mirror--a9a90d097805--p0058",
+        "shiji--baina-ia-mirror--a9a90d097805--p0059",
+        "shiji--baina-ia-mirror--a9a90d097805--p0060",
+        "shiji--baina-ia-mirror--a9a90d097805--p0064",
+        "shiji--baina-ia-mirror--a9a90d097805--p0065"
+      ],
+      "source_span_ids": [
+        "shiji-juan-122:span:baina-ia-mirror:p0032",
+        "shiji-juan-122:span:baina-ia-mirror:p0033",
+        "shiji-juan-122:span:baina-ia-mirror:p0034",
+        "shiji-juan-122:span:baina-ia-mirror:p0035",
+        "shiji-juan-122:span:baina-ia-mirror:p0036",
+        "shiji-juan-122:span:baina-ia-mirror:p0043",
+        "shiji-juan-122:span:baina-ia-mirror:p0046",
+        "shiji-juan-122:span:baina-ia-mirror:p0047",
+        "shiji-juan-122:span:baina-ia-mirror:p0048",
+        "shiji-juan-122:span:baina-ia-mirror:p0051",
+        "shiji-juan-122:span:baina-ia-mirror:p0052",
+        "shiji-juan-122:span:baina-ia-mirror:p0053",
+        "shiji-juan-122:span:baina-ia-mirror:p0058",
+        "shiji-juan-122:span:baina-ia-mirror:p0059",
+        "shiji-juan-122:span:baina-ia-mirror:p0060",
+        "shiji-juan-122:span:baina-ia-mirror:p0064",
+        "shiji-juan-122:span:baina-ia-mirror:p0065",
+        "shiji-juan-122:span:baina-ia-mirror:p0066"
+      ],
+      "status": "candidate",
+      "surface": "趙",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-122:entity:0016",
+      "mention_count": 11,
+      "mention_ids": [
+        "shiji-juan-122:sentence:0012:mention:001",
+        "shiji-juan-122:sentence:0014:mention:002",
+        "shiji-juan-122:sentence:0015:mention:002",
+        "shiji-juan-122:sentence:0018:mention:003",
+        "shiji-juan-122:sentence:0020:mention:004",
+        "shiji-juan-122:sentence:0021:mention:003",
+        "shiji-juan-122:sentence:0024:mention:003",
+        "shiji-juan-122:sentence:0024:mention:005",
+        "shiji-juan-122:sentence:0030:mention:002",
+        "shiji-juan-122:sentence:0040:mention:008",
+        "shiji-juan-122:sentence:0045:mention:002"
+      ],
+      "sentence_id": "shiji-juan-122:sentence:0012",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0034",
+        "shiji--baina-ia-mirror--a9a90d097805--p0035",
+        "shiji--baina-ia-mirror--a9a90d097805--p0036",
+        "shiji--baina-ia-mirror--a9a90d097805--p0037",
+        "shiji--baina-ia-mirror--a9a90d097805--p0039",
+        "shiji--baina-ia-mirror--a9a90d097805--p0040",
+        "shiji--baina-ia-mirror--a9a90d097805--p0041",
+        "shiji--baina-ia-mirror--a9a90d097805--p0042",
+        "shiji--baina-ia-mirror--a9a90d097805--p0043",
+        "shiji--baina-ia-mirror--a9a90d097805--p0044",
+        "shiji--baina-ia-mirror--a9a90d097805--p0045",
+        "shiji--baina-ia-mirror--a9a90d097805--p0049",
+        "shiji--baina-ia-mirror--a9a90d097805--p0050",
+        "shiji--baina-ia-mirror--a9a90d097805--p0051",
+        "shiji--baina-ia-mirror--a9a90d097805--p0058",
+        "shiji--baina-ia-mirror--a9a90d097805--p0059",
+        "shiji--baina-ia-mirror--a9a90d097805--p0060",
+        "shiji--baina-ia-mirror--a9a90d097805--p0063",
+        "shiji--baina-ia-mirror--a9a90d097805--p0064"
+      ],
+      "source_span_ids": [
+        "shiji-juan-122:span:baina-ia-mirror:p0034",
+        "shiji-juan-122:span:baina-ia-mirror:p0035",
+        "shiji-juan-122:span:baina-ia-mirror:p0036",
+        "shiji-juan-122:span:baina-ia-mirror:p0037",
+        "shiji-juan-122:span:baina-ia-mirror:p0039",
+        "shiji-juan-122:span:baina-ia-mirror:p0040",
+        "shiji-juan-122:span:baina-ia-mirror:p0041",
+        "shiji-juan-122:span:baina-ia-mirror:p0042",
+        "shiji-juan-122:span:baina-ia-mirror:p0043",
+        "shiji-juan-122:span:baina-ia-mirror:p0044",
+        "shiji-juan-122:span:baina-ia-mirror:p0045",
+        "shiji-juan-122:span:baina-ia-mirror:p0049",
+        "shiji-juan-122:span:baina-ia-mirror:p0050",
+        "shiji-juan-122:span:baina-ia-mirror:p0051",
+        "shiji-juan-122:span:baina-ia-mirror:p0058",
+        "shiji-juan-122:span:baina-ia-mirror:p0059",
+        "shiji-juan-122:span:baina-ia-mirror:p0060",
+        "shiji-juan-122:span:baina-ia-mirror:p0063",
+        "shiji-juan-122:span:baina-ia-mirror:p0064"
+      ],
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "02398abac4fb45e1859f4a740c8841b4d6bf1ca80c4c8784e70c7695529c3640",
+    "volume_runtime_sha256": "83df2202930867c4760fbfec3eea7027542a4da4e6d8888e5274756ea17ee0c4"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-122:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孔子曰：「导之以政，齐之以刑，民免而无耻。",
+          "preview_traditional": "孔子曰：「導之以政，齊之以刑，民免而無恥。",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "郅都者，杨人也。",
+          "preview_traditional": "郅都者，楊人也。",
+          "title_simplified": "郅都",
+          "title_traditional": "郅都"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "宁成者，穰人也。",
+          "preview_traditional": "寧成者，穰人也。",
+          "title_simplified": "宁成",
+          "title_traditional": "寧成"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵禹者，斄人。以佐史补中都官，用廉为令史，事太尉…",
+          "preview_traditional": "趙禹者，斄人。以佐史補中都官，用廉爲令史，事太尉…",
+          "title_simplified": "赵禹",
+          "title_traditional": "趙禹"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "张汤者，杜人也。",
+          "preview_traditional": "張湯者，杜人也。",
+          "title_simplified": "张汤",
+          "title_traditional": "張湯"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "义纵者，河东人也。",
+          "preview_traditional": "義縱者，河東人也。",
+          "title_simplified": "义纵",
+          "title_traditional": "義縱"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王温舒者，阳陵人也。",
+          "preview_traditional": "王温舒者，陽陵人也。",
+          "title_simplified": "王温舒",
+          "title_traditional": "王温舒"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "尹齐者，东郡茌平人。",
+          "preview_traditional": "尹齊者，東郡茌平人。",
+          "title_simplified": "尹齐",
+          "title_traditional": "尹齊"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:009",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "减宣者，杨人也。",
+          "preview_traditional": "減宣者，楊人也。",
+          "title_simplified": "减宣",
+          "title_traditional": "減宣"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:010",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "杜周者，南阳杜衍人。义纵为南阳守，以为爪牙，举为…",
+          "preview_traditional": "杜周者，南陽杜衍人。義縱爲南陽守，以爲爪牙，舉爲…",
+          "title_simplified": "杜周",
+          "title_traditional": "杜周"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:011",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：自郅都、杜周十人者，此皆以酷烈为声。",
+          "preview_traditional": "太史公曰：自郅都、杜周十人者，此皆以酷烈爲聲。",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-122:chapter:012",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太上失德，法令滋起。破觚为圆，禁暴不止。奸伪斯炽…",
+          "preview_traditional": "太上失德，法令滋起。破觚爲圓，禁暴不止。奸偽斯熾…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "孔子曰：「导之以政，齐之以刑，民免而无耻。",
+      "preview_traditional": "孔子曰：「導之以政，齊之以刑，民免而無恥。",
+      "volume_title_simplified": "酷吏列传",
+      "volume_title_traditional": "酷吏列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 122,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "酷吏列传",
+    "title_traditional": "酷吏列傳",
+    "volume_id": "shiji-juan-122",
+    "work_type": "biography"
+  }
+}

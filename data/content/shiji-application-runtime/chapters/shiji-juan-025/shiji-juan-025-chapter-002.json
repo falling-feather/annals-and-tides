@@ -1,0 +1,1493 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-025-chapter-002",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-025-chapter-002-body",
+          "preview_simplified": "高祖有天下，三边外畔；大国之王虽称蕃辅，臣节未尽…",
+          "preview_traditional": "高祖有天下，三邊外畔；大國之王雖稱蕃輔，臣節未盡…",
+          "sentence_ids": [
+            "shiji-juan-025-sentence-0016",
+            "shiji-juan-025-sentence-0017",
+            "shiji-juan-025-sentence-0018",
+            "shiji-juan-025-sentence-0019",
+            "shiji-juan-025-sentence-0020",
+            "shiji-juan-025-sentence-0021",
+            "shiji-juan-025-sentence-0022",
+            "shiji-juan-025-sentence-0023",
+            "shiji-juan-025-sentence-0024",
+            "shiji-juan-025-sentence-0025",
+            "shiji-juan-025-sentence-0026",
+            "shiji-juan-025-sentence-0027",
+            "shiji-juan-025-sentence-0028",
+            "shiji-juan-025-sentence-0029",
+            "shiji-juan-025-sentence-0030",
+            "shiji-juan-025-sentence-0031",
+            "shiji-juan-025-sentence-0032"
+          ],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007",
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008",
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0012"
+          ],
+          "title_simplified": "editorial-text-layer",
+          "title_traditional": "editorial-text-layer"
+        }
+      ],
+      "preview_simplified": "高祖有天下，三边外畔；大国之王虽称蕃辅，臣节未尽…",
+      "preview_traditional": "高祖有天下，三邊外畔；大國之王雖稱蕃輔，臣節未盡…",
+      "title_simplified": "文帝偃武休息",
+      "title_traditional": "文帝偃武休息"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-025.json",
+        "sha256": "f1572cac92c1d555b681dadba925ceb82d71624bf9112003e44eb2ce7b15f2d8"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-314cf98dd492122fd373",
+        "keyword-office-89d26ce7e4fb09cb402e",
+        "keyword-office-ef3f14246dffb2d47677",
+        "keyword-person-19a5437699870e3bf0f5",
+        "keyword-person-3dc7df51e3f05c9cf56f",
+        "keyword-person-a925592dbb102390808f",
+        "keyword-person-d5bf458e4aa9c242c728",
+        "keyword-person-de9cb9ec73f6ba247fe3",
+        "keyword-place-63541c7905f44c143111",
+        "keyword-place-85cb6672aed903d39520",
+        "keyword-place-fad2e9654088a9ad7d3c"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-061ae2587d31326b3c3ee9e0",
+        "mention-0d909c9113b059ab89d4ec46",
+        "mention-3021f37e7d7739696a2b0470",
+        "mention-32257fafa12cda392870f007",
+        "mention-5286f3caf4c2c441a179ee94",
+        "mention-7af9e54fca7b42c0f35e1424",
+        "mention-8225f50589e7755ee5010d7f",
+        "mention-a5f819482c2c77043f8d0cd4",
+        "mention-a629f421ffd52413105a0938",
+        "mention-b4d9b90f7db650e18696a346",
+        "mention-cb98aa95c9212d6fe399dd43",
+        "mention-cc12ae51c75e8a82cc550f36",
+        "mention-cffea8a5e0f8aca0b12a3b61",
+        "mention-f8444bf0067f889a10f015f6"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "高祖有天下，三边外畔；大国之王虽称蕃辅，臣节未尽…",
+        "preview_traditional": "高祖有天下，三邊外畔；大國之王雖稱蕃輔，臣節未盡…",
+        "section_id": "shiji-juan-025-chapter-002-body",
+        "section_type": "editorial-text-layer",
+        "sentence_ids": [
+          "shiji-juan-025-sentence-0016",
+          "shiji-juan-025-sentence-0017",
+          "shiji-juan-025-sentence-0018",
+          "shiji-juan-025-sentence-0019",
+          "shiji-juan-025-sentence-0020",
+          "shiji-juan-025-sentence-0021",
+          "shiji-juan-025-sentence-0022",
+          "shiji-juan-025-sentence-0023",
+          "shiji-juan-025-sentence-0024",
+          "shiji-juan-025-sentence-0025",
+          "shiji-juan-025-sentence-0026",
+          "shiji-juan-025-sentence-0027",
+          "shiji-juan-025-sentence-0028",
+          "shiji-juan-025-sentence-0029",
+          "shiji-juan-025-sentence-0030",
+          "shiji-juan-025-sentence-0031",
+          "shiji-juan-025-sentence-0032"
+        ],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007",
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008",
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0012"
+        ],
+        "title_simplified": "editorial-text-layer",
+        "title_traditional": "editorial-text-layer"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-025-entity-9e6402eb13a3",
+            "mention_id": "shiji-juan-025-sentence-0016-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "高祖"
+          }
+        ],
+        "raw_ocr": "高祖有天下三邊外畔大國\n之王雖稱蕃輔臣節未盡",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 107,
+          "start": 85
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0016",
+        "simplified": "高祖有天下，三边外畔；大国之王虽称蕃辅，臣节未尽。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+        ],
+        "traditional": "高祖有天下，三邊外畔；大國之王雖稱蕃輔，臣節未盡。",
+        "translation": "汉高祖取得天下后，三个边远地区仍在外叛；大国诸王虽名为藩属辅臣，臣下礼节却还没有完全建立。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-025-entity-9e6402eb13a3",
+            "mention_id": "shiji-juan-025-sentence-0017-mention-001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "高祖"
+          }
+        ],
+        "raw_ocr": "會高祖厭苦軍事亦有蕭張\n之謀故偃武一休息羈縻不備",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 131,
+          "start": 107
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0017",
+        "simplified": "会高祖厌苦军事，亦有萧、张之谋，故偃武一休息，羁縻不备。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+        ],
+        "traditional": "會高祖厭苦軍事，亦有蕭、張之謀，故偃武一休息，羈縻不備。",
+        "translation": "正逢高祖厌倦苦于军事，又采用萧何、张良等人的谋略，所以停战休养，只作宽缓笼络而没有严密戒备。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-025-entity-a8aa3b13d83e",
+            "mention_id": "shiji-juan-025-sentence-0018-mention-001",
+            "start": 16,
+            "status": "candidate",
+            "surface": "南越"
+          },
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-025-entity-9eb80107ad54",
+            "mention_id": "shiji-juan-025-sentence-0018-mention-002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "孝文"
+          },
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-025-entity-92baaa94c3a6",
+            "mention_id": "shiji-juan-025-sentence-0018-mention-003",
+            "start": 7,
+            "status": "candidate",
+            "surface": "將軍"
+          },
+          {
+            "end": 21,
+            "entity_id": "shiji-juan-025-entity-ffb7b6c1761d",
+            "mention_id": "shiji-juan-025-sentence-0018-mention-004",
+            "start": 19,
+            "status": "candidate",
+            "surface": "朝鮮"
+          },
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-025-entity-3e4668dd2be3",
+            "mention_id": "shiji-juan-025-sentence-0018-mention-005",
+            "start": 9,
+            "status": "candidate",
+            "surface": "陳武"
+          }
+        ],
+        "raw_ocr": "歷至孝文即位將軍陳武等\n義日潮仙高斗壤城本漢\n自全秦時內屬為臣子後且擁兵阻院\n之地\n院音完膏反思充反嘴音而流反\n蠕觀望",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 121,
+          "start": 62
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0018",
+        "simplified": "历至孝文即位，将军陈武等议曰：「南越、朝鲜自全秦时内属为臣子，后且拥兵阻阸，选蠕观望。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+        ],
+        "traditional": "歷至孝文即位，將軍陳武等議曰：「南越、朝鮮自全秦時內屬爲臣子，後且擁兵阻阸，選蠕觀望。",
+        "translation": "到汉文帝即位，将军陈武等人议论说：南越、朝鲜从秦统一时起原本内属称臣，后来却拥兵据险，迟疑观望。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-025-entity-9e6402eb13a3",
+            "mention_id": "shiji-juan-025-sentence-0019-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "高祖"
+          }
+        ],
+        "raw_ocr": "高祖時\n天下新定人民小安未可復興兵",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 17,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0019",
+        "simplified": "高祖时天下新定，人民小安，未可复兴兵。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008"
+        ],
+        "traditional": "高祖時天下新定，人民小安，未可復興兵。",
+        "translation": "高祖时天下刚刚平定，百姓才稍得安宁，所以不宜再次发动战争。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "今陛下仁惠撫百姓\n恩澤加海內宜及士民樂用征討逆黨以一封疆",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 45,
+          "start": 17
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0020",
+        "simplified": "今陛下仁惠抚百姓，恩泽加海内，宜及士民乐用，征讨逆党，以一封疆。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008"
+        ],
+        "traditional": "今陛下仁惠撫百姓，恩澤加海內，宜及士民樂用，征討逆黨，以一封疆。」",
+        "translation": "如今陛下以仁惠安抚百姓，恩泽遍及海内，应当趁士民乐于效力时征讨叛逆，使疆域重新统一。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-025-entity-9eb80107ad54",
+            "mention_id": "shiji-juan-025-sentence-0021-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "孝文"
+          }
+        ],
+        "raw_ocr": "念不到此",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 4,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0021",
+        "simplified": "孝文曰：「朕能任衣冠，念不到此。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+        ],
+        "traditional": "孝文曰：「朕能任衣冠，念不到此。",
+        "translation": "文帝回答说：我不过勉强承担天子冠服所代表的职责，原先没有想到你们所说的这些。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之亂功臣宗室共不羞\n反\n联誤居正位常戰戰慄恐事之不終",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 33,
+          "start": 7
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0022",
+        "simplified": "会吕氏之乱，功臣宗室共不羞耻，误居正位，常战战栗栗，恐事之不终。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008"
+        ],
+        "traditional": "會呂氏之亂，功臣宗室共不羞恥，誤居正位，常戰戰慄慄，恐事之不終。",
+        "translation": "赶上吕氏之乱，功臣和宗室不以推戴我为耻，使我意外处在天子正位；我一直战战兢兢，惟恐事情不能善终。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "且兵凶\n器雖克所願動亦耗病謂百姓遠方何",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 52,
+          "start": 33
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0023",
+        "simplified": "且兵凶器，虽克所愿，动亦秏病，谓百姓远方何？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008"
+        ],
+        "traditional": "且兵凶器，雖克所願，動亦秏病，謂百姓遠方何？",
+        "translation": "况且兵器是不祥之器，即使实现了预期目标，一动兵也会造成耗损和疲困；又将远方百姓置于何地？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "又先帝\n知勞民不可煩故不以",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 65,
+          "start": 52
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0024",
+        "simplified": "又先帝知劳民不可烦，故不以为意。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008"
+        ],
+        "traditional": "又先帝知勞民不可煩，故不以爲意。",
+        "translation": "先帝也知道百姓已经劳苦，不能再烦扰，所以没有把征伐放在心上。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "朕豈自謂能",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 72,
+          "start": 67
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0025",
+        "simplified": "朕岂自谓能？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008"
+        ],
+        "traditional": "朕豈自謂能？",
+        "translation": "我哪里敢自认为有这样的能力？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-025-entity-a9f5ba8de0a5",
+            "mention_id": "shiji-juan-025-sentence-0026-mention-001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "匈奴"
+          },
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-025-entity-5ec54c08b05f",
+            "mention_id": "shiji-juan-025-sentence-0026-mention-002",
+            "start": 6,
+            "status": "candidate",
+            "surface": "軍吏"
+          }
+        ],
+        "raw_ocr": "今匈\n工義日荷\n奴内侵軍吏無功邊民父子荷兵日久\n音何我反\n联常為動心傷痛無日",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 110,
+          "start": 72
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0026",
+        "simplified": "今匈奴内侵，军吏无功，边民父子荷兵日久，朕常为动心伤痛，无日忘之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008"
+        ],
+        "traditional": "今匈奴內侵，軍吏無功，邊民父子荷兵日久，朕常爲動心傷痛，無日忘之。",
+        "translation": "如今匈奴侵入境内，军吏没有战功，边民父子长期负兵守边，我常因此伤心痛苦，没有一天忘记。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "今未能銷距願且堅邊設候結和通使休\n寧北陲為功多矣",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 39,
+          "start": 15
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0027",
+        "simplified": "今未能销距，愿且坚边设候，结和通使，休宁北陲，为功多矣。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009"
+        ],
+        "traditional": "今未能銷距，願且堅邊設候，結和通使，休寧北陲，爲功多矣。",
+        "translation": "目前还不能消除敌人的阻隔，我希望暂且加固边防、设置候望，同敌方讲和互通使者，使北部边境得到休养安宁；能做到这些，功劳已经很多。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "且無\n議軍",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 141,
+          "start": 136
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0028",
+        "simplified": "且无议军。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009"
+        ],
+        "traditional": "且無議軍。」",
+        "translation": "不要再议论出兵。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "故百姓無內外之繇息\n肩於田畝天下殷富粟至十餘鏦鳴雞吠狗煙火萬里\n可謂和樂者乎",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 81,
+          "start": 43
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0029",
+        "simplified": "故百姓无内外之繇，得息肩于田亩，天下殷富，粟至十余钱，鸣鸡吠狗，烟火万里，可谓和乐者乎！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009"
+        ],
+        "traditional": "故百姓無內外之繇，得息肩於田畝，天下殷富，粟至十餘錢，鳴雞吠狗，煙火萬里，可謂和樂者乎！",
+        "translation": "因此百姓免除了境内境外的徭役，得以在田间卸下重担；天下富足，粮价低至每石十余钱，鸡鸣狗吠，万里都有炊烟，真可称作和乐。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-025-entity-a2da8919b096",
+            "mention_id": "shiji-juan-025-sentence-0030-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "太史公曰文帝時會天下新去湯火\n交兵之時如遺墜\n湯火即書云\n人民樂業因其欲然能不擾亂故百姓遂",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 135,
+          "start": 90
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0030",
+        "simplified": "太史公曰：文帝时，会天下新去汤火，人民乐业，因其欲然，能不扰乱，故百姓遂安。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009"
+        ],
+        "traditional": "太史公曰：文帝時，會天下新去湯火，人民樂業，因其欲然，能不擾亂，故百姓遂安。",
+        "translation": "太史公说：汉文帝时，天下刚从战乱烈火中脱身，百姓乐于安居从业；文帝顺应他们的愿望而不加扰乱，所以百姓终于安定。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "自年六七十翁亦未嘗至市井游敖嬉戲如小兒狀",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 163,
+          "start": 143
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0031",
+        "simplified": "自年六七十翁亦未尝至市井，游敖嬉戏如小儿状。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009"
+        ],
+        "traditional": "自年六七十翁亦未嘗至市井，游敖嬉戲如小兒狀。",
+        "translation": "当时有些六七十岁的老人甚至从未到过市镇，仍能像儿童一样出游嬉戏。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-025-entity-4a6ef3b35602",
+            "mention_id": "shiji-juan-025-sentence-0032-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "孔子"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-025-entity-3b0caa70cc11",
+            "mention_id": "shiji-juan-025-sentence-0032-mention-002",
+            "start": 6,
+            "status": "candidate",
+            "surface": "君"
+          }
+        ],
+        "raw_ocr": "孔子所稱有德君子者邪",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 88,
+          "start": 78
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-002-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0032",
+        "simplified": "孔子所称有德君子者邪！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0012"
+        ],
+        "traditional": "孔子所稱有德君子者邪！",
+        "translation": "这大概就是孔子所称的有德君子吧。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0114/page.webp",
+        "image_sha256": "e4fe5f6c1935b364bb1d5ad656356bf38b0b2e44c3a4a0c99c07720c430faaa6",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0114",
+        "raw_text_sha256": "56f7bad3d6246b39aa913094b00bb7b3a94c88227d5ae7fab56fa5791d7b3187",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0114/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0007/page.webp",
+        "image_sha256": "4f5036971f330406150192b91571d7185ec88827ae600b371e3bc89ca4577020",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0007",
+        "raw_text_sha256": "a79428aa29840b576ed5f1911fd29edd463861715834a61939fe564d9ee3ba15",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0007/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0116/page.webp",
+        "image_sha256": "e2b4d3dfb6fea29fc8ff3c710c99c3f117bfd641e09ee687be7966e57e934398",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0116",
+        "raw_text_sha256": "67ae3691967a4740eb0547084458cdaf40c02ffb890d3b706db1a2829a222597",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0116/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0008/page.webp",
+        "image_sha256": "708a2e70a7a0fcb2913cf5e0829a943274d43f9aedb81b14e86a4c64365509c8",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0008",
+        "raw_text_sha256": "4e473663c59bdd09740c76241212b1f2ff827883927e5c75bfb4e021fbf07021",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0008/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0115/page.webp",
+        "image_sha256": "3856640d7c74a9f54a79d89b5aa86cb962caf3f69e15e116c53a4a436cb81aca",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0115",
+        "raw_text_sha256": "2a5b9b3e2ba44be02ca060dea403f07fee1188d458ab6088da9064606fc39be1",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0115/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0009/page.webp",
+        "image_sha256": "5a47bbdd84887a09f7bd372d36bbc5c77fe0dc8f9bb65b7abf84fbb1699a7038",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0009",
+        "raw_text_sha256": "dd226b59b9c83a163552e3a860721ad16ffad3ca795cb23907adc48cdd89e2fb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0009/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0012/page.webp",
+        "image_sha256": "66207bf098074be08ae42bbdf43ad39e4e5fd1374b2b2ff25c3d9edd310ffe9b",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0012",
+        "raw_text_sha256": "d2b787a846bb9e7bfc8f3208272707c47a0cae8f850078bb57588931e9bf6fc2",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0012/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0012",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "记文帝拒绝轻启边战，使百姓休养安定。",
+    "title_simplified": "文帝偃武休息",
+    "title_traditional": "文帝偃武休息"
+  },
+  "chapter_id": "shiji-juan-025-chapter-002",
+  "chapter_sha256": "b4d38ce29a84ad833def38ddda9c61aca8d5c5e96ba3f85fd3f542e4c7a095c4",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-314cf98dd492122fd373",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "將軍",
+      "source_ref_count": 456,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0019"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-89d26ce7e4fb09cb402e",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "君",
+      "source_ref_count": 12,
+      "source_ref_ids": [
+        "shiji-span-38-baina-ia-mirror-3fdf606e4a94c79d",
+        "shiji-span-38-siku-quanshu-ia-zju-aaa75a99c2e6da00",
+        "shiji-span-39-baina-ia-mirror-143fe77d16de0dbd",
+        "shiji-span-39-siku-quanshu-ia-zju-195f0a38b4b6779b",
+        "shiji-span-43-baina-ia-mirror-edd26ecbb32b0fa2",
+        "shiji-span-43-siku-quanshu-ia-zju-64445dfb31378665",
+        "shiji-span-44-baina-ia-mirror-2efadd2ebb043c59",
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-ef3f14246dffb2d47677",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "軍吏",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-19a5437699870e3bf0f5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孔子",
+      "source_ref_count": 144,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0013",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0014",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "shiji--baina-ia-mirror--ddb01f191323--p0002"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-3dc7df51e3f05c9cf56f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孝文",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "volume-input-023-dc31b2e6c888ed8b",
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a925592dbb102390808f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "高祖",
+      "source_ref_count": 195,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0068",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0069",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0002",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0007",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0010",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0074"
+      ],
+      "summary": "依据冻结《史记》卷9实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-d5bf458e4aa9c242c728",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "陳武",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-de9cb9ec73f6ba247fe3",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-63541c7905f44c143111",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "匈奴",
+      "source_ref_count": 459,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-85cb6672aed903d39520",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "朝鮮",
+      "source_ref_count": 53,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056",
+        "shiji--baina-ia-mirror--3719efec2d54--p0032",
+        "shiji--baina-ia-mirror--3719efec2d54--p0040",
+        "shiji--baina-ia-mirror--3719efec2d54--p0108",
+        "shiji--baina-ia-mirror--3719efec2d54--p0110",
+        "shiji--baina-ia-mirror--3719efec2d54--p0111",
+        "shiji--baina-ia-mirror--3719efec2d54--p0112",
+        "shiji--baina-ia-mirror--3719efec2d54--p0113"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-fad2e9654088a9ad7d3c",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "南越",
+      "source_ref_count": 102,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0040",
+        "shiji--baina-ia-mirror--3719efec2d54--p0041",
+        "shiji--baina-ia-mirror--3719efec2d54--p0080",
+        "shiji--baina-ia-mirror--3719efec2d54--p0081",
+        "shiji--baina-ia-mirror--3719efec2d54--p0082",
+        "shiji--baina-ia-mirror--3719efec2d54--p0083",
+        "shiji--baina-ia-mirror--3719efec2d54--p0084",
+        "shiji--baina-ia-mirror--3719efec2d54--p0085"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-3b0caa70cc11",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0010",
+      "status": "candidate",
+      "surface": "君",
+      "type": "office"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-a9f5ba8de0a5",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0014",
+      "status": "candidate",
+      "surface": "匈奴",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-9e6402eb13a3",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0016",
+      "status": "candidate",
+      "surface": "高祖",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-a8aa3b13d83e",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0018",
+      "status": "candidate",
+      "surface": "南越",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-9eb80107ad54",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0018",
+      "status": "candidate",
+      "surface": "孝文",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-92baaa94c3a6",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0018",
+      "status": "candidate",
+      "surface": "將軍",
+      "type": "office"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-ffb7b6c1761d",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0018",
+      "status": "candidate",
+      "surface": "朝鮮",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-3e4668dd2be3",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0018",
+      "status": "candidate",
+      "surface": "陳武",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-5ec54c08b05f",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0026",
+      "status": "candidate",
+      "surface": "軍吏",
+      "type": "office"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-a2da8919b096",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0030",
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-4a6ef3b35602",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0012"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0032",
+      "status": "candidate",
+      "surface": "孔子",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "53b36dbef616238ab2e883cf4b3c674faccd6624ed5ad1ca435c2621927e9514",
+    "volume_runtime_sha256": "0883edb839d1ecda4a8432bc7031aadb1b2c5a889384792c8fda361761e34f3b"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "treatise",
+      "category_sort_order": 3,
+      "category_title_simplified": "书",
+      "category_title_traditional": "書",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-025-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+          "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+          "title_simplified": "律法与兵政",
+          "title_traditional": "律法與兵政"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "高祖有天下，三边外畔；大国之王虽称蕃辅，臣节未尽…",
+          "preview_traditional": "高祖有天下，三邊外畔；大國之王雖稱蕃輔，臣節未盡…",
+          "title_simplified": "文帝偃武休息",
+          "title_traditional": "文帝偃武休息"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《书》曰「七正」，二十八舍。",
+            "preview_traditional": "《書》曰「七正」，二十八舍。",
+            "sentence_ids": [
+              "shiji-juan-025-sentence-0033"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律历，天所以通五行八正之气，天所以成孰万物也。",
+          "preview_traditional": "律曆，天所以通五行八正之氣，天所以成孰萬物也。",
+          "title_simplified": "八风、星次与律吕",
+          "title_traditional": "八風、星次與律呂"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律数。",
+          "preview_traditional": "律數。",
+          "title_simplified": "律数与生钟术",
+          "title_traditional": "律數與生鍾術"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "故曰音始于宫，穷于角；数始于一，终于十，成于三；…",
+          "preview_traditional": "故曰音始於宮，窮於角；數始於一，終於十，成於三；…",
+          "title_simplified": "气形神理",
+          "title_traditional": "氣形神理"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：在旋玑玉衡以齐七政，即天地二十八宿。",
+          "preview_traditional": "太史公曰：在旋璣玉衡以齊七政，即天地二十八宿。",
+          "title_simplified": "太史公论与索隐述赞",
+          "title_traditional": "太史公論與索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-007",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "按：律有十二。阳六为律，黄钟、太蔟、姑洗、蕤宾、…",
+            "preview_traditional": "按：律有十二。陽六爲律，黃鍾、太蔟、姑洗、蕤賓、…",
+            "sentence_ids": [
+              "shiji-juan-025-annotation-0001",
+              "shiji-juan-025-annotation-0002",
+              "shiji-juan-025-annotation-0003",
+              "shiji-juan-025-annotation-0004",
+              "shiji-juan-025-annotation-0005",
+              "shiji-juan-025-annotation-0006",
+              "shiji-juan-025-annotation-0007",
+              "shiji-juan-025-annotation-0008",
+              "shiji-juan-025-annotation-0009",
+              "shiji-juan-025-annotation-0010",
+              "shiji-juan-025-annotation-0011",
+              "shiji-juan-025-annotation-0012",
+              "shiji-juan-025-annotation-0013",
+              "shiji-juan-025-annotation-0014",
+              "shiji-juan-025-annotation-0015",
+              "shiji-juan-025-annotation-0016",
+              "shiji-juan-025-annotation-0017",
+              "shiji-juan-025-annotation-0018",
+              "shiji-juan-025-annotation-0019",
+              "shiji-juan-025-annotation-0020",
+              "shiji-juan-025-annotation-0021",
+              "shiji-juan-025-annotation-0022",
+              "shiji-juan-025-annotation-0023",
+              "shiji-juan-025-annotation-0024",
+              "shiji-juan-025-annotation-0025",
+              "shiji-juan-025-annotation-0026",
+              "shiji-juan-025-annotation-0027",
+              "shiji-juan-025-annotation-0028",
+              "shiji-juan-025-annotation-0029",
+              "shiji-juan-025-annotation-0030",
+              "shiji-juan-025-annotation-0031",
+              "shiji-juan-025-annotation-0032",
+              "shiji-juan-025-annotation-0033",
+              "shiji-juan-025-annotation-0034",
+              "shiji-juan-025-annotation-0035",
+              "shiji-juan-025-annotation-0036",
+              "shiji-juan-025-annotation-0037",
+              "shiji-juan-025-annotation-0038",
+              "shiji-juan-025-annotation-0039",
+              "shiji-juan-025-annotation-0040",
+              "shiji-juan-025-annotation-0041",
+              "shiji-juan-025-annotation-0042",
+              "shiji-juan-025-annotation-0043",
+              "shiji-juan-025-annotation-0044",
+              "shiji-juan-025-annotation-0045",
+              "shiji-juan-025-annotation-0046",
+              "shiji-juan-025-annotation-0047",
+              "shiji-juan-025-annotation-0048",
+              "shiji-juan-025-annotation-0049",
+              "shiji-juan-025-annotation-0050",
+              "shiji-juan-025-annotation-0051",
+              "shiji-juan-025-annotation-0052",
+              "shiji-juan-025-annotation-0053",
+              "shiji-juan-025-annotation-0054",
+              "shiji-juan-025-annotation-0055",
+              "shiji-juan-025-annotation-0056",
+              "shiji-juan-025-annotation-0057",
+              "shiji-juan-025-annotation-0058",
+              "shiji-juan-025-annotation-0059",
+              "shiji-juan-025-annotation-0060",
+              "shiji-juan-025-annotation-0061",
+              "shiji-juan-025-annotation-0062",
+              "shiji-juan-025-annotation-0063",
+              "shiji-juan-025-annotation-0064",
+              "shiji-juan-025-annotation-0065",
+              "shiji-juan-025-annotation-0066",
+              "shiji-juan-025-annotation-0067",
+              "shiji-juan-025-annotation-0068",
+              "shiji-juan-025-annotation-0069",
+              "shiji-juan-025-annotation-0070",
+              "shiji-juan-025-annotation-0071",
+              "shiji-juan-025-annotation-0072",
+              "shiji-juan-025-annotation-0073",
+              "shiji-juan-025-annotation-0074",
+              "shiji-juan-025-annotation-0075",
+              "shiji-juan-025-annotation-0076",
+              "shiji-juan-025-annotation-0077",
+              "shiji-juan-025-annotation-0078",
+              "shiji-juan-025-annotation-0079",
+              "shiji-juan-025-annotation-0080",
+              "shiji-juan-025-annotation-0081",
+              "shiji-juan-025-annotation-0082",
+              "shiji-juan-025-annotation-0083",
+              "shiji-juan-025-annotation-0084",
+              "shiji-juan-025-annotation-0085",
+              "shiji-juan-025-annotation-0086",
+              "shiji-juan-025-annotation-0087",
+              "shiji-juan-025-annotation-0088",
+              "shiji-juan-025-annotation-0089",
+              "shiji-juan-025-annotation-0090",
+              "shiji-juan-025-annotation-0091",
+              "shiji-juan-025-annotation-0092",
+              "shiji-juan-025-annotation-0093",
+              "shiji-juan-025-annotation-0094",
+              "shiji-juan-025-annotation-0095",
+              "shiji-juan-025-annotation-0096",
+              "shiji-juan-025-annotation-0097",
+              "shiji-juan-025-annotation-0098",
+              "shiji-juan-025-annotation-0099",
+              "shiji-juan-025-annotation-0100",
+              "shiji-juan-025-annotation-0101",
+              "shiji-juan-025-annotation-0102",
+              "shiji-juan-025-annotation-0103",
+              "shiji-juan-025-annotation-0104",
+              "shiji-juan-025-annotation-0105",
+              "shiji-juan-025-annotation-0106",
+              "shiji-juan-025-annotation-0107",
+              "shiji-juan-025-annotation-0108",
+              "shiji-juan-025-annotation-0109",
+              "shiji-juan-025-annotation-0110"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "按：律有十二。阳六为律，黄钟、太蔟、姑洗、蕤宾、…",
+          "preview_traditional": "按：律有十二。陽六爲律，黃鍾、太蔟、姑洗、蕤賓、…",
+          "title_simplified": "三家注",
+          "title_traditional": "三家注"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-008",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "律书壹禀于六律。索隐以京房六十律解五音六律。臣照…",
+            "preview_traditional": "律書壹稟於六律。索隱以京房六十律解五音六律。臣照…",
+            "sentence_ids": [
+              "shiji-juan-025-collation-001",
+              "shiji-juan-025-collation-002",
+              "shiji-juan-025-collation-003",
+              "shiji-juan-025-collation-004",
+              "shiji-juan-025-collation-005",
+              "shiji-juan-025-collation-006",
+              "shiji-juan-025-collation-007",
+              "shiji-juan-025-collation-008"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律书壹禀于六律。索隐以京房六十律解五音六律。臣照…",
+          "preview_traditional": "律書壹稟於六律。索隱以京房六十律解五音六律。臣照…",
+          "title_simplified": "四库卷二十五考证",
+          "title_traditional": "四庫卷二十五考證"
+        }
+      ],
+      "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+      "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+      "volume_title_simplified": "律书第三",
+      "volume_title_traditional": "律書第三"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 25,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "律书第三",
+    "title_traditional": "律書第三",
+    "volume_id": "shiji-juan-025",
+    "work_type": "treatise"
+  }
+}

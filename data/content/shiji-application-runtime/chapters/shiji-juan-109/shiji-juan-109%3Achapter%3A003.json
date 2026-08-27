@@ -1,0 +1,348 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-109:chapter:003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-109:chapter:003:section:001",
+          "preview_simplified": "猿臂善射，实负其能。解鞍却敌，圆阵摧锋。边郡屡守…",
+          "preview_traditional": "猿臂善射，實負其能。解鞍卻敵，圓陣摧鋒。邊郡屢守…",
+          "sentence_ids": [
+            "shiji-juan-109:sentence:0020"
+          ],
+          "source_span_ids": [
+            "shiji-juan-109:span:baina-ia-mirror:p0096"
+          ],
+          "title_simplified": "述赞",
+          "title_traditional": "述贊"
+        }
+      ],
+      "preview_simplified": "猿臂善射，实负其能。解鞍却敌，圆阵摧锋。边郡屡守…",
+      "preview_traditional": "猿臂善射，實負其能。解鞍卻敵，圓陣摧鋒。邊郡屢守…",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-109.json",
+        "sha256": "447d1dc863d5d64a1de9184311176edf9415ed780d10495484883193be60f28c"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [],
+      "human_status": "人类待检查",
+      "mention_ids": [],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "猿臂善射，实负其能。解鞍却敌，圆阵摧锋。边郡屡守…",
+        "preview_traditional": "猿臂善射，實負其能。解鞍卻敵，圓陣摧鋒。邊郡屢守…",
+        "section_id": "shiji-juan-109:chapter:003:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-109:sentence:0020"
+        ],
+        "source_span_ids": [
+          "shiji-juan-109:span:baina-ia-mirror:p0096"
+        ],
+        "title_simplified": "述赞",
+        "title_traditional": "述贊"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "索隱述替曰\n實負其庸解鞍却敵\n后臂善射\n圓陣推锋\n年邊郡屢守大軍再從\n失道見斥\n數不封惜哉名將\n天下典變\n李将軍列傳第四十九\n",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 63,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-109:chapter:003:section:001"
+        ],
+        "sentence_id": "shiji-juan-109:sentence:0020",
+        "simplified": "猿臂善射，实负其能。解鞍却敌，圆阵摧锋。边郡屡守，大军再从。失道见斥，数奇不封。惜哉名将，天下无双！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-109:span:baina-ia-mirror:p0096"
+        ],
+        "traditional": "猿臂善射，實負其能。解鞍卻敵，圓陣摧鋒。邊郡屢守，大軍再從。失道見斥，數奇不封。惜哉名將，天下無雙！",
+        "translation": "猿臂善于射箭，实在辜负了自己的才能。解鞍却敌，圆阵摧锋。屡次守卫边郡，两次随大军出征。迷失道路而受斥责，命运多舛而未能封侯。可惜啊，名将天下无双！"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0096/page.webp",
+        "image_sha256": "de063083dcbcaadbf5d3ade3aabbc49e5fbf71a4999091d5b0ebb7937e039535",
+        "page_id": "shiji--baina-ia-mirror--a6a5dee6e710--p0096",
+        "raw_text_sha256": "a3444e5dfa5d68e191569430e25f7f723a2013b141649899baa8ead297f49998",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0096/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:baina-ia-mirror:p0096",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0018/page.webp",
+        "image_sha256": "39704a247d4f0869ccd9869afa627d1f26b183b3110c46ac7a21227013347f90",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0018",
+        "raw_text_sha256": "bd41fe01fb77f4e2fdb25817057111f1ae0128f6a5e6dee201ed3fec62d8aabf",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0018/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0018",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0019/page.webp",
+        "image_sha256": "7fe000c9227f70e664556080f055538df6b73f629621d08e9ebc0b2367f4f869",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0019",
+        "raw_text_sha256": "0c7a5fde72eb7b10b74cf758ee489e7058ac0f1c070ba4cb363a1a2777954769",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0019/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0019",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0020/page.webp",
+        "image_sha256": "6c1e85ad0a047cfa236399f804b881a8f07cfc5aa70b7337088e2f819198ccab",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0020",
+        "raw_text_sha256": "db8a587d2d801d5ef17d802a24033c0d80315531632c7ac8b346050f0fa5ba5a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0020/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0020",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0021/page.webp",
+        "image_sha256": "b3420d295ba7fb864153d0542042fd2666bbc76da1db10bc581ff06f76b8d0c9",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0021",
+        "raw_text_sha256": "c4770e0887ce5b74994493c36ae7f5e19b80a3f928090b7fa0967a28986eda5c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0021/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0021",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0022/page.webp",
+        "image_sha256": "2dec0b057571b5404477acc1f81b4dc8e8202e7fbb2524921f1485c68ebf8aa8",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0022",
+        "raw_text_sha256": "f2401d59e9cecf45cce39d0b00b4b2eadf2371c52d00e1c804deeb149f0607a3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0022/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0022",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0023/page.webp",
+        "image_sha256": "f828415c100de41a421ab096a52d9f1ea459e7451654701343d2a095b866fd36",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0023",
+        "raw_text_sha256": "88f34fba24ce7b05e5a0d5a6269aedfddbd8b69c2c73b755b207614f7ad5c264",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0023/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0023",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0024/page.webp",
+        "image_sha256": "e74bc3fdd06cb40128f316691c7fd837cf39f4d462dac22d6dbbdad519717d31",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0024",
+        "raw_text_sha256": "9dd9bc168d620b7ac2f9ccc6b8e5ba7d755a41a040ed7ffe10770c170ae8c854",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0024/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0024",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0025/page.webp",
+        "image_sha256": "8173fc97a04dd73aa6a75681f9af8f656e185a779035a3ffdb255a1eb9f437aa",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0025",
+        "raw_text_sha256": "5e999e3504a378fa2540fe25bec0cc1f59c9db3e147ed765275995e1cfe18502",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0025/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0025",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《李將軍列傳》索隱述贊：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-109:chapter:003",
+  "chapter_sha256": "61c6b4fb64df29aad928e9ecc61b309e401e121b8379555fe0a66ed9e3809673",
+  "entities": [],
+  "entity_candidates": [],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "f8c26ed6b1928a378571ee659ce40ceed1cfed3ebb7c42c93c6ac45d7f8f929d",
+    "volume_runtime_sha256": "df4418637c45bdb347b81e67d4d69ad9375512bd12df9e4bdf54b6e0ce6c023b"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-109:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "将军者，人也。",
+          "preview_traditional": "將軍者，人也。",
+          "title_simplified": "李广",
+          "title_traditional": "李廣"
+        },
+        {
+          "chapter_id": "shiji-juan-109:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：传曰：「其身正，不令而行；其身不正，虽…",
+          "preview_traditional": "太史公曰：傳曰：「其身正，不令而行；其身不正，雖…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-109:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "猿臂善射，实负其能。解鞍却敌，圆阵摧锋。边郡屡守…",
+          "preview_traditional": "猿臂善射，實負其能。解鞍卻敵，圓陣摧鋒。邊郡屢守…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "将军者，人也。",
+      "preview_traditional": "將軍者，人也。",
+      "volume_title_simplified": "李将军列传",
+      "volume_title_traditional": "李將軍列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 109,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "李将军列传",
+    "title_traditional": "李將軍列傳",
+    "volume_id": "shiji-juan-109",
+    "work_type": "biography"
+  }
+}

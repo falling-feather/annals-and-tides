@@ -1,0 +1,64 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-102:chapter:001",
+      "chapter_sha256": "29513adc69f037f208d4062c029e6322f7a87616c6b3e58361edd654fc4d499e",
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "张廷尉释之者，堵阳人也，字季。",
+      "preview_traditional": "張廷尉釋之者，堵陽人也，字季。",
+      "runtime_path": "chapters/shiji-juan-102/shiji-juan-102%3Achapter%3A001.json",
+      "title_simplified": "张释之",
+      "title_traditional": "張釋之"
+    },
+    {
+      "chapter_id": "shiji-juan-102:chapter:002",
+      "chapter_sha256": "3f7ab671fd721a2165fcff24df60cb10b6c0a25cf8bba0585129e888582f0590",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "余善。太史公曰：张季之言长者，守法不阿意；冯公之…",
+        "preview_traditional": "余善。太史公曰：張季之言長者，守法不阿意；馮公之…",
+        "sentence_ids": [
+          "shiji-juan-102:sentence:0015"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "冯唐者，其大父赵人。父徙代。汉",
+      "preview_traditional": "馮唐者，其大父趙人。父徙代。漢",
+      "runtime_path": "chapters/shiji-juan-102/shiji-juan-102%3Achapter%3A002.json",
+      "title_simplified": "冯唐",
+      "title_traditional": "馮唐"
+    }
+  ],
+  "index_sha256": "ff298f56d1613b1e20e96c2751295f676f0cfb8db6c9e65f6cd879d50b16dcbe",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "225bb13765e10ab09c0804348d06750a38c8d981de9a3f77afff4028c1d13921"
+  },
+  "volume_id": "shiji-juan-102"
+}

@@ -1,0 +1,1892 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-100:chapter:002",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-100:chapter:002:section:001",
+          "preview_simplified": "尉。孝文时，为燕相，至将军。布乃称曰：「穷困不能…",
+          "preview_traditional": "尉。孝文時，爲燕相，至將軍。布乃稱曰：「窮困不能…",
+          "sentence_ids": [
+            "shiji-juan-100:sentence:0009",
+            "shiji-juan-100:sentence:0010"
+          ],
+          "source_span_ids": [
+            "shiji-juan-100:span:baina-ia-mirror:p0008",
+            "shiji-juan-100:span:baina-ia-mirror:p0009",
+            "shiji-juan-100:span:baina-ia-mirror:p0010",
+            "shiji-juan-100:span:baina-ia-mirror:p0011"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-100:chapter:002:section:body-overview",
+          "preview_simplified": "栾布者，梁人也。",
+          "preview_traditional": "欒布者，梁人也。",
+          "sentence_ids": [
+            "shiji-juan-100:sentence:0007-split-01",
+            "shiji-juan-100:sentence:0007-split-02",
+            "shiji-juan-100:sentence:0007-split-03",
+            "shiji-juan-100:sentence:0007-split-04",
+            "shiji-juan-100:sentence:0007-split-05",
+            "shiji-juan-100:sentence:0007-split-06",
+            "shiji-juan-100:sentence:0007-split-07",
+            "shiji-juan-100:sentence:0007-split-08",
+            "shiji-juan-100:sentence:0008-split-01",
+            "shiji-juan-100:sentence:0008-split-02",
+            "shiji-juan-100:sentence:0008-split-03",
+            "shiji-juan-100:sentence:0008-split-04",
+            "shiji-juan-100:sentence:0008-split-05",
+            "shiji-juan-100:sentence:0008-split-06",
+            "shiji-juan-100:sentence:0008-split-07",
+            "shiji-juan-100:sentence:0008-split-08",
+            "shiji-juan-100:sentence:0008-split-09",
+            "shiji-juan-100:sentence:0008-split-10",
+            "shiji-juan-100:sentence:0008-split-11",
+            "shiji-juan-100:sentence:0008-split-12",
+            "shiji-juan-100:sentence:0008-split-13",
+            "shiji-juan-100:sentence:0008-split-14",
+            "shiji-juan-100:sentence:0008-split-15",
+            "shiji-juan-100:sentence:0008-split-16",
+            "shiji-juan-100:sentence:0008-split-17",
+            "shiji-juan-100:sentence:0011-split-01",
+            "shiji-juan-100:sentence:0011-split-02",
+            "shiji-juan-100:sentence:0011-split-03",
+            "shiji-juan-100:sentence:0011-split-04",
+            "shiji-juan-100:sentence:0011-split-05",
+            "shiji-juan-100:sentence:0011-split-06",
+            "shiji-juan-100:sentence:0011-split-07",
+            "shiji-juan-100:sentence:0011-split-08"
+          ],
+          "source_span_ids": [
+            "shiji-juan-100:span:baina-ia-mirror:p0008",
+            "shiji-juan-100:span:baina-ia-mirror:p0009",
+            "shiji-juan-100:span:baina-ia-mirror:p0010",
+            "shiji-juan-100:span:baina-ia-mirror:p0011",
+            "shiji-juan-100:span:baina-ia-mirror:p0012"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "栾布者，梁人也。",
+      "preview_traditional": "欒布者，梁人也。",
+      "title_simplified": "栾布",
+      "title_traditional": "欒布"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-100.json",
+        "sha256": "4f3f624c62cf3c462e40386e282be5eadb68474c24d0fa0adaf93adac7695322"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-314cf98dd492122fd373",
+        "keyword-person-29c445773e5c990909d2",
+        "keyword-place-1ef7309a44f2d8e5c6c6",
+        "keyword-place-71c02a1d00e6578a2cec",
+        "keyword-place-eff15aafb0644ea400af",
+        "person-xiangyu",
+        "shiji-place-f3e2433ef9ca89de"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-00a724730f3de3267b3ef746",
+        "mention-013b8141cf0a4bb89e2da1bf",
+        "mention-027bc2001b4508bc25ab8934",
+        "mention-043ff0eee25a7f9a43b4c040",
+        "mention-07baeadd257fe911d6228e07",
+        "mention-0d4b996d3dc5e92e74a0ee25",
+        "mention-24e836160268b641a620ff55",
+        "mention-2ef36194658360b7012ac362",
+        "mention-3103c5ce125fa7e7038e3737",
+        "mention-346160ba9a3fcefb1f3671ed",
+        "mention-5daf6a4dd7da7035743a2055",
+        "mention-5f01997c85c4f71b98715ceb",
+        "mention-69fea29d47c67fcd900d8738",
+        "mention-6a67b0b0ec6838a8ea7f6e75",
+        "mention-777465385e12a037e0e78430",
+        "mention-793a189fead9561ff7f5c8bf",
+        "mention-7daef8b18b988af44f107084",
+        "mention-95f3149dd359199ef632116a",
+        "mention-b4d66ed67b369fae2b20e7b0",
+        "mention-b7e1b568c4aac72b1d34a2fd",
+        "mention-ca32aae7bc01bef7359d963a",
+        "mention-dd553773fd83016c78a8168e",
+        "mention-e74c44e39ffca276a4893f33",
+        "mention-f239a306c279726ad1914d11",
+        "mention-fb81800f8f37119faa4a8da6"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "尉。孝文时，为燕相，至将军。布乃称曰：「穷困不能…",
+        "preview_traditional": "尉。孝文時，爲燕相，至將軍。布乃稱曰：「窮困不能…",
+        "section_id": "shiji-juan-100:chapter:002:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-100:sentence:0009",
+          "shiji-juan-100:sentence:0010"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "title_simplified": "正文",
+        "title_traditional": "正文"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "栾布者，梁人也。",
+        "preview_traditional": "欒布者，梁人也。",
+        "section_id": "shiji-juan-100:chapter:002:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-100:sentence:0007-split-01",
+          "shiji-juan-100:sentence:0007-split-02",
+          "shiji-juan-100:sentence:0007-split-03",
+          "shiji-juan-100:sentence:0007-split-04",
+          "shiji-juan-100:sentence:0007-split-05",
+          "shiji-juan-100:sentence:0007-split-06",
+          "shiji-juan-100:sentence:0007-split-07",
+          "shiji-juan-100:sentence:0007-split-08",
+          "shiji-juan-100:sentence:0008-split-01",
+          "shiji-juan-100:sentence:0008-split-02",
+          "shiji-juan-100:sentence:0008-split-03",
+          "shiji-juan-100:sentence:0008-split-04",
+          "shiji-juan-100:sentence:0008-split-05",
+          "shiji-juan-100:sentence:0008-split-06",
+          "shiji-juan-100:sentence:0008-split-07",
+          "shiji-juan-100:sentence:0008-split-08",
+          "shiji-juan-100:sentence:0008-split-09",
+          "shiji-juan-100:sentence:0008-split-10",
+          "shiji-juan-100:sentence:0008-split-11",
+          "shiji-juan-100:sentence:0008-split-12",
+          "shiji-juan-100:sentence:0008-split-13",
+          "shiji-juan-100:sentence:0008-split-14",
+          "shiji-juan-100:sentence:0008-split-15",
+          "shiji-juan-100:sentence:0008-split-16",
+          "shiji-juan-100:sentence:0008-split-17",
+          "shiji-juan-100:sentence:0011-split-01",
+          "shiji-juan-100:sentence:0011-split-02",
+          "shiji-juan-100:sentence:0011-split-03",
+          "shiji-juan-100:sentence:0011-split-04",
+          "shiji-juan-100:sentence:0011-split-05",
+          "shiji-juan-100:sentence:0011-split-06",
+          "shiji-juan-100:sentence:0011-split-07",
+          "shiji-juan-100:sentence:0011-split-08"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011",
+          "shiji-juan-100:span:baina-ia-mirror:p0012"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "樂布者染人也始染王彭越為家人時甞與布\n---\n一\n多交修\n漢書\n窮困賃傭於齊為酒人保\n音義\n數歲彭越去之巨野中為盜而\n布為人所略賣為奴於燕為其家主報仇燕將\n臧荼舉以為都尉臧茶後為燕王以布為將及",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0007-split-01",
+        "simplified": "栾布者，梁人也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009"
+        ],
+        "traditional": "欒布者，梁人也。",
+        "translation": "栾布是梁地人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "樂布者染人也始染王彭越為家人時甞與布\n---\n一\n多交修\n漢書\n窮困賃傭於齊為酒人保\n音義\n數歲彭越去之巨野中為盜而\n布為人所略賣為奴於燕為其家主報仇燕將\n臧荼舉以為都尉臧茶後為燕王以布為將及",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0007-split-02",
+        "simplified": "始梁王彭越为家人时，尝与布游。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009"
+        ],
+        "traditional": "始梁王彭越爲家人時，嘗與布游。",
+        "translation": "当初梁王彭越做平民的时候曾经和栾布交往。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-100:entity:0014",
+            "mention_id": "shiji-juan-100:sentence:0007-split-03-person-link-0005",
+            "start": 6,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "樂布者染人也始染王彭越為家人時甞與布\n---\n一\n多交修\n漢書\n窮困賃傭於齊為酒人保\n音義\n數歲彭越去之巨野中為盜而\n布為人所略賣為奴於燕為其家主報仇燕將\n臧荼舉以為都尉臧茶後為燕王以布為將及",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0007-split-03",
+        "simplified": "穷困，赁佣于齐，为酒人保。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009"
+        ],
+        "traditional": "窮困，賃傭於齊，爲酒人保。",
+        "translation": "栾布家里贫困，在齐地被人雇用，替卖酒的人家做佣工。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 25,
+            "entity_id": "shiji-juan-100:entity:0015",
+            "mention_id": "shiji-juan-100:sentence:0007-split-04-person-link-0021",
+            "start": 24,
+            "status": "candidate",
+            "surface": "燕"
+          }
+        ],
+        "raw_ocr": "樂布者染人也始染王彭越為家人時甞與布\n---\n一\n多交修\n漢書\n窮困賃傭於齊為酒人保\n音義\n數歲彭越去之巨野中為盜而\n布為人所略賣為奴於燕為其家主報仇燕將\n臧荼舉以為都尉臧茶後為燕王以布為將及",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0007-split-04",
+        "simplified": "数歳，彭越去之巨野中为盗，而布为人所略卖，为奴于燕。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009"
+        ],
+        "traditional": "數歳，彭越去之巨野中爲盜，而布爲人所略賣，爲奴於燕。",
+        "translation": "过了几年，彭越来到巨野做强盗，而栾布却被人强行劫持出卖，到燕地去做奴仆。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-100:entity:0015",
+            "mention_id": "shiji-juan-100:sentence:0007-split-05-person-link-0006",
+            "start": 7,
+            "status": "candidate",
+            "surface": "燕"
+          }
+        ],
+        "raw_ocr": "樂布者染人也始染王彭越為家人時甞與布\n---\n一\n多交修\n漢書\n窮困賃傭於齊為酒人保\n音義\n數歲彭越去之巨野中為盜而\n布為人所略賣為奴於燕為其家主報仇燕將\n臧荼舉以為都尉臧茶後為燕王以布為將及",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0007-split-05",
+        "simplified": "为其家主报仇，燕将臧荼举以为都尉。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009"
+        ],
+        "traditional": "爲其家主報仇，燕將臧荼舉以爲都尉。",
+        "translation": "栾布曾替他的主人家报了仇，燕将臧荼推荐他担任都尉。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-100:entity:0015",
+            "mention_id": "shiji-juan-100:sentence:0007-split-06-person-link-0004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "燕"
+          }
+        ],
+        "raw_ocr": "樂布者染人也始染王彭越為家人時甞與布\n---\n一\n多交修\n漢書\n窮困賃傭於齊為酒人保\n音義\n數歲彭越去之巨野中為盜而\n布為人所略賣為奴於燕為其家主報仇燕將\n臧荼舉以為都尉臧茶後為燕王以布為將及",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0007-split-06",
+        "simplified": "臧荼后为燕王，以布为将。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009"
+        ],
+        "traditional": "臧荼後爲燕王，以布爲將。",
+        "translation": "后来臧荼做燕王，就任用栾布做将领。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-100:entity:0004",
+            "mention_id": "shiji-juan-100:sentence:0007-split-07-person-link-0004",
+            "start": 5,
+            "status": "candidate",
+            "surface": "漢"
+          },
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-100:entity:0015",
+            "mention_id": "shiji-juan-100:sentence:0007-split-07-person-link-0006",
+            "start": 7,
+            "status": "candidate",
+            "surface": "燕"
+          }
+        ],
+        "raw_ocr": "樂布者染人也始染王彭越為家人時甞與布\n---\n一\n多交修\n漢書\n窮困賃傭於齊為酒人保\n音義\n數歲彭越去之巨野中為盜而\n布為人所略賣為奴於燕為其家主報仇燕將\n臧荼舉以為都尉臧茶後為燕王以布為將及",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0007-split-07",
+        "simplified": "及臧荼反，汉撃燕，虏布。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009"
+        ],
+        "traditional": "及臧荼反，漢撃燕，虜布。",
+        "translation": "等到臧荼反叛，汉王朝进攻燕国的时候，俘虏了栾布。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "樂布者染人也始染王彭越為家人時甞與布\n---\n一\n多交修\n漢書\n窮困賃傭於齊為酒人保\n音義\n數歲彭越去之巨野中為盜而\n布為人所略賣為奴於燕為其家主報仇燕將\n臧荼舉以為都尉臧茶後為燕王以布為將及",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0007-split-08",
+        "simplified": "梁王彭越闻之，乃言上，请赎布以为梁大。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0008",
+          "shiji-juan-100:span:baina-ia-mirror:p0009"
+        ],
+        "traditional": "梁王彭越聞之，乃言上，請贖布以爲梁大。",
+        "translation": "梁王彭越听到了这件事，便向皇上进言，请求赎回栾布让他担任梁国的大夫。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-01",
+        "simplified": "夫。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "夫。",
+        "translation": "后来栾布出使到齐国，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-100:entity:0014",
+            "mention_id": "shiji-juan-100:sentence:0008-split-02-person-link-0002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "齊"
+          },
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-100:entity:0004",
+            "mention_id": "shiji-juan-100:sentence:0008-split-02-person-link-0005",
+            "start": 7,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-02",
+        "simplified": "使于齐，未还，汉召彭越，责以谋反，夷三族。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "使於齊，未還，漢召彭越，責以謀反，夷三族。",
+        "translation": "还没返回来，汉王朝召见彭越，以谋反的罪名责罚他，诛灭了彭越的三族。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-03",
+        "simplified": "已而枭彭越头于雒阳下，诏曰：「有敢收视者，辄捕之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "已而梟彭越頭於雒陽下，詔曰：「有敢收視者，輒捕之。",
+        "translation": "之后又把彭越的头悬挂在洛阳城门下示众，并且下命令说：“有敢来收殓或探视的，就立即逮捕他。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-100:entity:0014",
+            "mention_id": "shiji-juan-100:sentence:0008-split-04-person-link-0002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-04",
+        "simplified": "布从齐还，奏事彭越头下，祠而哭之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "布從齊還，奏事彭越頭下，祠而哭之。",
+        "translation": "”这时栾布从齐国返回，便把自己出使的情况，在彭越的脑袋下面汇报，边祭祀边哭泣。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-05",
+        "simplified": "吏捕布以闻。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "吏捕布以聞。",
+        "translation": "官吏逮捕了他，并将此事报告了皇上。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-06",
+        "simplified": "上召布，骂曰：「若与彭越反邪？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "上召布，罵曰：「若與彭越反邪？",
+        "translation": "皇上召见栾布，骂道：“你要和彭越一同谋反吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-07",
+        "simplified": "吾禁人勿收，若独祠而哭之，与越反明矣。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "吾禁人勿收，若獨祠而哭之，與越反明矣。",
+        "translation": "我禁令任何人不得收尸，你偏偏要祭他哭他，那你同彭越一起造反已经很清楚了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-08",
+        "simplified": "趣亨之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "趣亨之。",
+        "translation": "赶快把他烹杀！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-09",
+        "simplified": "方提趣汤，布顾曰：「愿一言而死。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "方提趣湯，布顧曰：「願一言而死。",
+        "translation": "”皇帝左右的人正抬起栾布走向汤镬的时候，栾布回头说：“希望能让我说一句话再死。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-10",
+        "simplified": "上曰：「何言？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "上曰：「何言？",
+        "translation": "”皇上说：“说什么？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 44,
+            "entity_id": "shiji-juan-100:entity:0004",
+            "mention_id": "shiji-juan-100:sentence:0008-split-11-person-link-0034",
+            "start": 43,
+            "status": "candidate",
+            "surface": "漢"
+          },
+          {
+            "end": 48,
+            "entity_id": "shiji-juan-100:entity:0001",
+            "mention_id": "shiji-juan-100:sentence:0008-split-11-person-link-0038",
+            "start": 47,
+            "status": "candidate",
+            "surface": "楚"
+          }
+        ],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-11",
+        "simplified": "布曰：「方上之困于彭城，败荥阳、成皋闲，项王所以（遂）不能［遂］西，徒以彭王居梁地，与汉合从苦楚也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "布曰：「方上之困於彭城，敗滎陽、成皋閒，項王所以（遂）不能［遂］西，徒以彭王居梁地，與漢合從苦楚也。",
+        "translation": "”栾布说：“当皇上你被困彭城，兵败于荥阳、成皋一带的时候，项王之所以不能顺利西进，就是因为彭王据守着梁地，跟汉军联合而给楚为难的缘故啊。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 12,
+            "entity_id": "shiji-juan-100:entity:0001",
+            "mention_id": "shiji-juan-100:sentence:0008-split-12-person-link-0009",
+            "start": 11,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-100:entity:0004",
+            "mention_id": "shiji-juan-100:sentence:0008-split-12-person-link-0011",
+            "start": 13,
+            "status": "candidate",
+            "surface": "漢"
+          },
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-100:entity:0004",
+            "mention_id": "shiji-juan-100:sentence:0008-split-12-person-link-0014",
+            "start": 17,
+            "status": "candidate",
+            "surface": "漢"
+          },
+          {
+            "end": 20,
+            "entity_id": "shiji-juan-100:entity:0001",
+            "mention_id": "shiji-juan-100:sentence:0008-split-12-person-link-0016",
+            "start": 19,
+            "status": "candidate",
+            "surface": "楚"
+          }
+        ],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-12",
+        "simplified": "当是之时，彭王一顾，与楚则汉破，与汉而楚破。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "當是之時，彭王一顧，與楚則漢破，與漢而楚破。",
+        "translation": "在那个时候，只要彭王调头一走，跟楚联合，汉就失败；跟汉联合，楚就失败。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-13",
+        "simplified": "且垓下之会，微彭王，项氏不亡。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "且垓下之會，微彭王，項氏不亡。",
+        "translation": "再说垓下之战，没有彭王，项羽不会灭亡。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-14",
+        "simplified": "天下已定，彭王剖符受封，亦欲传之万世。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "天下已定，彭王剖符受封，亦欲傳之萬世。",
+        "translation": "现在天下已经安定了，彭王接受符节受了封，也想把这个封爵世世代代地传下去。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-15",
+        "simplified": "今陛下一征兵于梁，彭王病不行，而陛下疑以为反，反形未见，以苛小案诛灭之，臣恐功臣人人自危也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "今陛下一徵兵於梁，彭王病不行，而陛下疑以爲反，反形未見，以苛小案誅滅之，臣恐功臣人人自危也。",
+        "translation": "现在陛下仅仅为了到梁国征兵，彭王因病不能前来，陛下就产生怀疑，认为他要谋反，可是谋反的形迹没有显露，却因苛求小节而诛灭了他的家族，我担心有功之臣人人都会感到自己危险了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-16",
+        "simplified": "今彭王已死，臣生不如死，请就亨。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "今彭王已死，臣生不如死，請就亨。",
+        "translation": "现在彭王已经死了，我活着倒不如死去的好，就请您烹了我吧。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "謀反夷三族已而學彭越頭於雄陽下詔曰有\n敢收視者輒捕之布從齊還奏事彭越頭下祠\n而哭之吏捕布以聞上召布罵曰若與彭越反\n邪吾禁人勿收若獨祠而哭之與越反明矣趣\n季布欒布傳\n---\n徐廣曰趣一\n素隱曰趣音促其音普\n方提趣湯\n其之\n你走索隱\n盲反謂疾令赴键也\n曰音啼趣诸娶徐廣云\n布顧曰願一言而死上\n一走趣向之也\n曰何言布曰方上之困於彭城敗滎陽成皇間\n項王所以遂不能西徙以彭王居梁地與漢合\n從苦楚也當是之時彭王一顧與楚則漢破與\n漢而楚破且垓下之會微彭王項氏不云天下\n已定彭王剖符受封亦欲傳之萬世今陛下一\n徵兵於梁彭王病不行而陛下疑以爲反反形\n未見以苛小除傳日案誅滅之臣恐功臣人\n一作峭\n人自危也今澎王已死臣生不如死請就其於\n---\n是上釋布罪拜爲都尉孝文時為燕相至將",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0008-split-17",
+        "simplified": "于是上乃释布罪，拜为都。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0009",
+          "shiji-juan-100:span:baina-ia-mirror:p0010",
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "於是上乃釋布罪，拜爲都。",
+        "translation": "”于是皇上就赦免了栾布的罪过，任命他做都尉。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-100:entity:0015",
+            "mention_id": "shiji-juan-100:sentence:0009:mention:001",
+            "start": 7,
+            "status": "candidate",
+            "surface": "燕"
+          },
+          {
+            "end": 13,
+            "entity_id": "shiji-juan-100:entity:0005",
+            "mention_id": "shiji-juan-100:sentence:0009:mention:002",
+            "start": 11,
+            "status": "candidate",
+            "surface": "將軍"
+          },
+          {
+            "end": 69,
+            "entity_id": "shiji-juan-100:entity:0001",
+            "mention_id": "shiji-juan-100:sentence:0009:mention:003",
+            "start": 68,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 83,
+            "entity_id": "shiji-juan-100:entity:0015",
+            "mention_id": "shiji-juan-100:sentence:0009:mention:004",
+            "start": 82,
+            "status": "candidate",
+            "surface": "燕"
+          },
+          {
+            "end": 86,
+            "entity_id": "shiji-juan-100:entity:0015",
+            "mention_id": "shiji-juan-100:sentence:0009:mention:005",
+            "start": 85,
+            "status": "candidate",
+            "surface": "燕"
+          },
+          {
+            "end": 87,
+            "entity_id": "shiji-juan-100:entity:0014",
+            "mention_id": "shiji-juan-100:sentence:0009:mention:006",
+            "start": 86,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "為燕相至將\n軍布稱曰窮困不能辱身下志非人也富貴\n不能快意非賢也於是有德者厚報之有怨\n欒公社景帝中五年薨子賁嗣",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 66,
+          "start": 12
+        },
+        "section_ids": [
+          "shiji-juan-100:chapter:002:section:001"
+        ],
+        "sentence_id": "shiji-juan-100:sentence:0009",
+        "simplified": "尉。孝文时，为燕相，至将军。布乃称曰：「穷困不能辱身下志，非人也；富贵不能快意，非贤也。于是尝有德者厚报之，有怨者必以法灭之。呉（军）［楚］反时，以军功封兪侯，复为燕相。燕齐之闲皆为栾布立社，号曰栾公。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "尉。孝文時，爲燕相，至將軍。布乃稱曰：「窮困不能辱身下志，非人也；富貴不能快意，非賢也。於是嘗有德者厚報之，有怨者必以法滅之。呉（軍）［楚］反時，以軍功封兪侯，復爲燕相。燕齊之閒皆爲欒布立社，號曰欒公。",
+        "translation": "汉文帝的时候，栾布担任燕国国相，又做了将军。栾布曾扬言说：“在自己穷困潦倒的时候，不能辱身降志的，不是好汉；等到了富有显贵的时候，不能称心快意的，也不是贤才。”于是对曾经有恩于自己的人，便优厚地报答他；对有怨仇的人，一定用法律来除掉他。吴、楚七国反叛时，栾布因打仗有功被封为俞侯，又做燕国的国相。燕、齐这些地方都替栾布建造祠庙，叫做栾公社。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "為太常犧牲不\n如今國除\n太史公曰以項羽之氣而季布以勇顯於楚身",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 96,
+          "start": 66
+        },
+        "section_ids": [
+          "shiji-juan-100:chapter:002:section:001"
+        ],
+        "sentence_id": "shiji-juan-100:sentence:0010",
+        "simplified": "社。景帝中五年薨。子贲嗣，为太常，牺牲不如令，国。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011"
+        ],
+        "traditional": "社。景帝中五年薨。子賁嗣，爲太常，犧牲不如令，國。",
+        "translation": "汉景帝中元五年（前145）栾布去世。他的儿子栾贲继承爵位，担任太常，因祭祀所用的牲畜不合法令的规定，封国被废除。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰以項羽之氣而季布以勇顯於楚身\n作覆\n也瓚曰履數也索隱曰案徐氏云\n(\n而下云塞旗則覆爲\n塞旗者數矣可謂壯士然\n是愈於履之與覆者也\n季希欒布停\n---\n被刑戮为人奴而不死何其下也彼必自負其\n材故受辱而不盖欲有所用其未足也故终為\n漢名將賢者誠重其死夫娜妾賤人感慨而自\n殿者\n阳復\n一\n樂布哭彭越趣湯如歸者彼誠知所",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0011-split-01",
+        "simplified": "除。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011",
+          "shiji-juan-100:span:baina-ia-mirror:p0012"
+        ],
+        "traditional": "除。",
+        "translation": "太史公说："
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-100:entity:0016",
+            "mention_id": "shiji-juan-100:sentence:0011-split-02-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-100:entity:0003",
+            "mention_id": "shiji-juan-100:sentence:0011-split-02-person-link-0005",
+            "start": 6,
+            "status": "candidate",
+            "surface": "項羽"
+          },
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-100:entity:0001",
+            "mention_id": "shiji-juan-100:sentence:0011-split-02-person-link-0016",
+            "start": 18,
+            "status": "candidate",
+            "surface": "楚"
+          }
+        ],
+        "raw_ocr": "太史公曰以項羽之氣而季布以勇顯於楚身\n作覆\n也瓚曰履數也索隱曰案徐氏云\n(\n而下云塞旗則覆爲\n塞旗者數矣可謂壯士然\n是愈於履之與覆者也\n季希欒布停\n---\n被刑戮为人奴而不死何其下也彼必自負其\n材故受辱而不盖欲有所用其未足也故终為\n漢名將賢者誠重其死夫娜妾賤人感慨而自\n殿者\n阳復\n一\n樂布哭彭越趣湯如歸者彼誠知所",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0011-split-02",
+        "simplified": "太史公曰：以项羽之气，而季布以勇显于楚，身屦（典）军搴旗者数矣，可谓壮士。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011",
+          "shiji-juan-100:span:baina-ia-mirror:p0012"
+        ],
+        "traditional": "太史公曰：以項羽之氣，而季布以勇顯於楚，身屨（典）軍搴旗者數矣，可謂壯士。",
+        "translation": "以项羽那种气慨，季布靠勇敢在楚地扬名，他亲身消灭敌军，拔取敌人军旗多次，可算得上是好汉了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰以項羽之氣而季布以勇顯於楚身\n作覆\n也瓚曰履數也索隱曰案徐氏云\n(\n而下云塞旗則覆爲\n塞旗者數矣可謂壯士然\n是愈於履之與覆者也\n季希欒布停\n---\n被刑戮为人奴而不死何其下也彼必自負其\n材故受辱而不盖欲有所用其未足也故终為\n漢名將賢者誠重其死夫娜妾賤人感慨而自\n殿者\n阳復\n一\n樂布哭彭越趣湯如歸者彼誠知所",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0011-split-03",
+        "simplified": "然至被刑戮，为人奴而不死，何其下也！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011",
+          "shiji-juan-100:span:baina-ia-mirror:p0012"
+        ],
+        "traditional": "然至被刑戮，爲人奴而不死，何其下也！",
+        "translation": "然而他遭受刑罚，给人做奴仆不肯死去，显得多么卑下啊！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 27,
+            "entity_id": "shiji-juan-100:entity:0004",
+            "mention_id": "shiji-juan-100:sentence:0011-split-04-person-link-0023",
+            "start": 26,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "太史公曰以項羽之氣而季布以勇顯於楚身\n作覆\n也瓚曰履數也索隱曰案徐氏云\n(\n而下云塞旗則覆爲\n塞旗者數矣可謂壯士然\n是愈於履之與覆者也\n季希欒布停\n---\n被刑戮为人奴而不死何其下也彼必自負其\n材故受辱而不盖欲有所用其未足也故终為\n漢名將賢者誠重其死夫娜妾賤人感慨而自\n殿者\n阳復\n一\n樂布哭彭越趣湯如歸者彼誠知所",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0011-split-04",
+        "simplified": "彼必自负其材，故受辱而不羞，欲有所用其未足也，故终为汉名将。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011",
+          "shiji-juan-100:span:baina-ia-mirror:p0012"
+        ],
+        "traditional": "彼必自負其材，故受辱而不羞，欲有所用其未足也，故終爲漢名將。",
+        "translation": "他一定是自负有才能，这才蒙受屈辱而不以为羞耻，以期发挥他未曾施展的才干，所以终于成了汉朝的名将。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰以項羽之氣而季布以勇顯於楚身\n作覆\n也瓚曰履數也索隱曰案徐氏云\n(\n而下云塞旗則覆爲\n塞旗者數矣可謂壯士然\n是愈於履之與覆者也\n季希欒布停\n---\n被刑戮为人奴而不死何其下也彼必自負其\n材故受辱而不盖欲有所用其未足也故终為\n漢名將賢者誠重其死夫娜妾賤人感慨而自\n殿者\n阳復\n一\n樂布哭彭越趣湯如歸者彼誠知所",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0011-split-05",
+        "simplified": "贤者诚重其死。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011",
+          "shiji-juan-100:span:baina-ia-mirror:p0012"
+        ],
+        "traditional": "賢者誠重其死。",
+        "translation": "贤能的人真正能够看重他的死，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰以項羽之氣而季布以勇顯於楚身\n作覆\n也瓚曰履數也索隱曰案徐氏云\n(\n而下云塞旗則覆爲\n塞旗者數矣可謂壯士然\n是愈於履之與覆者也\n季希欒布停\n---\n被刑戮为人奴而不死何其下也彼必自負其\n材故受辱而不盖欲有所用其未足也故终為\n漢名將賢者誠重其死夫娜妾賤人感慨而自\n殿者\n阳復\n一\n樂布哭彭越趣湯如歸者彼誠知所",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0011-split-06",
+        "simplified": "夫婢妾贱人感慨而自杀者，非能勇也，其计划无复之耳。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011",
+          "shiji-juan-100:span:baina-ia-mirror:p0012"
+        ],
+        "traditional": "夫婢妾賤人感慨而自殺者，非能勇也，其計畫無復之耳。",
+        "translation": "至于奴婢、姬妾这些低贱的人因为感愤而自杀的，算不得勇敢，那是因为他们认为再也没有别的办法了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰以項羽之氣而季布以勇顯於楚身\n作覆\n也瓚曰履數也索隱曰案徐氏云\n(\n而下云塞旗則覆爲\n塞旗者數矣可謂壯士然\n是愈於履之與覆者也\n季希欒布停\n---\n被刑戮为人奴而不死何其下也彼必自負其\n材故受辱而不盖欲有所用其未足也故终為\n漢名將賢者誠重其死夫娜妾賤人感慨而自\n殿者\n阳復\n一\n樂布哭彭越趣湯如歸者彼誠知所",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0011-split-07",
+        "simplified": "栾布哭彭越，趣汤如归者，彼诚知所处，不自重其死。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011",
+          "shiji-juan-100:span:baina-ia-mirror:p0012"
+        ],
+        "traditional": "欒布哭彭越，趣湯如歸者，彼誠知所處，不自重其死。",
+        "translation": "栾布痛哭彭越，把赴汤镬就死看得如同回家一样，他真正晓得要死得其所，而不是吝惜自己的生命。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰以項羽之氣而季布以勇顯於楚身\n作覆\n也瓚曰履數也索隱曰案徐氏云\n(\n而下云塞旗則覆爲\n塞旗者數矣可謂壯士然\n是愈於履之與覆者也\n季希欒布停\n---\n被刑戮为人奴而不死何其下也彼必自負其\n材故受辱而不盖欲有所用其未足也故终為\n漢名將賢者誠重其死夫娜妾賤人感慨而自\n殿者\n阳復\n一\n樂布哭彭越趣湯如歸者彼誠知所",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-100:sentence:0011-split-08",
+        "simplified": "虽往古烈士，何以加！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-100:span:baina-ia-mirror:p0011",
+          "shiji-juan-100:span:baina-ia-mirror:p0012"
+        ],
+        "traditional": "雖往古烈士，何以加！",
+        "translation": "即使古代重义轻生的人，又怎么能超过他呢！"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0008/page.webp",
+        "image_sha256": "8be5f262e91c39336da5c9e5336c9f12a2d1e87b8b9c31aa7de5e8fae5b99060",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "raw_text_sha256": "4f9b5561b7bbe7e891665b9d57818e6b36b715dc835940be2fa6a0459acb980f",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0008/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:baina-ia-mirror:p0008",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0009/page.webp",
+        "image_sha256": "c83d1ea0d31130f8ccfdda3a27711d0bbb0ef8c77fa11f42a874def292e7d533",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "raw_text_sha256": "09b01f2a15d4e51449d5f189fb0d9c0039982a9590975b39bfc5350256b3b265",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0009/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:baina-ia-mirror:p0009",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0010/page.webp",
+        "image_sha256": "6187894d50eb0336c444e26307a842a77c81164e3d1ff846e3732632e847ee4f",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "raw_text_sha256": "9a8b4f7afa37746e5f66658c7547d56b53e14943e9d5c7fcc54f9314b9510170",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0010/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:baina-ia-mirror:p0010",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0011/page.webp",
+        "image_sha256": "91a9e398d1e13d901fc5018a3bf0d7c515961352e59b2bc9d43b82074dee8416",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "raw_text_sha256": "cbcbf6043eb25ab5b3eb9f0bf58027e548a8ef8018ef3f8b0d99a4c6adf278bf",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0011/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:baina-ia-mirror:p0011",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0012/page.webp",
+        "image_sha256": "c613b4625b63a2fb21ea983a4174dc927831a117bc37004f071c9d883d217a39",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "raw_text_sha256": "a3bef9ea40b10206291a61e7f278b7ee43c09ece6bff55b1eff9b46067213705",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0012/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:baina-ia-mirror:p0012",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0033/page.webp",
+        "image_sha256": "20639a6e81d0526d10fdbc1d9286d8fa64fa4de6c22d87e3b1c1d5b7d2ed6445",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0033",
+        "raw_text_sha256": "da4cb21d5ce62955e7838152ae41d4458c48f78713ef583f9c42c8fd301c21fe",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0033/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0033",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0034/page.webp",
+        "image_sha256": "71888f7670c78201bcc2a6bc0864222360c3db593b1b82d08c38d5f99f51df0c",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0034",
+        "raw_text_sha256": "beced9ea546a81504501109b1962983b8ffe94eff4ef96042cb328fd8a776a87",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0034/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0034",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0035/page.webp",
+        "image_sha256": "880b6b054281a08e7cc9d4c681e4c4af5a6cb68e51173fadb81ce8521b65b4e0",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0035",
+        "raw_text_sha256": "1ea0422c02d65dab34703b3c1d8c27e3921ed50e1feac29af1450a52a06700f3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0035/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0035",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0036/page.webp",
+        "image_sha256": "deb14ced5aaada626c7b315102026d5c6d84a14994a7da8d08d8763c4ca10ebd",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0036",
+        "raw_text_sha256": "11579a61861e2cf33b62aca1d800f9c139a0b7dbe9a33bcdcc6ebd022f9bdb6d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0036/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0036",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0037/page.webp",
+        "image_sha256": "9a12438dd2da9c17fa5a033c3df912103da32c90c0027950aa78c33958070a3c",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0037",
+        "raw_text_sha256": "6e915b4f75c75c242b03b030842832e49295b060f43e0ce9e4ad20a604e96573",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0037/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0037",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0038/page.webp",
+        "image_sha256": "32d619b4a8cfcc7ef6a5e0838a793dd21d81b6a3e34db5d1786b12fe9aed1a24",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0038",
+        "raw_text_sha256": "c035dd6545ad6d8a0255673f6fc8b7348ce7705c67931280238400a153e6c8d9",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0038/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-100:span:siku-quanshu-ia-zju:p0038",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《季布欒布列傳》欒布：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "栾布",
+    "title_traditional": "欒布"
+  },
+  "chapter_id": "shiji-juan-100:chapter:002",
+  "chapter_sha256": "35a852268dc42f68aa3a9e1066112e4af0bfa2d653c9dd91a6a3952b15fa2712",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-314cf98dd492122fd373",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "將軍",
+      "source_ref_count": 456,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0019"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-29c445773e5c990909d2",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji-juan-100:span:baina-ia-mirror:p0011",
+        "shiji-juan-100:span:baina-ia-mirror:p0012",
+        "volume-input-100-ea73be93c2e744f1"
+      ],
+      "summary": "依据冻结《史记》卷100实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-xiangyu",
+      "fact_count": 19,
+      "facts": [
+        {
+          "confidence": 0.93,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-7f348af0e311b745",
+            "source-wiki-0579f932f9b7a66c2afe"
+          ],
+          "status": "confirmed",
+          "value": "项羽"
+        },
+        {
+          "confidence": 0.91,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-0579f932f9b7a66c2afe"
+          ],
+          "status": "confirmed",
+          "value": "项羽"
+        },
+        {
+          "confidence": 0.9,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-6430f14364d3da77",
+            "source-wiki-0579f932f9b7a66c2afe"
+          ],
+          "status": "confirmed",
+          "value": "项羽"
+        },
+        {
+          "confidence": 0.9,
+          "field": "canonical_name",
+          "note": "仅记录本批规范页标题对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-2ff1dd42c2d15fee",
+            "source-wiki-0579f932f9b7a66c2afe"
+          ],
+          "status": "confirmed_candidate",
+          "value": "项羽"
+        },
+        {
+          "confidence": 0.9,
+          "field": "canonical_name",
+          "note": "仅记录本批规范页标题对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-5c6cc15b604cea8a",
+            "source-wiki-0579f932f9b7a66c2afe"
+          ],
+          "status": "confirmed_candidate",
+          "value": "项羽"
+        },
+        {
+          "confidence": 0.9,
+          "field": "identity",
+          "note": "Reused passed Xiangyu page and frozen package context.",
+          "source_ref_ids": [
+            "input-85638427c0602628",
+            "source-wiki-0579f932f9b7a66c2afe"
+          ],
+          "status": "confirmed_candidate",
+          "value": "项羽为秦末楚汉时期的军事、政治人物，通常称西楚霸王。"
+        },
+        {
+          "confidence": 0.91,
+          "field": "passage_aliases",
+          "note": "仅记录本包正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-0579f932f9b7a66c2afe"
+          ],
+          "status": "confirmed",
+          "value": [
+            "項王",
+            "項羽"
+          ]
+        },
+        {
+          "confidence": 0.9,
+          "field": "passage_aliases",
+          "note": "仅记录冻结输入正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-2ff1dd42c2d15fee",
+            "source-wiki-0579f932f9b7a66c2afe"
+          ],
+          "status": "confirmed_candidate",
+          "value": [
+            "項王",
+            "項羽"
+          ]
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "项羽",
+      "source_ref_count": 79,
+      "source_ref_ids": [
+        "input-24756319c2345353",
+        "input-2ff1dd42c2d15fee",
+        "input-3b0d28873fa886da",
+        "input-5c6cc15b604cea8a",
+        "input-6430f14364d3da77",
+        "input-6c5e1fb7558eb102",
+        "input-7f348af0e311b745",
+        "input-85638427c0602628"
+      ],
+      "summary": "秦末楚地军事与政治人物，西楚建立者；维基条目称名籍、字羽，为项燕之孙、项梁之侄。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-f3e2433ef9ca89de",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "燕",
+      "source_ref_count": 286,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0051",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0052",
+        "shiji--baina-ia-mirror--3719efec2d54--p0052",
+        "shiji--baina-ia-mirror--3719efec2d54--p0059",
+        "shiji--baina-ia-mirror--3719efec2d54--p0060"
+      ],
+      "summary": "依据冻结《史记》卷34实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-100:entity:0001",
+      "mention_count": 14,
+      "mention_ids": [
+        "shiji-juan-100:sentence:0001:mention:001",
+        "shiji-juan-100:sentence:0001:mention:002",
+        "shiji-juan-100:sentence:0004:mention:001",
+        "shiji-juan-100:sentence:0004:mention:004",
+        "shiji-juan-100:sentence:0004:mention:005",
+        "shiji-juan-100:sentence:0004:mention:006",
+        "shiji-juan-100:sentence:0004:mention:007",
+        "shiji-juan-100:sentence:0006:mention:001",
+        "shiji-juan-100:sentence:0008:mention:005",
+        "shiji-juan-100:sentence:0008:mention:006",
+        "shiji-juan-100:sentence:0008:mention:009",
+        "shiji-juan-100:sentence:0009:mention:003",
+        "shiji-juan-100:sentence:0011:mention:003",
+        "shiji-juan-100:sentence:0012:mention:001"
+      ],
+      "sentence_id": "shiji-juan-100:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0013"
+      ],
+      "source_span_ids": [
+        "shiji-juan-100:span:baina-ia-mirror:p0002",
+        "shiji-juan-100:span:baina-ia-mirror:p0003",
+        "shiji-juan-100:span:baina-ia-mirror:p0006",
+        "shiji-juan-100:span:baina-ia-mirror:p0007",
+        "shiji-juan-100:span:baina-ia-mirror:p0008",
+        "shiji-juan-100:span:baina-ia-mirror:p0009",
+        "shiji-juan-100:span:baina-ia-mirror:p0010",
+        "shiji-juan-100:span:baina-ia-mirror:p0011",
+        "shiji-juan-100:span:baina-ia-mirror:p0012",
+        "shiji-juan-100:span:baina-ia-mirror:p0013"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-100:entity:0003",
+      "mention_count": 4,
+      "mention_ids": [
+        "shiji-juan-100:sentence:0001:mention:004",
+        "shiji-juan-100:sentence:0001:mention:009",
+        "shiji-juan-100:sentence:0006:mention:002",
+        "shiji-juan-100:sentence:0011:mention:002"
+      ],
+      "sentence_id": "shiji-juan-100:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012"
+      ],
+      "source_span_ids": [
+        "shiji-juan-100:span:baina-ia-mirror:p0002",
+        "shiji-juan-100:span:baina-ia-mirror:p0003",
+        "shiji-juan-100:span:baina-ia-mirror:p0007",
+        "shiji-juan-100:span:baina-ia-mirror:p0008",
+        "shiji-juan-100:span:baina-ia-mirror:p0011",
+        "shiji-juan-100:span:baina-ia-mirror:p0012"
+      ],
+      "status": "candidate",
+      "surface": "項羽",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-100:entity:0004",
+      "mention_count": 8,
+      "mention_ids": [
+        "shiji-juan-100:sentence:0001:mention:005",
+        "shiji-juan-100:sentence:0001:mention:010",
+        "shiji-juan-100:sentence:0007:mention:005",
+        "shiji-juan-100:sentence:0008:mention:002",
+        "shiji-juan-100:sentence:0008:mention:004",
+        "shiji-juan-100:sentence:0008:mention:007",
+        "shiji-juan-100:sentence:0008:mention:008",
+        "shiji-juan-100:sentence:0011:mention:004"
+      ],
+      "sentence_id": "shiji-juan-100:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012"
+      ],
+      "source_span_ids": [
+        "shiji-juan-100:span:baina-ia-mirror:p0002",
+        "shiji-juan-100:span:baina-ia-mirror:p0003",
+        "shiji-juan-100:span:baina-ia-mirror:p0008",
+        "shiji-juan-100:span:baina-ia-mirror:p0009",
+        "shiji-juan-100:span:baina-ia-mirror:p0010",
+        "shiji-juan-100:span:baina-ia-mirror:p0011",
+        "shiji-juan-100:span:baina-ia-mirror:p0012"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-100:entity:0005",
+      "mention_count": 5,
+      "mention_ids": [
+        "shiji-juan-100:sentence:0001:mention:006",
+        "shiji-juan-100:sentence:0001:mention:007",
+        "shiji-juan-100:sentence:0002:mention:004",
+        "shiji-juan-100:sentence:0004:mention:003",
+        "shiji-juan-100:sentence:0009:mention:002"
+      ],
+      "sentence_id": "shiji-juan-100:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "source_span_ids": [
+        "shiji-juan-100:span:baina-ia-mirror:p0002",
+        "shiji-juan-100:span:baina-ia-mirror:p0003",
+        "shiji-juan-100:span:baina-ia-mirror:p0004",
+        "shiji-juan-100:span:baina-ia-mirror:p0006",
+        "shiji-juan-100:span:baina-ia-mirror:p0007",
+        "shiji-juan-100:span:baina-ia-mirror:p0011"
+      ],
+      "status": "candidate",
+      "surface": "將軍",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-100:entity:0014",
+      "mention_count": 4,
+      "mention_ids": [
+        "shiji-juan-100:sentence:0007:mention:001",
+        "shiji-juan-100:sentence:0008:mention:001",
+        "shiji-juan-100:sentence:0008:mention:003",
+        "shiji-juan-100:sentence:0009:mention:006"
+      ],
+      "sentence_id": "shiji-juan-100:sentence:0007",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "source_span_ids": [
+        "shiji-juan-100:span:baina-ia-mirror:p0008",
+        "shiji-juan-100:span:baina-ia-mirror:p0009",
+        "shiji-juan-100:span:baina-ia-mirror:p0010",
+        "shiji-juan-100:span:baina-ia-mirror:p0011"
+      ],
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-100:entity:0015",
+      "mention_count": 7,
+      "mention_ids": [
+        "shiji-juan-100:sentence:0007:mention:002",
+        "shiji-juan-100:sentence:0007:mention:003",
+        "shiji-juan-100:sentence:0007:mention:004",
+        "shiji-juan-100:sentence:0007:mention:006",
+        "shiji-juan-100:sentence:0009:mention:001",
+        "shiji-juan-100:sentence:0009:mention:004",
+        "shiji-juan-100:sentence:0009:mention:005"
+      ],
+      "sentence_id": "shiji-juan-100:sentence:0007",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "source_span_ids": [
+        "shiji-juan-100:span:baina-ia-mirror:p0008",
+        "shiji-juan-100:span:baina-ia-mirror:p0009",
+        "shiji-juan-100:span:baina-ia-mirror:p0011"
+      ],
+      "status": "candidate",
+      "surface": "燕",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-100:entity:0016",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-100:sentence:0011:mention:001"
+      ],
+      "sentence_id": "shiji-juan-100:sentence:0011",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012"
+      ],
+      "source_span_ids": [
+        "shiji-juan-100:span:baina-ia-mirror:p0011",
+        "shiji-juan-100:span:baina-ia-mirror:p0012"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "171bf56aa1c681d662c7ff1e6deb52073e412dc6b9c1aaf17929fef52bc2ba6f",
+    "volume_runtime_sha256": "7e7bf21680262f273b2634f8374f29e5689329a297443634a7b341628ef68661"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-100:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "季布者，楚人也。",
+          "preview_traditional": "季布者，楚人也。",
+          "title_simplified": "季布",
+          "title_traditional": "季布"
+        },
+        {
+          "chapter_id": "shiji-juan-100:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "栾布者，梁人也。",
+          "preview_traditional": "欒布者，梁人也。",
+          "title_simplified": "栾布",
+          "title_traditional": "欒布"
+        },
+        {
+          "chapter_id": "shiji-juan-100:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "季布、季心，有声梁、楚。百金然诺，十万致距。出守…",
+          "preview_traditional": "季布、季心，有聲梁、楚。百金然諾，十萬致距。出守…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "季布者，楚人也。",
+      "preview_traditional": "季布者，楚人也。",
+      "volume_title_simplified": "季布栾布列传",
+      "volume_title_traditional": "季布欒布列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 100,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "季布栾布列传",
+    "title_traditional": "季布欒布列傳",
+    "volume_id": "shiji-juan-100",
+    "work_type": "biography"
+  }
+}

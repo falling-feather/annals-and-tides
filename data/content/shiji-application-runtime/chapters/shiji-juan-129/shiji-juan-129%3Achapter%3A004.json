@@ -1,0 +1,654 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-129:chapter:004",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-129:sentence:0038"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [],
+          "raw_ocr": "浅方張里撃鐘此皆誠壹之所致由是觀\n貨殖\n---\n之富無經业則貨無常主能者幅淡不肖者瓦\n解千金之家比一都之君巨萬者乃與王者同\n樂豈所謂素封者邪非也\n索隱述聲曰",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-129:chapter:004:section:commentary-migrated-001"
+          ],
+          "sentence_id": "shiji-juan-129:sentence:0038",
+          "simplified": "由是观之，富无经业，则货无常主，能者辐凑，不肖者瓦解。千金之家比一都之君，巨万者乃与王者同乐。岂所谓「素封」者邪？非也？索隐述赞】",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-129:span:baina-ia-mirror:p0114",
+            "shiji-juan-129:span:baina-ia-mirror:p0115"
+          ],
+          "traditional": "由是觀之，富無經業，則貨無常主，能者輻湊，不肖者瓦解。千金之家比一都之君，巨萬者乃與王者同樂。豈所謂「素封」者邪？非也？索隱述贊】",
+          "translation": "精打细算、勤劳节俭，是发财致富的正路，但想要致富的人还必须出奇制胜。种田务农是笨重的行业，而秦杨却*它成为一州的首富。盗墓本来是犯法的勾当，而田叔却*它起家。赌博本来是恶劣的行径，而桓发却*它致富。行走叫卖是男子汉的卑鄙行业，而雍乐成却*它发财。贩卖油脂是耻辱的行当，而雍伯*它挣到了千金。卖水浆本是小本生意，而张氏*它赚了一千万钱。磨刀本是小手艺，而郅氏*它富到列鼎而食。卖羊肚儿本是微不足道的事，而浊氏*它富至车马成行。给马治病是浅薄的小术，而张里*它富到击钟佐食。这些人都是由于心志专一而致富的。"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "由是观之，富无经业，则货无常主，能者辐凑，不肖者…",
+        "preview_traditional": "由是觀之，富無經業，則貨無常主，能者輻湊，不肖者…",
+        "sentence_ids": [
+          "shiji-juan-129:sentence:0038"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-129:chapter:004:section:002",
+          "preview_simplified": "货殖之利，工商是营。废居善积，倚巿邪赢。白圭富国…",
+          "preview_traditional": "貨殖之利，工商是營。廢居善積，倚巿邪贏。白圭富國…",
+          "sentence_ids": [
+            "shiji-juan-129:sentence:0039"
+          ],
+          "source_span_ids": [
+            "shiji-juan-129:span:baina-ia-mirror:p0115",
+            "shiji-juan-129:span:baina-ia-mirror:p0116"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-129:chapter:004:section:commentary-migrated-001",
+          "preview_simplified": "由是观之，富无经业，则货无常主，能者辐凑，不肖者…",
+          "preview_traditional": "由是觀之，富無經業，則貨無常主，能者輻湊，不肖者…",
+          "sentence_ids": [
+            "shiji-juan-129:sentence:0038"
+          ],
+          "source_span_ids": [
+            "shiji-juan-129:span:baina-ia-mirror:p0114",
+            "shiji-juan-129:span:baina-ia-mirror:p0115"
+          ],
+          "title_simplified": "注文（迁移）",
+          "title_traditional": "注文（遷移）"
+        }
+      ],
+      "preview_simplified": "货殖之利，工商是营。废居善积，倚巿邪赢。白圭富国…",
+      "preview_traditional": "貨殖之利，工商是營。廢居善積，倚巿邪贏。白圭富國…",
+      "title_simplified": "总结",
+      "title_traditional": "總結"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-129.json",
+        "sha256": "3e513f2bb2e321cfb9e519116b68200d27a243a8f052477233aa91091f3cf9da"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-place-1ef7309a44f2d8e5c6c6"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-01f23aa45cb4996382889c04"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "货殖之利，工商是营。废居善积，倚巿邪赢。白圭富国…",
+        "preview_traditional": "貨殖之利，工商是營。廢居善積，倚巿邪贏。白圭富國…",
+        "section_id": "shiji-juan-129:chapter:004:section:002",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-129:sentence:0039"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0115",
+          "shiji-juan-129:span:baina-ia-mirror:p0116"
+        ],
+        "title_simplified": "正文",
+        "title_traditional": "正文"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-129:sentence:0038"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-129:chapter:004:section:commentary-migrated-001",
+        "section_type": "注文",
+        "sentence_ids": [
+          "shiji-juan-129:sentence:0038"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0114",
+          "shiji-juan-129:span:baina-ia-mirror:p0115"
+        ],
+        "title_simplified": "注文（迁移）",
+        "title_traditional": "注文（遷移）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [],
+        "raw_ocr": "浅方張里撃鐘此皆誠壹之所致由是觀\n貨殖\n---\n之富無經业則貨無常主能者幅淡不肖者瓦\n解千金之家比一都之君巨萬者乃與王者同\n樂豈所謂素封者邪非也\n索隱述聲曰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-129:chapter:004:section:commentary-migrated-001"
+        ],
+        "sentence_id": "shiji-juan-129:sentence:0038",
+        "simplified": "由是观之，富无经业，则货无常主，能者辐凑，不肖者瓦解。千金之家比一都之君，巨万者乃与王者同乐。岂所谓「素封」者邪？非也？索隐述赞】",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0114",
+          "shiji-juan-129:span:baina-ia-mirror:p0115"
+        ],
+        "traditional": "由是觀之，富無經業，則貨無常主，能者輻湊，不肖者瓦解。千金之家比一都之君，巨萬者乃與王者同樂。豈所謂「素封」者邪？非也？索隱述贊】",
+        "translation": "精打细算、勤劳节俭，是发财致富的正路，但想要致富的人还必须出奇制胜。种田务农是笨重的行业，而秦杨却*它成为一州的首富。盗墓本来是犯法的勾当，而田叔却*它起家。赌博本来是恶劣的行径，而桓发却*它致富。行走叫卖是男子汉的卑鄙行业，而雍乐成却*它发财。贩卖油脂是耻辱的行当，而雍伯*它挣到了千金。卖水浆本是小本生意，而张氏*它赚了一千万钱。磨刀本是小手艺，而郅氏*它富到列鼎而食。卖羊肚儿本是微不足道的事，而浊氏*它富至车马成行。给马治病是浅薄的小术，而张里*它富到击钟佐食。这些人都是由于心志专一而致富的。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 48,
+            "entity_id": "shiji-juan-129:entity:0002",
+            "mention_id": "shiji-juan-129:sentence:0039:mention:001",
+            "start": 47,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "工商是營麻居善横\n货殖之利\n白圭富國計然疆兵\n倚市邪赢\n保参朝請\n女築懷清素封千戸\n卓鄭齊名",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 101,
+          "start": 55
+        },
+        "section_ids": [
+          "shiji-juan-129:chapter:004:section:002"
+        ],
+        "sentence_id": "shiji-juan-129:sentence:0039",
+        "simplified": "货殖之利，工商是营。废居善积，倚巿邪赢。白圭富国，计然强兵。倮参朝请，女筑怀清。素封千户，卓郑齐名。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0115",
+          "shiji-juan-129:span:baina-ia-mirror:p0116"
+        ],
+        "traditional": "貨殖之利，工商是營。廢居善積，倚巿邪贏。白圭富國，計然強兵。倮參朝請，女築懷清。素封千戶，卓鄭齊名。",
+        "translation": "由此看来，致富并不*固定的行业，而财货也没有一定的主人，有本领的人能够集聚财货，没有本领的人则会破败家财。有千金的人家可以比得上一个都会的封君，有巨万家财的富翁便能同国君一样的享乐。这是否所谓的“素封”者？难道不是吗？"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0114/page.webp",
+        "image_sha256": "c1250e7de182e1e1c95772ee45f1a2861eeec451d1425a86c2c22d74b381e14d",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0114",
+        "raw_text_sha256": "d546fc01b7ce1547219d3160d1a8f20e303b2f2e8fa2e0d9351d4baf0335eeed",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0114/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:baina-ia-mirror:p0114",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0115/page.webp",
+        "image_sha256": "13c8c0f25ae3ab1793a6a729d52e91e104afe390de5e0d21ec8954168caf90ee",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0115",
+        "raw_text_sha256": "639f31603e05782b4ba76ece8d3b9a7a0843d8db4bde3749c81ef001fc436e0e",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0115/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:baina-ia-mirror:p0115",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0116/page.webp",
+        "image_sha256": "817f029fdd3cbab36cea645a331a33c6ea5a4bddf0c76b6e7fe97e1df470e17c",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0116",
+        "raw_text_sha256": "ebb15c6bf8a76d51dc263cd0512ad68342bacd523adf5d5a0c2a10e5d8d4fe48",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0116/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:baina-ia-mirror:p0116",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0111/page.webp",
+        "image_sha256": "9d43b9fc9aea40be0215273b4cb80e3f8aa756eb4980e9c0abcbde0ded743607",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0111",
+        "raw_text_sha256": "cc56e067d50a94f5810234ce8cb14ba3c9dab025261705dd9ec45befad313a8a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0111/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0111",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0112/page.webp",
+        "image_sha256": "b50e7721549ca6e0a4d6f8e0133f197666012dcf0e1422ba6f5aeb3a3f8ce941",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0112",
+        "raw_text_sha256": "61632232a171d4ddd7770c2bc000bff85fecc7f2248a458b0b3c6c4a7c3be1db",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0112/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0112",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0113/page.webp",
+        "image_sha256": "fe944fe68498055428c8edb99959a40c694a4ef19f988f8ca72e5d8eb6db0662",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0113",
+        "raw_text_sha256": "d02a49504ac766135124778961ed84834df42a65565d831050827257a48ea673",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0113/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0113",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0114/page.webp",
+        "image_sha256": "3a3591e07e0ca1594247913d323fa04182772c79934b48d19d1aff4c06011e77",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0114",
+        "raw_text_sha256": "0543ff1c0270eda3053b26b9cce50f81160357f6d50a099956b2dea1ae3baa6d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0114/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0114",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0115/page.webp",
+        "image_sha256": "30cf83df87e6c17be18222170183bdcb3ed7f879b8a61d5b9e8a88da9a28bde0",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0115",
+        "raw_text_sha256": "9e5fcd0cce6cd29e3dacbcfc6bcdaf03fac5cc5219784ea7c16be89089b5765c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0115/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0115",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0116/page.webp",
+        "image_sha256": "3fef1b260575a1c8fe2720f63614e3c7ce34807f9f5d9a4f660cfcbef90947df",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0116",
+        "raw_text_sha256": "c77fff734a4ab742e5ff9af4890a40fa914ad4dc16fb6ba47294fcc87e824d8a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0116/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0116",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0117/page.webp",
+        "image_sha256": "0a34c1c40a65d43c610c22a0f1147b6dd8efd874afcd6f2aacad890cba01b14b",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0117",
+        "raw_text_sha256": "58f4b1c5556c2b1ce93337a67b7509898463c101f2d1191e36839af2df5b7ed4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0117/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0117",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0118/page.webp",
+        "image_sha256": "cabca69ed1f32dc4f67a16390c02cb94555e247f7c783a1deff919c51f7cbc1a",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0118",
+        "raw_text_sha256": "21bba3ec413c15a083ecb96f622a1a3b47a9b77d3a424fee327ecb4a1fe45b3a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0118/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0118",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0119/page.webp",
+        "image_sha256": "3ce87b9c07f4c828668ff828bca4c304ed7f1384aeaa8fefd6b07f4d73184951",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0119",
+        "raw_text_sha256": "902dbbbf31c7bca771fdfc790c1ecf01e504f2e52244be3066eed8b374d5b823",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0119/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0119",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0120/page.webp",
+        "image_sha256": "98ba52e5c3150562fc1047e7c9c319ee148767bf201dbcf79512212fae4c5290",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0120",
+        "raw_text_sha256": "ef8094f1e96a340e8430c16712b7034e5e9e277c3eb8e3b5ee6d2c26c810c616",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0120/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0120",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0121/page.webp",
+        "image_sha256": "f58cb69565f73fb61d0e2c1cf79fcbb30c38d69feee6ec5eeae543afb87b3917",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0121",
+        "raw_text_sha256": "b4eb78f9f83a3409833da54b57da92e57acbf64a5cb755397bf265e51e271f76",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0121/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0121",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0122/page.webp",
+        "image_sha256": "5cc0bfc2b224a749d74f07788d7e70740e2aaa0f10456db588cc9993acf3a924",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0122",
+        "raw_text_sha256": "77e3f1a24e83e0c69c18da596135e600295ce3ba07c328fd8db1d47207d440f6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0122/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0122",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0123/page.webp",
+        "image_sha256": "dae5120c431ef91ce4a1d4dd05055ff5385effa8da2312a41ab5dd27d07ecfe0",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0123",
+        "raw_text_sha256": "807d3a5eeb2b15d5d85942de4e9a6ca902f5cdfe38011b83b55583ed882a7a3d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0123/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0123",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0124/page.webp",
+        "image_sha256": "21e8612a9c7c07ff617d55fa428e0bd54f5416114d45fc0eec46591ef42143f4",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0124",
+        "raw_text_sha256": "4bd70b0d2a269ead661fff9c37498a0886152d5f3d637f608de0ae451472d833",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0124/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0124",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《貨殖列傳》總結：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "总结",
+    "title_traditional": "總結"
+  },
+  "chapter_id": "shiji-juan-129:chapter:004",
+  "chapter_sha256": "ef43eb75a352414eab31a47f06081ec9e866bb3aa9617483692487d33d5bc1f2",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-129:entity:0002",
+      "mention_count": 16,
+      "mention_ids": [
+        "shiji-juan-129:sentence:0002:mention:002",
+        "shiji-juan-129:sentence:0004:mention:001",
+        "shiji-juan-129:sentence:0004:mention:002",
+        "shiji-juan-129:sentence:0004:mention:004",
+        "shiji-juan-129:sentence:0006:mention:001",
+        "shiji-juan-129:sentence:0007:mention:001",
+        "shiji-juan-129:sentence:0013:mention:009",
+        "shiji-juan-129:sentence:0014:mention:002",
+        "shiji-juan-129:sentence:0014:mention:004",
+        "shiji-juan-129:sentence:0015:mention:001",
+        "shiji-juan-129:sentence:0019:mention:002",
+        "shiji-juan-129:sentence:0023:mention:003",
+        "shiji-juan-129:sentence:0025:mention:005",
+        "shiji-juan-129:sentence:0031:mention:001",
+        "shiji-juan-129:sentence:0032:mention:002",
+        "shiji-juan-129:sentence:0039:mention:001"
+      ],
+      "sentence_id": "shiji-juan-129:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0075",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0076",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0078",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0081",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0082",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0083",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0091",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0092",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0093",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0094",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0096",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0097",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0099",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0103",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0104",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0109",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0110",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0115"
+      ],
+      "source_span_ids": [
+        "shiji-juan-129:span:baina-ia-mirror:p0075",
+        "shiji-juan-129:span:baina-ia-mirror:p0076",
+        "shiji-juan-129:span:baina-ia-mirror:p0078",
+        "shiji-juan-129:span:baina-ia-mirror:p0079",
+        "shiji-juan-129:span:baina-ia-mirror:p0081",
+        "shiji-juan-129:span:baina-ia-mirror:p0082",
+        "shiji-juan-129:span:baina-ia-mirror:p0083",
+        "shiji-juan-129:span:baina-ia-mirror:p0084",
+        "shiji-juan-129:span:baina-ia-mirror:p0091",
+        "shiji-juan-129:span:baina-ia-mirror:p0092",
+        "shiji-juan-129:span:baina-ia-mirror:p0093",
+        "shiji-juan-129:span:baina-ia-mirror:p0094",
+        "shiji-juan-129:span:baina-ia-mirror:p0095",
+        "shiji-juan-129:span:baina-ia-mirror:p0096",
+        "shiji-juan-129:span:baina-ia-mirror:p0097",
+        "shiji-juan-129:span:baina-ia-mirror:p0099",
+        "shiji-juan-129:span:baina-ia-mirror:p0100",
+        "shiji-juan-129:span:baina-ia-mirror:p0103",
+        "shiji-juan-129:span:baina-ia-mirror:p0104",
+        "shiji-juan-129:span:baina-ia-mirror:p0105",
+        "shiji-juan-129:span:baina-ia-mirror:p0109",
+        "shiji-juan-129:span:baina-ia-mirror:p0110",
+        "shiji-juan-129:span:baina-ia-mirror:p0115",
+        "shiji-juan-129:span:baina-ia-mirror:p0116"
+      ],
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "e722f2d32a4f4b8ab83439c4b2951065bb14e40945aa4af26037886db70ba2fa",
+    "volume_runtime_sha256": "9df03da0df9e34d6af3a7b95a59d15c7f40bf8bba6c6d39bc39befa73d800d78"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-129:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "老子曰：「至治之极，邻国相望，鸡狗之声相闻，民各…",
+          "preview_traditional": "老子曰：「至治之極，鄰國相望，雞狗之聲相聞，民各…",
+          "title_simplified": "序言",
+          "title_traditional": "序言"
+        },
+        {
+          "chapter_id": "shiji-juan-129:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "周书》曰：「农不出则乏其食，工不出则乏其事，商不…",
+          "preview_traditional": "周書》曰：「農不出則乏其食，工不出則乏其事，商不…",
+          "title_simplified": "周朝",
+          "title_traditional": "周朝"
+        },
+        {
+          "chapter_id": "shiji-juan-129:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "汉兴，海内为一，开关梁，弛山泽之禁，是以富商大贾…",
+          "preview_traditional": "漢興，海內為一，開關梁，弛山澤之禁，是以富商大賈…",
+          "title_simplified": "汉朝",
+          "title_traditional": "漢朝"
+        },
+        {
+          "chapter_id": "shiji-juan-129:chapter:004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "由是观之，富无经业，则货无常主，能者辐凑，不肖者…",
+            "preview_traditional": "由是觀之，富無經業，則貨無常主，能者輻湊，不肖者…",
+            "sentence_ids": [
+              "shiji-juan-129:sentence:0038"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "货殖之利，工商是营。废居善积，倚巿邪赢。白圭富国…",
+          "preview_traditional": "貨殖之利，工商是營。廢居善積，倚巿邪贏。白圭富國…",
+          "title_simplified": "总结",
+          "title_traditional": "總結"
+        }
+      ],
+      "preview_simplified": "老子曰：「至治之极，邻国相望，鸡狗之声相闻，民各…",
+      "preview_traditional": "老子曰：「至治之極，鄰國相望，雞狗之聲相聞，民各…",
+      "volume_title_simplified": "货殖列传",
+      "volume_title_traditional": "貨殖列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 129,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "货殖列传",
+    "title_traditional": "貨殖列傳",
+    "volume_id": "shiji-juan-129",
+    "work_type": "biography"
+  }
+}

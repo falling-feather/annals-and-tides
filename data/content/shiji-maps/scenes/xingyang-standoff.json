@@ -1,0 +1,1155 @@
+{
+  "schema_version": "shihai.shiji-map-scene.v1",
+  "scene_id": "shiji-map-xingyang-standoff",
+  "title": "荥阳相持至鸿沟议和",
+  "summary": "以《项羽本纪》双版本串联甬道、急围、相守、广武与鸿沟议和；底图采用约 30 米 SRTM 高程生成的真实地形晕渲，并在其上播放有明确免责声明的叙事动画。",
+  "volume_refs": [
+    "shiji-juan-007"
+  ],
+  "publication": {
+    "ai_status": "AI初筛完成",
+    "human_status": "待检查",
+    "updated_at": "2026-08-25T00:00:00+08:00"
+  },
+  "render_ready": true,
+  "render_mode": "terrain_narrative",
+  "readiness_reason": "SRTM 高程、Natural Earth 现代河流、裁切资产哈希、四幕正文锚点与用途限制均已登记；地形是真实物理地理，叙事线、围城环和鸿沟色带均明确标为非测量性示意。",
+  "valid_time": {
+    "original_label": "漢之三年至其後相守數月",
+    "proleptic_year_start": null,
+    "proleptic_year_end": null,
+    "precision": "纪年原文与相对历时；未在本批强行换算公历年",
+    "confidence": "high",
+    "source_ids": [
+      "shiji-reader-packages-xiangyu-0006-0012"
+    ]
+  },
+  "source_ids": [
+    "shiji-reader-packages-xiangyu-0006-0012",
+    "tgaz-api-docs",
+    "tgaz-xingyang-hvd-44385",
+    "tgaz-chenggao-hvd-82439",
+    "tgaz-query-audit-2026-08-25",
+    "chgis-database-design",
+    "wikibase-coordinate-model",
+    "wikidata-Q10913540-guxing",
+    "wikidata-Q841965-hulao",
+    "nasa-srtmgl1-v003",
+    "aws-terrain-tiles-srtm-skadi",
+    "natural-earth-rivers-10m"
+  ],
+  "text_anchors": [
+    {
+      "anchor_id": "xingyang-corridor-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0009.json",
+      "package_git_blob_oid": "e57a776ca68c6be51b6385352985302c08b95d69",
+      "package_sha256": "0e93b7bc8c21bc132d3c7c9a6ebee57a4470bf5e22c71d3b60d4510c7a6f5b69",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "漢軍滎陽築甬道屬",
+      "excerpt_sha256": "b169558f5e0ac3dd7100de6d37f62780fd99c4c2c5c0a2712d6abbc49880998c",
+      "range": [
+        76,
+        84
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-corridor-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0009.json",
+      "package_git_blob_oid": "e57a776ca68c6be51b6385352985302c08b95d69",
+      "package_sha256": "0e93b7bc8c21bc132d3c7c9a6ebee57a4470bf5e22c71d3b60d4510c7a6f5b69",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "漢軍滎陽築甬道屬",
+      "excerpt_sha256": "b169558f5e0ac3dd7100de6d37f62780fd99c4c2c5c0a2712d6abbc49880998c",
+      "range": [
+        74,
+        82
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-year-three-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0009.json",
+      "package_git_blob_oid": "e57a776ca68c6be51b6385352985302c08b95d69",
+      "package_sha256": "0e93b7bc8c21bc132d3c7c9a6ebee57a4470bf5e22c71d3b60d4510c7a6f5b69",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "漢之三年項王數侵奪漢甬道",
+      "excerpt_sha256": "62561542e3f71a8a3efed608b7e52c2079ed3f55e732abfca8006bf40ad67d78",
+      "range": [
+        92,
+        104
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-year-three-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0009.json",
+      "package_git_blob_oid": "e57a776ca68c6be51b6385352985302c08b95d69",
+      "package_sha256": "0e93b7bc8c21bc132d3c7c9a6ebee57a4470bf5e22c71d3b60d4510c7a6f5b69",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "漢之三年項王數侵奪漢甬道",
+      "excerpt_sha256": "62561542e3f71a8a3efed608b7e52c2079ed3f55e732abfca8006bf40ad67d78",
+      "range": [
+        89,
+        101
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-siege-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0009.json",
+      "package_git_blob_oid": "e57a776ca68c6be51b6385352985302c08b95d69",
+      "package_sha256": "0e93b7bc8c21bc132d3c7c9a6ebee57a4470bf5e22c71d3b60d4510c7a6f5b69",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "項王乃與范增急圍滎陽",
+      "excerpt_sha256": "c93374ecc5096ecc98dcfc1a4dd0d5cf5ca6e9efded38ee6fd16cea26be03ae3",
+      "range": [
+        141,
+        151
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-siege-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0009.json",
+      "package_git_blob_oid": "e57a776ca68c6be51b6385352985302c08b95d69",
+      "package_sha256": "0e93b7bc8c21bc132d3c7c9a6ebee57a4470bf5e22c71d3b60d4510c7a6f5b69",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "項王乃與范增急圍滎陽",
+      "excerpt_sha256": "c93374ecc5096ecc98dcfc1a4dd0d5cf5ca6e9efded38ee6fd16cea26be03ae3",
+      "range": [
+        139,
+        149
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-months-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "相守數月",
+      "excerpt_sha256": "34489e7890f45e0e76b48ee10effa27184c6facb550303cc682c74b1d55b5849",
+      "range": [
+        0,
+        4
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-months-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "相守數月",
+      "excerpt_sha256": "34489e7890f45e0e76b48ee10effa27184c6facb550303cc682c74b1d55b5849",
+      "range": [
+        0,
+        4
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-standoff-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "楚漢久相持未決",
+      "excerpt_sha256": "96a399368bd2f39a998830d9305719ca921031b0f1cb91d42f772dcd1d340bdd",
+      "range": [
+        114,
+        121
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-standoff-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "楚漢久相持未決",
+      "excerpt_sha256": "96a399368bd2f39a998830d9305719ca921031b0f1cb91d42f772dcd1d340bdd",
+      "range": [
+        114,
+        121
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-guangwu-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "相與臨廣武間而語",
+      "excerpt_sha256": "e5dffa8de86025d3daa2c953a8a75aa2e483d9a976486851dbbcf6497e6ae0ed",
+      "range": [
+        276,
+        284
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-guangwu-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "相與臨廣武間而語",
+      "excerpt_sha256": "e5dffa8de86025d3daa2c953a8a75aa2e483d9a976486851dbbcf6497e6ae0ed",
+      "range": [
+        271,
+        279
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-chenggao-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "漢王傷走入成皐",
+      "excerpt_sha256": "80a2deed5f02db018e9c17e88755ad27fb1a9a4edf42ea8764d6b1ff6062d3cc",
+      "range": [
+        306,
+        313
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-chenggao-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "漢王傷走入成皐",
+      "excerpt_sha256": "80a2deed5f02db018e9c17e88755ad27fb1a9a4edf42ea8764d6b1ff6062d3cc",
+      "range": [
+        301,
+        308
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-honggou-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "項王乃與漢約中分天下割鴻溝以西者為漢",
+      "excerpt_sha256": "24c821909dd837caf61f10ac3c12ca5c3d6302286a027e2d0b3d5e3dd4af21c0",
+      "range": [
+        729,
+        747
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "xingyang-honggou-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0010.json",
+      "package_git_blob_oid": "d0f0197d01300b7cba2729880b1ad5d6fdcbd0d4",
+      "package_sha256": "3a0e2d43d0ffc72bcaf9c63c9b170231c920536ef5e44ecac9625e4fcfdcddd7",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "項王乃與漢約中分天下割鴻溝以西者為漢",
+      "excerpt_sha256": "24c821909dd837caf61f10ac3c12ca5c3d6302286a027e2d0b3d5e3dd4af21c0",
+      "range": [
+        727,
+        745
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    }
+  ],
+  "terrain_map": {
+    "map_id": "srtm-xingyang-honggou-terrain",
+    "title": "荥阳—成皋地形晕渲图",
+    "source_ids": [
+      "nasa-srtmgl1-v003",
+      "aws-terrain-tiles-srtm-skadi",
+      "natural-earth-rivers-10m"
+    ],
+    "page_label": "SRTM 约 30 米高程 · WGS 84 · 现代河流语境",
+    "asset_path": "frontend/public/assets/shiji/maps/srtm-xingyang-honggou-terrain.png",
+    "asset_url": "/assets/shiji/maps/srtm-xingyang-honggou-terrain.png",
+    "asset_sha256": "f23cbbcabca1ce9786aa83e139fa1f0be70b4440778199a9af8151537abb1106",
+    "asset_mime": "image/png",
+    "image_width": 1920,
+    "image_height": 1080,
+    "bbox_wgs84": {
+      "west": 112.75,
+      "south": 34.35,
+      "east": 114.35,
+      "north": 35.25
+    },
+    "crs": "EPSG:4326",
+    "spatial_resolution_m": 30,
+    "derivation": "由六幅 SRTM 1 arc-second HGT 高程瓦片裁切、重采样并生成地形晕渲；叠加 Natural Earth 现代河流中心线和经纬网，未生成或臆造地形。",
+    "source_item_url": "https://data.nasa.gov/dataset/shuttle-radar-topography-mission-1-arc-second-global",
+    "source_data_url": "https://registry.opendata.aws/terrain-tiles/",
+    "attribution": "NASA/USGS SRTM；Terrain Tiles on AWS；Natural Earth",
+    "not_claims": [
+      "高程与现代河流表达现代物理地理，不等于秦汉时期河道",
+      "现代语境点不等于秦汉城址或战场精确点",
+      "叙事线、围城环、分界色带不等于可测量路线、兵力范围或疆界"
+    ]
+  },
+  "narrative_sequence": {
+    "sequence_id": "xingyang-to-honggou-terrain-sequence",
+    "chapter_id": "shiji-juan-007-c006",
+    "auto_follow_default": true,
+    "auto_play_default": true,
+    "default_stage_id": "xingyang-stage-corridor",
+    "stages": [
+      {
+        "stage_id": "xingyang-stage-corridor",
+        "order": 1,
+        "title": "甬道供粮",
+        "short_label": "甬道供粮",
+        "summary": "汉军在荥阳筑甬道以维持粮道。动画从黄河—敖仓方向推进至荥阳，只表达原文的补给方向，不复原甬道精确线路。",
+        "duration_ms": 6200,
+        "anchor_ids": [
+          "xingyang-corridor-baina",
+          "xingyang-corridor-siku"
+        ],
+        "camera": {
+          "focus_x": 49,
+          "focus_y": 41,
+          "scale": 1.42
+        },
+        "annotations": [
+          {
+            "annotation_id": "xingyang-terrain-focus",
+            "kind": "focus",
+            "x": 49,
+            "y": 41,
+            "label": "荥阳 / 古荥镇语境",
+            "caption": "现代语境点；秦汉城址范围待核",
+            "confidence": "medium",
+            "source_ids": [
+              "shiji-reader-packages-xiangyu-0006-0012",
+              "wikidata-Q10913540-guxing",
+              "nasa-srtmgl1-v003"
+            ],
+            "not_claims": [
+              "非秦汉荥阳城址精确点",
+              "非甬道端点或路线"
+            ]
+          }
+        ],
+        "overlays": [
+          {
+            "overlay_id": "xingyang-supply-direction",
+            "kind": "narrative_connector",
+            "path": "M 63 25 C 59 30 54 35 49 41",
+            "label": "取敖仓粟 · 补给方向（叙事示意）",
+            "confidence": "low",
+            "source_ids": [
+              "shiji-reader-packages-xiangyu-0006-0012"
+            ],
+            "not_claims": [
+              "不是甬道复原线",
+              "起终点不可测量",
+              "不表示现代道路"
+            ]
+          }
+        ],
+        "reading_anchor": {
+          "chapter_id": "shiji-juan-007-c006",
+          "sentence_id": "shiji-juan-007-c006-p0050-s012",
+          "normalized_traditional_sha256": "5fc7f9ccec8a739924864dc558f0e97a23cf43583f0a08c1a5e47d3bd2d04223",
+          "source_commit": "4763446e97b1250dd0211a1fd7e9b165bee524ca"
+        }
+      },
+      {
+        "stage_id": "xingyang-stage-siege",
+        "order": 2,
+        "title": "急围荥阳",
+        "short_label": "急围荥阳",
+        "summary": "项王与范增急围荥阳。地形保持可见，围城压力以扩散环动态表达；环形不是包围半径、兵力范围或城防尺度。",
+        "duration_ms": 6200,
+        "anchor_ids": [
+          "xingyang-siege-baina",
+          "xingyang-siege-siku"
+        ],
+        "camera": {
+          "focus_x": 49,
+          "focus_y": 41,
+          "scale": 1.62
+        },
+        "annotations": [
+          {
+            "annotation_id": "xingyang-siege-focus",
+            "kind": "event",
+            "x": 49,
+            "y": 41,
+            "label": "急围荥阳",
+            "caption": "事件聚焦，非包围范围",
+            "confidence": "low",
+            "source_ids": [
+              "shiji-reader-packages-xiangyu-0006-0012",
+              "wikidata-Q10913540-guxing",
+              "nasa-srtmgl1-v003"
+            ],
+            "not_claims": [
+              "不表示包围半径",
+              "不表示兵力部署"
+            ]
+          }
+        ],
+        "overlays": [
+          {
+            "overlay_id": "xingyang-siege-pressure",
+            "kind": "narrative_connector",
+            "path": "M 49 32 A 9 9 0 1 1 48.9 32",
+            "label": "围城压力（非空间范围）",
+            "confidence": "low",
+            "source_ids": [
+              "shiji-reader-packages-xiangyu-0006-0012"
+            ],
+            "not_claims": [
+              "不是包围圈几何",
+              "不表示军力和距离",
+              "仅作事件压力动画"
+            ]
+          }
+        ],
+        "reading_anchor": {
+          "chapter_id": "shiji-juan-007-c006",
+          "sentence_id": "shiji-juan-007-c006-p0051-s013",
+          "normalized_traditional_sha256": "104c1b0cd22b4333bff3b89618448525b24319180953f233356523ea329b98b9",
+          "source_commit": "4763446e97b1250dd0211a1fd7e9b165bee524ca"
+        }
+      },
+      {
+        "stage_id": "xingyang-stage-guangwu",
+        "order": 3,
+        "title": "广武相持",
+        "short_label": "广武相持",
+        "summary": "楚汉相守数月，继而临广武对话。镜头横移展示成皋—荥阳之间的山河地势；连接线仅串起叙事空间，不推定战线。",
+        "duration_ms": 7000,
+        "anchor_ids": [
+          "xingyang-months-baina",
+          "xingyang-months-siku",
+          "xingyang-standoff-baina",
+          "xingyang-standoff-siku",
+          "xingyang-guangwu-baina",
+          "xingyang-guangwu-siku"
+        ],
+        "camera": {
+          "focus_x": 38,
+          "focus_y": 42,
+          "scale": 1.38
+        },
+        "annotations": [
+          {
+            "annotation_id": "guangwu-standoff-focus",
+            "kind": "context",
+            "x": 38,
+            "y": 42,
+            "label": "广武相持 · 叙事区",
+            "caption": "荥阳—成皋地形带；具体点待专题复核",
+            "confidence": "low",
+            "source_ids": [
+              "shiji-reader-packages-xiangyu-0006-0012",
+              "nasa-srtmgl1-v003",
+              "tgaz-query-audit-2026-08-25"
+            ],
+            "not_claims": [
+              "非广武精确坐标",
+              "非双方战线"
+            ]
+          }
+        ],
+        "overlays": [
+          {
+            "overlay_id": "guangwu-standoff-band",
+            "kind": "narrative_connector",
+            "path": "M 28 45 C 34 40 42 39 49 41",
+            "label": "相持地形带（叙事示意）",
+            "confidence": "low",
+            "source_ids": [
+              "shiji-reader-packages-xiangyu-0006-0012",
+              "nasa-srtmgl1-v003"
+            ],
+            "not_claims": [
+              "不是楚汉战线",
+              "不是广武精确点",
+              "不表示控制区"
+            ]
+          }
+        ],
+        "reading_anchor": {
+          "chapter_id": "shiji-juan-007-c006",
+          "sentence_id": "shiji-juan-007-c006-p0055-s004",
+          "normalized_traditional_sha256": "12b84a4c262b394b7d528c648e0f80999fe4fed1660b7cfcb70695b1461c9c4f",
+          "source_commit": "4763446e97b1250dd0211a1fd7e9b165bee524ca"
+        }
+      },
+      {
+        "stage_id": "xingyang-stage-honggou",
+        "order": 4,
+        "title": "鸿沟议和",
+        "short_label": "鸿沟议和",
+        "summary": "项王与汉约中分天下，以鸿沟西东分属汉、楚。色带随时间轴向东南渐显，表达原文分界叙事，不复原精确河道或国界。",
+        "duration_ms": 7600,
+        "anchor_ids": [
+          "xingyang-honggou-baina",
+          "xingyang-honggou-siku"
+        ],
+        "camera": {
+          "focus_x": 57,
+          "focus_y": 51,
+          "scale": 1.18
+        },
+        "annotations": [
+          {
+            "annotation_id": "honggou-treaty-focus",
+            "kind": "event",
+            "x": 61,
+            "y": 52,
+            "label": "鸿沟议和 · 叙事区",
+            "caption": "原文分界叙事；具体河道待专题复核",
+            "confidence": "low",
+            "source_ids": [
+              "shiji-reader-packages-xiangyu-0006-0012",
+              "nasa-srtmgl1-v003"
+            ],
+            "not_claims": [
+              "非鸿沟精确河道点",
+              "非条约疆界测绘点"
+            ]
+          }
+        ],
+        "overlays": [
+          {
+            "overlay_id": "honggou-narrative-band",
+            "kind": "division_band",
+            "path": "M 49 41 C 56 44 64 51 73 65",
+            "label": "鸿沟为界（叙事示意）",
+            "confidence": "low",
+            "source_ids": [
+              "shiji-reader-packages-xiangyu-0006-0012",
+              "nasa-srtmgl1-v003"
+            ],
+            "not_claims": [
+              "不是精确河道",
+              "不是可测量国界",
+              "不能用于面积或距离计算"
+            ]
+          }
+        ],
+        "reading_anchor": {
+          "chapter_id": "shiji-juan-007-c006",
+          "sentence_id": "shiji-juan-007-c006-p0060-s003",
+          "normalized_traditional_sha256": "934e1871e6c8ee03b39234e9f385646052dcc0e2027133b8dd09627cf8a39240",
+          "source_commit": "4763446e97b1250dd0211a1fd7e9b165bee524ca"
+        }
+      }
+    ]
+  },
+  "place_points": [
+    {
+      "point_id": "xingyang-guxing-modern-context",
+      "label": "古荥镇（现代语境）",
+      "historical_name": "滎陽",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.53424,
+          34.8793
+        ]
+      },
+      "crs": "EPSG:4326",
+      "geometry_role": "modern_place_context",
+      "applicable_time": {
+        "original_label": "现代语境点（Wikidata 固定修订）；历史地名年代另由 TGAZ 记录",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "现代点与历史地名时态分层",
+        "confidence": "medium",
+        "source_ids": [
+          "wikibase-coordinate-model"
+        ]
+      },
+      "identity_source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012",
+        "tgaz-xingyang-hvd-44385",
+        "wikidata-Q10913540-guxing"
+      ],
+      "coordinate_source_ids": [
+        "wikidata-Q10913540-guxing",
+        "wikibase-coordinate-model"
+      ],
+      "confidence": {
+        "identity": "medium",
+        "coordinate": "medium",
+        "historical_equivalence": "low"
+      },
+      "renderable": true,
+      "not_claims": [
+        "非秦汉荥阳城址或城界的精确几何",
+        "非战场、营地或甬道端点",
+        "TGAZ hvd_44385 的候选坐标因未声明 CRS 而未被用于几何"
+      ]
+    },
+    {
+      "point_id": "xingyang-hulao-modern-context",
+      "label": "虎牢关（成皋附近现代语境）",
+      "historical_name": "成皐（仅邻近语境，不作同点认定）",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.199,
+          34.847
+        ]
+      },
+      "crs": "EPSG:4326",
+      "geometry_role": "modern_place_context",
+      "applicable_time": {
+        "original_label": "现代语境点（Wikidata 固定修订）；历史地名年代另由 TGAZ 记录",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "现代点与历史地名时态分层",
+        "confidence": "medium",
+        "source_ids": [
+          "wikibase-coordinate-model"
+        ]
+      },
+      "identity_source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012",
+        "tgaz-chenggao-hvd-82439",
+        "wikidata-Q841965-hulao"
+      ],
+      "coordinate_source_ids": [
+        "wikidata-Q841965-hulao",
+        "wikibase-coordinate-model"
+      ],
+      "confidence": {
+        "identity": "medium",
+        "coordinate": "medium",
+        "historical_equivalence": "low"
+      },
+      "renderable": true,
+      "not_claims": [
+        "不认定虎牢关现代点就是楚汉成皋治所精确点",
+        "非广武对峙点、战线或行军路线端点",
+        "TGAZ hvd_82439 的候选坐标因未声明 CRS 而未被用于几何"
+      ]
+    }
+  ],
+  "historical_boundaries": [],
+  "routes": [],
+  "force_ranges": [],
+  "timeline": [
+    {
+      "event_id": "xingyang-corridor-built",
+      "order": 1,
+      "label": "汉军在荥阳筑甬道，正文继言通河取敖仓粟",
+      "time": {
+        "original_label": "漢之三年前後（正文次序）",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "相对次序",
+        "confidence": "medium",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "xingyang-corridor-baina",
+        "xingyang-corridor-siku"
+      ],
+      "place_point_ids": [
+        "xingyang-guxing-modern-context"
+      ],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "focus_context_marker"
+    },
+    {
+      "event_id": "xingyang-corridor-contested",
+      "order": 2,
+      "label": "汉三年，项王数侵夺汉甬道",
+      "time": {
+        "original_label": "漢之三年",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "纪年原文",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "xingyang-year-three-baina",
+        "xingyang-year-three-siku"
+      ],
+      "place_point_ids": [
+        "xingyang-guxing-modern-context"
+      ],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "pulse_context_marker"
+    },
+    {
+      "event_id": "xingyang-urgent-siege",
+      "order": 3,
+      "label": "项王与范增急围荥阳",
+      "time": {
+        "original_label": "漢之三年叙事内",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "正文次序",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "xingyang-siege-baina",
+        "xingyang-siege-siku"
+      ],
+      "place_point_ids": [
+        "xingyang-guxing-modern-context"
+      ],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "pulse_context_marker"
+    },
+    {
+      "event_id": "xingyang-months-standoff",
+      "order": 4,
+      "label": "双方相守数月",
+      "time": {
+        "original_label": "相守數月",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "相对历时",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "xingyang-months-baina",
+        "xingyang-months-siku"
+      ],
+      "place_point_ids": [],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "nonspatial_status"
+    },
+    {
+      "event_id": "xingyang-long-standoff",
+      "order": 5,
+      "label": "楚汉久相持未决",
+      "time": {
+        "original_label": "其後",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "正文次序",
+        "confidence": "medium",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "xingyang-standoff-baina",
+        "xingyang-standoff-siku"
+      ],
+      "place_point_ids": [],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "nonspatial_status"
+    },
+    {
+      "event_id": "xingyang-guangwu-talk",
+      "order": 6,
+      "label": "项王与汉王临广武间而语",
+      "time": {
+        "original_label": "久相持期间",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "正文次序",
+        "confidence": "medium",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "xingyang-guangwu-baina",
+        "xingyang-guangwu-siku"
+      ],
+      "place_point_ids": [],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012",
+        "tgaz-query-audit-2026-08-25"
+      ],
+      "confidence": "high",
+      "spatial_effect": "none"
+    },
+    {
+      "event_id": "xingyang-han-retreats-chenggao",
+      "order": 7,
+      "label": "汉王受伤走入成皋",
+      "time": {
+        "original_label": "广武叙事后段",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "正文次序",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "xingyang-chenggao-baina",
+        "xingyang-chenggao-siku"
+      ],
+      "place_point_ids": [
+        "xingyang-hulao-modern-context"
+      ],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "focus_context_marker"
+    },
+    {
+      "event_id": "xingyang-honggou-treaty",
+      "order": 8,
+      "label": "项王与汉约中分天下，以鸿沟西东分属汉楚",
+      "time": {
+        "original_label": "广武叙事后段",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "正文次序",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "xingyang-honggou-baina",
+        "xingyang-honggou-siku"
+      ],
+      "place_point_ids": [],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "nonspatial_status"
+    }
+  ],
+  "animation_keyframes": [
+    {
+      "keyframe_id": "xingyang-kf-001",
+      "stage_id": "xingyang-stage-corridor",
+      "at_ms": 0,
+      "duration_ms": 1400,
+      "effect": "camera_sweep",
+      "target_id": "xingyang-terrain-focus",
+      "source_event_ids": [
+        "xingyang-corridor-built"
+      ],
+      "spatial_semantics": "镜头从黄河谷地扫向现代古荥镇语境点，不显示秦汉城界。"
+    },
+    {
+      "keyframe_id": "xingyang-kf-002",
+      "stage_id": "xingyang-stage-corridor",
+      "at_ms": 700,
+      "duration_ms": 4200,
+      "effect": "move_narrative_marker",
+      "target_id": "xingyang-supply-direction",
+      "source_event_ids": [
+        "xingyang-corridor-built"
+      ],
+      "spatial_semantics": "移动光点只表达取敖仓粟的叙事方向，不是甬道路线。"
+    },
+    {
+      "keyframe_id": "xingyang-kf-003",
+      "stage_id": "xingyang-stage-siege",
+      "at_ms": 0,
+      "duration_ms": 1500,
+      "effect": "camera_sweep",
+      "target_id": "xingyang-siege-focus",
+      "source_event_ids": [
+        "xingyang-urgent-siege"
+      ],
+      "spatial_semantics": "镜头收紧至荥阳语境点。"
+    },
+    {
+      "keyframe_id": "xingyang-kf-004",
+      "stage_id": "xingyang-stage-siege",
+      "at_ms": 600,
+      "duration_ms": 4300,
+      "effect": "pulse_context_marker",
+      "target_id": "xingyang-siege-pressure",
+      "source_event_ids": [
+        "xingyang-corridor-contested",
+        "xingyang-urgent-siege"
+      ],
+      "spatial_semantics": "扩散环仅提示围城压力，不表示包围半径、战线或兵力。"
+    },
+    {
+      "keyframe_id": "xingyang-kf-005",
+      "stage_id": "xingyang-stage-guangwu",
+      "at_ms": 0,
+      "duration_ms": 1900,
+      "effect": "camera_sweep",
+      "target_id": "guangwu-standoff-focus",
+      "source_event_ids": [
+        "xingyang-months-standoff",
+        "xingyang-long-standoff"
+      ],
+      "spatial_semantics": "镜头横移展示成皋—荥阳地形带，不画控制区。"
+    },
+    {
+      "keyframe_id": "xingyang-kf-006",
+      "stage_id": "xingyang-stage-guangwu",
+      "at_ms": 900,
+      "duration_ms": 4700,
+      "effect": "reveal_overlay",
+      "target_id": "guangwu-standoff-band",
+      "source_event_ids": [
+        "xingyang-guangwu-talk"
+      ],
+      "spatial_semantics": "渐显线只串联叙事空间，不是楚汉战线。"
+    },
+    {
+      "keyframe_id": "xingyang-kf-007",
+      "stage_id": "xingyang-stage-honggou",
+      "at_ms": 0,
+      "duration_ms": 1800,
+      "effect": "camera_sweep",
+      "target_id": "honggou-treaty-focus",
+      "source_event_ids": [
+        "xingyang-honggou-treaty"
+      ],
+      "spatial_semantics": "镜头展开至荥阳以东的平原地形。"
+    },
+    {
+      "keyframe_id": "xingyang-kf-008",
+      "stage_id": "xingyang-stage-honggou",
+      "at_ms": 900,
+      "duration_ms": 5200,
+      "effect": "reveal_overlay",
+      "target_id": "honggou-narrative-band",
+      "source_event_ids": [
+        "xingyang-honggou-treaty"
+      ],
+      "spatial_semantics": "色带只呈现鸿沟分界叙事，不是精确河道或国界。"
+    }
+  ],
+  "unresolved": [
+    {
+      "gap_id": "xingyang-ancient-seat-crs",
+      "question": "TGAZ 荥阳、成皋候选坐标的 CRS 能否由官方元数据明确？",
+      "impact": "未明确前只使用独立 WGS 84 现代语境点，不渲染 TGAZ 候选坐标。",
+      "required_evidence": "需 TGAZ/CHGIS 官方 CRS 声明或可许可的同记录导出元数据。",
+      "status": "open"
+    },
+    {
+      "gap_id": "xingyang-corridor-route",
+      "question": "甬道连接河道、敖仓和荥阳的精确线路如何复原？",
+      "impact": "routes 必须为空；动画只可使用醒目标注为‘叙事示意’的方向线，不能把它输出为历史路线。",
+      "required_evidence": "需年代匹配的专题考证、节点定位、CRS 和开放许可。",
+      "status": "open"
+    },
+    {
+      "gap_id": "xingyang-guangwu-homonym",
+      "question": "本次 TGAZ 命中的山西广武县能否用于本场景？",
+      "impact": "已明确排除；广武事件仅显示文字卡。",
+      "required_evidence": "需另找荥阳—成皋语境的广武证据，不能复用同名项。",
+      "status": "rejected_candidate"
+    },
+    {
+      "gap_id": "xingyang-force-geometry",
+      "question": "围城、相持双方的部署范围是否有独立空间证据？",
+      "impact": "force_ranges 与 historical_boundaries 保持为空。",
+      "required_evidence": "需专题军事地理证据同时说明年代、口径、CRS、许可与误差。",
+      "status": "open"
+    }
+  ],
+  "chapter_refs": [
+    "shiji-juan-007-c006"
+  ],
+  "chapter_linkage": {
+    "source_commit": "4763446e97b1250dd0211a1fd7e9b165bee524ca",
+    "source_path": "data/content/shiji-editorial/volumes/T01/shiji-juan-007.json",
+    "source_git_blob_oid": "8aaf31a946795a34103d9024ac8a5071df09b695",
+    "source_content_sha256": "ff8436c4bc906256c1d7e7e691b3aa462b929cfef2567d27dd04950d8cf44d5a",
+    "text_field": "normalized_traditional",
+    "match_basis": "unicode_nfkc_drop_whitespace_and_punctuation_v1",
+    "selection_rule": "chapter_refs 仅取 text_anchors 摘录经标准化后在卷七全部章节中唯一命中的章节并集；未唯一命中的锚点不参与章级指派。",
+    "matched_anchor_ids": [
+      "xingyang-guangwu-baina",
+      "xingyang-guangwu-siku",
+      "xingyang-honggou-baina",
+      "xingyang-honggou-siku"
+    ],
+    "unmatched_anchor_ids": [
+      "xingyang-corridor-baina",
+      "xingyang-corridor-siku",
+      "xingyang-year-three-baina",
+      "xingyang-year-three-siku",
+      "xingyang-siege-baina",
+      "xingyang-siege-siku",
+      "xingyang-months-baina",
+      "xingyang-months-siku",
+      "xingyang-standoff-baina",
+      "xingyang-standoff-siku",
+      "xingyang-chenggao-baina",
+      "xingyang-chenggao-siku"
+    ],
+    "matches": [
+      {
+        "chapter_id": "shiji-juan-007-c006",
+        "chapter_sort_order": 6,
+        "chapter_normalized_sha256": "cfdd27f3bb29d0b28ddc428d2c722606c66f889783b7333e1a6c4468a78c71ea",
+        "chapter_normalized_length": 1962,
+        "anchor_matches": [
+          {
+            "anchor_id": "xingyang-guangwu-baina",
+            "excerpt_sha256": "e5dffa8de86025d3daa2c953a8a75aa2e483d9a976486851dbbcf6497e6ae0ed",
+            "normalized_excerpt_sha256": "e5dffa8de86025d3daa2c953a8a75aa2e483d9a976486851dbbcf6497e6ae0ed",
+            "normalized_range": [
+              1328,
+              1336
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c006-p0057-s001",
+              "shiji-juan-007-c006-p0057-s002"
+            ],
+            "occurrences_in_volume": 1
+          },
+          {
+            "anchor_id": "xingyang-guangwu-siku",
+            "excerpt_sha256": "e5dffa8de86025d3daa2c953a8a75aa2e483d9a976486851dbbcf6497e6ae0ed",
+            "normalized_excerpt_sha256": "e5dffa8de86025d3daa2c953a8a75aa2e483d9a976486851dbbcf6497e6ae0ed",
+            "normalized_range": [
+              1328,
+              1336
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c006-p0057-s001",
+              "shiji-juan-007-c006-p0057-s002"
+            ],
+            "occurrences_in_volume": 1
+          },
+          {
+            "anchor_id": "xingyang-honggou-baina",
+            "excerpt_sha256": "24c821909dd837caf61f10ac3c12ca5c3d6302286a027e2d0b3d5e3dd4af21c0",
+            "normalized_excerpt_sha256": "24c821909dd837caf61f10ac3c12ca5c3d6302286a027e2d0b3d5e3dd4af21c0",
+            "normalized_range": [
+              1846,
+              1864
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c006-p0060-s003"
+            ],
+            "occurrences_in_volume": 1
+          },
+          {
+            "anchor_id": "xingyang-honggou-siku",
+            "excerpt_sha256": "24c821909dd837caf61f10ac3c12ca5c3d6302286a027e2d0b3d5e3dd4af21c0",
+            "normalized_excerpt_sha256": "24c821909dd837caf61f10ac3c12ca5c3d6302286a027e2d0b3d5e3dd4af21c0",
+            "normalized_range": [
+              1846,
+              1864
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c006-p0060-s003"
+            ],
+            "occurrences_in_volume": 1
+          }
+        ]
+      }
+    ],
+    "source_ids": [
+      "shiji-frozen-editorial-T01-T06"
+    ]
+  }
+}

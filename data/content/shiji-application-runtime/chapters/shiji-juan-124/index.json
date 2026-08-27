@@ -1,0 +1,41 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-124:chapter:001",
+      "chapter_sha256": "86ba6bd297cc968dd38084d6ce9af5e05b4868a8bfc4773a24b34dc7321c6084",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "韩子曰：「儒以文乱法，而侠以武犯禁。二者皆讥，而…",
+        "preview_traditional": "韓子曰：「儒以文亂法，而俠以武犯禁。二者皆譏，而…",
+        "sentence_ids": [
+          "shiji-juan-124:sentence:0001",
+          "shiji-juan-124:sentence:0004",
+          "shiji-juan-124:sentence:0016"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "且缓急，人之所时有也。太史公曰：昔者虞舜窘于井廪…",
+      "preview_traditional": "且緩急，人之所時有也。太史公曰：昔者虞舜窘於井廩…",
+      "runtime_path": "chapters/shiji-juan-124/shiji-juan-124%3Achapter%3A001.json",
+      "title_simplified": "游侠列传",
+      "title_traditional": "游俠列傳"
+    }
+  ],
+  "index_sha256": "cca3daf500ebfbac2de822c4b889df0efd04c9dc0c59ea5e3932291009f6541e",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "f5b8a161710b4a05b0d50d1138cad2bf0d5792b0a484f4520a3c19846a146af1"
+  },
+  "volume_id": "shiji-juan-124"
+}

@@ -1,0 +1,44 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-064:chapter:001",
+      "chapter_sha256": "a1983c5d2ba5a9d77a5e8b9c73a35fe5f096c50e5e05bc9370b07960ae0c4ef6",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "索隐曰穰苴田氏之族。",
+        "preview_traditional": "索隱曰穰苴田氏之族。",
+        "sentence_ids": [
+          "shiji-juan-064:sentence:0001",
+          "shiji-juan-064:sentence:0005",
+          "shiji-juan-064:sentence:0007",
+          "shiji-juan-064:sentence:0023",
+          "shiji-juan-064:sentence:0045",
+          "shiji-juan-064:sentence:0065"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "司马穰苴者，田完之苗裔也。",
+      "preview_traditional": "司馬穰苴者，田完之苗裔也。",
+      "runtime_path": "chapters/shiji-juan-064/shiji-juan-064%3Achapter%3A001.json",
+      "title_simplified": "司马穰苴列传第四",
+      "title_traditional": "司馬穰苴列傳第四"
+    }
+  ],
+  "index_sha256": "229af1d5c32df9e7770b6e7d3fe0e3c455a3d63632d59bc81b1745291274984e",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "20ed6e1a5cacdbaa0d3a220d7cd8fb15dd6574158ae152a25dc9ece53e13ce76"
+  },
+  "volume_id": "shiji-juan-064"
+}

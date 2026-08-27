@@ -1,0 +1,492 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-013-c005",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-013-c005-s001"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 44,
+              "entity_id": "shiji-juan-013-person-houji",
+              "mention_id": "shiji-juan-013-c005-s001-m-person-houji-01",
+              "start": 42,
+              "status": "candidate",
+              "surface": "后稷"
+            },
+            {
+              "end": 39,
+              "entity_id": "shiji-juan-013-person-jiangyuan",
+              "mention_id": "shiji-juan-013-c005-s001-m-person-jiangyuan-01",
+              "start": 37,
+              "status": "candidate",
+              "surface": "姜嫄"
+            },
+            {
+              "end": 29,
+              "entity_id": "shiji-juan-013-concept-tianming",
+              "mention_id": "shiji-juan-013-c005-s001-m-concept-tianming-01",
+              "start": 27,
+              "status": "candidate",
+              "surface": "天命"
+            }
+          ],
+          "raw_ocr": "索隱述替曰高辛之胤大啓植祥脩己吞意\n石紐典王天命玄鳥簡狄生商美源覆跡祚\n流歧昌俱度屠運互有興亡風餘周召刑措\n成康出之後諸侯日彊",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-013-c005:section:commentary-migrated-001"
+          ],
+          "sentence_id": "shiji-juan-013-c005-s001",
+          "simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽兴王。天命玄鸟，简狄生商；姜嫄履迹，后稷流芳。克昌厥后，周室始光。代运互有兴亡，风余周召，刑措成康。自出彘之后，诸侯日彊。」",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-013-baina-pdf-0020-praise"
+          ],
+          "traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐興王。天命玄鳥，簡狄生商；姜嫄履跡，后稷流芳。克昌厥後，周室始光。代運互有興亡，風餘周召，刑措成康。自出彘之後，諸侯日彊。」",
+          "translation": "《索隐》述赞说：高辛的后裔，大大开启吉祥。修己吞下薏苡，王者兴起于石纽。玄鸟承受天命，简狄生下商的先祖；姜嫄踏上足迹，后稷留下美名。其后嗣得以昌盛，周室由此发扬。朝代运数互有兴亡，周、召遗风尚存，成康时刑罚搁置不用。自厉王出奔彘地以后，诸侯日益强盛。"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽…",
+        "preview_traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐…",
+        "sentence_ids": [
+          "shiji-juan-013-c005-s001"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-013-c005:section:commentary-migrated-001",
+          "preview_simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽…",
+          "preview_traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐…",
+          "sentence_ids": [
+            "shiji-juan-013-c005-s001"
+          ],
+          "source_span_ids": [
+            "shiji-juan-013-baina-pdf-0020-praise"
+          ],
+          "title_simplified": "注文（迁移）",
+          "title_traditional": "注文（遷移）"
+        }
+      ],
+      "preview_simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽…",
+      "preview_traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐…",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-013.json",
+        "sha256": "b8b4c4147f85e250fb528f2e8376f70a0733df7693bbb7a72c77260d3983e651"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-97b90470c535b64f8b26",
+        "keyword-person-a3058d56e6163a28326b",
+        "keyword-person-e54d4d8b45bca7c7eeec"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-237846d8aed6a5ba3f85d654",
+        "mention-4bb8cc3363d435dba078e602",
+        "mention-accea03ae02b856b0b3c1678"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-013-c005-s001"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-013-c005:section:commentary-migrated-001",
+        "section_type": "注文",
+        "sentence_ids": [
+          "shiji-juan-013-c005-s001"
+        ],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0020-praise"
+        ],
+        "title_simplified": "注文（迁移）",
+        "title_traditional": "注文（遷移）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 44,
+            "entity_id": "shiji-juan-013-person-houji",
+            "mention_id": "shiji-juan-013-c005-s001-m-person-houji-01",
+            "start": 42,
+            "status": "candidate",
+            "surface": "后稷"
+          },
+          {
+            "end": 39,
+            "entity_id": "shiji-juan-013-person-jiangyuan",
+            "mention_id": "shiji-juan-013-c005-s001-m-person-jiangyuan-01",
+            "start": 37,
+            "status": "candidate",
+            "surface": "姜嫄"
+          },
+          {
+            "end": 29,
+            "entity_id": "shiji-juan-013-concept-tianming",
+            "mention_id": "shiji-juan-013-c005-s001-m-concept-tianming-01",
+            "start": 27,
+            "status": "candidate",
+            "surface": "天命"
+          }
+        ],
+        "raw_ocr": "索隱述替曰高辛之胤大啓植祥脩己吞意\n石紐典王天命玄鳥簡狄生商美源覆跡祚\n流歧昌俱度屠運互有興亡風餘周召刑措\n成康出之後諸侯日彊",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-013-c005:section:commentary-migrated-001"
+        ],
+        "sentence_id": "shiji-juan-013-c005-s001",
+        "simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽兴王。天命玄鸟，简狄生商；姜嫄履迹，后稷流芳。克昌厥后，周室始光。代运互有兴亡，风余周召，刑措成康。自出彘之后，诸侯日彊。」",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0020-praise"
+        ],
+        "traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐興王。天命玄鳥，簡狄生商；姜嫄履跡，后稷流芳。克昌厥後，周室始光。代運互有興亡，風餘周召，刑措成康。自出彘之後，諸侯日彊。」",
+        "translation": "《索隐》述赞说：高辛的后裔，大大开启吉祥。修己吞下薏苡，王者兴起于石纽。玄鸟承受天命，简狄生下商的先祖；姜嫄踏上足迹，后稷留下美名。其后嗣得以昌盛，周室由此发扬。朝代运数互有兴亡，周、召遗风尚存，成康时刑罚搁置不用。自厉王出奔彘地以后，诸侯日益强盛。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0020/page.webp",
+        "image_sha256": "e1befbf595b9958b48647569b18bb89cad4f88aa560ff1e7e0f9817893e25769",
+        "page_id": "shiji--baina-ia-mirror--074e9c079c40--p0020",
+        "raw_text_sha256": "3f626cfe995f598d2bd10ce3c88676ba37996c6ea312e72f370d1ffeb073f487",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0020/page.json",
+        "region": "praise",
+        "source_span_id": "shiji-juan-013-baina-pdf-0020-praise",
+        "version_id": "baina-ia-mirror"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "总括高辛后裔、商周兴起与周室盛衰。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-013-c005",
+  "chapter_sha256": "8bf75765ca0c91cfab7dcd48a30cf9702dd31c0722c302b1e8c28c1ca92e1b8a",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-97b90470c535b64f8b26",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "天命",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0014-prose-right",
+        "volume-input-013-0be5d5413e4b92bc"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a3058d56e6163a28326b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "姜嫄",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0016-prose",
+        "volume-input-013-0be5d5413e4b92bc"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-e54d4d8b45bca7c7eeec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "后稷",
+      "source_ref_count": 8,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0014-prose-right",
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0079",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0004",
+        "volume-input-002-9b499d512ccae859",
+        "volume-input-004-1fec7cab14b7144d",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-016-6a8be2bee31f5989",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷2实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-013-person-houji",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c004-s001",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0014-prose-right"
+      ],
+      "status": "candidate",
+      "surface": "后稷",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-013-person-jiangyuan",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c004-s007",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0016-prose"
+      ],
+      "status": "candidate",
+      "surface": "姜嫄",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-013-concept-tianming",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c004-s002",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0014-prose-right"
+      ],
+      "status": "candidate",
+      "surface": "天命",
+      "type": "concept"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "d02da8285d68aef780488e14845430f79f70a6b6bc77391987c529e0dd4c1d13",
+    "volume_runtime_sha256": "a2f135ca11a9c91c83ed0019089c0dab6f6277a4208966f90d61e1f95313a94b"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-013-c001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：五帝三代之记尚矣。",
+          "preview_traditional": "太史公曰：五帝三代之記尚矣。",
+          "title_simplified": "太史公序三代世表",
+          "title_traditional": "太史公序三代世表"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "黄帝，号有熊。黄帝生昌意，昌意生颛顼，号高阳氏。…",
+          "preview_traditional": "黃帝，號有熊。黃帝生昌意，昌意生顓頊，號高陽氏。…",
+          "title_simplified": "五帝至三代世系",
+          "title_traditional": "五帝至三代世系"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "周，成王诵。鲁，周公旦、鲁公伯禽。齐，太公望。晋…",
+          "preview_traditional": "周，成王誦。魯，周公旦、魯公伯禽。齊，太公望。晉…",
+          "title_simplified": "周初诸侯世系",
+          "title_traditional": "周初諸侯世系"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《诗》言契生于卵、后稷人迹者，欲见其有天命精诚之…",
+            "preview_traditional": "《詩》言契生於卵、后稷人跡者，欲見其有天命精誠之…",
+            "sentence_ids": [
+              "shiji-juan-013-c004-s002",
+              "shiji-juan-013-c004-s005",
+              "shiji-juan-013-c004-s019"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "张夫子问褚先生曰：「成王之时，周公吐哺而天下归之…",
+          "preview_traditional": "張夫子問褚先生曰：「成王之時，周公吐哺而天下歸之…",
+          "title_simplified": "褚少孙释契稷世系",
+          "title_traditional": "褚少孫釋契稷世系"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c005",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽…",
+            "preview_traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐…",
+            "sentence_ids": [
+              "shiji-juan-013-c005-s001"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽…",
+          "preview_traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "太史公曰：五帝三代之记尚矣。",
+      "preview_traditional": "太史公曰：五帝三代之記尚矣。",
+      "volume_title_simplified": "三代世表第一",
+      "volume_title_traditional": "三代世表第一"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 13,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "三代世表第一",
+    "title_traditional": "三代世表第一",
+    "volume_id": "shiji-juan-013",
+    "work_type": "table"
+  }
+}

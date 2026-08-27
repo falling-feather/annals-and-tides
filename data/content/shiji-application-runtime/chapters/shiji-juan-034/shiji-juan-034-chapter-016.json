@@ -1,0 +1,983 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-034-chapter-016",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-034-chapter-016-body",
+          "preview_simplified": "文公十九年，齐威王卒。",
+          "preview_traditional": "文公十九年，齊威王卒。",
+          "sentence_ids": [
+            "shiji-juan-034-sentence-0070",
+            "shiji-juan-034-sentence-0071",
+            "shiji-juan-034-sentence-0072",
+            "shiji-juan-034-sentence-0073",
+            "shiji-juan-034-sentence-0074",
+            "shiji-juan-034-sentence-0075"
+          ],
+          "source_span_ids": [
+            "shiji-span-34-baina-ia-mirror-57747d73a42050b2",
+            "shiji-span-34-siku-quanshu-ia-zju-453469fbc88ee5aa"
+          ],
+          "title_simplified": "正文候选层",
+          "title_traditional": "正文候选层"
+        }
+      ],
+      "preview_simplified": "文公十九年，齐威王卒。",
+      "preview_traditional": "文公十九年，齊威王卒。",
+      "title_simplified": "燕文公",
+      "title_traditional": "燕文公"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-034.json",
+        "sha256": "0fc6dfde1eeb80646aa782fbfb42584fa5b82389323e596a7dc629b520b656be"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [],
+      "human_status": "人类待检查",
+      "mention_ids": [],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "文公十九年，齐威王卒。",
+        "preview_traditional": "文公十九年，齊威王卒。",
+        "section_id": "shiji-juan-034-chapter-016-body",
+        "section_type": "正文候选层",
+        "sentence_ids": [
+          "shiji-juan-034-sentence-0070",
+          "shiji-juan-034-sentence-0071",
+          "shiji-juan-034-sentence-0072",
+          "shiji-juan-034-sentence-0073",
+          "shiji-juan-034-sentence-0074",
+          "shiji-juan-034-sentence-0075"
+        ],
+        "source_span_ids": [
+          "shiji-span-34-baina-ia-mirror-57747d73a42050b2",
+          "shiji-span-34-siku-quanshu-ia-zju-453469fbc88ee5aa"
+        ],
+        "title_simplified": "正文候选层",
+        "title_traditional": "正文候选层"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "送年流及其君",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 117,
+          "start": 111
+        },
+        "section_ids": [
+          "shiji-juan-034-chapter-016-body"
+        ],
+        "sentence_id": "shiji-juan-034-sentence-0070",
+        "simplified": "文公十九年，齐威王卒。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-34-baina-ia-mirror-57747d73a42050b2",
+          "shiji-span-34-siku-quanshu-ia-zju-453469fbc88ee5aa"
+        ],
+        "traditional": "文公十九年，齊威王卒。",
+        "translation": "文公十九年，齐威王去世。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "率\n二十八年属公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 63,
+          "start": 55
+        },
+        "section_ids": [
+          "shiji-juan-034-chapter-016-body"
+        ],
+        "sentence_id": "shiji-juan-034-sentence-0071",
+        "simplified": "二十八年，苏秦始来见，说文公。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-34-baina-ia-mirror-57747d73a42050b2",
+          "shiji-span-34-siku-quanshu-ia-zju-453469fbc88ee5aa"
+        ],
+        "traditional": "二十八年，蘇秦始來見，説文公。",
+        "translation": "二十八年，苏秦第一次来拜见文公，游说文公。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "紀\n是歳二一",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 129,
+          "start": 123
+        },
+        "section_ids": [
+          "shiji-juan-034-chapter-016-body"
+        ],
+        "sentence_id": "shiji-juan-034-sentence-0072",
+        "simplified": "文公予车马金帛以至赵，赵肃侯用之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-34-baina-ia-mirror-57747d73a42050b2",
+          "shiji-span-34-siku-quanshu-ia-zju-453469fbc88ee5aa"
+        ],
+        "traditional": "文公予車馬金帛以至趙，趙肅侯用之。",
+        "translation": "文公给他车马、金帛，让他前往赵国；赵肃侯任用了他。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "列為諸侯\n表",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 135,
+          "start": 129
+        },
+        "section_ids": [
+          "shiji-juan-034-chapter-016-body"
+        ],
+        "sentence_id": "shiji-juan-034-sentence-0073",
+        "simplified": "因约六国，为从长。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-34-baina-ia-mirror-57747d73a42050b2",
+          "shiji-span-34-siku-quanshu-ia-zju-453469fbc88ee5aa"
+        ],
+        "traditional": "因約六國，爲從長。",
+        "translation": "苏秦于是约结六国，成为合纵的领袖。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "言莊者衔字地",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 141,
+          "start": 135
+        },
+        "section_ids": [
+          "shiji-juan-034-chapter-016-body"
+        ],
+        "sentence_id": "shiji-juan-034-sentence-0074",
+        "simplified": "秦惠王以其女为燕太子妇。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-34-baina-ia-mirror-57747d73a42050b2"
+        ],
+        "traditional": "秦惠王以其女爲燕太子婦。",
+        "translation": "秦惠王把女儿嫁给燕国太子，成为太子妃。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "\n年作文公二",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 147,
+          "start": 141
+        },
+        "section_ids": [
+          "shiji-juan-034-chapter-016-body"
+        ],
+        "sentence_id": "shiji-juan-034-sentence-0075",
+        "simplified": "二十九年，文公卒，太子立，是为易王。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-34-baina-ia-mirror-57747d73a42050b2",
+          "shiji-span-34-siku-quanshu-ia-zju-453469fbc88ee5aa"
+        ],
+        "traditional": "二十九年，文公卒，太子立，是爲易王。",
+        "translation": "二十九年，文公去世，太子即位，这就是易王。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "e7b577baaf5a12bf97ae9b5c86a32e19d1d0e66a823ad39c23c662a3b9a8c265",
+        "page_id": "shiji--baina-ia-mirror--86c9bec0822d--p0148",
+        "raw_text_sha256": "1e6bbc4978f758e9c4cca5ba7e2f36f904359cd1d2addf1dc190d5096c52c967",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000165-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-34-baina-ia-mirror-57747d73a42050b2",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "b62cd29461488744a4a5f38958aea58b0ee7579e2ccf5471ba8c5e8687870e1b",
+        "page_id": "shiji--siku-quanshu-ia-zju--a1250b9f8cb7--p0072",
+        "raw_text_sha256": "3cf8ecc21c269d1b6e2175d4772d175a9095b9d3aa1a6fb64a466ea8bce46f4a",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000240-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-34-siku-quanshu-ia-zju-453469fbc88ee5aa",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "正文候选层",
+    "title_simplified": "燕文公",
+    "title_traditional": "燕文公"
+  },
+  "chapter_id": "shiji-juan-034-chapter-016",
+  "chapter_sha256": "5a5f5d1be57fd2772a9d875237b3a652e6f575b233d33b2673ca0ca83ab2a141",
+  "entities": [],
+  "entity_candidates": [],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "3db93374eb342c56336dfabcb1960bb79d3c8d4e4789e523a2a24c49ea532475",
+    "volume_runtime_sha256": "15037c57063aa0046e835819a87abcc30de1ae2eb74766d157b7e75a75245d53"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "hereditary-house",
+      "category_sort_order": 4,
+      "category_title_simplified": "世家",
+      "category_title_traditional": "世家",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-034-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "召公奭与周同姓，姓姬氏。",
+          "preview_traditional": "召公奭與周同姓，姓姬氏。",
+          "title_simplified": "燕召公",
+          "title_traditional": "燕召公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "自召公已下九世至惠侯。",
+          "preview_traditional": "自召公已下九世至惠侯。",
+          "title_simplified": "燕惠侯",
+          "title_traditional": "燕惠侯"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "惠侯卒，子厘侯立。",
+          "preview_traditional": "惠侯卒，子釐侯立。",
+          "title_simplified": "燕厘侯",
+          "title_traditional": "燕釐侯"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "顷侯二十年，周幽王淫乱，为犬戎所弑。",
+          "preview_traditional": "頃侯二十年，周幽王淫亂，爲犬戎所弒。",
+          "title_simplified": "燕顷侯",
+          "title_traditional": "燕頃侯"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "哀侯二年卒，子郑侯立。",
+          "preview_traditional": "哀侯二年卒，子鄭侯立。",
+          "title_simplified": "燕哀侯、郑侯",
+          "title_traditional": "燕哀侯、鄭侯"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "缪侯七年，而鲁隐公元年也。",
+          "preview_traditional": "繆侯七年，而魯隱公元年也。",
+          "title_simplified": "燕缪侯、宣侯、桓侯",
+          "title_traditional": "燕繆侯、宣侯、桓侯"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "庄公十二年，齐桓公始霸。",
+          "preview_traditional": "莊公十二年，齊桓公始霸。",
+          "title_simplified": "燕庄公",
+          "title_traditional": "燕莊公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "襄公二十六年，晋文公为践土之会，称伯。",
+          "preview_traditional": "襄公二十六年，晉文公爲踐土之會，稱伯。",
+          "title_simplified": "燕襄公",
+          "title_traditional": "燕襄公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-009",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "桓公十六年卒，宣公立。",
+          "preview_traditional": "桓公十六年卒，宣公立。",
+          "title_simplified": "燕桓公、宣公、昭公",
+          "title_traditional": "燕桓公、宣公、昭公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-010",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武公十九年卒，文公立。",
+          "preview_traditional": "武公十九年卒，文公立。",
+          "title_simplified": "燕武公、文公、懿公",
+          "title_traditional": "燕武公、文公、懿公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-011",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "惠公元年，齐髙止来奔。",
+          "preview_traditional": "惠公元年，齊髙止來奔。",
+          "title_simplified": "燕惠公",
+          "title_traditional": "燕惠公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-012",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "燕立悼公。",
+          "preview_traditional": "燕立悼公。",
+          "title_simplified": "燕悼公、共公、平公、简公、献公",
+          "title_traditional": "燕悼公、共公、平公、簡公、獻公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-013",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孝公十二年，韩、魏、赵灭知伯，分其地，三晋彊。",
+          "preview_traditional": "孝公十二年，韓、魏、趙滅知伯，分其地，三晉彊。",
+          "title_simplified": "燕孝公",
+          "title_traditional": "燕孝公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-014",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "十五年，孝公卒，成公立。",
+          "preview_traditional": "十五年，孝公卒，成公立。",
+          "title_simplified": "燕成公、湣公",
+          "title_traditional": "燕成公、湣公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-015",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "厘公三十年，伐败齐于林营。",
+          "preview_traditional": "釐公三十年，伐敗齊于林營。",
+          "title_simplified": "燕厘公、桓公",
+          "title_traditional": "燕釐公、桓公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-016",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "文公十九年，齐威王卒。",
+          "preview_traditional": "文公十九年，齊威王卒。",
+          "title_simplified": "燕文公",
+          "title_traditional": "燕文公"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-017",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "易王初立，齐宣王因燕丧伐我，取十城；苏秦说齐，使…",
+          "preview_traditional": "易王初立，齊宣王因燕喪伐我，取十城；蘇秦説齊，使…",
+          "title_simplified": "燕易王",
+          "title_traditional": "燕易王"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-018",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "燕哙既立，齐人杀苏秦。",
+          "preview_traditional": "燕噲旣立，齊人殺蘇秦。",
+          "title_simplified": "燕王哙",
+          "title_traditional": "燕王噲"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-019",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "燕昭王于破燕之后即位，卑身厚币以招贤者。",
+          "preview_traditional": "燕昭王於破燕之後卽位，卑身厚幣以招賢者。",
+          "title_simplified": "燕昭王",
+          "title_traditional": "燕昭王"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-020",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "惠王为太子时，与乐毅有隙；及即位，疑毅，使骑劫代…",
+          "preview_traditional": "惠王為太子時，與樂毅有隙；及即位，疑毅，使騎劫代…",
+          "title_simplified": "燕惠王",
+          "title_traditional": "燕惠王"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-021",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武成王七年，齐田单伐我，拔中阳。",
+          "preview_traditional": "武成王七年，齊田單伐我，拔中陽。",
+          "title_simplified": "燕武成王",
+          "title_traditional": "燕武成王"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-022",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孝王元年，秦围邯郸者解去。",
+          "preview_traditional": "孝王元年，秦圍邯鄲者解去。",
+          "title_simplified": "燕孝王",
+          "title_traditional": "燕孝王"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-023",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "今王喜四年，秦昭王卒。",
+          "preview_traditional": "今王喜四年，秦昭王卒。",
+          "title_simplified": "燕王喜",
+          "title_traditional": "燕王喜"
+        },
+        {
+          "chapter_id": "shiji-juan-034-chapter-024",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：召公奭可谓仁矣！",
+          "preview_traditional": "太史公曰：召公奭可謂仁矣！",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-034-commentary",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "于皇天 太平也郑玄曰皇天此极天帝也 则有若伊陆臣…",
+            "preview_traditional": "于皇天 太平也鄭玄曰皇天此極天帝也 则有若伊陆臣…",
+            "sentence_ids": [
+              "shiji-juan-034-commentary-0001",
+              "shiji-juan-034-commentary-0002",
+              "shiji-juan-034-commentary-0003",
+              "shiji-juan-034-commentary-0004",
+              "shiji-juan-034-commentary-0005",
+              "shiji-juan-034-commentary-0006",
+              "shiji-juan-034-commentary-0007",
+              "shiji-juan-034-commentary-0008",
+              "shiji-juan-034-commentary-0009",
+              "shiji-juan-034-commentary-0010",
+              "shiji-juan-034-commentary-0011",
+              "shiji-juan-034-commentary-0012",
+              "shiji-juan-034-commentary-0013",
+              "shiji-juan-034-commentary-0014",
+              "shiji-juan-034-commentary-0015",
+              "shiji-juan-034-commentary-0016",
+              "shiji-juan-034-commentary-0017",
+              "shiji-juan-034-commentary-0018",
+              "shiji-juan-034-commentary-0019",
+              "shiji-juan-034-commentary-0020",
+              "shiji-juan-034-commentary-0021"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "于皇天 太平也郑玄曰皇天此极天帝也 则有若伊陆臣…",
+          "preview_traditional": "于皇天 太平也鄭玄曰皇天此極天帝也 则有若伊陆臣…",
+          "title_simplified": "注文候选层",
+          "title_traditional": "注文候选层"
+        },
+        {
+          "chapter_id": "shiji-juan-034-research",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷三十四考证 燕召公世家惠公多宠姬欲去诸大夫…",
+            "preview_traditional": "史記卷三十四考證 燕召公世家惠公多寵姬欲去諸大夫…",
+            "sentence_ids": [
+              "shiji-juan-034-commentary-0022",
+              "shiji-juan-034-commentary-0023",
+              "shiji-juan-034-commentary-0024"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷三十四考证 燕召公世家惠公多宠姬欲去诸大夫…",
+          "preview_traditional": "史記卷三十四考證 燕召公世家惠公多寵姬欲去諸大夫…",
+          "title_simplified": "卷内考证候选层",
+          "title_traditional": "卷内考证候选层"
+        }
+      ],
+      "preview_simplified": "召公奭与周同姓，姓姬氏。",
+      "preview_traditional": "召公奭與周同姓，姓姬氏。",
+      "volume_title_simplified": "燕召公世家",
+      "volume_title_traditional": "燕召公世家"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 34,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "燕召公世家",
+    "title_traditional": "燕召公世家",
+    "volume_id": "shiji-juan-034",
+    "work_type": "hereditary-house"
+  }
+}

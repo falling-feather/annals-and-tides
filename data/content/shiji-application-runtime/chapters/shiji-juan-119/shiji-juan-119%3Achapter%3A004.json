@@ -1,0 +1,499 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-119:chapter:004",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-119:chapter:004:section:001",
+          "preview_simplified": "公仪休者，鲁博士也。以髙弟为鲁相。奉法循理，无所…",
+          "preview_traditional": "公儀休者，魯博士也。以髙弟爲魯相。奉法循理，無所…",
+          "sentence_ids": [
+            "shiji-juan-119:sentence:0008",
+            "shiji-juan-119:sentence:0009",
+            "shiji-juan-119:sentence:0010"
+          ],
+          "source_span_ids": [
+            "shiji-juan-119:span:baina-ia-mirror:p0145",
+            "shiji-juan-119:span:baina-ia-mirror:p0146"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        }
+      ],
+      "preview_simplified": "公仪休者，鲁博士也。以髙弟为鲁相。奉法循理，无所…",
+      "preview_traditional": "公儀休者，魯博士也。以髙弟爲魯相。奉法循理，無所…",
+      "title_simplified": "公仪休",
+      "title_traditional": "公儀休"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-119.json",
+        "sha256": "5b6a9d6fc8d029c5039749f657e995b9f5a8a514e1b211ba5d8a40eaf648c196"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-7827107527bf7235781d"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-900c0d050f945efcfdffae43"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "公仪休者，鲁博士也。以髙弟为鲁相。奉法循理，无所…",
+        "preview_traditional": "公儀休者，魯博士也。以髙弟爲魯相。奉法循理，無所…",
+        "section_id": "shiji-juan-119:chapter:004:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-119:sentence:0008",
+          "shiji-juan-119:sentence:0009",
+          "shiji-juan-119:sentence:0010"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0145",
+          "shiji-juan-119:span:baina-ia-mirror:p0146"
+        ],
+        "title_simplified": "正文",
+        "title_traditional": "正文"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-119:entity:0004",
+            "mention_id": "shiji-juan-119:sentence:0008:mention:001",
+            "start": 6,
+            "status": "candidate",
+            "surface": "博士"
+          }
+        ],
+        "raw_ocr": "公儀休者魯博士也以高第為魯相奉法循理\n無所變更百官自正使食禄者不得與下民争\n利受大者不得取小客有遺相魚者相不受客\n曰聞君嗜魚遺君魚何故不受也相曰以嗜魚\n故不受也今",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 81,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-119:chapter:004:section:001"
+        ],
+        "sentence_id": "shiji-juan-119:sentence:0008",
+        "simplified": "公仪休者，鲁博士也。以髙弟为鲁相。奉法循理，无所变更，百官自正。使食禄者不得与下民争利，受大者不得取。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0145",
+          "shiji-juan-119:span:baina-ia-mirror:p0146"
+        ],
+        "traditional": "公儀休者，魯博士也。以髙弟爲魯相。奉法循理，無所變更，百官自正。使食祿者不得與下民爭利，受大者不得取。",
+        "translation": "公仪休是鲁国的博士。由于才学优异做了鲁国国相。他遵奉法度，按原则行事，丝毫不改变规制，因此百官的品行自然端正。他命令享受俸禄的官员不许和百姓争夺利益，做大官的也不许占取大的利益。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "為相能自给魚今受魚而免誰復\n給我魚者吾故不受也食茹而美",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 108,
+          "start": 81
+        },
+        "section_ids": [
+          "shiji-juan-119:chapter:004:section:001"
+        ],
+        "sentence_id": "shiji-juan-119:sentence:0009",
+        "simplified": "小。客有遗相鱼者，相不受。客曰：「闻君嗜鱼，遗君鱼，何故不受也？相曰：「以嗜鱼，故不受也。今为相，能自给鱼；今受鱼而免，谁复给我鱼者？吾故不受。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0146"
+        ],
+        "traditional": "小。客有遺相魚者，相不受。客曰：「聞君嗜魚，遺君魚，何故不受也？相曰：「以嗜魚，故不受也。今爲相，能自給魚；今受魚而免，誰復給我魚者？吾故不受。",
+        "translation": "有位客人给国相公仪休送鱼上门，他不肯收纳。客人说：“听说您极爱吃鱼才送鱼来，为什么不接受呢？”公仪休回答说：“正因为很爱吃鱼，才不能接受啊。现在我做国相，自己还买得起鱼吃；如果因为今天收下你的鱼而被免官，今后谁还肯给我送鱼？所以我决不能收下。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "按其園葵而\n廉之見其家織布好而疾出其家婦潘其機云\n欲令慶士工女安所讎其",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 143,
+          "start": 108
+        },
+        "section_ids": [
+          "shiji-juan-119:chapter:004:section:001"
+        ],
+        "sentence_id": "shiji-juan-119:sentence:0010",
+        "simplified": "也。食茹而美，拔其园葵而弃之。见其家织布好，而疾出其家妇，燔其机，云：「欲令农士工女安所雠其",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0146"
+        ],
+        "traditional": "也。食茹而美，拔其園葵而棄之。見其家織布好，而疾出其家婦，燔其機，云：「欲令農士工女安所讎其",
+        "translation": "公仪休吃了蔬菜感觉味道很好，就把自家园中的冬葵菜都拔下来扔掉。他看见自家织的布好，就立刻把妻子逐出家门，还烧毁了织机。他说：“难道要让农民和织妇无处卖掉他们生产的货物吗？”"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0145/page.webp",
+        "image_sha256": "14e1438aea77e19f6a942ecb8d061ce9c3787c72d5b0cffa388b7069b7be195d",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0145",
+        "raw_text_sha256": "e2ecf3e9e6fdb8deb4b6d14ccb91a4606645887f1baba4e6aa2cb00217a1a0b2",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0145/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:baina-ia-mirror:p0145",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0146/page.webp",
+        "image_sha256": "c87424cdbcf8941ec5ea1cd4934035d5ede67f46ec712f03ef65cfcada181476",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0146",
+        "raw_text_sha256": "b10ad46e0d3b5ac620e241e567408f00c920c355c09a9cc2836f9c9a7497ff9e",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0146/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:baina-ia-mirror:p0146",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0064/page.webp",
+        "image_sha256": "b694169bf2ec397e03fa12081f3bcdf079c147f374b72ec360b582b4de0700b9",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0064",
+        "raw_text_sha256": "a88d37e3cf96bac756b0582f91642987bc005d2aa9354aee7b6fa825917fd767",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0064/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:siku-quanshu-ia-zju:p0064",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0065/page.webp",
+        "image_sha256": "fcc219684e866206de91e73324854c039c8cc7c05f7e3b9ec2481ec4c1f22e00",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0065",
+        "raw_text_sha256": "a31f4d65b52f2428516c0519baf9870bc1cfeb6437d74d6645fbbdb86aae5a60",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0065/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:siku-quanshu-ia-zju:p0065",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《循吏列傳》公儀休：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "公仪休",
+    "title_traditional": "公儀休"
+  },
+  "chapter_id": "shiji-juan-119:chapter:004",
+  "chapter_sha256": "391683643c74a3e40ef952f53476b6d20f9f1d0d5b9f1724be1e3c4e332b94f9",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-7827107527bf7235781d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "博士",
+      "source_ref_count": 105,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--3719efec2d54--p0044",
+        "shiji--baina-ia-mirror--3719efec2d54--p0045",
+        "shiji--baina-ia-mirror--676ec47041f1--p0146",
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0006"
+      ],
+      "summary": "依据冻结《史记》卷95实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-119:entity:0004",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-119:sentence:0008:mention:001"
+      ],
+      "sentence_id": "shiji-juan-119:sentence:0008",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0146"
+      ],
+      "source_span_ids": [
+        "shiji-juan-119:span:baina-ia-mirror:p0145",
+        "shiji-juan-119:span:baina-ia-mirror:p0146"
+      ],
+      "status": "candidate",
+      "surface": "博士",
+      "type": "office"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "e4ca8229bc3bd9490ef986877745582010ab1adf96cd6d934e5031fb6afc52c2",
+    "volume_runtime_sha256": "5e9f79b9864b16f4b0bcd9207f785a817c931fc77142e546411311e9c5220aac"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-119:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：法令所以导民也，刑罚所以禁奸也。文武不…",
+          "preview_traditional": "太史公曰：法令所以導民也，刑罰所以禁姦也。文武不…",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孙叔敖者，楚之处士也。虞丘相进之于楚庄王，以自代…",
+          "preview_traditional": "孫叔敖者，楚之處士也。虞丘相進之於楚莊王，以自代…",
+          "title_simplified": "孙叔敖",
+          "title_traditional": "孫叔敖"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "子产者，郑之列大夫也。郑昭君之时，以所爱徐贽为相…",
+          "preview_traditional": "子産者，鄭之列大夫也。鄭昭君之時，以所愛徐贄爲相…",
+          "title_simplified": "子产",
+          "title_traditional": "子産"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "公仪休者，鲁博士也。以髙弟为鲁相。奉法循理，无所…",
+          "preview_traditional": "公儀休者，魯博士也。以髙弟爲魯相。奉法循理，無所…",
+          "title_simplified": "公仪休",
+          "title_traditional": "公儀休"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "石奢者，楚昭王相也。",
+          "preview_traditional": "石奢者，楚昭王相也。",
+          "title_simplified": "石奢",
+          "title_traditional": "石奢"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "李离者，晋文公之理也。",
+          "preview_traditional": "李離者，晉文公之理也。",
+          "title_simplified": "李离",
+          "title_traditional": "李離"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：孙叔敖出一言，郢市复。子产病死，郑民号…",
+          "preview_traditional": "太史公曰：孫叔敖出一言，郢市復。子産病死，鄭民號…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        }
+      ],
+      "preview_simplified": "太史公曰：法令所以导民也，刑罚所以禁奸也。文武不…",
+      "preview_traditional": "太史公曰：法令所以導民也，刑罰所以禁姦也。文武不…",
+      "volume_title_simplified": "循吏列传",
+      "volume_title_traditional": "循吏列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 119,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "循吏列传",
+    "title_traditional": "循吏列傳",
+    "volume_id": "shiji-juan-119",
+    "work_type": "biography"
+  }
+}

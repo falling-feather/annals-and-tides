@@ -1,0 +1,499 @@
+{
+  "schema_version": "shihai.shiji-map-scene.v1",
+  "scene_id": "shiji-map-hongmen-banquet",
+  "title": "鸿门宴",
+  "summary": "以《项羽本纪》双版本原句呈现对峙、赴宴、剑舞与离席；由于没有开放且 CRS 明确的事件点，本批只提供事件卡。",
+  "volume_refs": [
+    "shiji-juan-007"
+  ],
+  "publication": {
+    "ai_status": "AI初筛完成",
+    "human_status": "待检查",
+    "updated_at": "2026-08-25T00:00:00+08:00"
+  },
+  "render_ready": false,
+  "render_mode": "event_card_only",
+  "readiness_reason": "TGAZ 的 -206 年‘鸿门’检索未命中，政府页面只提供现代地址/遗址叙述且没有可复用、CRS 明确的坐标；不得用旧演示或 GCJ-02 候选冒充 WGS 84。",
+  "valid_time": {
+    "original_label": "秦末；现代遗址介绍标为公元前206年",
+    "proleptic_year_start": -206,
+    "proleptic_year_end": -206,
+    "precision": "现代遗址页给出年份；正文只支持相对日序",
+    "confidence": "medium",
+    "source_ids": [
+      "shiji-reader-packages-xiangyu-0006-0012",
+      "shaanxi-hongmen-site"
+    ]
+  },
+  "source_ids": [
+    "shiji-reader-packages-xiangyu-0006-0012",
+    "tgaz-query-audit-2026-08-25",
+    "xian-hongmen-museum-list",
+    "shaanxi-hongmen-site"
+  ],
+  "text_anchors": [
+    {
+      "anchor_id": "hongmen-armies-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0006.json",
+      "package_git_blob_oid": "b1dec683403c7f33990249402786c229978dfd8d",
+      "package_sha256": "c8e9b4ad0769a0308dbe922252fff56263f11177c6a9c523bc81ca9a03aa0067",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "當是時項羽兵四十萬在新豐鴻門",
+      "excerpt_sha256": "50462b05d9ac671493464f68ebb78c2e12b002e94570cf485bc3e4d7dac4f34f",
+      "range": [
+        107,
+        121
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "hongmen-armies-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0006.json",
+      "package_git_blob_oid": "b1dec683403c7f33990249402786c229978dfd8d",
+      "package_sha256": "c8e9b4ad0769a0308dbe922252fff56263f11177c6a9c523bc81ca9a03aa0067",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "當是時項羽兵四十萬在新豐鴻門",
+      "excerpt_sha256": "50462b05d9ac671493464f68ebb78c2e12b002e94570cf485bc3e4d7dac4f34f",
+      "range": [
+        106,
+        120
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "hongmen-arrival-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0006.json",
+      "package_git_blob_oid": "b1dec683403c7f33990249402786c229978dfd8d",
+      "package_sha256": "c8e9b4ad0769a0308dbe922252fff56263f11177c6a9c523bc81ca9a03aa0067",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "沛公旦日從百餘騎來見項王至鴻門謝曰",
+      "excerpt_sha256": "f567e5f1f85e1eadec53c219832ce05d081e63b3c3168da7ffc6f2a7566b0043",
+      "range": [
+        592,
+        609
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "hongmen-arrival-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0006.json",
+      "package_git_blob_oid": "b1dec683403c7f33990249402786c229978dfd8d",
+      "package_sha256": "c8e9b4ad0769a0308dbe922252fff56263f11177c6a9c523bc81ca9a03aa0067",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "沛公旦日從百餘騎來見項王至鴻門謝曰",
+      "excerpt_sha256": "f567e5f1f85e1eadec53c219832ce05d081e63b3c3168da7ffc6f2a7566b0043",
+      "range": [
+        582,
+        599
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "hongmen-sword-dance-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0006.json",
+      "package_git_blob_oid": "b1dec683403c7f33990249402786c229978dfd8d",
+      "package_sha256": "c8e9b4ad0769a0308dbe922252fff56263f11177c6a9c523bc81ca9a03aa0067",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "項莊拔劍起舞項伯亦拔劍起舞常以身翼蔽沛公",
+      "excerpt_sha256": "0963d4ce1daaa588b06f26bedeafbd3d1b9315fbd426427476b9813a5e803169",
+      "range": [
+        811,
+        831
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "hongmen-sword-dance-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0006.json",
+      "package_git_blob_oid": "b1dec683403c7f33990249402786c229978dfd8d",
+      "package_sha256": "c8e9b4ad0769a0308dbe922252fff56263f11177c6a9c523bc81ca9a03aa0067",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "項莊拔劍起舞項伯亦拔劍起舞常以身翼蔽沛公",
+      "excerpt_sha256": "0963d4ce1daaa588b06f26bedeafbd3d1b9315fbd426427476b9813a5e803169",
+      "range": [
+        802,
+        822
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "hongmen-exit-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0007.json",
+      "package_git_blob_oid": "48147a42f5051ad092887ba2093743da7a29c753",
+      "package_sha256": "226cf1d3475c429124787b2256f9106535e6b36f393049c8b41f86d5cfddf2eb",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "沛公起如廁因招樊噲出",
+      "excerpt_sha256": "b0b857b94db4d99f34980dab915e8bd3908c75dd363e6575a4347322d966f814",
+      "range": [
+        242,
+        252
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "hongmen-exit-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0007.json",
+      "package_git_blob_oid": "48147a42f5051ad092887ba2093743da7a29c753",
+      "package_sha256": "226cf1d3475c429124787b2256f9106535e6b36f393049c8b41f86d5cfddf2eb",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "沛公起如廁因招樊噲出",
+      "excerpt_sha256": "b0b857b94db4d99f34980dab915e8bd3908c75dd363e6575a4347322d966f814",
+      "range": [
+        243,
+        253
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    }
+  ],
+  "place_points": [
+    {
+      "point_id": "hongmen-historical-unlocated",
+      "label": "鸿门（未定位）",
+      "historical_name": "鴻門",
+      "geometry": null,
+      "crs": null,
+      "geometry_role": "unlocated_historical_place",
+      "applicable_time": {
+        "original_label": "《项羽本纪》叙事中的鸿门；现代馆址仅作文字语境",
+        "proleptic_year_start": -206,
+        "proleptic_year_end": -206,
+        "precision": "历史事件年为中等置信；精确空间位置未定",
+        "confidence": "medium",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012",
+          "xian-hongmen-museum-list",
+          "shaanxi-hongmen-site"
+        ]
+      },
+      "identity_source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012",
+        "xian-hongmen-museum-list",
+        "shaanxi-hongmen-site"
+      ],
+      "coordinate_source_ids": [],
+      "confidence": {
+        "identity": "high",
+        "coordinate": "none",
+        "historical_equivalence": "none"
+      },
+      "renderable": false,
+      "not_claims": [
+        "不声称现代博物馆地址就是宴会精确点",
+        "不声称鸿门、霸上两营的边界或距离",
+        "不把兵力数字转换为面积、半径或密度"
+      ]
+    }
+  ],
+  "historical_boundaries": [],
+  "routes": [],
+  "force_ranges": [],
+  "timeline": [
+    {
+      "event_id": "hongmen-opposed-camps",
+      "order": 1,
+      "label": "正文记项羽军在新丰鸿门，并与霸上沛公军对举",
+      "time": {
+        "original_label": "當是時",
+        "proleptic_year_start": -206,
+        "proleptic_year_end": -206,
+        "precision": "正文相对时间",
+        "confidence": "medium",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012",
+          "shaanxi-hongmen-site"
+        ]
+      },
+      "anchor_ids": [
+        "hongmen-armies-baina",
+        "hongmen-armies-siku"
+      ],
+      "place_point_ids": [
+        "hongmen-historical-unlocated"
+      ],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "none"
+    },
+    {
+      "event_id": "hongmen-liubang-arrives",
+      "order": 2,
+      "label": "沛公旦日率百余骑至鸿门谢项王",
+      "time": {
+        "original_label": "旦日",
+        "proleptic_year_start": -206,
+        "proleptic_year_end": -206,
+        "precision": "相对前一事件的次日",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "hongmen-arrival-baina",
+        "hongmen-arrival-siku"
+      ],
+      "place_point_ids": [
+        "hongmen-historical-unlocated"
+      ],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "none"
+    },
+    {
+      "event_id": "hongmen-sword-dance",
+      "order": 3,
+      "label": "项庄舞剑，项伯翼蔽沛公",
+      "time": {
+        "original_label": "宴中",
+        "proleptic_year_start": -206,
+        "proleptic_year_end": -206,
+        "precision": "同日叙事次序",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "hongmen-sword-dance-baina",
+        "hongmen-sword-dance-siku"
+      ],
+      "place_point_ids": [
+        "hongmen-historical-unlocated"
+      ],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "none"
+    },
+    {
+      "event_id": "hongmen-liubang-exits",
+      "order": 4,
+      "label": "沛公借如厕离席并招樊哙出",
+      "time": {
+        "original_label": "宴后段",
+        "proleptic_year_start": -206,
+        "proleptic_year_end": -206,
+        "precision": "同日叙事次序",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "hongmen-exit-baina",
+        "hongmen-exit-siku"
+      ],
+      "place_point_ids": [
+        "hongmen-historical-unlocated"
+      ],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "none"
+    }
+  ],
+  "animation_keyframes": [
+    {
+      "keyframe_id": "hongmen-kf-001",
+      "at_ms": 0,
+      "duration_ms": 2400,
+      "effect": "show_event_card",
+      "target_id": "hongmen-opposed-camps",
+      "source_event_ids": [
+        "hongmen-opposed-camps"
+      ],
+      "spatial_semantics": "事件卡淡入；地图不落点、不缩放。"
+    },
+    {
+      "keyframe_id": "hongmen-kf-002",
+      "at_ms": 2600,
+      "duration_ms": 2200,
+      "effect": "show_event_card",
+      "target_id": "hongmen-liubang-arrives",
+      "source_event_ids": [
+        "hongmen-liubang-arrives"
+      ],
+      "spatial_semantics": "只推进叙事卡，不生成百余骑路线。"
+    },
+    {
+      "keyframe_id": "hongmen-kf-003",
+      "at_ms": 5000,
+      "duration_ms": 2200,
+      "effect": "show_event_card",
+      "target_id": "hongmen-sword-dance",
+      "source_event_ids": [
+        "hongmen-sword-dance"
+      ],
+      "spatial_semantics": "只显示原句和人物关系，不构造帐内平面图。"
+    },
+    {
+      "keyframe_id": "hongmen-kf-004",
+      "at_ms": 7400,
+      "duration_ms": 2200,
+      "effect": "show_event_card",
+      "target_id": "hongmen-liubang-exits",
+      "source_event_ids": [
+        "hongmen-liubang-exits"
+      ],
+      "spatial_semantics": "只显示离席事件，不绘制逃离路线。"
+    }
+  ],
+  "unresolved": [
+    {
+      "gap_id": "hongmen-open-crs-coordinate",
+      "question": "鸿门事件点是否有开放许可且明确 CRS 的可复核坐标？",
+      "impact": "缺失前场景保持 event_card_only 与 render_ready=false。",
+      "required_evidence": "需文物主管部门、考古报告或开放历史地名数据给出坐标、CRS、许可和定位语义。",
+      "status": "open"
+    },
+    {
+      "gap_id": "hongmen-camps-and-route",
+      "question": "鸿门、霸上营地边界及往返路线能否定位？",
+      "impact": "不能绘制营地范围、距离或百余骑/脱身路线。",
+      "required_evidence": "需有年代匹配、可许可复用的考古地理或专题研究几何。",
+      "status": "open"
+    },
+    {
+      "gap_id": "hongmen-force-extent",
+      "question": "正文兵力数字是否有独立空间范围证据？",
+      "impact": "只能在事件卡显示原文数字，不能映射为圆、热区或密度。",
+      "required_evidence": "需同时证明兵力口径与部署范围的专题证据。",
+      "status": "open"
+    }
+  ],
+  "chapter_refs": [
+    "shiji-juan-007-c004"
+  ],
+  "chapter_linkage": {
+    "source_commit": "4763446e97b1250dd0211a1fd7e9b165bee524ca",
+    "source_path": "data/content/shiji-editorial/volumes/T01/shiji-juan-007.json",
+    "source_git_blob_oid": "8aaf31a946795a34103d9024ac8a5071df09b695",
+    "source_content_sha256": "ff8436c4bc906256c1d7e7e691b3aa462b929cfef2567d27dd04950d8cf44d5a",
+    "text_field": "normalized_traditional",
+    "match_basis": "unicode_nfkc_drop_whitespace_and_punctuation_v1",
+    "selection_rule": "chapter_refs 仅取 text_anchors 摘录经标准化后在卷七全部章节中唯一命中的章节并集；未唯一命中的锚点不参与章级指派。",
+    "matched_anchor_ids": [
+      "hongmen-arrival-baina",
+      "hongmen-arrival-siku",
+      "hongmen-sword-dance-baina",
+      "hongmen-sword-dance-siku"
+    ],
+    "unmatched_anchor_ids": [
+      "hongmen-armies-baina",
+      "hongmen-armies-siku",
+      "hongmen-exit-baina",
+      "hongmen-exit-siku"
+    ],
+    "matches": [
+      {
+        "chapter_id": "shiji-juan-007-c004",
+        "chapter_sort_order": 4,
+        "chapter_normalized_sha256": "621dd880a792e8b4092131fafbf1d77d0f92b826d867657f3980c258df76c466",
+        "chapter_normalized_length": 1712,
+        "anchor_matches": [
+          {
+            "anchor_id": "hongmen-arrival-baina",
+            "excerpt_sha256": "f567e5f1f85e1eadec53c219832ce05d081e63b3c3168da7ffc6f2a7566b0043",
+            "normalized_excerpt_sha256": "f567e5f1f85e1eadec53c219832ce05d081e63b3c3168da7ffc6f2a7566b0043",
+            "normalized_range": [
+              564,
+              581
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c004-p0030-s004",
+              "shiji-juan-007-c004-p0030-s005"
+            ],
+            "occurrences_in_volume": 1
+          },
+          {
+            "anchor_id": "hongmen-arrival-siku",
+            "excerpt_sha256": "f567e5f1f85e1eadec53c219832ce05d081e63b3c3168da7ffc6f2a7566b0043",
+            "normalized_excerpt_sha256": "f567e5f1f85e1eadec53c219832ce05d081e63b3c3168da7ffc6f2a7566b0043",
+            "normalized_range": [
+              564,
+              581
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c004-p0030-s004",
+              "shiji-juan-007-c004-p0030-s005"
+            ],
+            "occurrences_in_volume": 1
+          },
+          {
+            "anchor_id": "hongmen-sword-dance-baina",
+            "excerpt_sha256": "0963d4ce1daaa588b06f26bedeafbd3d1b9315fbd426427476b9813a5e803169",
+            "normalized_excerpt_sha256": "0963d4ce1daaa588b06f26bedeafbd3d1b9315fbd426427476b9813a5e803169",
+            "normalized_range": [
+              754,
+              774
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c004-p0031-s008",
+              "shiji-juan-007-c004-p0031-s009"
+            ],
+            "occurrences_in_volume": 1
+          },
+          {
+            "anchor_id": "hongmen-sword-dance-siku",
+            "excerpt_sha256": "0963d4ce1daaa588b06f26bedeafbd3d1b9315fbd426427476b9813a5e803169",
+            "normalized_excerpt_sha256": "0963d4ce1daaa588b06f26bedeafbd3d1b9315fbd426427476b9813a5e803169",
+            "normalized_range": [
+              754,
+              774
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c004-p0031-s008",
+              "shiji-juan-007-c004-p0031-s009"
+            ],
+            "occurrences_in_volume": 1
+          }
+        ]
+      }
+    ],
+    "source_ids": [
+      "shiji-frozen-editorial-T01-T06"
+    ]
+  }
+}

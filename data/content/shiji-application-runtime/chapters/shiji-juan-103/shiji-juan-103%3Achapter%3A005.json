@@ -1,0 +1,366 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-103:chapter:005",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-103:chapter:005:section:001",
+          "preview_simplified": "万石孝谨，自家形国。郎中数马，内史匍匐。绾无他肠…",
+          "preview_traditional": "萬石孝謹，自家形國。郎中數馬，内史匍匐。綰無他腸…",
+          "sentence_ids": [
+            "shiji-juan-103:sentence:0025"
+          ],
+          "source_span_ids": [
+            "shiji-juan-103:span:baina-ia-mirror:p0066",
+            "shiji-juan-103:span:baina-ia-mirror:p0067"
+          ],
+          "title_simplified": "述赞",
+          "title_traditional": "述贊"
+        }
+      ],
+      "preview_simplified": "万石孝谨，自家形国。郎中数马，内史匍匐。绾无他肠…",
+      "preview_traditional": "萬石孝謹，自家形國。郎中數馬，内史匍匐。綰無他腸…",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-103.json",
+        "sha256": "5fa15205761a9f2cef2778ff6b5f673a1e5323cc47a848fef867c7a482ea6ab1"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [],
+      "human_status": "人类待检查",
+      "mention_ids": [],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "万石孝谨，自家形国。郎中数马，内史匍匐。绾无他肠…",
+        "preview_traditional": "萬石孝謹，自家形國。郎中數馬，内史匍匐。綰無他腸…",
+        "section_id": "shiji-juan-103:chapter:005:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-103:sentence:0025"
+        ],
+        "source_span_ids": [
+          "shiji-juan-103:span:baina-ia-mirror:p0066",
+          "shiji-juan-103:span:baina-ia-mirror:p0067"
+        ],
+        "title_simplified": "述赞",
+        "title_traditional": "述贊"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "自家形國\n郎中數馬\n萬石孝謹\n内史匍匐\n綰無他腸\n塞有陰德\n刑名張歐\n垂递恤獄\n敏行訥言\n1\n---\n俱嗣芳躅",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-103:chapter:005:section:001"
+        ],
+        "sentence_id": "shiji-juan-103:sentence:0025",
+        "simplified": "万石孝谨，自家形国。郎中数马，内史匍匐。绾无他肠，塞有阴德。刑名张欧，垂涕恤狱。敏行讷言，倶嗣芳躅。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-103:span:baina-ia-mirror:p0066",
+          "shiji-juan-103:span:baina-ia-mirror:p0067"
+        ],
+        "traditional": "萬石孝謹，自家形國。郎中數馬，内史匍匐。綰無他腸，塞有陰德。刑名張歐，垂涕恤獄。敏行訥言，倶嗣芳躅。",
+        "translation": "万石家族以孝顺谨慎著称，以自身修养影响国家。郎中能为马计数，内史恭谨伏行。卫绾没有别的心思，塞侯有暗中积累的德行。张欧以刑名为业，流泪怜悯囚狱。行动敏捷而说话谨慎，都继承了前人的美好足迹。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0066/page.webp",
+        "image_sha256": "3e04fd4161f81c88eed1c8625f9245d24f53a622bc267be9e60ef44000889b0e",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0066",
+        "raw_text_sha256": "e8b6941fdc4b883d0e8cc94bf7176423e64f575cf9c5a3f30110ccd871f6c852",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0066/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:baina-ia-mirror:p0066",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0067/page.webp",
+        "image_sha256": "11c499949cf2e3c08cb02ad0e100879ecfc321f14d12f6febc74d00b51b0a5fd",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0067",
+        "raw_text_sha256": "bc2d640a2211d6b53a867107bff64ef41f11f290a2e5698075e15d2d1ffd8cca",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0067/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:baina-ia-mirror:p0067",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0109/page.webp",
+        "image_sha256": "9edb2422c445a3f2ad551eaeac0435820310a40cc50b8174b760dbb18ceb4ac5",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0109",
+        "raw_text_sha256": "e55fc16251fde5bca4fcd9a76f8a64387b371ef47b9bf3d402f0f173eace27fc",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0109/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:siku-quanshu-ia-zju:p0109",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0110/page.webp",
+        "image_sha256": "29feaf967daf99a8027f0c7e47f8387a3c28e35a705bf78205707f4cad8cad99",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0110",
+        "raw_text_sha256": "12a7a69cea1500e7078e44d0d51a8d8688c94394608329982215ac61650cacb0",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0110/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:siku-quanshu-ia-zju:p0110",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0111/page.webp",
+        "image_sha256": "0b0fa90c547eb9f76b77eb0e4fb3c7e765b99afb25d481a30a5088251358cb2d",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0111",
+        "raw_text_sha256": "921c162534daddca3f5d54d3850f262ebeb05c525e13bf228ca478579b8a75d7",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0111/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:siku-quanshu-ia-zju:p0111",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0112/page.webp",
+        "image_sha256": "e5811eafe1fbaae30e09fe4954537a54af0891e50478117f026980a4b8bfbb5a",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0112",
+        "raw_text_sha256": "f9dfce2a651511e0bf7a2703bf1391f4fecda6f90815b803d48d086126116c23",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0112/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:siku-quanshu-ia-zju:p0112",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《萬石張叔列傳》索隱述贊：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-103:chapter:005",
+  "chapter_sha256": "0f066e8925c7043e06c7f4e513453caf59da1aef59a99bb717fec83c4ea9f6c1",
+  "entities": [],
+  "entity_candidates": [],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "0ae6004cf1b2558a47abb9ccab6ec03d979a9c947bba4097f36a88da16eba43b",
+    "volume_runtime_sha256": "22c86bed6217f3795706786f9d9f9fb40f5d2378cb5929083196bfbd75c75369"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-103:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "万石君名奋，其父赵人也，姓石氏。",
+          "preview_traditional": "萬石君名奮，其父趙人也，姓石氏。",
+          "title_simplified": "万石君",
+          "title_traditional": "萬石君"
+        },
+        {
+          "chapter_id": "shiji-juan-103:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "建陵侯衞绾者，代大陵人也。绾以戏车为郎，事文帝，…",
+          "preview_traditional": "建陵侯衞綰者，代大陵人也。綰以戲車爲郎，事文帝，…",
+          "title_simplified": "建陵侯",
+          "title_traditional": "建陵侯"
+        },
+        {
+          "chapter_id": "shiji-juan-103:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "御史大夫张叔者，",
+          "preview_traditional": "御史大夫張叔者，",
+          "title_simplified": "张叔",
+          "title_traditional": "張叔"
+        },
+        {
+          "chapter_id": "shiji-juan-103:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：仲尼有言曰「君子欲讷于言而敏于行」，其…",
+          "preview_traditional": "太史公曰：仲尼有言曰「君子欲訥於言而敏於行」，其…",
+          "title_simplified": "赞",
+          "title_traditional": "贊"
+        },
+        {
+          "chapter_id": "shiji-juan-103:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "万石孝谨，自家形国。郎中数马，内史匍匐。绾无他肠…",
+          "preview_traditional": "萬石孝謹，自家形國。郎中數馬，内史匍匐。綰無他腸…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "万石君名奋，其父赵人也，姓石氏。",
+      "preview_traditional": "萬石君名奮，其父趙人也，姓石氏。",
+      "volume_title_simplified": "万石张叔列传",
+      "volume_title_traditional": "萬石張叔列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 103,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "万石张叔列传",
+    "title_traditional": "萬石張叔列傳",
+    "volume_id": "shiji-juan-103",
+    "work_type": "biography"
+  }
+}

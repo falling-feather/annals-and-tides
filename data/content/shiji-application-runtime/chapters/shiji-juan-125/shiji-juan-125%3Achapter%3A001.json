@@ -1,0 +1,630 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-125:chapter:001",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-125:chapter:001:section:001",
+          "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+          "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+          "sentence_ids": [
+            "shiji-juan-125:sentence:0001",
+            "shiji-juan-125:sentence:0002",
+            "shiji-juan-125:sentence:0003"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0126",
+            "shiji-juan-125:span:baina-ia-mirror:p0127"
+          ],
+          "title_simplified": "序",
+          "title_traditional": "序"
+        }
+      ],
+      "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+      "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+      "title_simplified": "序",
+      "title_traditional": "序"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-125.json",
+        "sha256": "22088051d121ca90fce152677f280cd56006045b04e699ccac589248fe1f4cd4"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-15458d5665d67ca8dc90",
+        "keyword-person-a925592dbb102390808f",
+        "keyword-place-02a8abaac7e8dad382a8",
+        "keyword-place-eff15aafb0644ea400af"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-029091617a86d3b32109b32c",
+        "mention-59425c13dacabc3c72ebcf81",
+        "mention-69f91d17a090f39972c681d7",
+        "mention-7e5aecef1b5fb2c427f56787",
+        "mention-a123226f7fad9f50e10672ee"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+        "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+        "section_id": "shiji-juan-125:chapter:001:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-125:sentence:0001",
+          "shiji-juan-125:sentence:0002",
+          "shiji-juan-125:sentence:0003"
+        ],
+        "source_span_ids": [
+          "shiji-juan-125:span:baina-ia-mirror:p0126",
+          "shiji-juan-125:span:baina-ia-mirror:p0127"
+        ],
+        "title_simplified": "序",
+        "title_traditional": "序"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "諺曰力田不如逢年善仕不如遇合庸\n無虚言非獨女以色媚而士官亦有之昔以色",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 59,
+          "start": 25
+        },
+        "section_ids": [
+          "shiji-juan-125:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-125:sentence:0001",
+        "simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非独女以色媚，而士宦亦有之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-125:span:baina-ia-mirror:p0126"
+        ],
+        "traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非獨女以色媚，而士宦亦有之。",
+        "translation": "俗语说：“努力种田，不如遇到丰年。好好为官，不如碰到赏识自己的君王。”这不是没有根据的空话。不但是女子用美色谄媚取宠，就是士人和宦者也有这种情况。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-125:entity:0001",
+            "mention_id": "shiji-juan-125:sentence:0002:mention:001",
+            "start": 9,
+            "status": "candidate",
+            "surface": "漢"
+          },
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-125:entity:0002",
+            "mention_id": "shiji-juan-125:sentence:0002:mention:002",
+            "start": 12,
+            "status": "candidate",
+            "surface": "高祖"
+          }
+        ],
+        "raw_ocr": "\n索田杭音日苦\n幸者多矣至漢典高祖至暴抗也\n浪反言暴猛抗\n正義曰籍間皆\n名也孺幼小也\n此两人非有材能徒以婉使貴幸與上卧起公\n郷皆因關說\n詞劉氏云有所言談皆關由之\n漢書音義口从鵝鳥\n惠時郎侍中皆冠雞貝帶\n以具\n名以毛羽飾冠\n服貝魏漢官儀云秦破趙以其冠賜侍中三蒼云縛\n神島地飛光\n化閣籍之屬也兩人",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 59
+        },
+        "section_ids": [
+          "shiji-juan-125:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-125:sentence:0002",
+        "simplified": "昔以色幸者多矣。至汉兴，高祖至暴抗也，然籍孺以佞幸；孝惠时有闳孺。此两人非有材能，徒以婉佞贵幸，与上卧起，公卿皆因关说。故孝惠时郎侍中皆冠鵕䴊，贝带，傅脂粉，化闳、籍之属也。两人徙家安陵。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-125:span:baina-ia-mirror:p0126"
+        ],
+        "traditional": "昔以色幸者多矣。至漢興，高祖至暴抗也，然籍孺以佞幸；孝惠時有閎孺。此兩人非有材能，徒以婉佞貴幸，與上臥起，公卿皆因關說。故孝惠時郎侍中皆冠鵕䴊，貝帶，傅脂粉，化閎、籍之屬也。兩人徙家安陵。",
+        "translation": "从前用美色取得宠幸的人很多。到汉朝建国时，高祖为人极暴猛刚直，但却有籍孺以谄媚得宠。孝惠帝时有个闳孺也是这样。这两个人并没有才能，只是靠婉顺和谄媚得到了显贵和宠爱，竟同皇上同起同卧，连公卿大臣都要通过他们去向皇上沟通自己的说词。所以汉惠帝时，郎官和侍中都戴着用鵕鸟毛装饰的帽子，系着饰有贝壳的衣带，涂脂抹粉，这是受了闳孺和籍孺之流感染影响的结果。后来，闳孺和籍孺都把家搬到了安陵。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-125:entity:0003",
+            "mention_id": "shiji-juan-125:sentence:0003:mention:001",
+            "start": 16,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 36,
+            "entity_id": "shiji-juan-125:entity:0003",
+            "mention_id": "shiji-juan-125:sentence:0003:mention:002",
+            "start": 35,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 46,
+            "entity_id": "shiji-juan-125:entity:0004",
+            "mention_id": "shiji-juan-125:sentence:0003:mention:003",
+            "start": 44,
+            "status": "candidate",
+            "surface": "文帝"
+          }
+        ],
+        "raw_ocr": "徙家安陵\n孝文時中寵臣士人則鄧\n帝陵品\n索隱曰案漢書作趙談此\n通官者則趙同\n云同者避太史公父名也\n正義曰頭云姓此宫名伯子\n北宫伯子以愛人長者\n也按佰子名武宮之官者也\n而趙同以星幸常為文帝參乗鄧通無能",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 110,
+          "start": 11
+        },
+        "section_ids": [
+          "shiji-juan-125:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-125:sentence:0003",
+        "simplified": "孝文时中宠臣，士人则邓通，宦者则赵同、北宫伯子。北宫伯子以爱人长者；而赵同以星气幸，常为文帝参乘；邓通无伎能。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-125:span:baina-ia-mirror:p0126",
+          "shiji-juan-125:span:baina-ia-mirror:p0127"
+        ],
+        "traditional": "孝文時中寵臣，士人則鄧通，宦者則趙同、北宮伯子。北宮伯子以愛人長者；而趙同以星氣幸，常為文帝參乘；鄧通無伎能。",
+        "translation": "汉文帝时的宠臣中，士人是邓通，宦者是赵同、北宫伯子。北宫伯子以爱护他人、具有长者风范得宠；赵同凭星气之术受宠，常给文帝陪乘；邓通没有技艺。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0126/page.webp",
+        "image_sha256": "c4ddbe67f39260317097a2c653d9ef90b54ce59372f57b811c26e05af35de106",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0126",
+        "raw_text_sha256": "ac2967ecead0bb712b0df638c95885842f10aef90b034f755dbadf746741f4b2",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0126/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0126",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0127/page.webp",
+        "image_sha256": "15710b6ab0710925936c4578f86a80f67a52ec65395bf510f83e5a7434f314b2",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0127",
+        "raw_text_sha256": "a78b379c105e66969ea531dc8e1229dd621b1380a5f590896431a2e6ee1d0e50",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0127/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0127",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0078/page.webp",
+        "image_sha256": "9564a58ba08c33fbe8308e044337d6ec5a9f320cd3984fa295eff2e791d8495d",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0078",
+        "raw_text_sha256": "a3184fe5b0b6ba940ce1c9934fcdfae219bca593101791eb047a705810bc5ea8",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0078/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0078",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0079/page.webp",
+        "image_sha256": "da7b849436ed2a9d679fda0aa4829262d5391586d4882e393af5165b1a4d1c58",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0079",
+        "raw_text_sha256": "bea9258a86bf099ca87be9ed5038e40f41008a9363a2c6336e2603caf400f68e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0079/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0079",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0080/page.webp",
+        "image_sha256": "6c429db668bfd626ac8edb5fe56f45ee0e9277e9215f07ad07ab7cdaa6fa1120",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0080",
+        "raw_text_sha256": "cf4ef70b26fd5be98f4deac6bbf9dab68b95f518a59e97687ce000a24953f104",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0080/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0080",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《佞幸列傳》序：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "序",
+    "title_traditional": "序"
+  },
+  "chapter_id": "shiji-juan-125:chapter:001",
+  "chapter_sha256": "ef5b677ae97118b963ffe7aa4455a094f983f250ece84493ac8594efc3551001",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-15458d5665d67ca8dc90",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "文帝",
+      "source_ref_count": 228,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0014",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0016",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0017",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0019",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷10实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a925592dbb102390808f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "高祖",
+      "source_ref_count": 195,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0068",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0069",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0002",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0007",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0010",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0074"
+      ],
+      "summary": "依据冻结《史记》卷9实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-02a8abaac7e8dad382a8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙",
+      "source_ref_count": 441,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-125:entity:0001",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0002:mention:001"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0126"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0126"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0002",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0002:mention:002"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0126"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0126"
+      ],
+      "status": "candidate",
+      "surface": "高祖",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0003",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0003:mention:001",
+        "shiji-juan-125:sentence:0003:mention:002"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0127"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0126",
+        "shiji-juan-125:span:baina-ia-mirror:p0127"
+      ],
+      "status": "candidate",
+      "surface": "趙",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0004",
+      "mention_count": 10,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0003:mention:003",
+        "shiji-juan-125:sentence:0004:mention:002",
+        "shiji-juan-125:sentence:0004:mention:003",
+        "shiji-juan-125:sentence:0004:mention:004",
+        "shiji-juan-125:sentence:0004:mention:006",
+        "shiji-juan-125:sentence:0004:mention:007",
+        "shiji-juan-125:sentence:0005:mention:001",
+        "shiji-juan-125:sentence:0005:mention:002",
+        "shiji-juan-125:sentence:0005:mention:003",
+        "shiji-juan-125:sentence:0005:mention:004"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0127",
+        "shiji--baina-ia-mirror--a9a90d097805--p0128",
+        "shiji--baina-ia-mirror--a9a90d097805--p0129"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0126",
+        "shiji-juan-125:span:baina-ia-mirror:p0127",
+        "shiji-juan-125:span:baina-ia-mirror:p0128",
+        "shiji-juan-125:span:baina-ia-mirror:p0129"
+      ],
+      "status": "candidate",
+      "surface": "文帝",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "052e7e526060d040fb47b520f5eba937ab334b7f71ee71f951ddd61ecf403883",
+    "volume_runtime_sha256": "f4a069b58f8e038be1b6699b811d14a3cdd5393f908462049fd03fa9fd6c6cae"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-125:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+          "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-125:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "邓通，蜀郡南安人也，以濯舩为黄头郎。",
+          "preview_traditional": "鄧通，蜀郡南安人也，以濯舩為黃頭郎。",
+          "title_simplified": "邓通",
+          "title_traditional": "鄧通"
+        },
+        {
+          "chapter_id": "shiji-juan-125:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "嫣者，弓高侯孽孙也。",
+          "preview_traditional": "嫣者，弓高侯孽孫也。",
+          "title_simplified": "韩嫣",
+          "title_traditional": "韩嫣"
+        },
+        {
+          "chapter_id": "shiji-juan-125:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "李延年，中山人也。",
+          "preview_traditional": "李延年，中山人也。",
+          "title_simplified": "李延年",
+          "title_traditional": "李延年"
+        },
+        {
+          "chapter_id": "shiji-juan-125:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞…",
+          "preview_traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        }
+      ],
+      "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+      "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+      "volume_title_simplified": "佞幸列传",
+      "volume_title_traditional": "佞幸列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 125,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "佞幸列传",
+    "title_traditional": "佞幸列傳",
+    "volume_id": "shiji-juan-125",
+    "work_type": "biography"
+  }
+}

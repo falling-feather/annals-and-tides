@@ -1,0 +1,44 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-094:chapter:001",
+      "chapter_sha256": "fd66c733ef76fe3499f8572a355524ea5e2abd1ec5c7ec93625626edec953418",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "徐庆曰今乐安临济县也正义。",
+        "preview_traditional": "徐慶曰今樂安臨濟縣也正義。",
+        "sentence_ids": [
+          "shiji-juan-094:sentence:0001",
+          "shiji-juan-094:sentence:0027",
+          "shiji-juan-094:sentence:0059",
+          "shiji-juan-094:sentence:0072",
+          "shiji-juan-094:sentence:0100",
+          "shiji-juan-094:sentence:0121"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "田儋者，狄人也，故齐王田氏族也。",
+      "preview_traditional": "田儋者，狄人也，故齊王田氏族也。",
+      "runtime_path": "chapters/shiji-juan-094/shiji-juan-094%3Achapter%3A001.json",
+      "title_simplified": "田儋列传第三十四",
+      "title_traditional": "田儋列傳第三十四"
+    }
+  ],
+  "index_sha256": "a751a62a4e4847fc16760601d30d04e36012e947f61551c3ccd2f66b9a3b1f76",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "31d3ed4fe7dee863a84775c800af23af0d6f2ecc584aad7ac2ff731785882f84"
+  },
+  "volume_id": "shiji-juan-094"
+}

@@ -1,0 +1,1404 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-031-chapter-007",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-031-sentence-165",
+        "shiji-juan-031-sentence-168",
+        "shiji-juan-031-sentence-169",
+        "shiji-juan-031-sentence-170"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 6,
+              "entity_id": "candidate-shiji-person-taibo",
+              "mention_id": "shiji-juan-031-sentence-165-mention-001",
+              "start": 4,
+              "status": "candidate",
+              "surface": "太伯"
+            }
+          ],
+          "raw_ocr": "孔子言大伯可謂至德矣三以天下\n王肅曰太伯弟季歷賢又生聖子昌\n護民無得而焉\n昌必有天下故大",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 85,
+            "start": 41
+          },
+          "section_ids": [
+            "shiji-juan-031-chapter-007-commentary"
+          ],
+          "sentence_id": "shiji-juan-031-sentence-165",
+          "simplified": "王肃曰：太伯弟季历贤，又生圣子昌，必有天下，故太伯以天下三让于王季，其让者所以为至德也。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+            "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a"
+          ],
+          "traditional": "王肅曰：太伯弟季歷賢，又生聖子昌，必有天下，故太伯以天下三讓於王季，其讓者所以為至德也。",
+          "translation": "王肃说：太伯的弟弟季历贤能，又生下圣子昌，必将拥有天下，因此太伯把天下三次让给王季；这种让位正是至德。"
+        },
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 8,
+              "entity_id": "candidate-shiji-person-taibo",
+              "mention_id": "shiji-juan-031-sentence-168-mention-001",
+              "start": 6,
+              "status": "candidate",
+              "surface": "太伯"
+            },
+            {
+              "end": 18,
+              "entity_id": "candidate-shiji-person-zhouzhang",
+              "mention_id": "shiji-juan-031-sentence-168-mention-002",
+              "start": 16,
+              "status": "candidate",
+              "surface": "周章"
+            },
+            {
+              "end": 25,
+              "entity_id": "candidate-shiji-place-yu",
+              "mention_id": "shiji-juan-031-sentence-168-mention-003",
+              "start": 24,
+              "status": "candidate",
+              "surface": "虞"
+            },
+            {
+              "end": 28,
+              "entity_id": "candidate-shiji-person-shoumeng",
+              "mention_id": "shiji-juan-031-sentence-168-mention-004",
+              "start": 26,
+              "status": "candidate",
+              "surface": "壽夢"
+            }
+          ],
+          "raw_ocr": "始用兵車\n壽夢初",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 8,
+            "start": 0
+          },
+          "section_ids": [
+            "shiji-juan-031-chapter-007-commentary"
+          ],
+          "sentence_id": "shiji-juan-031-sentence-168",
+          "simplified": "索隐述赞曰：太伯作吴，高让雄图；周章受国，别封于虞；寿梦初霸，始用兵车。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+            "shiji-span-031-siku-quanshu-ia-zju-e96843565fa72c68"
+          ],
+          "traditional": "索隱述贊曰：太伯作吳，高讓雄圖；周章受國，別封於虞；壽夢初霸，始用兵車。",
+          "translation": "索隐的述赞说：太伯建立吴国，以高尚的谦让成就宏图；周章承继国统，另封于虞；寿梦开始称霸，也开始使用战车。"
+        },
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 21,
+              "entity_id": "candidate-shiji-person-wangliao",
+              "mention_id": "shiji-juan-031-sentence-169-mention-004",
+              "start": 19,
+              "status": "candidate",
+              "surface": "王僚"
+            },
+            {
+              "end": 28,
+              "entity_id": "candidate-shiji-person-zhuanzhu",
+              "mention_id": "shiji-juan-031-sentence-169-mention-005",
+              "start": 26,
+              "status": "candidate",
+              "surface": "專諸"
+            }
+          ],
+          "raw_ocr": "封於虞\n光纂位\n三子遍立\n延陵不居\n賊由事諸\n是稱闔閣\n",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 40,
+            "start": 12
+          },
+          "section_ids": [
+            "shiji-juan-031-chapter-007-commentary"
+          ],
+          "sentence_id": "shiji-juan-031-sentence-169",
+          "simplified": "三子递立，延陵不居；光纂位，是称阖闾；王僚见杀，贼由专诸。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+            "shiji-span-031-siku-quanshu-ia-zju-e96843565fa72c68"
+          ],
+          "traditional": "三子遞立，延陵不居；光纂位，是稱闔閭；王僚見殺，賊由專諸。",
+          "translation": "三个兄弟依次继位，延陵季札不肯接受君位；公子光承继王位，称为阖庐；王僚被杀，行刺者是专诸。"
+        },
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "candidate-shiji-person-fucha",
+              "mention_id": "shiji-juan-031-sentence-170-mention-001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "夫差"
+            },
+            {
+              "end": 9,
+              "entity_id": "candidate-shiji-place-gusu",
+              "mention_id": "shiji-juan-031-sentence-170-mention-003",
+              "start": 7,
+              "status": "candidate",
+              "surface": "姑蘇"
+            }
+          ],
+          "raw_ocr": "東之恥\n取敗姑蘇\n空勲伍胥\n",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 65,
+            "start": 51
+          },
+          "section_ids": [
+            "shiji-juan-031-chapter-007-commentary"
+          ],
+          "sentence_id": "shiji-juan-031-sentence-170",
+          "simplified": "夫差轻越，取败姑苏；空勋伍胥。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-span-031-baina-ia-mirror-a929ea8175260bdc"
+          ],
+          "traditional": "夫差輕越，取敗姑蘇；空勳伍胥。",
+          "translation": "夫差轻视越国，最终在姑苏失败；伍子胥的功业也落空了。"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "王肃曰：太伯弟季历贤，又生圣子昌，必有天下，故太…",
+        "preview_traditional": "王肅曰：太伯弟季歷賢，又生聖子昌，必有天下，故太…",
+        "sentence_ids": [
+          "shiji-juan-031-sentence-165",
+          "shiji-juan-031-sentence-168",
+          "shiji-juan-031-sentence-169",
+          "shiji-juan-031-sentence-170"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-031-chapter-007-body",
+          "preview_simplified": "太史公曰：孔子言太伯可谓至德矣，三以天下让，民无…",
+          "preview_traditional": "太史公曰：孔子言太伯可謂至德矣，三以天下讓，民無…",
+          "sentence_ids": [
+            "shiji-juan-031-sentence-164",
+            "shiji-juan-031-sentence-166",
+            "shiji-juan-031-sentence-167"
+          ],
+          "source_span_ids": [
+            "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+            "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a",
+            "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+            "shiji-span-031-siku-quanshu-ia-zju-e96843565fa72c68"
+          ],
+          "title_simplified": "正文候选层",
+          "title_traditional": "正文候选层"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-031-chapter-007-commentary",
+          "preview_simplified": "王肃曰：太伯弟季历贤，又生圣子昌，必有天下，故太…",
+          "preview_traditional": "王肅曰：太伯弟季歷賢，又生聖子昌，必有天下，故太…",
+          "sentence_ids": [
+            "shiji-juan-031-sentence-165",
+            "shiji-juan-031-sentence-168",
+            "shiji-juan-031-sentence-169",
+            "shiji-juan-031-sentence-170"
+          ],
+          "source_span_ids": [
+            "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+            "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a",
+            "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+            "shiji-span-031-siku-quanshu-ia-zju-e96843565fa72c68"
+          ],
+          "title_simplified": "注文/考证候选层",
+          "title_traditional": "注文/考证候选层"
+        }
+      ],
+      "preview_simplified": "太史公曰：孔子言太伯可谓至德矣，三以天下让，民无…",
+      "preview_traditional": "太史公曰：孔子言太伯可謂至德矣，三以天下讓，民無…",
+      "title_simplified": "太史公论赞",
+      "title_traditional": "太史公论赞"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-031.json",
+        "sha256": "39442f6b0c97b5088188d0a127333ad8419d408e0194feccf7bb3e0cc179e3c5"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-19a5437699870e3bf0f5",
+        "keyword-person-36df2cfd34c0370b75f0",
+        "keyword-person-b11395a620e2456b6b33",
+        "person-专诸-v2",
+        "shiji-person-shoumeng",
+        "shiji-person-taishigong",
+        "shiji-person-wangliao",
+        "shiji-person-zhouzhang",
+        "shiji-place-gusu",
+        "shiji-place-jingman",
+        "shiji-place-yu"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-126b4e548288c88e6b8729f2",
+        "mention-1b85cee02c2e61ea6bbafc2d",
+        "mention-261279f318685b8934019f31",
+        "mention-472386ea38c7907ee590091e",
+        "mention-4d426698f78933f55f68a512",
+        "mention-4d8fb5ed4119e0b5851f49bb",
+        "mention-75aae473a96a35ecea804d51",
+        "mention-9041648c6e58aa156c39a3e4",
+        "mention-92a1d5f609da13bd86e73626",
+        "mention-96e87c553c4590708241eef1",
+        "mention-99542315266bdd0bd9f2a6fd",
+        "mention-b2b1d73ff33981875565cd7a",
+        "mention-d094f20e2dc2c82559b299e9",
+        "mention-d867865d03b4f3965b321e41"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：孔子言太伯可谓至德矣，三以天下让，民无…",
+        "preview_traditional": "太史公曰：孔子言太伯可謂至德矣，三以天下讓，民無…",
+        "section_id": "shiji-juan-031-chapter-007-body",
+        "section_type": "正文候选层",
+        "sentence_ids": [
+          "shiji-juan-031-sentence-164",
+          "shiji-juan-031-sentence-166",
+          "shiji-juan-031-sentence-167"
+        ],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+          "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a",
+          "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+          "shiji-span-031-siku-quanshu-ia-zju-e96843565fa72c68"
+        ],
+        "title_simplified": "正文候选层",
+        "title_traditional": "正文候选层"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-031-sentence-165",
+            "shiji-juan-031-sentence-168",
+            "shiji-juan-031-sentence-169",
+            "shiji-juan-031-sentence-170"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-031-chapter-007-commentary",
+        "section_type": "注文/考证候选层",
+        "sentence_ids": [
+          "shiji-juan-031-sentence-165",
+          "shiji-juan-031-sentence-168",
+          "shiji-juan-031-sentence-169",
+          "shiji-juan-031-sentence-170"
+        ],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+          "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a",
+          "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+          "shiji-span-031-siku-quanshu-ia-zju-e96843565fa72c68"
+        ],
+        "title_simplified": "注文/考证候选层",
+        "title_traditional": "注文/考证候选层"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "candidate-shiji-person-taishigong",
+            "mention_id": "shiji-juan-031-sentence-164-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-person-kongzi",
+            "mention_id": "shiji-juan-031-sentence-164-mention-002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "孔子"
+          },
+          {
+            "end": 10,
+            "entity_id": "candidate-shiji-person-taibo",
+            "mention_id": "shiji-juan-031-sentence-164-mention-003",
+            "start": 8,
+            "status": "candidate",
+            "surface": "太伯"
+          }
+        ],
+        "raw_ocr": "歸\n太史公曰孔子言大伯可謂至德矣三以天下\n王肅曰太伯弟季歷賢",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 65,
+          "start": 35
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-007-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-164",
+        "simplified": "太史公曰：孔子言太伯可谓至德矣，三以天下让，民无得而称焉。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+          "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a"
+        ],
+        "traditional": "太史公曰：孔子言太伯可謂至德矣，三以天下讓，民無得而稱焉。",
+        "translation": "太史公说：孔子说太伯可以称为至德之人，三次把天下让出，百姓无法称道他。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "candidate-shiji-person-taibo",
+            "mention_id": "shiji-juan-031-sentence-165-mention-001",
+            "start": 4,
+            "status": "candidate",
+            "surface": "太伯"
+          }
+        ],
+        "raw_ocr": "孔子言大伯可謂至德矣三以天下\n王肅曰太伯弟季歷賢又生聖子昌\n護民無得而焉\n昌必有天下故大",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 85,
+          "start": 41
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-007-commentary"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-165",
+        "simplified": "王肃曰：太伯弟季历贤，又生圣子昌，必有天下，故太伯以天下三让于王季，其让者所以为至德也。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+          "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a"
+        ],
+        "traditional": "王肅曰：太伯弟季歷賢，又生聖子昌，必有天下，故太伯以天下三讓於王季，其讓者所以為至德也。",
+        "translation": "王肃说：太伯的弟弟季历贤能，又生下圣子昌，必将拥有天下，因此太伯把天下三次让给王季；这种让位正是至德。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 15,
+            "entity_id": "candidate-shiji-place-yu",
+            "mention_id": "shiji-juan-031-sentence-166-mention-001",
+            "start": 14,
+            "status": "candidate",
+            "surface": "虞"
+          },
+          {
+            "end": 18,
+            "entity_id": "candidate-shiji-place-jingman",
+            "mention_id": "shiji-juan-031-sentence-166-mention-002",
+            "start": 16,
+            "status": "candidate",
+            "surface": "荊蠻"
+          }
+        ],
+        "raw_ocr": "大伯以天下三讓於\n金春秋古文知中國\n言之者所以為",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 108,
+          "start": 84
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-007-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-166",
+        "simplified": "余读《春秋》古文，乃知中国之虞与荆蛮句吴兄弟也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc"
+        ],
+        "traditional": "余讀《春秋》古文，乃知中國之虞與荊蠻句吳兄弟也。",
+        "translation": "我读《春秋》古文，才知道中原的虞国和荆蛮的句吴本是兄弟。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "虞與荆勾吴兄弟也延季子之仁心慕\n義無窮見微而知清濁鳴呼又何其関覽博物",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 147,
+          "start": 113
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-007-body"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-167",
+        "simplified": "延陵季子之仁心慕义无穷，见微而知清浊，呜呼，又何其闳览博物君子也！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+          "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a"
+        ],
+        "traditional": "延陵季子之仁心慕義無窮，見微而知清濁，嗚呼，又何其閎覽博物君子也！",
+        "translation": "延陵季子的仁心慕义没有穷尽，能见微知著、辨明清浊；唉，他又是多么见识宏博、博通万物的君子啊！"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "candidate-shiji-person-taibo",
+            "mention_id": "shiji-juan-031-sentence-168-mention-001",
+            "start": 6,
+            "status": "candidate",
+            "surface": "太伯"
+          },
+          {
+            "end": 18,
+            "entity_id": "candidate-shiji-person-zhouzhang",
+            "mention_id": "shiji-juan-031-sentence-168-mention-002",
+            "start": 16,
+            "status": "candidate",
+            "surface": "周章"
+          },
+          {
+            "end": 25,
+            "entity_id": "candidate-shiji-place-yu",
+            "mention_id": "shiji-juan-031-sentence-168-mention-003",
+            "start": 24,
+            "status": "candidate",
+            "surface": "虞"
+          },
+          {
+            "end": 28,
+            "entity_id": "candidate-shiji-person-shoumeng",
+            "mention_id": "shiji-juan-031-sentence-168-mention-004",
+            "start": 26,
+            "status": "candidate",
+            "surface": "壽夢"
+          }
+        ],
+        "raw_ocr": "始用兵車\n壽夢初",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 8,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-007-commentary"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-168",
+        "simplified": "索隐述赞曰：太伯作吴，高让雄图；周章受国，别封于虞；寿梦初霸，始用兵车。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+          "shiji-span-031-siku-quanshu-ia-zju-e96843565fa72c68"
+        ],
+        "traditional": "索隱述贊曰：太伯作吳，高讓雄圖；周章受國，別封於虞；壽夢初霸，始用兵車。",
+        "translation": "索隐的述赞说：太伯建立吴国，以高尚的谦让成就宏图；周章承继国统，另封于虞；寿梦开始称霸，也开始使用战车。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 21,
+            "entity_id": "candidate-shiji-person-wangliao",
+            "mention_id": "shiji-juan-031-sentence-169-mention-004",
+            "start": 19,
+            "status": "candidate",
+            "surface": "王僚"
+          },
+          {
+            "end": 28,
+            "entity_id": "candidate-shiji-person-zhuanzhu",
+            "mention_id": "shiji-juan-031-sentence-169-mention-005",
+            "start": 26,
+            "status": "candidate",
+            "surface": "專諸"
+          }
+        ],
+        "raw_ocr": "封於虞\n光纂位\n三子遍立\n延陵不居\n賊由事諸\n是稱闔閣\n",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 40,
+          "start": 12
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-007-commentary"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-169",
+        "simplified": "三子递立，延陵不居；光纂位，是称阖闾；王僚见杀，贼由专诸。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+          "shiji-span-031-siku-quanshu-ia-zju-e96843565fa72c68"
+        ],
+        "traditional": "三子遞立，延陵不居；光纂位，是稱闔閭；王僚見殺，賊由專諸。",
+        "translation": "三个兄弟依次继位，延陵季札不肯接受君位；公子光承继王位，称为阖庐；王僚被杀，行刺者是专诸。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-fucha",
+            "mention_id": "shiji-juan-031-sentence-170-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "夫差"
+          },
+          {
+            "end": 9,
+            "entity_id": "candidate-shiji-place-gusu",
+            "mention_id": "shiji-juan-031-sentence-170-mention-003",
+            "start": 7,
+            "status": "candidate",
+            "surface": "姑蘇"
+          }
+        ],
+        "raw_ocr": "東之恥\n取敗姑蘇\n空勲伍胥\n",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 65,
+          "start": 51
+        },
+        "section_ids": [
+          "shiji-juan-031-chapter-007-commentary"
+        ],
+        "sentence_id": "shiji-juan-031-sentence-170",
+        "simplified": "夫差轻越，取败姑苏；空勋伍胥。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-a929ea8175260bdc"
+        ],
+        "traditional": "夫差輕越，取敗姑蘇；空勳伍胥。",
+        "translation": "夫差轻视越国，最终在姑苏失败；伍子胥的功业也落空了。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "91b90dffaa64a528eb448ccf82350f901cc36d261205ec9678a4ae9436048fb7",
+        "page_id": "shiji--baina-ia-mirror--86c9bec0822d--p0040",
+        "raw_text_sha256": "b0bbf93f5f947877b00c577a87254a6d721a1712ddc8e91cb138ad880e8274c5",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000156-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "e8e8aba3ac77d521611e45d8578f954e440f7824d5827b2aa0c644dd9a9b5e2d",
+        "page_id": "shiji--siku-quanshu-ia-zju--e5dd25b47612--p0050",
+        "raw_text_sha256": "04b2b0a3b1385028bd0818b37f4120c5d13bf07f4c8b207decf7019fb7e6015b",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000227-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "e361809d4f8c375679c99c62c4dd76061e3bb7bc08ed756144c18f2813e0072b",
+        "page_id": "shiji--baina-ia-mirror--86c9bec0822d--p0041",
+        "raw_text_sha256": "e1463ccfaded67ec46727a7f58e84c0fb480c8c899563901fd912fd5f96b04a6",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000156-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "96fb6087127634433436f9d1f886411980b7825db0b13e0e91cc12d3f2273572",
+        "page_id": "shiji--siku-quanshu-ia-zju--e5dd25b47612--p0051",
+        "raw_text_sha256": "02e8d4c9d0fcd7f3b9171707a8ef0667bebfec26a3b645ed66e68346caf8cfd0",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000228-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-031-siku-quanshu-ia-zju-e96843565fa72c68",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "太史公论太伯至德与延陵季子",
+    "title_simplified": "太史公论赞",
+    "title_traditional": "太史公论赞"
+  },
+  "chapter_id": "shiji-juan-031-chapter-007",
+  "chapter_sha256": "e23a7f8fe505f05ac0e083135ff239a0352de355c623883135b592d02f02a40b",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-19a5437699870e3bf0f5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孔子",
+      "source_ref_count": 144,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0013",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0014",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "shiji--baina-ia-mirror--ddb01f191323--p0002"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-36df2cfd34c0370b75f0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太伯",
+      "source_ref_count": 6,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0017-prose",
+        "shiji-span-031-baina-ia-mirror-78e1978988b6f6ab",
+        "shiji-span-031-siku-quanshu-ia-zju-17e4427d5405aeb3",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-089-3b42270c60b0a8bf"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-b11395a620e2456b6b33",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "夫差",
+      "source_ref_count": 10,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-cff32a55cd917191",
+        "shiji-span-031-siku-quanshu-ia-zju-3609ae833d61cff1",
+        "shiji-span-41-baina-ia-mirror-d6e99e3053e159b9",
+        "shiji-span-41-siku-quanshu-ia-zju-1b93f350618f2656",
+        "volume-input-014-edf9d05b8b901b64",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-041-c4c1b392c13422f9",
+        "volume-input-066-56e401c56432b0e4"
+      ],
+      "summary": "依据冻结《史记》卷14实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-专诸-v2",
+      "fact_count": 1,
+      "facts": [
+        {
+          "confidence": 0.96,
+          "field": "identity_or_candidate_mapping",
+          "note": "中文维基固定 revision 已通过 API 元数据与规范页面直接核验；仅为 AI 初筛候选，不代表人工确认。",
+          "source_ref_ids": [
+            "source-wiki-b7bc21302fcfb84bd00a"
+          ],
+          "status": "confirmed_candidate",
+          "value": "目录候选“專諸”对应规范人物页“专诸”。"
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "专诸",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-e14b8a7f49c6433a",
+        "shiji-span-031-siku-quanshu-ia-zju-f8d4edde2339efc1",
+        "source-wiki-b7bc21302fcfb84bd00a",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-086-d3b50d975568c0cd"
+      ],
+      "summary": "《史记》目录候选“專諸”与中文维基固定规范页“专诸”对应；仅保存结构化人物候选信息。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-shoumeng",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "壽夢",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-b563f97b48f6fea7",
+        "volume-input-031-2cc3392f8927b8c2"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-taishigong",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+        "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a",
+        "volume-input-031-2cc3392f8927b8c2"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-wangliao",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "王僚",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-8a1ded03012005c3",
+        "shiji-span-031-siku-quanshu-ia-zju-aaeeec341990fce1",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-086-d3b50d975568c0cd"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-zhouzhang",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "周章",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-132f76a4e0c315eb",
+        "shiji-span-031-siku-quanshu-ia-zju-2aff08059be392e9",
+        "volume-input-031-2cc3392f8927b8c2"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-gusu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "姑蘇",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-a929ea8175260bdc",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-066-56e401c56432b0e4"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-jingman",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "荊蠻",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-6899ad582423db7f",
+        "shiji-span-031-siku-quanshu-ia-zju-cdce4ed4cc9337dd",
+        "volume-input-031-2cc3392f8927b8c2"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-yu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "虞",
+      "source_ref_count": 10,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-7f27e43dc832267a",
+        "shiji-span-031-siku-quanshu-ia-zju-35c40e6a0aff52b2",
+        "shiji-span-36-baina-ia-mirror-c7cbdc7e3193c2ee",
+        "shiji-span-36-siku-quanshu-ia-zju-75bd6a8574434990",
+        "shiji-span-42-baina-ia-mirror-da2f7941a31ca5c8",
+        "shiji-span-42-siku-quanshu-ia-zju-b6ad45e624ea3af3",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-036-d62bb6acd283cf4f"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [
+        "太伯"
+      ],
+      "candidate_id": "candidate-shiji-person-taibo",
+      "entity_id": "shiji-person-taibo",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-78e1978988b6f6ab",
+          "shiji-span-031-siku-quanshu-ia-zju-17e4427d5405aeb3"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-001",
+      "status": "candidate",
+      "surface": "太伯",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "荊蠻"
+      ],
+      "candidate_id": "candidate-shiji-place-jingman",
+      "entity_id": "shiji-place-jingman",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-6899ad582423db7f",
+          "shiji-span-031-siku-quanshu-ia-zju-cdce4ed4cc9337dd"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-003",
+      "status": "candidate",
+      "surface": "荊蠻",
+      "type": "place"
+    },
+    {
+      "aliases": [
+        "周章"
+      ],
+      "candidate_id": "candidate-shiji-person-zhouzhang",
+      "entity_id": "shiji-person-zhouzhang",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-132f76a4e0c315eb",
+          "shiji-span-031-siku-quanshu-ia-zju-2aff08059be392e9"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-010",
+      "status": "candidate",
+      "surface": "周章",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "壽夢"
+      ],
+      "candidate_id": "candidate-shiji-person-shoumeng",
+      "entity_id": "shiji-person-shoumeng",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-b563f97b48f6fea7"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-020",
+      "status": "candidate",
+      "surface": "壽夢",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "虞"
+      ],
+      "candidate_id": "candidate-shiji-place-yu",
+      "entity_id": "shiji-place-yu",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-7f27e43dc832267a",
+          "shiji-span-031-siku-quanshu-ia-zju-35c40e6a0aff52b2"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-021",
+      "status": "candidate",
+      "surface": "虞",
+      "type": "place"
+    },
+    {
+      "aliases": [
+        "王僚"
+      ],
+      "candidate_id": "candidate-shiji-person-wangliao",
+      "entity_id": "shiji-person-wangliao",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-8a1ded03012005c3",
+          "shiji-span-031-siku-quanshu-ia-zju-aaeeec341990fce1"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-088",
+      "status": "candidate",
+      "surface": "王僚",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "專諸"
+      ],
+      "candidate_id": "candidate-shiji-person-zhuanzhu",
+      "entity_id": "shiji-person-zhuanzhu",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-e14b8a7f49c6433a",
+          "shiji-span-031-siku-quanshu-ia-zju-f8d4edde2339efc1"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-098",
+      "status": "candidate",
+      "surface": "專諸",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "夫差"
+      ],
+      "candidate_id": "candidate-shiji-person-fucha",
+      "entity_id": "shiji-person-fucha",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-cff32a55cd917191",
+          "shiji-span-031-siku-quanshu-ia-zju-3609ae833d61cff1"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-124",
+      "status": "candidate",
+      "surface": "夫差",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "太史公"
+      ],
+      "candidate_id": "candidate-shiji-person-taishigong",
+      "entity_id": "shiji-person-taishigong",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+          "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-164",
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "孔子"
+      ],
+      "candidate_id": "candidate-shiji-person-kongzi",
+      "entity_id": "shiji-person-kongzi",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-15690a8ee0e574bc",
+          "shiji-span-031-siku-quanshu-ia-zju-d79b1cd9197b0e9a"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-164",
+      "status": "candidate",
+      "surface": "孔子",
+      "type": "person"
+    },
+    {
+      "aliases": [
+        "姑蘇"
+      ],
+      "candidate_id": "candidate-shiji-place-gusu",
+      "entity_id": "shiji-place-gusu",
+      "provenance": {
+        "first_seen_volume": "shiji-juan-031",
+        "source_span_ids": [
+          "shiji-span-031-baina-ia-mirror-a929ea8175260bdc"
+        ]
+      },
+      "sentence_id": "shiji-juan-031-sentence-170",
+      "status": "candidate",
+      "surface": "姑蘇",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "d4b41804ff4a51d0f7d4baea774fb3d9d8e6a6cc5a88c097db4485074a84bd4b",
+    "volume_runtime_sha256": "b20d34d0c327b938c94d0e703f0789b12c98ec03f0a2602feccb3bdbf4e968ec"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "hereditary-house",
+      "category_sort_order": 4,
+      "category_title_simplified": "世家",
+      "category_title_traditional": "世家",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-031-chapter-001",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐曰：伯、仲、季是兄弟次第之字，雍若表德之字，…",
+            "preview_traditional": "索隱曰：伯、仲、季是兄弟次第之字，雍若表德之字，…",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-171",
+              "shiji-juan-031-sentence-173",
+              "shiji-juan-031-sentence-174"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "吴太伯，太伯弟仲雍，皆周太王之子，而王季历之兄也…",
+          "preview_traditional": "吳太伯，太伯弟仲雍，皆周太王之子，而王季歷之兄也…",
+          "title_simplified": "太伯仲雍与吴国先世",
+          "title_traditional": "太伯仲雍与吴国先世"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-002",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "应劭曰：常在水中，故断其发。",
+            "preview_traditional": "應劭曰：常在水中，故斷其髮。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-172",
+              "shiji-juan-031-sentence-175"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "楚之亡大夫申公巫臣怨楚将子反而奔晋。",
+          "preview_traditional": "楚之亡大夫申公巫臣怨楚將子反而奔晉。",
+          "title_simplified": "吴通中国与四子继立",
+          "title_traditional": "吴通中国与四子继立"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "服虔曰：王室当在微弱，而列在《风》，国人为之别，…",
+            "preview_traditional": "服虔曰：王室當在微弱，而列在《風》，國人為之別，…",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-176",
+              "shiji-juan-031-sentence-177",
+              "shiji-juan-031-sentence-178",
+              "shiji-juan-031-sentence-211"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "季札观周乐。",
+          "preview_traditional": "季札觀周樂。",
+          "title_simplified": "季札观周乐",
+          "title_traditional": "季札观周乐"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐曰：徐君名起。",
+            "preview_traditional": "索隱曰：徐君名起。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-179"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "去鲁，遂使齐。",
+          "preview_traditional": "去魯，遂使齊。",
+          "title_simplified": "季札出使与徐君义剑",
+          "title_traditional": "季札出使与徐君义剑"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-005",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "越子大败之，灵姑浮以戈击阖庐，阖庐伤将指，还卒。",
+            "preview_traditional": "越子大敗之，靈姑浮以戈擊闔廬，闔廬傷將指，還卒。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-128",
+              "shiji-juan-031-sentence-180",
+              "shiji-juan-031-sentence-181",
+              "shiji-juan-031-sentence-182"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "十年，楚灵王会诸侯，因伐吴之朱方以诛齐庆封；吴亦…",
+          "preview_traditional": "十年，楚靈王會諸侯，因伐吳之朱方以誅齊慶封；吳亦…",
+          "title_simplified": "王僚、阖庐与吴国用兵",
+          "title_traditional": "王僚、阖庐与吴国用兵"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-006",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "考证曰：监本“子胥”讹作“子齐”，今改正。",
+            "preview_traditional": "考證曰：監本“子胥”訛作“子齊”，今改正。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-183"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王夫差元年。",
+          "preview_traditional": "王夫差元年。",
+          "title_simplified": "夫差、勾践与吴亡",
+          "title_traditional": "夫差、勾践与吴亡"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-007",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "王肃曰：太伯弟季历贤，又生圣子昌，必有天下，故太…",
+            "preview_traditional": "王肅曰：太伯弟季歷賢，又生聖子昌，必有天下，故太…",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-165",
+              "shiji-juan-031-sentence-168",
+              "shiji-juan-031-sentence-169",
+              "shiji-juan-031-sentence-170"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：孔子言太伯可谓至德矣，三以天下让，民无…",
+          "preview_traditional": "太史公曰：孔子言太伯可謂至德矣，三以天下讓，民無…",
+          "title_simplified": "太史公论赞",
+          "title_traditional": "太史公论赞"
+        },
+        {
+          "chapter_id": "shiji-juan-031-chapter-008",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "君子曰：能守节矣。",
+            "preview_traditional": "君子曰：能守節矣。",
+            "sentence_ids": [
+              "shiji-juan-031-sentence-184",
+              "shiji-juan-031-sentence-185",
+              "shiji-juan-031-sentence-186",
+              "shiji-juan-031-sentence-187",
+              "shiji-juan-031-sentence-188",
+              "shiji-juan-031-sentence-189",
+              "shiji-juan-031-sentence-190",
+              "shiji-juan-031-sentence-191",
+              "shiji-juan-031-sentence-192",
+              "shiji-juan-031-sentence-193",
+              "shiji-juan-031-sentence-194",
+              "shiji-juan-031-sentence-195",
+              "shiji-juan-031-sentence-196",
+              "shiji-juan-031-sentence-197",
+              "shiji-juan-031-sentence-198",
+              "shiji-juan-031-sentence-199",
+              "shiji-juan-031-sentence-200",
+              "shiji-juan-031-sentence-201",
+              "shiji-juan-031-sentence-202",
+              "shiji-juan-031-sentence-203",
+              "shiji-juan-031-sentence-204",
+              "shiji-juan-031-sentence-205",
+              "shiji-juan-031-sentence-206",
+              "shiji-juan-031-sentence-207",
+              "shiji-juan-031-sentence-208",
+              "shiji-juan-031-sentence-209",
+              "shiji-juan-031-sentence-210"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "君子曰：能守节矣。",
+          "preview_traditional": "君子曰：能守節矣。",
+          "title_simplified": "卷末考证",
+          "title_traditional": "卷末考證"
+        }
+      ],
+      "preview_simplified": "吴太伯，太伯弟仲雍，皆周太王之子，而王季历之兄也…",
+      "preview_traditional": "吳太伯，太伯弟仲雍，皆周太王之子，而王季歷之兄也…",
+      "volume_title_simplified": "吴太伯世家",
+      "volume_title_traditional": "吳太伯世家"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 31,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "吴太伯世家",
+    "title_traditional": "吳太伯世家",
+    "volume_id": "shiji-juan-031",
+    "work_type": "hereditary-house"
+  }
+}

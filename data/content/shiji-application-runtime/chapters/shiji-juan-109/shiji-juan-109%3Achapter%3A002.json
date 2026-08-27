@@ -1,0 +1,610 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-109:chapter:002",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-109:chapter:002:section:001",
+          "preview_simplified": "太史公曰：传曰：「其身正，不令而行；其身不正，虽…",
+          "preview_traditional": "太史公曰：傳曰：「其身正，不令而行；其身不正，雖…",
+          "sentence_ids": [
+            "shiji-juan-109:sentence:0019"
+          ],
+          "source_span_ids": [
+            "shiji-juan-109:span:baina-ia-mirror:p0095",
+            "shiji-juan-109:span:baina-ia-mirror:p0096"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "preview_simplified": "太史公曰：传曰：「其身正，不令而行；其身不正，虽…",
+      "preview_traditional": "太史公曰：傳曰：「其身正，不令而行；其身不正，雖…",
+      "title_simplified": "太史公曰",
+      "title_traditional": "太史公曰"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-109.json",
+        "sha256": "447d1dc863d5d64a1de9184311176edf9415ed780d10495484883193be60f28c"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-314cf98dd492122fd373",
+        "keyword-person-fefb3350df0f615ec824",
+        "shiji-office-dafu"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-599d6860b5ab663af050ed21",
+        "mention-762c6d25f9e8247f6c1b1048",
+        "mention-9b8b78eb27af60f5f0ea9d7c",
+        "mention-beab58d8fbe294025675a445"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：传曰：「其身正，不令而行；其身不正，虽…",
+        "preview_traditional": "太史公曰：傳曰：「其身正，不令而行；其身不正，雖…",
+        "section_id": "shiji-juan-109:chapter:002:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-109:sentence:0019"
+        ],
+        "source_span_ids": [
+          "shiji-juan-109:span:baina-ia-mirror:p0095",
+          "shiji-juan-109:span:baina-ia-mirror:p0096"
+        ],
+        "title_simplified": "评论",
+        "title_traditional": "評論"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-109:entity:0009",
+            "mention_id": "shiji-juan-109:sentence:0019:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 31,
+            "entity_id": "shiji-juan-109:entity:0001",
+            "mention_id": "shiji-juan-109:sentence:0019:mention:002",
+            "start": 29,
+            "status": "candidate",
+            "surface": "將軍"
+          },
+          {
+            "end": 39,
+            "entity_id": "shiji-juan-109:entity:0001",
+            "mention_id": "shiji-juan-109:sentence:0019:mention:003",
+            "start": 37,
+            "status": "candidate",
+            "surface": "將軍"
+          },
+          {
+            "end": 79,
+            "entity_id": "shiji-juan-109:entity:0003",
+            "mention_id": "shiji-juan-109:sentence:0019:mention:004",
+            "start": 77,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "太史公曰傳曰其身正不令而行其身不正雌\n令不從其李將軍之謂也余睹李将軍悛峻如\n鄙人\n漢書你询指音詢\n天下知與不知皆為盡哀彼其忠實心誠信於\n索曰案姚\n士大夫也諺曰桃李不言下自成蹊\n武云桃季本\n此\n也以喻廣鲜不能道能有所感而忠心信物故也\n言雖小可以諭大也\n李將軍傳",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 178,
+          "start": 49
+        },
+        "section_ids": [
+          "shiji-juan-109:chapter:002:section:001"
+        ],
+        "sentence_id": "shiji-juan-109:sentence:0019",
+        "simplified": "太史公曰：传曰：「其身正，不令而行；其身不正，虽令不从。其将军之谓也？余睹将军悛悛如鄙人，口不能道辞。及死之日，天下知与不知，皆为尽哀。彼其忠实心诚信于士大夫也？谚曰「桃李不言，下自成蹊」。此言虽小，可以",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-109:span:baina-ia-mirror:p0095",
+          "shiji-juan-109:span:baina-ia-mirror:p0096"
+        ],
+        "traditional": "太史公曰：傳曰：「其身正，不令而行；其身不正，雖令不從。其將軍之謂也？余睹將軍悛悛如鄙人，口不能道辭。及死之日，天下知與不知，皆爲盡哀。彼其忠實心誠信於士大夫也？諺曰「桃李不言，下自成蹊」。此言雖小，可以",
+        "translation": "太史公说：《论语》里说：“在上位的人自身行为端正，不下命令事情也能实行；自身行为不正，发下命令也没人听从。”这就是说的李将军吧！我所看到的李将军，老实厚道像个乡下人，开口不善讲话，可在他死的那天，天下人不论认识他的还是不认识他的，都为他尽情哀痛。他那忠实的品格确实得到了将士们的信赖呀！谚语说：“桃树李树不会讲话，树下却自然地被人踩出一条小路。”这话虽然说的是小事，但可以用来比喻大道理呀。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0095/page.webp",
+        "image_sha256": "f2ed7584084113ce9d8daf1d27a1024c75fa26e1efef77d9841fd9a6f7134590",
+        "page_id": "shiji--baina-ia-mirror--a6a5dee6e710--p0095",
+        "raw_text_sha256": "3e8c53edd5a7593feb4c664194a4a1ed31f3a44daf0def1e1b5d5d233782c60d",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0095/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:baina-ia-mirror:p0095",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0096/page.webp",
+        "image_sha256": "de063083dcbcaadbf5d3ade3aabbc49e5fbf71a4999091d5b0ebb7937e039535",
+        "page_id": "shiji--baina-ia-mirror--a6a5dee6e710--p0096",
+        "raw_text_sha256": "a3444e5dfa5d68e191569430e25f7f723a2013b141649899baa8ead297f49998",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0096/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:baina-ia-mirror:p0096",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0010/page.webp",
+        "image_sha256": "fbee1306b8dd26ba81d632998bcea42cf8c7257cdca5b499bf8cbfb275759598",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0010",
+        "raw_text_sha256": "b38e3ceabe9c77ff6841f310130d8cfd53eaa8b5519b468bbcc327f242a5a525",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0010/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0010",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0011/page.webp",
+        "image_sha256": "17e45cab008646bd77bd06c536adb2db503c51e0c73aaa1f2d5f076dfca5a669",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0011",
+        "raw_text_sha256": "447587b572ae80b66e3574014bbb4b14f5e86f6b1e70bcfba2668949494b4f5d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0011/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0011",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0012/page.webp",
+        "image_sha256": "d2b125b3e9c4a02eda1c2613c3cea754fd4eb402cb5ae37296c4bb18808362e9",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0012",
+        "raw_text_sha256": "f20c9d9fadd78007d15f0386a87cdd04a990b03bb7ef07f613780d53012e643a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0012/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0012",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0013/page.webp",
+        "image_sha256": "2c79f8476d9329d41dd59eb767c0d863ac03ce2beeebaa338376a562817b7e12",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0013",
+        "raw_text_sha256": "8337055c346727aab5aaedc562c861ff3e17b5c33f701f64ad70ff84eb209f1e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0013/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0013",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0014/page.webp",
+        "image_sha256": "9edbc493a1399db43dd53ed938148eebadb2c690866c2efdf03e1dd7826b8a87",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0014",
+        "raw_text_sha256": "194b51be61c6b81a0b46e3cc799d32761763d0a9ea34a1555ddca253ba1c7a17",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0014/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0014",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0015/page.webp",
+        "image_sha256": "dbe06126f1f35a67dab651835a15559b3a353163e596c2cc76ed843c3284c55a",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0015",
+        "raw_text_sha256": "51f16d0f5a64e5114618915e9662ad653269b5d4c922cf56d45173ee11623318",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0015/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0015",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0016/page.webp",
+        "image_sha256": "62ec09063176bf0ea4431a746ece39b8ad3156562f45984ddc3e0aabde2de999",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0016",
+        "raw_text_sha256": "be1dc278acbdb152b5ee1f80c5fe32d3c8060fbc9e56f0203c8e0d01ca9c3e6f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0016/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0016",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0017/page.webp",
+        "image_sha256": "d7c4b30f79228836b060c5e1ac2fe0fb7b6526c26b42117547e5323267d8b11d",
+        "page_id": "shiji--siku-quanshu-ia-zju--d6cb4762cfce--p0017",
+        "raw_text_sha256": "04f972875ce28787f1e2ba87701c7019a6b56a15f888dbeedce8f9e010524e96",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d6cb4762cfce/page-0017/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-109:span:siku-quanshu-ia-zju:p0017",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《李將軍列傳》太史公曰：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "太史公曰",
+    "title_traditional": "太史公曰"
+  },
+  "chapter_id": "shiji-juan-109:chapter:002",
+  "chapter_sha256": "b71546244d372e92d581c135bdcaca93f0e87fb4c40e00f4cfc634c6041d0a68",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-314cf98dd492122fd373",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "將軍",
+      "source_ref_count": 456,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0019"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-fefb3350df0f615ec824",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0095",
+        "shiji-juan-109:span:baina-ia-mirror:p0095",
+        "shiji-juan-109:span:baina-ia-mirror:p0096",
+        "volume-input-109-81bd58486966bff3"
+      ],
+      "summary": "依据冻结《史记》卷109实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-dafu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "大夫",
+      "source_ref_count": 489,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-109:entity:0001",
+      "mention_count": 51,
+      "mention_ids": [
+        "shiji-juan-109:sentence:0001:mention:001",
+        "shiji-juan-109:sentence:0001:mention:002",
+        "shiji-juan-109:sentence:0001:mention:003",
+        "shiji-juan-109:sentence:0005:mention:002",
+        "shiji-juan-109:sentence:0006:mention:003",
+        "shiji-juan-109:sentence:0006:mention:004",
+        "shiji-juan-109:sentence:0006:mention:006",
+        "shiji-juan-109:sentence:0007:mention:001",
+        "shiji-juan-109:sentence:0007:mention:002",
+        "shiji-juan-109:sentence:0008:mention:002",
+        "shiji-juan-109:sentence:0008:mention:003",
+        "shiji-juan-109:sentence:0008:mention:005",
+        "shiji-juan-109:sentence:0010:mention:001",
+        "shiji-juan-109:sentence:0010:mention:002",
+        "shiji-juan-109:sentence:0011:mention:001",
+        "shiji-juan-109:sentence:0012:mention:004",
+        "shiji-juan-109:sentence:0013:mention:001",
+        "shiji-juan-109:sentence:0013:mention:002",
+        "shiji-juan-109:sentence:0013:mention:003",
+        "shiji-juan-109:sentence:0013:mention:004",
+        "shiji-juan-109:sentence:0013:mention:005",
+        "shiji-juan-109:sentence:0013:mention:007",
+        "shiji-juan-109:sentence:0014:mention:001",
+        "shiji-juan-109:sentence:0014:mention:002",
+        "shiji-juan-109:sentence:0014:mention:005",
+        "shiji-juan-109:sentence:0014:mention:007",
+        "shiji-juan-109:sentence:0014:mention:008",
+        "shiji-juan-109:sentence:0014:mention:009",
+        "shiji-juan-109:sentence:0014:mention:011",
+        "shiji-juan-109:sentence:0014:mention:012",
+        "shiji-juan-109:sentence:0015:mention:001",
+        "shiji-juan-109:sentence:0015:mention:002",
+        "shiji-juan-109:sentence:0015:mention:003",
+        "shiji-juan-109:sentence:0015:mention:004",
+        "shiji-juan-109:sentence:0015:mention:007",
+        "shiji-juan-109:sentence:0015:mention:008",
+        "shiji-juan-109:sentence:0015:mention:009",
+        "shiji-juan-109:sentence:0015:mention:010",
+        "shiji-juan-109:sentence:0015:mention:011",
+        "shiji-juan-109:sentence:0016:mention:002",
+        "shiji-juan-109:sentence:0016:mention:004",
+        "shiji-juan-109:sentence:0016:mention:006",
+        "shiji-juan-109:sentence:0017:mention:002",
+        "shiji-juan-109:sentence:0017:mention:004",
+        "shiji-juan-109:sentence:0017:mention:005",
+        "shiji-juan-109:sentence:0017:mention:006",
+        "shiji-juan-109:sentence:0017:mention:007",
+        "shiji-juan-109:sentence:0017:mention:008",
+        "shiji-juan-109:sentence:0018:mention:001",
+        "shiji-juan-109:sentence:0019:mention:002",
+        "shiji-juan-109:sentence:0019:mention:003"
+      ],
+      "sentence_id": "shiji-juan-109:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0076",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0077",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0080",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0081",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0082",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0083",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0084",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0085",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0086",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0087",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0088",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0089",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0090",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0091",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0092",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0093",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0094",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0095"
+      ],
+      "source_span_ids": [
+        "shiji-juan-109:span:baina-ia-mirror:p0076",
+        "shiji-juan-109:span:baina-ia-mirror:p0077",
+        "shiji-juan-109:span:baina-ia-mirror:p0079",
+        "shiji-juan-109:span:baina-ia-mirror:p0080",
+        "shiji-juan-109:span:baina-ia-mirror:p0081",
+        "shiji-juan-109:span:baina-ia-mirror:p0082",
+        "shiji-juan-109:span:baina-ia-mirror:p0083",
+        "shiji-juan-109:span:baina-ia-mirror:p0084",
+        "shiji-juan-109:span:baina-ia-mirror:p0085",
+        "shiji-juan-109:span:baina-ia-mirror:p0086",
+        "shiji-juan-109:span:baina-ia-mirror:p0087",
+        "shiji-juan-109:span:baina-ia-mirror:p0088",
+        "shiji-juan-109:span:baina-ia-mirror:p0089",
+        "shiji-juan-109:span:baina-ia-mirror:p0090",
+        "shiji-juan-109:span:baina-ia-mirror:p0091",
+        "shiji-juan-109:span:baina-ia-mirror:p0092",
+        "shiji-juan-109:span:baina-ia-mirror:p0093",
+        "shiji-juan-109:span:baina-ia-mirror:p0094",
+        "shiji-juan-109:span:baina-ia-mirror:p0095",
+        "shiji-juan-109:span:baina-ia-mirror:p0096"
+      ],
+      "status": "candidate",
+      "surface": "將軍",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-109:entity:0003",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-109:sentence:0006:mention:001",
+        "shiji-juan-109:sentence:0016:mention:005",
+        "shiji-juan-109:sentence:0019:mention:004"
+      ],
+      "sentence_id": "shiji-juan-109:sentence:0006",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0081",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0091",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0095"
+      ],
+      "source_span_ids": [
+        "shiji-juan-109:span:baina-ia-mirror:p0081",
+        "shiji-juan-109:span:baina-ia-mirror:p0091",
+        "shiji-juan-109:span:baina-ia-mirror:p0092",
+        "shiji-juan-109:span:baina-ia-mirror:p0095",
+        "shiji-juan-109:span:baina-ia-mirror:p0096"
+      ],
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-109:entity:0009",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-109:sentence:0019:mention:001"
+      ],
+      "sentence_id": "shiji-juan-109:sentence:0019",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0095"
+      ],
+      "source_span_ids": [
+        "shiji-juan-109:span:baina-ia-mirror:p0095",
+        "shiji-juan-109:span:baina-ia-mirror:p0096"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "f8c26ed6b1928a378571ee659ce40ceed1cfed3ebb7c42c93c6ac45d7f8f929d",
+    "volume_runtime_sha256": "df4418637c45bdb347b81e67d4d69ad9375512bd12df9e4bdf54b6e0ce6c023b"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-109:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "将军者，人也。",
+          "preview_traditional": "將軍者，人也。",
+          "title_simplified": "李广",
+          "title_traditional": "李廣"
+        },
+        {
+          "chapter_id": "shiji-juan-109:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：传曰：「其身正，不令而行；其身不正，虽…",
+          "preview_traditional": "太史公曰：傳曰：「其身正，不令而行；其身不正，雖…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-109:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "猿臂善射，实负其能。解鞍却敌，圆阵摧锋。边郡屡守…",
+          "preview_traditional": "猿臂善射，實負其能。解鞍卻敵，圓陣摧鋒。邊郡屢守…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "将军者，人也。",
+      "preview_traditional": "將軍者，人也。",
+      "volume_title_simplified": "李将军列传",
+      "volume_title_traditional": "李將軍列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 109,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "李将军列传",
+    "title_traditional": "李將軍列傳",
+    "volume_id": "shiji-juan-109",
+    "work_type": "biography"
+  }
+}

@@ -1,0 +1,2074 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-043-chapter-020",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-043-chapter-020-body",
+          "preview_simplified": "太史公曰：吾闻冯王孙曰：「赵王迁，其母倡也，嬖-…",
+          "preview_traditional": "太史公曰：吾聞馮王孫曰：「趙王遷，其母倡也，嬖-…",
+          "sentence_ids": [
+            "shiji-juan-043-sentence-0809",
+            "shiji-juan-043-sentence-0810",
+            "shiji-juan-043-sentence-0811",
+            "shiji-juan-043-sentence-0812",
+            "shiji-juan-043-sentence-0813"
+          ],
+          "source_span_ids": [
+            "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+            "shiji-span-43-siku-quanshu-ia-zju-1272ead36378c27b",
+            "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+            "shiji-span-43-baina-ia-mirror-159d44da254171f4"
+          ],
+          "title_simplified": "正文候选层",
+          "title_traditional": "正文候选层"
+        }
+      ],
+      "preview_simplified": "太史公曰：吾闻冯王孙曰：「赵王迁，其母倡也，嬖-…",
+      "preview_traditional": "太史公曰：吾聞馮王孫曰：「趙王遷，其母倡也，嬖-…",
+      "title_simplified": "太史公曰",
+      "title_traditional": "太史公曰"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-043.json",
+        "sha256": "eb61f4e1a48d1eaed3fb5d1513ad9cb5fe6a6fa26f8586ed5b8f6cf8e7d8f2dc"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "shiji-concept-1cab78f996119fc0",
+        "shiji-concept-6dcabc826841775d",
+        "shiji-concept-8e93288506712669",
+        "shiji-concept-a591838cd1804cb5",
+        "shiji-concept-d103049240dc926f",
+        "shiji-office-3399a0e651ad104c",
+        "shiji-office-3a52c44d2a0c586d",
+        "shiji-office-71acf738115db70c",
+        "shiji-office-dafu",
+        "shiji-person-0eda571dff152d91",
+        "shiji-person-1ae26a027767de7d",
+        "shiji-person-3abc957a4e9f5180",
+        "shiji-person-4f4f4a84daf3c7bf",
+        "shiji-person-88df7d8d553906ab",
+        "shiji-person-8a8df676c46b7f35",
+        "shiji-person-d351687cbcc3638d",
+        "shiji-person-e03aee9dab13ebb4",
+        "shiji-person-e460df43647fa052",
+        "shiji-person-eab8096dffa481ce"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-06068dc657eb96b247647897",
+        "mention-0b34c0fcf03464adf1c8f82c",
+        "mention-0f044a1f98b6f11720b9f00c",
+        "mention-1c67cfd39da4f26fa3f36f30",
+        "mention-1e29060be048031872a54637",
+        "mention-2010822c18866beda04c35a7",
+        "mention-2499c156fc7f54464ab34cd9",
+        "mention-3e8e18cfabed48947df54eab",
+        "mention-41ae756a9f7372151230e19f",
+        "mention-42df33b1cde2d3e57a6fde26",
+        "mention-467418babd6b1c826ad24b0e",
+        "mention-47b84ba8be469b7643b25593",
+        "mention-49f571e3b5b8df5d6439bb55",
+        "mention-4dbf10310c4497f59d295425",
+        "mention-77b50a3af8f97e321418be27",
+        "mention-8f6d40c17b61750959e8b419",
+        "mention-944146e35c6f475a00ffc177",
+        "mention-cc227f001044efcb732b2f32",
+        "mention-d3701c3bd5050aede95a43fe",
+        "mention-e60f4b64072bc6254b99ddf3"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：吾闻冯王孙曰：「赵王迁，其母倡也，嬖-…",
+        "preview_traditional": "太史公曰：吾聞馮王孫曰：「趙王遷，其母倡也，嬖-…",
+        "section_id": "shiji-juan-043-chapter-020-body",
+        "section_type": "正文候选层",
+        "sentence_ids": [
+          "shiji-juan-043-sentence-0809",
+          "shiji-juan-043-sentence-0810",
+          "shiji-juan-043-sentence-0811",
+          "shiji-juan-043-sentence-0812",
+          "shiji-juan-043-sentence-0813"
+        ],
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+          "shiji-span-43-siku-quanshu-ia-zju-1272ead36378c27b",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4"
+        ],
+        "title_simplified": "正文候选层",
+        "title_traditional": "正文候选层"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "candidate-shiji-person-d351687cbcc3638d",
+            "mention_id": "shiji-juan-043-sentence-0809-mention-001",
+            "start": 13,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 15,
+            "entity_id": "candidate-shiji-person-e03aee9dab13ebb4",
+            "mention_id": "shiji-juan-043-sentence-0809-mention-002",
+            "start": 13,
+            "status": "candidate",
+            "surface": "趙王"
+          },
+          {
+            "end": 16,
+            "entity_id": "candidate-shiji-person-e460df43647fa052",
+            "mention_id": "shiji-juan-043-sentence-0809-mention-003",
+            "start": 15,
+            "status": "candidate",
+            "surface": "遷"
+          },
+          {
+            "end": 3,
+            "entity_id": "candidate-shiji-person-eab8096dffa481ce",
+            "mention_id": "shiji-juan-043-sentence-0809-mention-004",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 10,
+            "entity_id": "candidate-shiji-person-4f4f4a84daf3c7bf",
+            "mention_id": "shiji-juan-043-sentence-0809-mention-005",
+            "start": 7,
+            "status": "candidate",
+            "surface": "馮王孫"
+          },
+          {
+            "end": 20,
+            "entity_id": "candidate-shiji-concept-1cab78f996119fc0",
+            "mention_id": "shiji-juan-043-sentence-0809-mention-006",
+            "start": 18,
+            "status": "candidate",
+            "surface": "母倡"
+          },
+          {
+            "end": 16,
+            "entity_id": "candidate-shiji-person-a6a3e763cb2c5b52",
+            "mention_id": "shiji-juan-043-sentence-0809-person-link-a6a3e763cb2c5b52-0014",
+            "start": 14,
+            "status": "candidate",
+            "surface": "王遷"
+          },
+          {
+            "end": 31,
+            "entity_id": "candidate-shiji-person-858ad438d482b3f8",
+            "mention_id": "shiji-juan-043-sentence-0809-person-alias-0028-0108",
+            "start": 28,
+            "status": "candidate",
+            "surface": "悼襄王"
+          }
+        ],
+        "raw_ocr": "太史公曰吾聞馮王孫曰趙王遷其母倡也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 174,
+          "start": 157
+        },
+        "section_ids": [
+          "shiji-juan-043-chapter-020-body"
+        ],
+        "sentence_id": "shiji-juan-043-sentence-0809",
+        "simplified": "太史公曰：吾闻冯王孙曰：「赵王迁，其母倡也，嬖-{于}-悼襄王。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+          "shiji-span-43-siku-quanshu-ia-zju-1272ead36378c27b"
+        ],
+        "traditional": "太史公曰：吾聞馮王孫曰：「趙王遷，其母倡也，嬖-{於}-悼襄王。",
+        "translation": "太史公说：‘我听冯王孙说，赵王迁的母亲是歌伎，受到悼襄王的宠爱。’"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "candidate-shiji-person-e460df43647fa052",
+            "mention_id": "shiji-juan-043-sentence-0810-mention-001",
+            "start": 13,
+            "status": "candidate",
+            "surface": "遷"
+          },
+          {
+            "end": 3,
+            "entity_id": "candidate-shiji-person-858ad438d482b3f8",
+            "mention_id": "shiji-juan-043-sentence-0810-person-alias-0000-0109",
+            "start": 0,
+            "status": "candidate",
+            "surface": "悼襄王"
+          }
+        ],
+        "raw_ocr": "吾聞馮王孫曰趙王遷其母倡也\n廣\n趙",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 178,
+          "start": 161
+        },
+        "section_ids": [
+          "shiji-juan-043-chapter-020-body"
+        ],
+        "sentence_id": "shiji-juan-043-sentence-0810",
+        "simplified": "悼襄王废-{适}-子嘉而立迁。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "traditional": "悼襄王廢-{適}-子嘉而立遷。",
+        "translation": "‘悼襄王废掉嫡子嘉，改立迁为王。’"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "candidate-shiji-concept-d103049240dc926f",
+            "mention_id": "shiji-juan-043-sentence-0811-mention-001",
+            "start": 2,
+            "status": "candidate",
+            "surface": "無行"
+          },
+          {
+            "end": 7,
+            "entity_id": "candidate-shiji-concept-8e93288506712669",
+            "mention_id": "shiji-juan-043-sentence-0811-mention-002",
+            "start": 6,
+            "status": "candidate",
+            "surface": "讒"
+          },
+          {
+            "end": 13,
+            "entity_id": "candidate-shiji-office-3a52c44d2a0c586d",
+            "mention_id": "shiji-juan-043-sentence-0811-mention-003",
+            "start": 11,
+            "status": "candidate",
+            "surface": "良將"
+          },
+          {
+            "end": 15,
+            "entity_id": "candidate-shiji-person-88df7d8d553906ab",
+            "mention_id": "shiji-juan-043-sentence-0811-mention-004",
+            "start": 13,
+            "status": "candidate",
+            "surface": "李牧"
+          },
+          {
+            "end": 19,
+            "entity_id": "candidate-shiji-person-1ae26a027767de7d",
+            "mention_id": "shiji-juan-043-sentence-0811-mention-005",
+            "start": 17,
+            "status": "candidate",
+            "surface": "郭開"
+          }
+        ],
+        "raw_ocr": "港退专無行信議故誅其民",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 11,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-043-chapter-020-body"
+        ],
+        "sentence_id": "shiji-juan-043-sentence-0811",
+        "simplified": "迁素无行，信谗，故诛其良将李牧，用郭开。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "traditional": "遷素無行，信讒，故誅其良將李牧，用郭開。",
+        "translation": "‘迁一向没有德行，又听信谗言，所以杀害贤良的将领李牧，任用郭开。’"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "李收用耶開立\n不證哉秦",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 23,
+          "start": 12
+        },
+        "section_ids": [
+          "shiji-juan-043-chapter-020-body"
+        ],
+        "sentence_id": "shiji-juan-043-sentence-0812",
+        "simplified": "」岂不缪哉！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4"
+        ],
+        "traditional": "」豈不繆哉！",
+        "translation": "‘难道不是荒谬吗！’"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 1,
+            "entity_id": "candidate-shiji-person-8a8df676c46b7f35",
+            "mention_id": "shiji-juan-043-sentence-0813-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "秦"
+          },
+          {
+            "end": 10,
+            "entity_id": "candidate-shiji-office-7054dcf60287a0b6",
+            "mention_id": "shiji-juan-043-sentence-0813-mention-002",
+            "start": 8,
+            "status": "candidate",
+            "surface": "大夫"
+          },
+          {
+            "end": 13,
+            "entity_id": "candidate-shiji-person-3abc957a4e9f5180",
+            "mention_id": "shiji-juan-043-sentence-0813-mention-003",
+            "start": 12,
+            "status": "candidate",
+            "surface": "嘉"
+          },
+          {
+            "end": 15,
+            "entity_id": "candidate-shiji-office-3399a0e651ad104c",
+            "mention_id": "shiji-juan-043-sentence-0813-mention-004",
+            "start": 14,
+            "status": "candidate",
+            "surface": "王"
+          },
+          {
+            "end": 24,
+            "entity_id": "candidate-shiji-concept-6dcabc826841775d",
+            "mention_id": "shiji-juan-043-sentence-0813-mention-005",
+            "start": 22,
+            "status": "candidate",
+            "surface": "進兵"
+          },
+          {
+            "end": 30,
+            "entity_id": "candidate-shiji-concept-a591838cd1804cb5",
+            "mention_id": "shiji-juan-043-sentence-0813-mention-006",
+            "start": 28,
+            "status": "candidate",
+            "surface": "滅趙"
+          },
+          {
+            "end": 33,
+            "entity_id": "candidate-shiji-office-71acf738115db70c",
+            "mention_id": "shiji-juan-043-sentence-0813-mention-007",
+            "start": 32,
+            "status": "candidate",
+            "surface": "郡"
+          },
+          {
+            "end": 18,
+            "entity_id": "candidate-shiji-person-0eda571dff152d91",
+            "mention_id": "shiji-juan-043-sentence-0813-mention-008",
+            "start": 17,
+            "status": "candidate",
+            "surface": "代"
+          }
+        ],
+        "raw_ocr": "秦進兵破嘉遂滅趙以",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 50,
+          "start": 41
+        },
+        "section_ids": [
+          "shiji-juan-043-chapter-020-body"
+        ],
+        "sentence_id": "shiji-juan-043-sentence-0813",
+        "simplified": "秦既虏迁，赵之亡大夫共立嘉为王，王代六歳，秦进兵破嘉，遂灭赵以为郡。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "traditional": "秦旣虜遷，趙之亡大夫共立嘉爲王，王代六歳，秦進兵破嘉，遂滅趙以爲郡。",
+        "translation": "秦国已经俘虏赵王迁，赵国灭亡后，赵国的大夫们共同拥立嘉为王。嘉在代地做了六年王，秦国进兵击败嘉，于是灭掉赵国，把它设置为郡。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "baf037160edae3617b3f7f6187f126978f5d672ee28c23435ad26932ec0e2fab",
+        "page_id": "shiji--baina-ia-mirror--9ba293f70a47--p0085",
+        "raw_text_sha256": "f23796f959052e5e7d60d45f616c710e3f8dc4b44a32f36fd26a3659e2d62eca",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000200-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "256523523872c926a9983011e1a5a2876d05c2b9b3149d4b0977a91ed6fbc895",
+        "page_id": "shiji--siku-quanshu-ia-zju--5baaf6e8c769--p0159",
+        "raw_text_sha256": "dc9c9cac110d6b055e7a1600aa561bb272cab90ae26f0b43abf600dce1437574",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000289-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-43-siku-quanshu-ia-zju-1272ead36378c27b",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "e9d61a85613bf14cf9fd5c89662ded154b5caa208a902c27cb00a97c144f4739",
+        "page_id": "shiji--siku-quanshu-ia-zju--5baaf6e8c769--p0144",
+        "raw_text_sha256": "9c003675293c683f78c0f0539f75088b578a2c6b66fa449e56b4f6b1eb6fdaba",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000288-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "9ca2b83f5ba43d424404e47285af6ec21da1a51e75c5f3e1335ec8020d732b14",
+        "page_id": "shiji--baina-ia-mirror--9ba293f70a47--p0086",
+        "raw_text_sha256": "22f2e9839571485060a038610c7dac318d05e148a73eb45ab3929a939543f196",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000200-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "version_id": "baina-ia-mirror"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "正文候选层",
+    "title_simplified": "太史公曰",
+    "title_traditional": "太史公曰"
+  },
+  "chapter_id": "shiji-juan-043-chapter-020",
+  "chapter_sha256": "1536efae54aaca5f6b6449a0e62cc71b895b8f1db422bc8a696c04d593999430",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-1cab78f996119fc0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "母倡",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+        "shiji-span-43-siku-quanshu-ia-zju-1272ead36378c27b",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-6dcabc826841775d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "進兵",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-8e93288506712669",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "讒",
+      "source_ref_count": 6,
+      "source_ref_ids": [
+        "shiji-span-41-baina-ia-mirror-fc21e963ac0c952f",
+        "shiji-span-41-siku-quanshu-ia-zju-f2a5e71f1e6106a1",
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "volume-input-041-c4c1b392c13422f9",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷41实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-a591838cd1804cb5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "滅趙",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-d103049240dc926f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "無行",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-3399a0e651ad104c",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "王",
+      "source_ref_count": 42,
+      "source_ref_ids": [
+        "shiji-span-40-baina-ia-mirror-f1c9744a89e07b54",
+        "shiji-span-42-baina-ia-mirror-ff84587aa206f0cf",
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "shiji-span-45-baina-ia-mirror-e2b2458dee034189",
+        "shiji-span-45-siku-quanshu-ia-zju-5490affab1e3fa04",
+        "volume-input-040-0aa0c2c7e1924be7",
+        "volume-input-042-0c6398725804b81a"
+      ],
+      "summary": "依据冻结《史记》卷40实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-3a52c44d2a0c586d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "良將",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-71acf738115db70c",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "郡",
+      "source_ref_count": 7,
+      "source_ref_ids": [
+        "shiji-span-40-baina-ia-mirror-6eca185982abe410",
+        "shiji-span-40-siku-quanshu-ia-zju-2add2ad8560ae85a",
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "volume-input-040-0aa0c2c7e1924be7",
+        "volume-input-043-70097f04bcf73268",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷40实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-dafu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "大夫",
+      "source_ref_count": 489,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-0eda571dff152d91",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "代",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-1ae26a027767de7d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "郭開",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-3abc957a4e9f5180",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "嘉",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+        "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb",
+        "volume-input-043-70097f04bcf73268",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-4f4f4a84daf3c7bf",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "馮王孫",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+        "shiji-span-43-siku-quanshu-ia-zju-1272ead36378c27b",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-88df7d8d553906ab",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "李牧",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+        "shiji-span-43-siku-quanshu-ia-zju-666db4d234dc6be9",
+        "volume-input-043-70097f04bcf73268",
+        "volume-input-088-f69ec6c04804c341",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-8a8df676c46b7f35",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "秦",
+      "source_ref_count": 14,
+      "source_ref_ids": [
+        "shiji-span-33-baina-ia-mirror-f18cba253195a4c2",
+        "shiji-span-33-siku-quanshu-ia-zju-5ca2633e140bd4fe",
+        "shiji-span-39-baina-ia-mirror-4f5ffd6df71499d1",
+        "shiji-span-39-siku-quanshu-ia-zju-693f3316ff0fb9f9",
+        "shiji-span-40-baina-ia-mirror-3678a66f827aeee3",
+        "shiji-span-40-siku-quanshu-ia-zju-be5bdc53c5b99338",
+        "shiji-span-43-baina-ia-mirror-0e9f495ad7b78652",
+        "shiji-span-43-siku-quanshu-ia-zju-510bcea8e35ddc77"
+      ],
+      "summary": "依据冻结《史记》卷33实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-d351687cbcc3638d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji-span-40-baina-ia-mirror-e3c437e208a0be6b",
+        "shiji-span-40-siku-quanshu-ia-zju-ee8bfad72ee417e0",
+        "shiji-span-43-baina-ia-mirror-33ca90dcd0d66f87",
+        "shiji-span-43-siku-quanshu-ia-zju-24a2654ae396a189",
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-2d24bbad6a7c714b",
+        "volume-input-040-0aa0c2c7e1924be7",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷40实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-e03aee9dab13ebb4",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙王",
+      "source_ref_count": 12,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-c2ddd27f5d0a0eec",
+        "shiji-span-43-siku-quanshu-ia-zju-f7eebbd07edada6b",
+        "volume-input-043-70097f04bcf73268",
+        "volume-input-070-464edaeba1904a3d",
+        "volume-input-073-991e73d5909f19db",
+        "volume-input-076-5abde6c43e5cad0d",
+        "volume-input-079-76829bbd6918a006",
+        "volume-input-081-5c14cbf719f70f3d"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-e460df43647fa052",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "遷",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-span-43-baina-ia-mirror-faa7fb310235734e",
+        "shiji-span-43-siku-quanshu-ia-zju-f5c758d2d44ae984",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷43实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-eab8096dffa481ce",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 18,
+      "source_ref_ids": [
+        "shiji-span-33-baina-ia-mirror-65d930a1eddcade8",
+        "shiji-span-33-siku-quanshu-ia-zju-bb4608f7d536ae03",
+        "shiji-span-34-baina-ia-mirror-d2b46297576dc4d5",
+        "shiji-span-34-siku-quanshu-ia-zju-1ae8ddcc1468f3f8",
+        "shiji-span-35-baina-ia-mirror-045b835c712ae36e",
+        "shiji-span-35-siku-quanshu-ia-zju-eb67eca77b5aa2bd",
+        "shiji-span-38-baina-ia-mirror-04dda16bbb31a693",
+        "shiji-span-38-siku-quanshu-ia-zju-f691eaad97567774"
+      ],
+      "summary": "依据冻结《史记》卷33实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [
+        "大夫"
+      ],
+      "candidate_id": "candidate-shiji-office-7054dcf60287a0b6",
+      "entity_id": "shiji-office-7054dcf60287a0b6",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-73d33fec05961286",
+          "shiji-span-43-siku-quanshu-ia-zju-d22c644f4e6e6310"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0110",
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "趙"
+      ],
+      "candidate_id": "candidate-shiji-person-d351687cbcc3638d",
+      "entity_id": "shiji-person-d351687cbcc3638d",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-33ca90dcd0d66f87",
+          "shiji-span-43-siku-quanshu-ia-zju-24a2654ae396a189"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0380",
+      "status": "candidate",
+      "surface": "趙",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "趙王"
+      ],
+      "candidate_id": "candidate-shiji-person-e03aee9dab13ebb4",
+      "entity_id": "shiji-person-e03aee9dab13ebb4",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-c2ddd27f5d0a0eec",
+          "shiji-span-43-siku-quanshu-ia-zju-f7eebbd07edada6b"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0603",
+      "status": "candidate",
+      "surface": "趙王",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "秦"
+      ],
+      "candidate_id": "candidate-shiji-person-8a8df676c46b7f35",
+      "entity_id": "shiji-person-8a8df676c46b7f35",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-0e9f495ad7b78652",
+          "shiji-span-43-siku-quanshu-ia-zju-510bcea8e35ddc77"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0633",
+      "status": "candidate",
+      "surface": "秦",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "悼襄王"
+      ],
+      "candidate_id": "candidate-shiji-person-858ad438d482b3f8",
+      "entity_id": "shiji-person-858ad438d482b3f8",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-edd26ecbb32b0fa2",
+          "shiji-span-43-siku-quanshu-ia-zju-7501720d7fa397cb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0776",
+      "status": "candidate",
+      "surface": "悼襄王",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "遷"
+      ],
+      "candidate_id": "candidate-shiji-person-e460df43647fa052",
+      "entity_id": "shiji-person-e460df43647fa052",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-faa7fb310235734e",
+          "shiji-span-43-siku-quanshu-ia-zju-f5c758d2d44ae984"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0795",
+      "status": "candidate",
+      "surface": "遷",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "李牧"
+      ],
+      "candidate_id": "candidate-shiji-person-88df7d8d553906ab",
+      "entity_id": "shiji-person-88df7d8d553906ab",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+          "shiji-span-43-siku-quanshu-ia-zju-666db4d234dc6be9"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0804",
+      "status": "candidate",
+      "surface": "李牧",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "太史公"
+      ],
+      "candidate_id": "candidate-shiji-person-eab8096dffa481ce",
+      "entity_id": "shiji-person-eab8096dffa481ce",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+          "shiji-span-43-siku-quanshu-ia-zju-1272ead36378c27b"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0809",
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "馮王孫"
+      ],
+      "candidate_id": "candidate-shiji-person-4f4f4a84daf3c7bf",
+      "entity_id": "shiji-person-4f4f4a84daf3c7bf",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+          "shiji-span-43-siku-quanshu-ia-zju-1272ead36378c27b"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0809",
+      "status": "candidate",
+      "surface": "馮王孫",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "母倡"
+      ],
+      "candidate_id": "candidate-shiji-concept-1cab78f996119fc0",
+      "entity_id": "shiji-concept-1cab78f996119fc0",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-2f3286102f461d35",
+          "shiji-span-43-siku-quanshu-ia-zju-1272ead36378c27b"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0809",
+      "status": "candidate",
+      "surface": "母倡",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "無行"
+      ],
+      "candidate_id": "candidate-shiji-concept-d103049240dc926f",
+      "entity_id": "shiji-concept-d103049240dc926f",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0811",
+      "status": "candidate",
+      "surface": "無行",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "讒"
+      ],
+      "candidate_id": "candidate-shiji-concept-8e93288506712669",
+      "entity_id": "shiji-concept-8e93288506712669",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0811",
+      "status": "candidate",
+      "surface": "讒",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "良將"
+      ],
+      "candidate_id": "candidate-shiji-office-3a52c44d2a0c586d",
+      "entity_id": "shiji-office-3a52c44d2a0c586d",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0811",
+      "status": "candidate",
+      "surface": "良將",
+      "type": "office",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "郭開"
+      ],
+      "candidate_id": "candidate-shiji-person-1ae26a027767de7d",
+      "entity_id": "shiji-person-1ae26a027767de7d",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0811",
+      "status": "candidate",
+      "surface": "郭開",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "嘉"
+      ],
+      "candidate_id": "candidate-shiji-person-3abc957a4e9f5180",
+      "entity_id": "shiji-person-3abc957a4e9f5180",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0813",
+      "status": "candidate",
+      "surface": "嘉",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "王"
+      ],
+      "candidate_id": "candidate-shiji-office-3399a0e651ad104c",
+      "entity_id": "shiji-office-3399a0e651ad104c",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0813",
+      "status": "candidate",
+      "surface": "王",
+      "type": "office",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "進兵"
+      ],
+      "candidate_id": "candidate-shiji-concept-6dcabc826841775d",
+      "entity_id": "shiji-concept-6dcabc826841775d",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0813",
+      "status": "candidate",
+      "surface": "進兵",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "滅趙"
+      ],
+      "candidate_id": "candidate-shiji-concept-a591838cd1804cb5",
+      "entity_id": "shiji-concept-a591838cd1804cb5",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0813",
+      "status": "candidate",
+      "surface": "滅趙",
+      "type": "concept",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "郡"
+      ],
+      "candidate_id": "candidate-shiji-office-71acf738115db70c",
+      "entity_id": "shiji-office-71acf738115db70c",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0813",
+      "status": "candidate",
+      "surface": "郡",
+      "type": "office",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "代"
+      ],
+      "candidate_id": "candidate-shiji-person-0eda571dff152d91",
+      "entity_id": "shiji-person-0eda571dff152d91",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-d72a1b896fa284bb"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0813",
+      "status": "candidate",
+      "surface": "代",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "王遷"
+      ],
+      "candidate_id": "candidate-shiji-person-a6a3e763cb2c5b52",
+      "entity_id": "shiji-person-a6a3e763cb2c5b52",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-43-baina-ia-mirror-159d44da254171f4",
+          "shiji-span-43-siku-quanshu-ia-zju-e9a7b9d3a8e14a8e"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7043"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-043-sentence-0821",
+      "status": "candidate",
+      "surface": "王遷",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "8fc2e45221e3bc4ed7b3c3e34c12bcfe46d6995981cc05bb76ae0e2d042c3262",
+    "volume_runtime_sha256": "0f1237d194b3ecf9268f9498b906de35429f977c53ec338eb050b888e2714989"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "hereditary-house",
+      "category_sort_order": 4,
+      "category_title_simplified": "世家",
+      "category_title_traditional": "世家",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-043-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵氏之先，与秦共祖。",
+          "preview_traditional": "趙氏之先，與秦共祖。",
+          "title_simplified": "赵先祖",
+          "title_traditional": "趙先祖"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵夙，晋献公之十六年伐霍、魏、耿，而赵夙为将伐霍…",
+          "preview_traditional": "趙夙，晉獻公之十六年伐霍、魏、耿，而趙夙爲將伐霍…",
+          "title_simplified": "赵夙",
+          "title_traditional": "趙夙"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵衰-{卜}-事晋献公及诸公子，莫吉；-{卜}-…",
+          "preview_traditional": "趙衰-{卜}-事晉獻公及諸公子，莫吉；-{卜}-…",
+          "title_simplified": "赵衰",
+          "title_traditional": "趙衰"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵盾代成季任国政二年而晋襄公卒，太子夷皋年少。",
+          "preview_traditional": "趙盾代成季任國政二年而晉襄公卒，太子夷皋年少。",
+          "title_simplified": "赵盾",
+          "title_traditional": "趙盾"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵朔，晋景公之三年，朔为晋将下军救郑，与楚庄王战…",
+          "preview_traditional": "趙朔，晉景公之三年，朔爲晉將下軍救鄭，與楚莊王戰…",
+          "title_simplified": "赵朔",
+          "title_traditional": "趙朔"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵氏复位十一年，而晋厉公杀其大夫三郤。",
+          "preview_traditional": "趙氏復位十一年，而晉厲公殺其大夫三郤。",
+          "title_simplified": "赵文子",
+          "title_traditional": "趙文子"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "文子生景叔。",
+          "preview_traditional": "文子生景叔。",
+          "title_simplified": "赵景叔",
+          "title_traditional": "趙景叔"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵简子在位，晋顷公之九年，简子将合诸侯戍-{于}…",
+          "preview_traditional": "趙簡子在位，晉頃公之九年，簡子將合諸侯戍-{于}…",
+          "title_simplified": "赵简子",
+          "title_traditional": "趙簡子"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-009",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵襄子元年，越围吴。",
+          "preview_traditional": "趙襄子元年，越圍吳。",
+          "title_simplified": "赵襄子",
+          "title_traditional": "趙襄子"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-010",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "献侯少即位，治中牟。",
+          "preview_traditional": "獻侯少卽位，治中牟。",
+          "title_simplified": "赵献侯",
+          "title_traditional": "趙獻侯"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-011",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "烈侯元年，魏文侯伐中山，使太子撃守之。",
+          "preview_traditional": "烈侯元年，魏文侯伐中山，使太子撃守之。",
+          "title_simplified": "赵烈侯",
+          "title_traditional": "趙烈侯"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-012",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "敬侯元年，武公子朝作乱，不克，出奔魏。",
+          "preview_traditional": "敬侯元年，武公子朝作亂，不克，出奔魏。",
+          "title_simplified": "赵敬侯",
+          "title_traditional": "趙敬侯"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-013",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "成侯元年，公子胜与成侯争立，为乱。",
+          "preview_traditional": "成侯元年，公子勝與成侯爭立，爲亂。",
+          "title_simplified": "赵成侯",
+          "title_traditional": "趙成侯"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-014",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "肃侯元年，夺晋君端氏，徙处屯留。",
+          "preview_traditional": "肅侯元年，奪晉君端氏，徙處屯留。",
+          "title_simplified": "赵肃侯",
+          "title_traditional": "趙肅侯"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-015",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武灵王元年，阳文君赵豹相。",
+          "preview_traditional": "武靈王元年，陽文君趙豹相。",
+          "title_simplified": "赵武灵王",
+          "title_traditional": "趙武靈王"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-016",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "惠文王二年，主父行新地，遂出代，西遇楼烦王-{于…",
+          "preview_traditional": "惠文王二年，主父行新地，遂出代，西遇樓煩王-{於…",
+          "title_simplified": "赵惠文王",
+          "title_traditional": "趙惠文王"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-017",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孝成王元年，秦伐我，拔三城。",
+          "preview_traditional": "孝成王元年，秦伐我，拔三城。",
+          "title_simplified": "赵孝成王",
+          "title_traditional": "趙孝成王"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-018",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "悼襄王元年，大备魏。",
+          "preview_traditional": "悼襄王元年，大備魏。",
+          "title_simplified": "赵悼襄王",
+          "title_traditional": "趙悼襄王"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-019",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "幽缪王迁元年，城柏人。",
+          "preview_traditional": "幽繆王遷元年，城柏人。",
+          "title_simplified": "赵幽缪王",
+          "title_traditional": "趙幽繆王"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-020",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：吾闻冯王孙曰：「赵王迁，其母倡也，嬖-…",
+          "preview_traditional": "太史公曰：吾聞馮王孫曰：「趙王遷，其母倡也，嬖-…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-043-chapter-021",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "赵氏之-{系}-，与秦同祖。",
+          "preview_traditional": "趙氏之-{系}-，與秦同祖。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-043-commentary",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记四十三 通氏之先与秦共祖至中衍 御其后世蜚廉…",
+            "preview_traditional": "史記四十三 通氏之先與秦共祖至中衍 御其後世蜚廉…",
+            "sentence_ids": [
+              "shiji-juan-043-commentary-0001",
+              "shiji-juan-043-commentary-0002",
+              "shiji-juan-043-commentary-0003",
+              "shiji-juan-043-commentary-0004",
+              "shiji-juan-043-commentary-0005",
+              "shiji-juan-043-commentary-0006",
+              "shiji-juan-043-commentary-0007",
+              "shiji-juan-043-commentary-0008",
+              "shiji-juan-043-commentary-0009",
+              "shiji-juan-043-commentary-0010",
+              "shiji-juan-043-commentary-0011",
+              "shiji-juan-043-commentary-0012",
+              "shiji-juan-043-commentary-0013",
+              "shiji-juan-043-commentary-0014",
+              "shiji-juan-043-commentary-0015",
+              "shiji-juan-043-commentary-0016",
+              "shiji-juan-043-commentary-0017",
+              "shiji-juan-043-commentary-0018",
+              "shiji-juan-043-commentary-0019",
+              "shiji-juan-043-commentary-0020",
+              "shiji-juan-043-commentary-0021",
+              "shiji-juan-043-commentary-0022",
+              "shiji-juan-043-commentary-0023",
+              "shiji-juan-043-commentary-0024",
+              "shiji-juan-043-commentary-0025",
+              "shiji-juan-043-commentary-0026",
+              "shiji-juan-043-commentary-0027",
+              "shiji-juan-043-commentary-0028",
+              "shiji-juan-043-commentary-0029",
+              "shiji-juan-043-commentary-0030",
+              "shiji-juan-043-commentary-0031",
+              "shiji-juan-043-commentary-0032",
+              "shiji-juan-043-commentary-0033",
+              "shiji-juan-043-commentary-0034",
+              "shiji-juan-043-commentary-0035",
+              "shiji-juan-043-commentary-0036",
+              "shiji-juan-043-commentary-0037",
+              "shiji-juan-043-commentary-0038",
+              "shiji-juan-043-commentary-0039",
+              "shiji-juan-043-commentary-0040",
+              "shiji-juan-043-commentary-0041",
+              "shiji-juan-043-commentary-0042",
+              "shiji-juan-043-commentary-0043",
+              "shiji-juan-043-commentary-0044",
+              "shiji-juan-043-commentary-0045",
+              "shiji-juan-043-commentary-0046",
+              "shiji-juan-043-commentary-0047",
+              "shiji-juan-043-commentary-0048",
+              "shiji-juan-043-commentary-0049",
+              "shiji-juan-043-commentary-0050",
+              "shiji-juan-043-commentary-0051",
+              "shiji-juan-043-commentary-0052",
+              "shiji-juan-043-commentary-0053",
+              "shiji-juan-043-commentary-0054",
+              "shiji-juan-043-commentary-0055",
+              "shiji-juan-043-commentary-0056",
+              "shiji-juan-043-commentary-0057",
+              "shiji-juan-043-commentary-0058",
+              "shiji-juan-043-commentary-0059",
+              "shiji-juan-043-commentary-0060",
+              "shiji-juan-043-commentary-0061",
+              "shiji-juan-043-commentary-0062",
+              "shiji-juan-043-commentary-0063",
+              "shiji-juan-043-commentary-0064",
+              "shiji-juan-043-commentary-0065",
+              "shiji-juan-043-commentary-0066",
+              "shiji-juan-043-commentary-0067",
+              "shiji-juan-043-commentary-0068",
+              "shiji-juan-043-commentary-0069",
+              "shiji-juan-043-commentary-0070",
+              "shiji-juan-043-commentary-0071",
+              "shiji-juan-043-commentary-0072",
+              "shiji-juan-043-commentary-0073",
+              "shiji-juan-043-commentary-0074",
+              "shiji-juan-043-commentary-0075",
+              "shiji-juan-043-commentary-0076",
+              "shiji-juan-043-commentary-0077",
+              "shiji-juan-043-commentary-0078",
+              "shiji-juan-043-commentary-0079",
+              "shiji-juan-043-commentary-0080",
+              "shiji-juan-043-commentary-0081",
+              "shiji-juan-043-commentary-0082",
+              "shiji-juan-043-commentary-0083",
+              "shiji-juan-043-commentary-0084",
+              "shiji-juan-043-commentary-0085",
+              "shiji-juan-043-commentary-0086",
+              "shiji-juan-043-commentary-0087",
+              "shiji-juan-043-commentary-0088",
+              "shiji-juan-043-commentary-0089",
+              "shiji-juan-043-commentary-0090",
+              "shiji-juan-043-commentary-0091",
+              "shiji-juan-043-commentary-0092",
+              "shiji-juan-043-commentary-0093",
+              "shiji-juan-043-commentary-0094",
+              "shiji-juan-043-commentary-0095",
+              "shiji-juan-043-commentary-0096",
+              "shiji-juan-043-commentary-0097",
+              "shiji-juan-043-commentary-0098",
+              "shiji-juan-043-commentary-0099",
+              "shiji-juan-043-commentary-0100",
+              "shiji-juan-043-commentary-0103",
+              "shiji-juan-043-commentary-0105",
+              "shiji-juan-043-commentary-0107",
+              "shiji-juan-043-commentary-0109"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记四十三 通氏之先与秦共祖至中衍 御其后世蜚廉…",
+          "preview_traditional": "史記四十三 通氏之先與秦共祖至中衍 御其後世蜚廉…",
+          "title_simplified": "注文候选层",
+          "title_traditional": "注文候选层"
+        },
+        {
+          "chapter_id": "shiji-juan-043-research",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷四十三考证 赵世家见西王母乐之忘归索隐或曰…",
+            "preview_traditional": "史記卷四十三考證 趙世家見西王母樂之忘歸索隱或曰…",
+            "sentence_ids": [
+              "shiji-juan-043-commentary-0101",
+              "shiji-juan-043-commentary-0102",
+              "shiji-juan-043-commentary-0104",
+              "shiji-juan-043-commentary-0106",
+              "shiji-juan-043-commentary-0108",
+              "shiji-juan-043-commentary-0110",
+              "shiji-juan-043-commentary-0111"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷四十三考证 赵世家见西王母乐之忘归索隐或曰…",
+          "preview_traditional": "史記卷四十三考證 趙世家見西王母樂之忘歸索隱或曰…",
+          "title_simplified": "卷内考证候选层",
+          "title_traditional": "卷内考证候选层"
+        }
+      ],
+      "preview_simplified": "赵氏之先，与秦共祖。",
+      "preview_traditional": "趙氏之先，與秦共祖。",
+      "volume_title_simplified": "赵世家",
+      "volume_title_traditional": "趙世家"
+    },
+    "entity_alias_groups": [
+      {
+        "alias_group_id": "shiji-juan-043-alias-tu-an-jia",
+        "aliases": [
+          "屠岸賈",
+          "屠岸贾",
+          "岸賈",
+          "岸贾"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-82530a746b391ff7",
+        "canonical_name_simplified": "屠岸贾",
+        "canonical_name_traditional": "屠岸賈",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-043-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-82530a746b391ff7",
+          "candidate-shiji-person-d8ffdf89d9f3f329"
+        ],
+        "status": "explicit-merge-recorded"
+      }
+    ],
+    "juan_no": 43,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "赵世家",
+    "title_traditional": "趙世家",
+    "volume_id": "shiji-juan-043",
+    "work_type": "hereditary-house"
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-128:chapter:007",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-128:chapter:007:section:001",
+          "preview_simplified": "三王异龟，五帝殊卜。或长或短，若瓦若玉。其记已亡…",
+          "preview_traditional": "三王異龜，五帝殊卜。或長或短，若瓦若玉。其記已亡…",
+          "sentence_ids": [
+            "shiji-juan-128:sentence:0085"
+          ],
+          "source_span_ids": [
+            "shiji-juan-128:span:baina-ia-mirror:p0073",
+            "shiji-juan-128:span:baina-ia-mirror:p0074"
+          ],
+          "title_simplified": "述赞",
+          "title_traditional": "述贊"
+        }
+      ],
+      "preview_simplified": "三王异龟，五帝殊卜。或长或短，若瓦若玉。其记已亡…",
+      "preview_traditional": "三王異龜，五帝殊卜。或長或短，若瓦若玉。其記已亡…",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-128.json",
+        "sha256": "9de30019448c116a2c440aa2667e4b24ed07133e6d15801f07f897a1249bdd78"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [],
+      "human_status": "人类待检查",
+      "mention_ids": [],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "三王异龟，五帝殊卜。或长或短，若瓦若玉。其记已亡…",
+        "preview_traditional": "三王異龜，五帝殊卜。或長或短，若瓦若玉。其記已亡…",
+        "section_id": "shiji-juan-128:chapter:007:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-128:sentence:0085"
+        ],
+        "source_span_ids": [
+          "shiji-juan-128:span:baina-ia-mirror:p0073",
+          "shiji-juan-128:span:baina-ia-mirror:p0074"
+        ],
+        "title_simplified": "述赞",
+        "title_traditional": "述贊"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "三王異龜\n其記已云\n其繇後續\n若尾共玉\n江使觸網\n見留",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 142,
+          "start": 115
+        },
+        "section_ids": [
+          "shiji-juan-128:chapter:007:section:001"
+        ],
+        "sentence_id": "shiji-juan-128:sentence:0085",
+        "simplified": "三王异龟，五帝殊卜。或长或短，若瓦若玉。其记已亡，其繇后续。江使触网，见留",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-128:span:baina-ia-mirror:p0073",
+          "shiji-juan-128:span:baina-ia-mirror:p0074"
+        ],
+        "traditional": "三王異龜，五帝殊卜。或長或短，若瓦若玉。其記已亡，其繇後續。江使觸網，見留",
+        "translation": "三代的龟法各不相同，五帝的占卜也各有不同。有的龟长，有的龟短，像瓦一样或像玉一样。相关记载已经亡佚，占辞后来继续流传。江国使者触犯罗网，被留下……"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0073/page.webp",
+        "image_sha256": "2ea604d613275c79e20f3b5d58e517a2ac792bd833ec2a06df85e466faa5e0c5",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0073",
+        "raw_text_sha256": "170437c973b387b7558f276cbd787b626884b0de8e33acf0508d3425f97804e8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0073/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:baina-ia-mirror:p0073",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0074/page.webp",
+        "image_sha256": "1d3e2d107fbaa7956a4376eab6f9dd7fe9c8ef0b92a439ec344668587ea6c7c9",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0074",
+        "raw_text_sha256": "cbc5166dc4c7f5f6076027b82d37bcd8a7fb703578a593cc00396f6d60e8b86c",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0074/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:baina-ia-mirror:p0074",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0059/page.webp",
+        "image_sha256": "020b0e31028304aa8fd5504ff6509a8f23e005abc56a4c4715d0bf2faeb3d96d",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0059",
+        "raw_text_sha256": "9ee6f6f15b8f8f9a3ecc6c53986a7c83d73cc98bcc0690cd892d3e3345e316b6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0059/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0059",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0060/page.webp",
+        "image_sha256": "d29ebaa484e85c3a1ebbd39695165638140c92da77f15f2780c93a456bd03988",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0060",
+        "raw_text_sha256": "8a9e8b3b48365a2689cca20e565dc3eb7236f41c5b4147d4d8174675918a3e18",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0060/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0060",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0061/page.webp",
+        "image_sha256": "189979836e765881594ff19a74cfac22424164bf230ecd29b81bf07c0c73dab8",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0061",
+        "raw_text_sha256": "1e29615e6cee903c31fe244d990a7bdd94006381a38f48f2a81860bcef0091d2",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0061/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0061",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0062/page.webp",
+        "image_sha256": "e3646fdac6587c751184e93197f9a88a6c52425744ab4b1249acc1f053ecc9ac",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0062",
+        "raw_text_sha256": "42fa10b3d4022544395545e25ef4760f76badb8b64755015affe135ef2c8f428",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0062/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0062",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0063/page.webp",
+        "image_sha256": "0cc5c60cbfd422209756de266892eeefd3b1c46dd824cd08e654731fdc537e67",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0063",
+        "raw_text_sha256": "0ddc21ae4df54abc6ea1d84295db77eb985562252e38f4996431e93ab101e573",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0063/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0063",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0064/page.webp",
+        "image_sha256": "5bdbf5143d7666fdc219aaa36dbbfb5d639dab0788539dafeb7f0c8563ccb2a8",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0064",
+        "raw_text_sha256": "2f340e4375323701d2e1498e962a5f20c5d13d4ad787f01a1b678f0a70b3178f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0064/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0064",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0065/page.webp",
+        "image_sha256": "699575dc4112905b379a73ce4828498dce72ed7a2243edaeeedb428f9fc5b8f4",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0065",
+        "raw_text_sha256": "9336f3dee61b4ea99bef8ad60571cb1468252be28a2cc66336c493a01fb1be48",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0065/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0065",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0066/page.webp",
+        "image_sha256": "e6e298416c46800646ec6082b804efaf04778407c3b74bba7393b283ad30bf82",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0066",
+        "raw_text_sha256": "bb0c0775e153f5f5888f843745d1897b55bd22e04d64d59d3ec1c2aa1f0977aa",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0066/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0066",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0067/page.webp",
+        "image_sha256": "2642828ee5da75a554366c14e38f39b23189e97611945bd89e99635d69cff01f",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0067",
+        "raw_text_sha256": "9c9c6183c410abee0aefa2438630823ff8dd2d4bfd4f745513d0e1d71d6de3fb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0067/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0067",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0068/page.webp",
+        "image_sha256": "893a1d6b1096eb7e09c70a751994c229ebdfc5745c9f59881952c9eefcecb8d8",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0068",
+        "raw_text_sha256": "571e454ea9dc5ff3c6db7d8f1cfb70857cff4038c0509256867ccc321a4a84f9",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0068/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-128:span:siku-quanshu-ia-zju:p0068",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《龜策列傳》索隱述贊：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-128:chapter:007",
+  "chapter_sha256": "e8e55abd8484330535b6a9c1ceb90b02073fc3c7d869cdaf3daaaa6f2509da1d",
+  "entities": [],
+  "entity_candidates": [],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "45bf3c94f7254b547afe653f67fc9f0bed42e3a5ade08eb1b911fb422a3735ce",
+    "volume_runtime_sha256": "ec0d69006d6dd727faaf7b6d28d2d04a62d189377cdd26722db4c8e05030040d"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-128:chapter:001",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "褚先生曰：臣以通经术，受业博士，治春秋，以高第为…",
+            "preview_traditional": "褚先生曰：臣以通經術，受業博士，治春秋，以高第為…",
+            "sentence_ids": [
+              "shiji-juan-128:sentence:0006-split-01"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：自古圣王将建国受命，兴动事业，何尝不宝…",
+          "preview_traditional": "太史公曰：自古聖王將建國受命，興動事業，何嘗不寶…",
+          "title_simplified": "龟策列传",
+          "title_traditional": "龜策列傳"
+        },
+        {
+          "chapter_id": "shiji-juan-128:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "神龟出于江水中，庐江郡常岁时生龟长尺二寸者二十枚…",
+          "preview_traditional": "神龜出於江水中，廬江郡常歲時生龜長尺二寸者二十枚…",
+          "title_simplified": "神龟出于江水",
+          "title_traditional": "神龜出於江水"
+        },
+        {
+          "chapter_id": "shiji-juan-128:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "褚先生曰：渔者举网而得神龟，龟自见梦宋元王，元王…",
+            "preview_traditional": "褚先生曰：漁者舉網而得神龜，龜自見夢宋元王，元王…",
+            "sentence_ids": [
+              "shiji-juan-128:sentence:0021-split-02"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "宋元王时得龟，亦杀而用之。谨连其事于左方，令好事…",
+          "preview_traditional": "宋元王時得龜，亦殺而用之。謹連其事於左方，令好事…",
+          "title_simplified": "宋元王",
+          "title_traditional": "宋元王"
+        },
+        {
+          "chapter_id": "shiji-juan-128:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "卜禁曰：子亥戌不可以卜及杀龟。",
+          "preview_traditional": "卜禁曰：子亥戌不可以卜及殺龜。",
+          "title_simplified": "卜",
+          "title_traditional": "卜"
+        },
+        {
+          "chapter_id": "shiji-juan-128:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "命曰横吉安。",
+          "preview_traditional": "命曰橫吉安。",
+          "title_simplified": "命曰",
+          "title_traditional": "命曰"
+        },
+        {
+          "chapter_id": "shiji-juan-128:chapter:006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "此横吉上柱外内自举足肣。以卜有求得。病不死。繋者…",
+          "preview_traditional": "此橫吉上柱外內自舉足肣。以卜有求得。病不死。繋者…",
+          "title_simplified": "此",
+          "title_traditional": "此"
+        },
+        {
+          "chapter_id": "shiji-juan-128:chapter:007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "三王异龟，五帝殊卜。或长或短，若瓦若玉。其记已亡…",
+          "preview_traditional": "三王異龜，五帝殊卜。或長或短，若瓦若玉。其記已亡…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "太史公曰：自古圣王将建国受命，兴动事业，何尝不宝…",
+      "preview_traditional": "太史公曰：自古聖王將建國受命，興動事業，何嘗不寶…",
+      "volume_title_simplified": "龟策列传",
+      "volume_title_traditional": "龜策列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 128,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "龟策列传",
+    "title_traditional": "龜策列傳",
+    "volume_id": "shiji-juan-128",
+    "work_type": "biography"
+  }
+}

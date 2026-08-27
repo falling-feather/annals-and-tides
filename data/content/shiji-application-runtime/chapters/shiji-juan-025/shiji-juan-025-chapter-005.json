@@ -1,0 +1,855 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-025-chapter-005",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-025-chapter-005-body",
+          "preview_simplified": "故曰音始于宫，穷于角；数始于一，终于十，成于三；…",
+          "preview_traditional": "故曰音始於宮，窮於角；數始於一，終於十，成於三；…",
+          "sentence_ids": [
+            "shiji-juan-025-sentence-0202",
+            "shiji-juan-025-sentence-0203",
+            "shiji-juan-025-sentence-0204",
+            "shiji-juan-025-sentence-0205",
+            "shiji-juan-025-sentence-0206",
+            "shiji-juan-025-sentence-0207",
+            "shiji-juan-025-sentence-0208",
+            "shiji-juan-025-sentence-0209",
+            "shiji-juan-025-sentence-0210",
+            "shiji-juan-025-sentence-0211"
+          ],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027",
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+          ],
+          "title_simplified": "editorial-text-layer",
+          "title_traditional": "editorial-text-layer"
+        }
+      ],
+      "preview_simplified": "故曰音始于宫，穷于角；数始于一，终于十，成于三；…",
+      "preview_traditional": "故曰音始於宮，窮於角；數始於一，終於十，成於三；…",
+      "title_simplified": "气形神理",
+      "title_traditional": "氣形神理"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-025.json",
+        "sha256": "f1572cac92c1d555b681dadba925ceb82d71624bf9112003e44eb2ce7b15f2d8"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-9c2fb8f25a06dd71fe74",
+        "keyword-concept-ab46647bea49d17446b5"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0272c1b61fec3f0dc0745bde",
+        "mention-64c95a76e7e7fb07b2b2fc65"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "故曰音始于宫，穷于角；数始于一，终于十，成于三；…",
+        "preview_traditional": "故曰音始於宮，窮於角；數始於一，終於十，成於三；…",
+        "section_id": "shiji-juan-025-chapter-005-body",
+        "section_type": "editorial-text-layer",
+        "sentence_ids": [
+          "shiji-juan-025-sentence-0202",
+          "shiji-juan-025-sentence-0203",
+          "shiji-juan-025-sentence-0204",
+          "shiji-juan-025-sentence-0205",
+          "shiji-juan-025-sentence-0206",
+          "shiji-juan-025-sentence-0207",
+          "shiji-juan-025-sentence-0208",
+          "shiji-juan-025-sentence-0209",
+          "shiji-juan-025-sentence-0210",
+          "shiji-juan-025-sentence-0211"
+        ],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027",
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+        ],
+        "title_simplified": "editorial-text-layer",
+        "title_traditional": "editorial-text-layer"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-025-entity-412409283d54",
+            "mention_id": "shiji-juan-025-sentence-0202-mention-001",
+            "start": 5,
+            "status": "candidate",
+            "surface": "宮"
+          },
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-025-entity-17636857efbf",
+            "mention_id": "shiji-juan-025-sentence-0202-mention-002",
+            "start": 9,
+            "status": "candidate",
+            "surface": "角"
+          }
+        ],
+        "raw_ocr": "故曰",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 33,
+          "start": 31
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0202",
+        "simplified": "故曰音始于宫，穷于角；数始于一，终于十，成于三；气始于冬至，周而复生。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027"
+        ],
+        "traditional": "故曰音始於宮，窮於角；數始於一，終於十，成於三；氣始於冬至，周而復生。",
+        "translation": "所以说，声音从宫音开始，到角音穷尽；数从一开始，到十终止，由三形成；气从冬至开始，循环一周又重新发生。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "形成抗天地之聞神在其中\n正義曰數謂天數也聲謂宫酒角織\n故曰神\n而成聲\n那也言天数形則能成其五聲地\n使氣氣就形",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 58,
+          "start": 4
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0203",
+        "simplified": "神生于无，形成于有，形然后数，形而成声，故曰神使气，气就形。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027"
+        ],
+        "traditional": "神生於無，形成於有，形然後數，形而成聲，故曰神使氣，氣就形。",
+        "translation": "神妙作用生于无形，形体成于有形；有形以后才有数，形体形成后才发出声音。所以说，神驱使气，气依附于形。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "形理如類有可類",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 65,
+          "start": 58
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0204",
+        "simplified": "形理如类有可类。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027"
+        ],
+        "traditional": "形理如類有可類。",
+        "translation": "形体的条理依照类别而存在，因此可以归类。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "或未形而未類\n或同形而同類類而可班類而可識",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 86,
+          "start": 65
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0205",
+        "simplified": "或未形而未类，或同形而同类，类而可班，类而可识。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027"
+        ],
+        "traditional": "或未形而未類，或同形而同類，類而可班，類而可識。",
+        "translation": "事物有的尚未成形、尚未成类，有的形体相同、类别也相同；形成类别后便可以区分，也可以辨识。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "聖人知天\n正義曰從有謂万物形\n地識之别故從有以至未有",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 112,
+          "start": 86
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0206",
+        "simplified": "圣人知天地识之别，故从有以至未有，以得细若气，微若声。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027"
+        ],
+        "traditional": "聖人知天地識之別，故從有以至未有，以得細若氣，微若聲。",
+        "translation": "圣人知道天地万物类别的差异，所以能由有形推到未有形，认识像气那样细、像声音那样微的存在。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "然聖\n正義\n云從有以至\n雖妙必効情核其華道者明矣",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 146,
+          "start": 122
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0207",
+        "simplified": "然圣人因神而存之，虽妙必效情，核其华道者明矣。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027"
+        ],
+        "traditional": "然聖人因神而存之，雖妙必效情，核其華道者明矣。",
+        "translation": "圣人依循神妙之理而保存它；道理虽微妙，也必在情状上得到验证，能研核其中精华之道的人才算明智。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "非有聖心以乘聰朋孰能存\n非有聖心以乗聰明孰\n天地之神而成形之情哉是也\n能存天地之神而成形之情哉",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 171,
+          "start": 124
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0208",
+        "simplified": "非有圣心以乘聪明，孰能存天地之神而成形之情哉？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027"
+        ],
+        "traditional": "非有聖心以乘聰明，孰能存天地之神而成形之情哉？",
+        "translation": "若没有圣人的心智来运用聪明才识，谁能保存天地的神妙作用，并把握它形成万物的实情呢？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "神者物受之而不能知及其去來\n寓物受神\n不神去故聖人畏而欲存之",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 56,
+          "start": 26
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0209",
+        "simplified": "神者，物受之而不能知其去来，故圣人畏而欲存之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+        ],
+        "traditional": "神者，物受之而不能知其去來，故聖人畏而欲存之。",
+        "translation": "所谓神妙作用，万物承受它却不知道它怎样来去，因此圣人敬畏它而希望把握并保存它。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "欲存之唯欲\n来亦不能識其生褒心\n;\n正義曰言聖人畏神妙之理難識而欲\n常存之唯欲常存之故其神亦存也\n人欲得精\n正義曰言平凡之\n其欲存之者故莫貴焉\n神存者故亦莫如貴神之",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 135,
+          "start": 53
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0210",
+        "simplified": "唯欲存之，神之亦存。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+        ],
+        "traditional": "唯欲存之，神之亦存。",
+        "translation": "正因为一心想保存这种神妙作用，它才得以留存。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "其欲存之者故莫貴焉",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 124,
+          "start": 115
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0211",
+        "simplified": "其欲存之者，故莫贵焉。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027"
+        ],
+        "traditional": "其欲存之者，故莫貴焉。",
+        "translation": "人们想保存的正是它，所以没有比它更可贵的事物。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0131/page.webp",
+        "image_sha256": "5c4bcbe236187efe61d7eed12c6765d1f47fee65cdbf78afcb5a26b9649a835d",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0131",
+        "raw_text_sha256": "4a5373c7e729b5adb393420daf6955396339321c6eef9e304566fbae12e00746",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0131/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0027/page.webp",
+        "image_sha256": "796e721bdc135941d8c25d6c376bd4def5494efefc0d080258cd047f34e40cda",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0027",
+        "raw_text_sha256": "7f6f4cb903270bc972e796a2e081e8c95c9e8c6bc865edb0f10f1db787bc1da3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0027/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0132/page.webp",
+        "image_sha256": "3bf94b396cb7cd4d68b631ba4d8e2d221c7994db12c03dfe2a87ff5ebe441062",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0132",
+        "raw_text_sha256": "c39a73f739be2fd646a092d06eff9236d61ad3f232887d9415a12864ec0b8ad9",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0132/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0028/page.webp",
+        "image_sha256": "5466c2ff6573993eaed365cf00699af4c9c2004701d85486e80b1941f5347923",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0028",
+        "raw_text_sha256": "5b01dec1d89e1d2789547013afb1aff7d3bd57c96e208e722f0c9115b8ba4f82",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0028/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "由数、形、声推论气与神妙作用。",
+    "title_simplified": "气形神理",
+    "title_traditional": "氣形神理"
+  },
+  "chapter_id": "shiji-juan-025-chapter-005",
+  "chapter_sha256": "0a9adcd44bad1adad088ebc817421b0b77ec11f463aff980b1c47868262d460e",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-9c2fb8f25a06dd71fe74",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "宮",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-ab46647bea49d17446b5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "角",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-412409283d54",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0003",
+      "status": "candidate",
+      "surface": "宮",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-17636857efbf",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0006",
+      "status": "candidate",
+      "surface": "角",
+      "type": "concept"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "53b36dbef616238ab2e883cf4b3c674faccd6624ed5ad1ca435c2621927e9514",
+    "volume_runtime_sha256": "0883edb839d1ecda4a8432bc7031aadb1b2c5a889384792c8fda361761e34f3b"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "treatise",
+      "category_sort_order": 3,
+      "category_title_simplified": "书",
+      "category_title_traditional": "書",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-025-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+          "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+          "title_simplified": "律法与兵政",
+          "title_traditional": "律法與兵政"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "高祖有天下，三边外畔；大国之王虽称蕃辅，臣节未尽…",
+          "preview_traditional": "高祖有天下，三邊外畔；大國之王雖稱蕃輔，臣節未盡…",
+          "title_simplified": "文帝偃武休息",
+          "title_traditional": "文帝偃武休息"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《书》曰「七正」，二十八舍。",
+            "preview_traditional": "《書》曰「七正」，二十八舍。",
+            "sentence_ids": [
+              "shiji-juan-025-sentence-0033"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律历，天所以通五行八正之气，天所以成孰万物也。",
+          "preview_traditional": "律曆，天所以通五行八正之氣，天所以成孰萬物也。",
+          "title_simplified": "八风、星次与律吕",
+          "title_traditional": "八風、星次與律呂"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律数。",
+          "preview_traditional": "律數。",
+          "title_simplified": "律数与生钟术",
+          "title_traditional": "律數與生鍾術"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "故曰音始于宫，穷于角；数始于一，终于十，成于三；…",
+          "preview_traditional": "故曰音始於宮，窮於角；數始於一，終於十，成於三；…",
+          "title_simplified": "气形神理",
+          "title_traditional": "氣形神理"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：在旋玑玉衡以齐七政，即天地二十八宿。",
+          "preview_traditional": "太史公曰：在旋璣玉衡以齊七政，即天地二十八宿。",
+          "title_simplified": "太史公论与索隐述赞",
+          "title_traditional": "太史公論與索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-007",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "按：律有十二。阳六为律，黄钟、太蔟、姑洗、蕤宾、…",
+            "preview_traditional": "按：律有十二。陽六爲律，黃鍾、太蔟、姑洗、蕤賓、…",
+            "sentence_ids": [
+              "shiji-juan-025-annotation-0001",
+              "shiji-juan-025-annotation-0002",
+              "shiji-juan-025-annotation-0003",
+              "shiji-juan-025-annotation-0004",
+              "shiji-juan-025-annotation-0005",
+              "shiji-juan-025-annotation-0006",
+              "shiji-juan-025-annotation-0007",
+              "shiji-juan-025-annotation-0008",
+              "shiji-juan-025-annotation-0009",
+              "shiji-juan-025-annotation-0010",
+              "shiji-juan-025-annotation-0011",
+              "shiji-juan-025-annotation-0012",
+              "shiji-juan-025-annotation-0013",
+              "shiji-juan-025-annotation-0014",
+              "shiji-juan-025-annotation-0015",
+              "shiji-juan-025-annotation-0016",
+              "shiji-juan-025-annotation-0017",
+              "shiji-juan-025-annotation-0018",
+              "shiji-juan-025-annotation-0019",
+              "shiji-juan-025-annotation-0020",
+              "shiji-juan-025-annotation-0021",
+              "shiji-juan-025-annotation-0022",
+              "shiji-juan-025-annotation-0023",
+              "shiji-juan-025-annotation-0024",
+              "shiji-juan-025-annotation-0025",
+              "shiji-juan-025-annotation-0026",
+              "shiji-juan-025-annotation-0027",
+              "shiji-juan-025-annotation-0028",
+              "shiji-juan-025-annotation-0029",
+              "shiji-juan-025-annotation-0030",
+              "shiji-juan-025-annotation-0031",
+              "shiji-juan-025-annotation-0032",
+              "shiji-juan-025-annotation-0033",
+              "shiji-juan-025-annotation-0034",
+              "shiji-juan-025-annotation-0035",
+              "shiji-juan-025-annotation-0036",
+              "shiji-juan-025-annotation-0037",
+              "shiji-juan-025-annotation-0038",
+              "shiji-juan-025-annotation-0039",
+              "shiji-juan-025-annotation-0040",
+              "shiji-juan-025-annotation-0041",
+              "shiji-juan-025-annotation-0042",
+              "shiji-juan-025-annotation-0043",
+              "shiji-juan-025-annotation-0044",
+              "shiji-juan-025-annotation-0045",
+              "shiji-juan-025-annotation-0046",
+              "shiji-juan-025-annotation-0047",
+              "shiji-juan-025-annotation-0048",
+              "shiji-juan-025-annotation-0049",
+              "shiji-juan-025-annotation-0050",
+              "shiji-juan-025-annotation-0051",
+              "shiji-juan-025-annotation-0052",
+              "shiji-juan-025-annotation-0053",
+              "shiji-juan-025-annotation-0054",
+              "shiji-juan-025-annotation-0055",
+              "shiji-juan-025-annotation-0056",
+              "shiji-juan-025-annotation-0057",
+              "shiji-juan-025-annotation-0058",
+              "shiji-juan-025-annotation-0059",
+              "shiji-juan-025-annotation-0060",
+              "shiji-juan-025-annotation-0061",
+              "shiji-juan-025-annotation-0062",
+              "shiji-juan-025-annotation-0063",
+              "shiji-juan-025-annotation-0064",
+              "shiji-juan-025-annotation-0065",
+              "shiji-juan-025-annotation-0066",
+              "shiji-juan-025-annotation-0067",
+              "shiji-juan-025-annotation-0068",
+              "shiji-juan-025-annotation-0069",
+              "shiji-juan-025-annotation-0070",
+              "shiji-juan-025-annotation-0071",
+              "shiji-juan-025-annotation-0072",
+              "shiji-juan-025-annotation-0073",
+              "shiji-juan-025-annotation-0074",
+              "shiji-juan-025-annotation-0075",
+              "shiji-juan-025-annotation-0076",
+              "shiji-juan-025-annotation-0077",
+              "shiji-juan-025-annotation-0078",
+              "shiji-juan-025-annotation-0079",
+              "shiji-juan-025-annotation-0080",
+              "shiji-juan-025-annotation-0081",
+              "shiji-juan-025-annotation-0082",
+              "shiji-juan-025-annotation-0083",
+              "shiji-juan-025-annotation-0084",
+              "shiji-juan-025-annotation-0085",
+              "shiji-juan-025-annotation-0086",
+              "shiji-juan-025-annotation-0087",
+              "shiji-juan-025-annotation-0088",
+              "shiji-juan-025-annotation-0089",
+              "shiji-juan-025-annotation-0090",
+              "shiji-juan-025-annotation-0091",
+              "shiji-juan-025-annotation-0092",
+              "shiji-juan-025-annotation-0093",
+              "shiji-juan-025-annotation-0094",
+              "shiji-juan-025-annotation-0095",
+              "shiji-juan-025-annotation-0096",
+              "shiji-juan-025-annotation-0097",
+              "shiji-juan-025-annotation-0098",
+              "shiji-juan-025-annotation-0099",
+              "shiji-juan-025-annotation-0100",
+              "shiji-juan-025-annotation-0101",
+              "shiji-juan-025-annotation-0102",
+              "shiji-juan-025-annotation-0103",
+              "shiji-juan-025-annotation-0104",
+              "shiji-juan-025-annotation-0105",
+              "shiji-juan-025-annotation-0106",
+              "shiji-juan-025-annotation-0107",
+              "shiji-juan-025-annotation-0108",
+              "shiji-juan-025-annotation-0109",
+              "shiji-juan-025-annotation-0110"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "按：律有十二。阳六为律，黄钟、太蔟、姑洗、蕤宾、…",
+          "preview_traditional": "按：律有十二。陽六爲律，黃鍾、太蔟、姑洗、蕤賓、…",
+          "title_simplified": "三家注",
+          "title_traditional": "三家注"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-008",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "律书壹禀于六律。索隐以京房六十律解五音六律。臣照…",
+            "preview_traditional": "律書壹稟於六律。索隱以京房六十律解五音六律。臣照…",
+            "sentence_ids": [
+              "shiji-juan-025-collation-001",
+              "shiji-juan-025-collation-002",
+              "shiji-juan-025-collation-003",
+              "shiji-juan-025-collation-004",
+              "shiji-juan-025-collation-005",
+              "shiji-juan-025-collation-006",
+              "shiji-juan-025-collation-007",
+              "shiji-juan-025-collation-008"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律书壹禀于六律。索隐以京房六十律解五音六律。臣照…",
+          "preview_traditional": "律書壹稟於六律。索隱以京房六十律解五音六律。臣照…",
+          "title_simplified": "四库卷二十五考证",
+          "title_traditional": "四庫卷二十五考證"
+        }
+      ],
+      "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+      "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+      "volume_title_simplified": "律书第三",
+      "volume_title_traditional": "律書第三"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 25,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "律书第三",
+    "title_traditional": "律書第三",
+    "volume_id": "shiji-juan-025",
+    "work_type": "treatise"
+  }
+}

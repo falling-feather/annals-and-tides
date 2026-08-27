@@ -1,0 +1,53 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-085:chapter:001",
+      "chapter_sha256": "a358e5412be0178693a6d70ab0f75fdffd0e24459b1612fbd6256a39378107ab",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "索隐曰程音秋俗又音宅。",
+        "preview_traditional": "索隱曰程音秋俗又音宅。",
+        "sentence_ids": [
+          "shiji-juan-085:sentence:0001",
+          "shiji-juan-085:sentence:0016",
+          "shiji-juan-085:sentence:0062",
+          "shiji-juan-085:sentence:0068",
+          "shiji-juan-085:sentence:0077",
+          "shiji-juan-085:sentence:0101",
+          "shiji-juan-085:sentence:0105",
+          "shiji-juan-085:sentence:0124",
+          "shiji-juan-085:sentence:0131",
+          "shiji-juan-085:sentence:0134",
+          "shiji-juan-085:sentence:0135",
+          "shiji-juan-085:sentence:0142",
+          "shiji-juan-085:sentence:0147",
+          "shiji-juan-085:sentence:0158",
+          "shiji-juan-085:sentence:0167"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "吕不韦者，阳翟大贾人也。",
+      "preview_traditional": "呂不韋者，陽翟大賈人也。",
+      "runtime_path": "chapters/shiji-juan-085/shiji-juan-085%3Achapter%3A001.json",
+      "title_simplified": "吕不韦列传第二十五",
+      "title_traditional": "呂不韋列傳第二十五"
+    }
+  ],
+  "index_sha256": "b3f103a5a86b390c6565b23cc980bf403363f989e6bf42e5d707daaf9c4429e4",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "efd36ee899b60aecab721b354793a71e9d9aae8c5fd71fe94784d7d90914ed93"
+  },
+  "volume_id": "shiji-juan-085"
+}

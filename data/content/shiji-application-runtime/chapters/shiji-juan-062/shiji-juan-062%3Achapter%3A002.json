@@ -1,0 +1,1657 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-062:chapter:002",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-062:sentence:0034"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 22,
+              "entity_id": "shiji-juan-062:entity:0058",
+              "mention_id": "shiji-juan-062:sentence:0034--mention-001",
+              "start": 20,
+              "status": "AI初筛完成",
+              "surface": "中牟"
+            }
+          ],
+          "raw_ocr": "索也繁也晏子春秋云晏子之晋至中觀弊冠反裘負\n薪息於途晏子問曰何者對曰我石父也苟免饑凍為人",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-062:chapter:002:section:yueshifu-commentary"
+          ],
+          "sentence_id": "shiji-juan-062:sentence:0034",
+          "simplified": "《索隐》曰：《晏子春秋》云：晏子之晋，至中牟，睹弊冠、反裘负薪，息于途。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-062:span:0006"
+          ],
+          "traditional": "《索隱》曰：《晏子春秋》云：晏子之晉，至中牟，睹弊冠、反裘負薪，息於途。",
+          "translation": "《索隐》引用《晏子春秋》说：晏子出使晋国到中牟，见到一个戴破帽、反穿皮衣背柴、在路旁休息的人。"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "《索隐》曰：《晏子春秋》云：晏子之晋，至中牟，睹…",
+        "preview_traditional": "《索隱》曰：《晏子春秋》云：晏子之晉，至中牟，睹…",
+        "sentence_ids": [
+          "shiji-juan-062:sentence:0034"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-062:chapter:002:section:origin-main",
+          "preview_simplified": "晏平仲婴者，莱之夷维人也。",
+          "preview_traditional": "晏平仲嬰者，萊之夷維人也。",
+          "sentence_ids": [
+            "shiji-juan-062:sentence:0028",
+            "shiji-juan-062:sentence:0029",
+            "shiji-juan-062:sentence:0030",
+            "shiji-juan-062:sentence:0031",
+            "shiji-juan-062:sentence:0032"
+          ],
+          "source_span_ids": [
+            "shiji-juan-062:span:0005",
+            "shiji-juan-062:span:0006"
+          ],
+          "title_simplified": "晏婴事齐与节俭",
+          "title_traditional": "晏嬰事齊與節儉"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-062:chapter:002:section:yueshifu-intro",
+          "preview_simplified": "越石父贤，在缧絏中。",
+          "preview_traditional": "越石父賢，在縲絏中。",
+          "sentence_ids": [
+            "shiji-juan-062:sentence:0033"
+          ],
+          "source_span_ids": [
+            "shiji-juan-062:span:0006",
+            "shiji-juan-062:span:0007"
+          ],
+          "title_simplified": "越石父与知己",
+          "title_traditional": "越石父與知己"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-062:chapter:002:section:yueshifu-commentary",
+          "preview_simplified": "《索隐》曰：《晏子春秋》云：晏子之晋，至中牟，睹…",
+          "preview_traditional": "《索隱》曰：《晏子春秋》云：晏子之晉，至中牟，睹…",
+          "sentence_ids": [
+            "shiji-juan-062:sentence:0034"
+          ],
+          "source_span_ids": [
+            "shiji-juan-062:span:0006",
+            "shiji-juan-062:span:0007"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-062:chapter:002:section:yueshifu-main",
+          "preview_simplified": "晏子出，遭之涂，解左骖赎之，载归。",
+          "preview_traditional": "晏子出，遭之塗，解左驂贖之，載歸。",
+          "sentence_ids": [
+            "shiji-juan-062:sentence:0035",
+            "shiji-juan-062:sentence:0036",
+            "shiji-juan-062:sentence:0037",
+            "shiji-juan-062:sentence:0038",
+            "shiji-juan-062:sentence:0039",
+            "shiji-juan-062:sentence:0040",
+            "shiji-juan-062:sentence:0041"
+          ],
+          "source_span_ids": [
+            "shiji-juan-062:span:0006",
+            "shiji-juan-062:span:0007"
+          ],
+          "title_simplified": "晏子与越石父",
+          "title_traditional": "晏子與越石父"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-062:chapter:002:section:coachman-main",
+          "preview_simplified": "晏子为齐相，出，其御之妻从门间而闚其夫。",
+          "preview_traditional": "晏子為齊相，出，其御之妻從門間而闚其夫。",
+          "sentence_ids": [
+            "shiji-juan-062:sentence:0042",
+            "shiji-juan-062:sentence:0043",
+            "shiji-juan-062:sentence:0044",
+            "shiji-juan-062:sentence:0045",
+            "shiji-juan-062:sentence:0046",
+            "shiji-juan-062:sentence:0047",
+            "shiji-juan-062:sentence:0048"
+          ],
+          "source_span_ids": [
+            "shiji-juan-062:span:0007",
+            "shiji-juan-062:span:0008"
+          ],
+          "title_simplified": "晏子车夫与自省",
+          "title_traditional": "晏子車夫與自省"
+        }
+      ],
+      "preview_simplified": "晏平仲婴者，莱之夷维人也。",
+      "preview_traditional": "晏平仲嬰者，萊之夷維人也。",
+      "title_simplified": "晏子列传：节俭力行与知己",
+      "title_traditional": "晏子列傳：節儉力行與知己"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-062.json",
+        "sha256": "bd33475c73833c8cc23003ab710d414cdad42c1e5cb9d755f74bb592a50c799d"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-184ad63158357efd1d0d",
+        "keyword-person-4f841f2d8284fe3d077c",
+        "keyword-person-eea71bd4a9e9ee779b3b",
+        "keyword-person-fca0f43265e66e2cd040",
+        "keyword-place-34fcda04fe3da85cd784",
+        "keyword-place-de6d49e433a5bca488d2",
+        "shiji-concept-feudal-lords",
+        "shiji-office-dafu",
+        "shiji-person-604cc633dc4dd5b4",
+        "shiji-place-qi"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-03d840ad84b8266ed34e2bb9",
+        "mention-13c9700c772e416c4ad34052",
+        "mention-1b145f7a68b703899307d6b3",
+        "mention-20ffb879bdd981376b4c2d70",
+        "mention-25862ccab8b3901cdcff01e0",
+        "mention-27df4ede56710351f1cda318",
+        "mention-2f58e4b1c208ea8c669905b0",
+        "mention-3bcee6e751e6a6e2e07200e0",
+        "mention-45ba3e43a70807cb67ac546c",
+        "mention-4667b93cbf3633f85cc0a2a8",
+        "mention-49ab5df655773fcb6a6ed397",
+        "mention-49c81cbd7af3a8d739a0f2bd",
+        "mention-4e8d02e61f0098a0276e6d38",
+        "mention-537851a5253d11a547209592",
+        "mention-5d09c2000f6b0bededf85f9a",
+        "mention-674e7ff6e5b9e144b27a5a6b",
+        "mention-74810108258c47b94b43f95c",
+        "mention-d50b0238ebbee4c3271ef878",
+        "mention-d6625c57109f75f68acf52e0",
+        "mention-e818b0eed0879ede638c0c9c",
+        "mention-f3ec92fd74cd221783f48bf1",
+        "mention-f51eda582423b602e5480081"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "晏平仲婴者，莱之夷维人也。",
+        "preview_traditional": "晏平仲嬰者，萊之夷維人也。",
+        "section_id": "shiji-juan-062:chapter:002:section:origin-main",
+        "section_type": "body",
+        "sentence_ids": [
+          "shiji-juan-062:sentence:0028",
+          "shiji-juan-062:sentence:0029",
+          "shiji-juan-062:sentence:0030",
+          "shiji-juan-062:sentence:0031",
+          "shiji-juan-062:sentence:0032"
+        ],
+        "source_span_ids": [
+          "shiji-juan-062:span:0005",
+          "shiji-juan-062:span:0006"
+        ],
+        "title_simplified": "晏婴事齐与节俭",
+        "title_traditional": "晏嬰事齊與節儉"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "越石父贤，在缧絏中。",
+        "preview_traditional": "越石父賢，在縲絏中。",
+        "section_id": "shiji-juan-062:chapter:002:section:yueshifu-intro",
+        "section_type": "body",
+        "sentence_ids": [
+          "shiji-juan-062:sentence:0033"
+        ],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006",
+          "shiji-juan-062:span:0007"
+        ],
+        "title_simplified": "越石父与知己",
+        "title_traditional": "越石父與知己"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-062:sentence:0034"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-062:chapter:002:section:yueshifu-commentary",
+        "section_type": "commentary",
+        "sentence_ids": [
+          "shiji-juan-062:sentence:0034"
+        ],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006",
+          "shiji-juan-062:span:0007"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "晏子出，遭之涂，解左骖赎之，载归。",
+        "preview_traditional": "晏子出，遭之塗，解左驂贖之，載歸。",
+        "section_id": "shiji-juan-062:chapter:002:section:yueshifu-main",
+        "section_type": "body",
+        "sentence_ids": [
+          "shiji-juan-062:sentence:0035",
+          "shiji-juan-062:sentence:0036",
+          "shiji-juan-062:sentence:0037",
+          "shiji-juan-062:sentence:0038",
+          "shiji-juan-062:sentence:0039",
+          "shiji-juan-062:sentence:0040",
+          "shiji-juan-062:sentence:0041"
+        ],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006",
+          "shiji-juan-062:span:0007"
+        ],
+        "title_simplified": "晏子与越石父",
+        "title_traditional": "晏子與越石父"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "晏子为齐相，出，其御之妻从门间而闚其夫。",
+        "preview_traditional": "晏子為齊相，出，其御之妻從門間而闚其夫。",
+        "section_id": "shiji-juan-062:chapter:002:section:coachman-main",
+        "section_type": "body",
+        "sentence_ids": [
+          "shiji-juan-062:sentence:0042",
+          "shiji-juan-062:sentence:0043",
+          "shiji-juan-062:sentence:0044",
+          "shiji-juan-062:sentence:0045",
+          "shiji-juan-062:sentence:0046",
+          "shiji-juan-062:sentence:0047",
+          "shiji-juan-062:sentence:0048"
+        ],
+        "source_span_ids": [
+          "shiji-juan-062:span:0007",
+          "shiji-juan-062:span:0008"
+        ],
+        "title_simplified": "晏子车夫与自省",
+        "title_traditional": "晏子車夫與自省"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-062:entity:0052",
+            "mention_id": "shiji-juan-062:sentence:0028--mention-001",
+            "start": 8,
+            "status": "AI初筛完成",
+            "surface": "夷維"
+          },
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0028-person-link-ying-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "晏平仲嬰"
+          },
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0028-person-link-ying-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "平仲"
+          }
+        ],
+        "raw_ocr": "劉向别録曰萊者今東\n晏平仲嬰者萊之夷維\n人也\n地地索曰名嬰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:origin-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0028",
+        "simplified": "晏平仲婴者，莱之夷维人也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0005"
+        ],
+        "traditional": "晏平仲嬰者，萊之夷維人也。",
+        "translation": "晏平仲名婴，是莱地夷维人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-062-person-qi-ling-gong",
+            "mention_id": "shiji-juan-062:sentence:0029-person-link-gong-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "齊靈公"
+          },
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-062-person-qi-ling-gong",
+            "mention_id": "shiji-juan-062:sentence:0029-person-link-gong-0002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "靈公"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-062-person-qi-zhuang-gong",
+            "mention_id": "shiji-juan-062:sentence:0029-person-link-gong-0005",
+            "start": 5,
+            "status": "candidate",
+            "surface": "莊公"
+          },
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-062-person-qi-jing-gong",
+            "mention_id": "shiji-juan-062:sentence:0029-person-link-gong-0008",
+            "start": 8,
+            "status": "candidate",
+            "surface": "景公"
+          }
+        ],
+        "raw_ocr": "劉向别録曰萊者今東\n晏平仲嬰者萊之夷維\n人也\n地地索曰名嬰\n平益仲字父相子名弱也正義曰晏氏齊記云濟城三百\n里有夷安即晏平仲之邑漢為夷安縣屬高密國應劭云故\n莱夷\n邑\n維\n---\n以力行重於既相展食不重肉要不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:origin-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0029",
+        "simplified": "事齐灵公、庄公、景公，以节俭力行重于齐。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0005"
+        ],
+        "traditional": "事齊靈公、莊公、景公，以節儉力行重於齊。",
+        "translation": "他侍奉齐灵公、齐庄公、齐景公，凭节俭和身体力行在齐国受到尊重。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以力行重於既相展食不重肉要不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:origin-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0030",
+        "simplified": "既相齐，食不重肉，妾不衣帛。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006"
+        ],
+        "traditional": "既相齊，食不重肉，妾不衣帛。",
+        "translation": "做了齐国相国后，一餐不吃两种肉，妻妾不穿丝帛。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "正義曰行下子反謂君不\n國有道即\n不及之即危行\n知己增業行畏青及也\n順命無道即衡命\n則制秤量之可行即行",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:origin-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0031",
+        "simplified": "其在朝，君语及之，即危言；语不及之，即危行。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006"
+        ],
+        "traditional": "其在朝，君語及之，即危言；語不及之，即危行。",
+        "translation": "他在朝廷时，君主谈及他，他就直言；君主没有谈及他，他就正直端方地行事。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 24,
+            "entity_id": "shiji-juan-062:entity:0053",
+            "mention_id": "shiji-juan-062:sentence:0032--mention-001",
+            "start": 22,
+            "status": "AI初筛完成",
+            "surface": "諸侯"
+          }
+        ],
+        "raw_ocr": "國有道即\n不及之即危行\n知己增業行畏青及也\n順命無道即衡命\n則制秤量之可行即行\n正義曰螺音\n世顯名於諸矣越石父賢在釋細中\n力追反黑",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:origin-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0032",
+        "simplified": "国有道，即顺命；无道，即衡命。以此三世显名于诸侯。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006"
+        ],
+        "traditional": "國有道，即順命；無道，即衡命。以此三世顯名於諸侯。",
+        "translation": "国家有道，他就顺从命令；国家无道，他就审度时势、权衡而行。凭此侍奉三代，在诸侯间显名。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-062:entity:0055",
+            "mention_id": "shiji-juan-062:sentence:0033--mention-001",
+            "start": 6,
+            "status": "AI初筛完成",
+            "surface": "縲絏"
+          },
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-062-person-yue-shifu",
+            "mention_id": "shiji-juan-062:sentence:0033-person-link-shifu-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "越石父"
+          }
+        ],
+        "raw_ocr": "世顯名於諸矣越石父賢在釋細中\n力追反黑\n索也繁也晏子春秋云晏子之晋至中觀弊冠反裘負",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:yueshifu-intro"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0033",
+        "simplified": "越石父贤，在缧絏中。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006"
+        ],
+        "traditional": "越石父賢，在縲絏中。",
+        "translation": "越石父是贤者，当时被拘禁在囚系中。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 22,
+            "entity_id": "shiji-juan-062:entity:0058",
+            "mention_id": "shiji-juan-062:sentence:0034--mention-001",
+            "start": 20,
+            "status": "AI初筛完成",
+            "surface": "中牟"
+          }
+        ],
+        "raw_ocr": "索也繁也晏子春秋云晏子之晋至中觀弊冠反裘負\n薪息於途晏子問曰何者對曰我石父也苟免饑凍為人",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:yueshifu-commentary"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0034",
+        "simplified": "《索隐》曰：《晏子春秋》云：晏子之晋，至中牟，睹弊冠、反裘负薪，息于途。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006"
+        ],
+        "traditional": "《索隱》曰：《晏子春秋》云：晏子之晉，至中牟，睹弊冠、反裘負薪，息於途。",
+        "translation": "《索隐》引用《晏子春秋》说：晏子出使晋国到中牟，见到一个戴破帽、反穿皮衣背柴、在路旁休息的人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0035-person-link-ying-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "晏子"
+          }
+        ],
+        "raw_ocr": "照僕晏子解左駿贖之載\n晏子出遭之塗解左駿贖\n之載歸弗謝入閨之越石父請絕晏子懼然",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:yueshifu-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0035",
+        "simplified": "晏子出，遭之涂，解左骖赎之，载归。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006"
+        ],
+        "traditional": "晏子出，遭之塗，解左驂贖之，載歸。",
+        "translation": "晏子出行时在路上遇到他，解下左边的骖马把他赎出，带回车上。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 12,
+            "entity_id": "shiji-juan-062-person-yue-shifu",
+            "mention_id": "shiji-juan-062:sentence:0036-person-link-shifu-0009",
+            "start": 9,
+            "status": "candidate",
+            "surface": "越石父"
+          }
+        ],
+        "raw_ocr": "晏子出遭之塗解左駿贖\n之載歸弗謝入閨之越石父請絕晏子懼然",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:yueshifu-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0036",
+        "simplified": "弗谢，入闺，久之，越石父请绝。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006"
+        ],
+        "traditional": "弗謝，入閨，久之，越石父請絕。",
+        "translation": "晏子没有道谢，进了内室；过了很久，越石父请求同他绝交。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0037-person-link-ying-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "晏子"
+          }
+        ],
+        "raw_ocr": "之載歸弗謝入閨之越石父請絕晏子懼然\n公缘西此拓地志云齊有公墓在青州臨淄縣東南二十\n培安博\n---\n絕之速也石父曰不然吾聞君子詘於不知己",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:yueshifu-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0037",
+        "simplified": "晏子惧然，摄衣冠谢曰：「婴虽不仁，免子于厄，何子求绝之速也？」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0006"
+        ],
+        "traditional": "晏子懼然，攝衣冠謝曰：「嬰雖不仁，免子於厄，何子求絕之速也？」",
+        "translation": "晏子惊惧，整理衣冠道歉说：“我虽然不仁，却把您从困厄中救出，您为什么这么快就要求绝交呢？”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-062-person-yue-shifu",
+            "mention_id": "shiji-juan-062:sentence:0038-person-link-shifu-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "石父"
+          }
+        ],
+        "raw_ocr": "絕之速也石父曰不然吾聞君子詘於不知己\n而信於知已者\n知已謂以彼知我而我志獲申",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:yueshifu-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0038",
+        "simplified": "石父曰：「不然。吾闻君子诎于不知己，而信于知己者。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0007"
+        ],
+        "traditional": "石父曰：「不然。吾聞君子詘於不知己，而信於知己者。",
+        "translation": "石父说：“不是这样。我听说君子受屈于不了解自己的人，却能在知己者面前申明自己的志意。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-062:entity:0063",
+            "mention_id": "shiji-juan-062:sentence:0039--mention-001",
+            "start": 3,
+            "status": "AI初筛完成",
+            "surface": "縲絏"
+          }
+        ],
+        "raw_ocr": "知已謂以彼知我而我志獲申\n在螺中彼不知我也夫子以感寤而贖我",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:yueshifu-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0039",
+        "simplified": "方吾在缧絏中，彼不知我也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0007"
+        ],
+        "traditional": "方吾在縲絏中，彼不知我也。",
+        "translation": "当我被囚系时，他们并不了解我。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 26,
+            "entity_id": "shiji-juan-062:entity:0064",
+            "mention_id": "shiji-juan-062:sentence:0040--mention-001",
+            "start": 24,
+            "status": "AI初筛完成",
+            "surface": "縲絏"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-062-person-confucius",
+            "mention_id": "shiji-juan-062:sentence:0040-person-alias-0000-0002",
+            "start": 0,
+            "status": "candidate",
+            "surface": "夫子"
+          }
+        ],
+        "raw_ocr": "是知己知已而無禮固不如在繹細之中晏子\n於是延入為上客晏字為齊相出其御之事從",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:yueshifu-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0040",
+        "simplified": "夫子既已感寤而赎我，是知己；知己而无礼，固不如在缧絏之中。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0007"
+        ],
+        "traditional": "夫子既已感寤而贖我，是知己；知己而無禮，固不如在縲絏之中。」",
+        "translation": "您既已因醒悟而赎我，这就是知己；既是知己却待我无礼，本来还不如留在囚系之中。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0041-person-link-ying-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "晏子"
+          }
+        ],
+        "raw_ocr": "於是延入為上客晏字為齊相出其御之事從",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:yueshifu-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0041",
+        "simplified": "晏子于是延入为上客。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0007"
+        ],
+        "traditional": "晏子於是延入為上客。",
+        "translation": "晏子于是请他进来，奉为上等宾客。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0042-person-link-ying-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "晏子"
+          }
+        ],
+        "raw_ocr": "於是延入為上客晏字為齊相出其御之事從\n門間而闚其夫其夫爲相御擁大蓋策駟馬意\n氣揚揚甚自得也而歸其事請去夫問其故",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:coachman-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0042",
+        "simplified": "晏子为齐相，出，其御之妻从门间而闚其夫。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0007"
+        ],
+        "traditional": "晏子為齊相，出，其御之妻從門間而闚其夫。",
+        "translation": "晏子做齐国宰相时出门，他的车夫的妻子从门缝中窥看丈夫。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "門間而闚其夫其夫爲相御擁大蓋策駟馬意\n氣揚揚甚自得也而歸其事請去夫問其故\n事曰晏子長不满六尺身相齊國名顯諸矣今",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:coachman-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0043",
+        "simplified": "其夫为相御，拥大盖，策驷马，意气扬扬，甚自得也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0007"
+        ],
+        "traditional": "其夫為相御，擁大蓋，策駟馬，意氣揚揚，甚自得也。",
+        "translation": "她丈夫给相国驾车，撑着大伞，驾着四匹马，意气扬扬，非常得意。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "氣揚揚甚自得也而歸其事請去夫問其故\n事曰晏子長不满六尺身相齊國名顯諸矣今\n者妾觀其出志念深矣常有以自下者今子長",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:coachman-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0044",
+        "simplified": "既而归，其妻请去。夫问其故，妻曰：",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0007"
+        ],
+        "traditional": "既而歸，其妻請去。夫問其故，妻曰：",
+        "translation": "回来以后，车夫的妻子请求离去；车夫问她原因，她说："
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 12,
+            "entity_id": "shiji-juan-062:entity:0068",
+            "mention_id": "shiji-juan-062:sentence:0045--mention-001",
+            "start": 10,
+            "status": "AI初筛完成",
+            "surface": "齊國"
+          },
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-062:entity:0069",
+            "mention_id": "shiji-juan-062:sentence:0045--mention-002",
+            "start": 15,
+            "status": "AI初筛完成",
+            "surface": "諸侯"
+          }
+        ],
+        "raw_ocr": "事曰晏子長不满六尺身相齊國名顯諸矣今\n者妾觀其出志念深矣常有以自下者今子長\n---\n八尺乃為人僕御然子之意自以為足妾是以\n求去也其後夫自抑損晏子怪而問之御以實",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:coachman-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0045",
+        "simplified": "晏子长不满六尺，身相齐国，名显诸侯。今者妾观其出，志念深矣，常有以自下者。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0007"
+        ],
+        "traditional": "晏子長不滿六尺，身相齊國，名顯諸侯。今者妾觀其出，志念深矣，常有以自下者。",
+        "translation": "“晏子身高不到六尺，却做齐国宰相，名声显达诸侯。今天我看他出门，志意深沉，总能自处卑下。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "八尺乃為人僕御然子之意自以為足妾是以\n求去也其後夫自抑損晏子怪而問之御以實",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:coachman-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0046",
+        "simplified": "今子长八尺，乃为人仆御，然子之意自以为足。妾是以求去也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "traditional": "今子長八尺，乃為人僕御，然子之意自以為足。妾是以求去也。",
+        "translation": "现在你身高八尺，却只给别人驾车，可你的心意却自以为满足，我因此请求离开。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0047-person-link-ying-0007",
+            "start": 7,
+            "status": "candidate",
+            "surface": "晏子"
+          }
+        ],
+        "raw_ocr": "求去也其後夫自抑損晏子怪而問之御以實\n對晏子薦以為大夫",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:coachman-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0047",
+        "simplified": "其后夫自抑损，晏子怪而问之，御以实对。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "traditional": "其後夫自抑損，晏子怪而問之，御以實對。",
+        "translation": "后来车夫自己收敛、谦抑下来，晏子觉得奇怪而问他，车夫如实回答。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-062:entity:0072",
+            "mention_id": "shiji-juan-062:sentence:0048--mention-001",
+            "start": 5,
+            "status": "AI初筛完成",
+            "surface": "大夫"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0048-person-link-ying-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "晏子"
+          }
+        ],
+        "raw_ocr": "對晏子薦以為大夫",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:002:section:coachman-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0048",
+        "simplified": "晏子荐以为大夫。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "traditional": "晏子薦以為大夫。",
+        "translation": "晏子便推荐他做了大夫。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0028/page.webp",
+        "image_sha256": "88fce40704ab6107c65deec32adc066bdf630d21f1b5b274b3d4d4e1158da94e",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0028",
+        "raw_text_sha256": "7ca35a1e633c2ba7b0abe10b2afa2d5f5ea6ab01322a7d6096c3177f65e5176b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0028/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-062:span:0005",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0029/page.webp",
+        "image_sha256": "cc33c09cbcc4bb6c678a180d9f5d7f0cbbcff7613f5732c448e4699dc6189f28",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0029",
+        "raw_text_sha256": "8f48aa74283984de79e1a20dd6d4581ed19d285675ca64b19d81da4d5e6f6bfc",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0029/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-062:span:0006",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0030/page.webp",
+        "image_sha256": "1b1826a26d781b164f2aea2a1d7865c962b3f6395400dca9d2b1826366781eee",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0030",
+        "raw_text_sha256": "c1478d8e02ccc4f866bb1d0a9e88311927283124f6705410ed84686ef01d43b7",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0030/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-062:span:0007",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0031/page.webp",
+        "image_sha256": "63ef6125dbb1e8f82cecec773016cb9028d14e6e6d741223394015a2d900a1f4",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0031",
+        "raw_text_sha256": "1637ce10428b8af5708e166a246c774b07e5cc48fe5e84fe4b5d444ebda035ea",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0031/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-062:span:0008",
+        "version_id": "baina-ia-mirror"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "晏子三世显名、越石父故事与御者之妻",
+    "title_simplified": "晏子列传：节俭力行与知己",
+    "title_traditional": "晏子列傳：節儉力行與知己"
+  },
+  "chapter_id": "shiji-juan-062:chapter:002",
+  "chapter_sha256": "41e837bf1de296fbff128e123b41d0daddbb6d9d7877c529d59a474c1d748218",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-184ad63158357efd1d0d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "縲絏",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0006",
+        "shiji-juan-062:span:0007",
+        "volume-input-062-f1de2dc5757defd7"
+      ],
+      "summary": "依据冻结《史记》卷62实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-4f841f2d8284fe3d077c",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "越石父",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0006",
+        "volume-input-062-f1de2dc5757defd7"
+      ],
+      "summary": "依据冻结《史记》卷62实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-eea71bd4a9e9ee779b3b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "石父",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0007",
+        "volume-input-062-f1de2dc5757defd7"
+      ],
+      "summary": "依据冻结《史记》卷62实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-fca0f43265e66e2cd040",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "晏平仲嬰",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0005",
+        "volume-input-062-f1de2dc5757defd7"
+      ],
+      "summary": "依据冻结《史记》卷62实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-34fcda04fe3da85cd784",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "夷維",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0005",
+        "volume-input-062-f1de2dc5757defd7"
+      ],
+      "summary": "依据冻结《史记》卷62实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-de6d49e433a5bca488d2",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "中牟",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0006",
+        "volume-input-062-f1de2dc5757defd7"
+      ],
+      "summary": "依据冻结《史记》卷62实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-concept-feudal-lords",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "諸侯",
+      "source_ref_count": 21,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0002",
+        "shiji-juan-062:span:0004",
+        "shiji-juan-062:span:0005",
+        "shiji-juan-062:span:0006",
+        "shiji-juan-062:span:0007",
+        "shiji-juan-062:span:0008",
+        "shiji-span-031-baina-ia-mirror-205815ebb2033c5a",
+        "shiji-span-031-siku-quanshu-ia-zju-a75483789942c96c"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-dafu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "大夫",
+      "source_ref_count": 489,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-604cc633dc4dd5b4",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "晏子",
+      "source_ref_count": 14,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--9ba293f70a47--p0157",
+        "shiji--baina-ia-mirror--9ba293f70a47--p0158",
+        "shiji-juan-046-primary-shiji-baina-ia-mirror-9ba293f70a47-p0157",
+        "shiji-juan-046-primary-shiji-baina-ia-mirror-9ba293f70a47-p0158",
+        "shiji-juan-062:span:0005",
+        "shiji-juan-062:span:0006",
+        "shiji-juan-062:span:0007",
+        "shiji-juan-062:span:0008"
+      ],
+      "summary": "依据冻结《史记》卷32实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-qi",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊國",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0005",
+        "shiji-juan-062:span:0007",
+        "shiji-juan-062:span:0008",
+        "shiji-span-031-baina-ia-mirror-99c9f13b7640937e",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-062-f1de2dc5757defd7",
+        "volume-input-070-464edaeba1904a3d",
+        "volume-input-087-040bcbd9d08e30a3"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-062:entity:0052",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "夷維 在本句语境中作为 place 候选；保留人工复核。",
+        "sentence_context": "0028",
+        "status": "human-review-required",
+        "type": "place"
+      },
+      "normalized_offset_end": 10,
+      "normalized_offset_start": 8,
+      "sentence_id": "shiji-juan-062:sentence:0028",
+      "source_refs": [
+        "shiji-juan-062:span:0005"
+      ],
+      "status": "candidate",
+      "surface": "夷維",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-062:entity:0053",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "諸侯 在本句语境中作为 concept 候选；保留人工复核。",
+        "sentence_context": "0032",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "normalized_offset_end": 24,
+      "normalized_offset_start": 22,
+      "sentence_id": "shiji-juan-062:sentence:0032",
+      "source_refs": [
+        "shiji-juan-062:span:0006"
+      ],
+      "status": "candidate",
+      "surface": "諸侯",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-062:entity:0055",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "縲絏 在本句语境中作为 concept 候选；保留人工复核。",
+        "sentence_context": "0033",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "normalized_offset_end": 8,
+      "normalized_offset_start": 6,
+      "sentence_id": "shiji-juan-062:sentence:0033",
+      "source_refs": [
+        "shiji-juan-062:span:0006"
+      ],
+      "status": "candidate",
+      "surface": "縲絏",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-062:entity:0058",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "中牟 在本句语境中作为 place 候选；保留人工复核。",
+        "sentence_context": "0034",
+        "status": "human-review-required",
+        "type": "place"
+      },
+      "normalized_offset_end": 22,
+      "normalized_offset_start": 20,
+      "sentence_id": "shiji-juan-062:sentence:0034",
+      "source_refs": [
+        "shiji-juan-062:span:0006"
+      ],
+      "status": "candidate",
+      "surface": "中牟",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-062:entity:0063",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "縲絏 在本句语境中作为 concept 候选；保留人工复核。",
+        "sentence_context": "0039",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "normalized_offset_end": 5,
+      "normalized_offset_start": 3,
+      "sentence_id": "shiji-juan-062:sentence:0039",
+      "source_refs": [
+        "shiji-juan-062:span:0007"
+      ],
+      "status": "candidate",
+      "surface": "縲絏",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-062:entity:0064",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "縲絏 在本句语境中作为 concept 候选；保留人工复核。",
+        "sentence_context": "0040",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "normalized_offset_end": 26,
+      "normalized_offset_start": 24,
+      "sentence_id": "shiji-juan-062:sentence:0040",
+      "source_refs": [
+        "shiji-juan-062:span:0007"
+      ],
+      "status": "candidate",
+      "surface": "縲絏",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-062:entity:0068",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "齊國 在本句语境中作为 place 候选；保留人工复核。",
+        "sentence_context": "0045",
+        "status": "human-review-required",
+        "type": "place"
+      },
+      "normalized_offset_end": 12,
+      "normalized_offset_start": 10,
+      "sentence_id": "shiji-juan-062:sentence:0045",
+      "source_refs": [
+        "shiji-juan-062:span:0007",
+        "shiji-juan-062:span:0008"
+      ],
+      "status": "candidate",
+      "surface": "齊國",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-062:entity:0069",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "諸侯 在本句语境中作为 concept 候选；保留人工复核。",
+        "sentence_context": "0045",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "normalized_offset_end": 17,
+      "normalized_offset_start": 15,
+      "sentence_id": "shiji-juan-062:sentence:0045",
+      "source_refs": [
+        "shiji-juan-062:span:0007",
+        "shiji-juan-062:span:0008"
+      ],
+      "status": "candidate",
+      "surface": "諸侯",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-062:entity:0072",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "大夫 在本句语境中作为 office 候选；保留人工复核。",
+        "sentence_context": "0048",
+        "status": "human-review-required",
+        "type": "office"
+      },
+      "normalized_offset_end": 7,
+      "normalized_offset_start": 5,
+      "sentence_id": "shiji-juan-062:sentence:0048",
+      "source_refs": [
+        "shiji-juan-062:span:0008"
+      ],
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office"
+    },
+    {
+      "aliases": [
+        "嬰",
+        "平仲",
+        "晏子",
+        "晏平仲嬰"
+      ],
+      "candidate_id": "shiji-juan-062-person-yan-ying",
+      "entity_id": "shiji-juan-062-person-yan-ying",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0005"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0028",
+      "status": "candidate",
+      "surface": "晏平仲嬰",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "靈公",
+        "齊靈公"
+      ],
+      "candidate_id": "shiji-juan-062-person-qi-ling-gong",
+      "entity_id": "shiji-juan-062-person-qi-ling-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0005"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0029",
+      "status": "candidate",
+      "surface": "齊靈公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "莊公",
+        "齊莊公"
+      ],
+      "candidate_id": "shiji-juan-062-person-qi-zhuang-gong",
+      "entity_id": "shiji-juan-062-person-qi-zhuang-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0005"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0029",
+      "status": "candidate",
+      "surface": "莊公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "景公",
+        "齊景公"
+      ],
+      "candidate_id": "shiji-juan-062-person-qi-jing-gong",
+      "entity_id": "shiji-juan-062-person-qi-jing-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0005"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0029",
+      "status": "candidate",
+      "surface": "齊景公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "石父",
+        "越石父"
+      ],
+      "candidate_id": "shiji-juan-062-person-yue-shifu",
+      "entity_id": "shiji-juan-062-person-yue-shifu",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0006"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0033",
+      "status": "candidate",
+      "surface": "越石父",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "仲尼",
+        "夫子",
+        "孔子"
+      ],
+      "candidate_id": "shiji-juan-062-person-confucius",
+      "entity_id": "shiji-juan-062-person-confucius",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0052",
+      "status": "candidate",
+      "surface": "孔子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "70b415111455168642efd8027f596bbc2b9345938c0389c7d6f90d94ef5f8aaf",
+    "volume_runtime_sha256": "92093c4a14980e971f435bc7ccf3e088876f31b314b4dde208584bf918e6a802"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-062:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "管晏列传第二",
+          "preview_traditional": "管晏列傳第二",
+          "title_simplified": "管仲列传：鲍叔知贤与相齐政术",
+          "title_traditional": "管仲列傳：鮑叔知賢與相齊政術"
+        },
+        {
+          "chapter_id": "shiji-juan-062:chapter:002",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《索隐》曰：《晏子春秋》云：晏子之晋，至中牟，睹…",
+            "preview_traditional": "《索隱》曰：《晏子春秋》云：晏子之晉，至中牟，睹…",
+            "sentence_ids": [
+              "shiji-juan-062:sentence:0034"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "晏平仲婴者，莱之夷维人也。",
+          "preview_traditional": "晏平仲嬰者，萊之夷維人也。",
+          "title_simplified": "晏子列传：节俭力行与知己",
+          "title_traditional": "晏子列傳：節儉力行與知己"
+        },
+        {
+          "chapter_id": "shiji-juan-062:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《索隐》述赞曰：「夷吾成霸，平仲称贤，粟乃实廪，…",
+            "preview_traditional": "《索隱》述贊曰：「夷吾成霸，平仲稱賢，粟乃實廩，…",
+            "sentence_ids": [
+              "shiji-juan-062:sentence:0060"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：「吾读管氏牧民、山高、乘马、轻重、九府…",
+          "preview_traditional": "太史公曰：「吾讀管氏牧民、山高、乘馬、輕重、九府…",
+          "title_simplified": "太史公论与索隐述赞",
+          "title_traditional": "太史公論與索隱述贊"
+        }
+      ],
+      "preview_simplified": "管晏列传第二",
+      "preview_traditional": "管晏列傳第二",
+      "volume_title_simplified": "管晏列传第二",
+      "volume_title_traditional": "管晏列傳第二"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 62,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "管晏列传第二",
+    "title_traditional": "管晏列傳第二",
+    "volume_id": "shiji-juan-062",
+    "work_type": "biography"
+  }
+}

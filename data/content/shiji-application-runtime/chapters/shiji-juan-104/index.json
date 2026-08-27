@@ -1,0 +1,39 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-104:chapter:001",
+      "chapter_sha256": "2b12f8f4f6240ac94afc49f8efdef1106ccc72045f4e3a76607843419c383b69",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "褚先生曰：臣为郎时，闻之曰田仁故与任安相善。",
+        "preview_traditional": "褚先生曰：臣為郎時，聞之曰田仁故與任安相善。",
+        "sentence_ids": [
+          "shiji-juan-104:sentence:0010-split-01"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "田叔者，赵陉城人也。其先，齐田氏苗裔也。叔喜剑，…",
+      "preview_traditional": "田叔者，趙陘城人也。其先，齊田氏苗裔也。叔喜劍，…",
+      "runtime_path": "chapters/shiji-juan-104/shiji-juan-104%3Achapter%3A001.json",
+      "title_simplified": "田叔列传",
+      "title_traditional": "田叔列傳"
+    }
+  ],
+  "index_sha256": "3c6e4435104d1d3e84b1c0e92bc923bf396d8db266b76bd66494a8ec0b203a63",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "da07e8427b2a12c2e54db7a639fc0379be496effce173685bcaf403fbb12b248"
+  },
+  "volume_id": "shiji-juan-104"
+}

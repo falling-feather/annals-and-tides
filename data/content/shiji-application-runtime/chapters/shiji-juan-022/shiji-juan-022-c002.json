@@ -1,0 +1,1253 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-022-c002",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-022-c002:section:paratext-overview",
+          "preview_simplified": "高祖初起，啸命群雄。",
+          "preview_traditional": "高祖初起，嘯命群雄。",
+          "sentence_ids": [
+            "shiji-juan-022-c002-s001",
+            "shiji-juan-022-c002-s002",
+            "shiji-juan-022-c002-s003",
+            "shiji-juan-022-c002-s004",
+            "shiji-juan-022-c002-s005",
+            "shiji-juan-022-c002-s006",
+            "shiji-juan-022-c002-s007",
+            "shiji-juan-022-c002-s008"
+          ],
+          "source_span_ids": [
+            "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184",
+            "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185",
+            "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0154"
+          ],
+          "synthetic": true,
+          "title_simplified": "页封及篇题（未细分）",
+          "title_traditional": "页封及篇题（未细分）"
+        }
+      ],
+      "preview_simplified": "高祖初起，啸命群雄。",
+      "preview_traditional": "高祖初起，嘯命群雄。",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-022.json",
+        "sha256": "01a3b9c8bc6e3e477f36ed0090b5550a5002fda1d5350597e8cd2d25af7eb242"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-07dc138962cb11fafd29",
+        "keyword-person-447e0f36a70053eef259",
+        "keyword-person-7703e02bd6f9db30f3d6",
+        "keyword-person-a4347ed7d15701443dc0",
+        "keyword-person-a925592dbb102390808f",
+        "keyword-place-79fe6a77fb89cab13cea",
+        "keyword-time-c0685845788d6037ebdc",
+        "person-xiaohe",
+        "person-zhanghan"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-03a2b8d238791ced4cd5fb3c",
+        "mention-151ffea7b4e4eb699f109a33",
+        "mention-3223a02a8da314988a7def4d",
+        "mention-43cdf14024e2ff496f6031e1",
+        "mention-54ad9a042d7283116d29525d",
+        "mention-6a153d3ad8687809511c7ebb",
+        "mention-6b80a1a3e521dc75355abe55",
+        "mention-b35c1741d9bda3e163bf6476",
+        "mention-e3711045b8c5f7d280322a25"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [
+        "shiji-juan-022-c002-s001",
+        "shiji-juan-022-c002-s002",
+        "shiji-juan-022-c002-s003",
+        "shiji-juan-022-c002-s004",
+        "shiji-juan-022-c002-s005",
+        "shiji-juan-022-c002-s006",
+        "shiji-juan-022-c002-s007",
+        "shiji-juan-022-c002-s008"
+      ],
+      "sentences": [
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-022-person-ee9100bbf1d2",
+              "mention_id": "shiji-juan-022-c002-s001-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "高祖"
+            }
+          ],
+          "raw_ocr": "月太僕音\n三\n御史大夫\n九月甲子御史十月乙光\n三\n大夫王音為車禄動于永意\n御史大夫\n騎將軍\n四\n日三四月庚辰宣\n漫元年\n為丞相\n索隱述賛曰\n天下未定\n高租初起▪命套雄\n六音献功\n王我漢中\n三傑既得\n-",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-022-c002-s001",
+          "simplified": "高祖初起，啸命群雄。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184"
+          ],
+          "traditional": "高祖初起，嘯命群雄。",
+          "translation": "高祖刚起兵时，呼啸号令各路英雄。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 9,
+              "entity_id": "shiji-juan-022-place-fa543f98b181",
+              "mention_id": "shiji-juan-022-c002-s002-m001",
+              "start": 7,
+              "status": "candidate",
+              "surface": "漢中"
+            }
+          ],
+          "raw_ocr": "月太僕音\n三\n御史大夫\n九月甲子御史十月乙光\n三\n大夫王音為車禄動于永意\n御史大夫\n騎將軍\n四\n日三四月庚辰宣\n漫元年\n為丞相\n索隱述賛曰\n天下未定\n高租初起▪命套雄\n六音献功\n王我漢中\n三傑既得\n-",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-022-c002-s002",
+          "simplified": "天下未定，王我汉中。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184"
+          ],
+          "traditional": "天下未定，王我漢中。",
+          "translation": "天下尚未平定时，项羽把汉中封给高祖为王。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "月太僕音\n三\n御史大夫\n九月甲子御史十月乙光\n三\n大夫王音為車禄動于永意\n御史大夫\n騎將軍\n四\n日三四月庚辰宣\n漫元年\n為丞相\n索隱述賛曰\n天下未定\n高租初起▪命套雄\n六音献功\n王我漢中\n三傑既得\n-",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-022-c002-s003",
+          "simplified": "三杰既得，六奇献功。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184"
+          ],
+          "traditional": "三傑既得，六奇獻功。",
+          "translation": "萧何、张良、韩信三杰已经归附，陈平六出奇计建立功勋。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 7,
+              "entity_id": "shiji-juan-022-person-f6464e0685a0",
+              "mention_id": "shiji-juan-022-c002-s004-m001",
+              "start": 5,
+              "status": "candidate",
+              "surface": "蕭何"
+            },
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-022-person-dde426eb3e94",
+              "mention_id": "shiji-juan-022-c002-s004-m002",
+              "start": 0,
+              "status": "candidate",
+              "surface": "章邯"
+            }
+          ],
+          "raw_ocr": "章邯已破蕭何築宫\n周勃厚重\n平津作相\n朱虚至忠\n庆擦戎\n丙魏立志\n天漢之後\n湯竞飾躬\n表述非功\n漢興以來將相名臣年表第十\n史記二十一\n特相名臣年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-022-c002-s004",
+          "simplified": "章邯已破，萧何筑宫。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+          ],
+          "traditional": "章邯已破，蕭何築宮。",
+          "translation": "章邯已经被击破，萧何又营建宫室。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-022-person-16e6ac93f5be",
+              "mention_id": "shiji-juan-022-c002-s005-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "周勃"
+            },
+            {
+              "end": 7,
+              "entity_id": "shiji-juan-022-person-1e244609048a",
+              "mention_id": "shiji-juan-022-c002-s005-m002",
+              "start": 5,
+              "status": "candidate",
+              "surface": "朱虛"
+            }
+          ],
+          "raw_ocr": "章邯已破蕭何築宫\n周勃厚重\n平津作相\n朱虚至忠\n庆擦戎\n丙魏立志\n天漢之後\n湯竞飾躬\n表述非功\n漢興以來將相名臣年表第十\n史記二十一\n特相名臣年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-022-c002-s005",
+          "simplified": "周勃厚重，朱虚至忠。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+          ],
+          "traditional": "周勃厚重，朱虛至忠。",
+          "translation": "周勃敦厚稳重，朱虚侯刘章极为忠诚。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-022-person-70c37f95068b",
+              "mention_id": "shiji-juan-022-c002-s006-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "平津"
+            },
+            {
+              "end": 7,
+              "entity_id": "shiji-juan-022-person-02a8de7eeef4",
+              "mention_id": "shiji-juan-022-c002-s006-m002",
+              "start": 5,
+              "status": "candidate",
+              "surface": "條侯"
+            }
+          ],
+          "raw_ocr": "章邯已破蕭何築宫\n周勃厚重\n平津作相\n朱虚至忠\n庆擦戎\n丙魏立志\n天漢之後\n湯竞飾躬\n表述非功\n漢興以來將相名臣年表第十\n史記二十一\n特相名臣年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-022-c002-s006",
+          "simplified": "平津作相，条侯总戎。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+          ],
+          "traditional": "平津作相，條侯總戎。",
+          "translation": "平津侯公孙弘担任丞相，条侯周亚夫统领军队。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "卷二十二\n索隱述瓚曰高祖初起嘯命雄天下未定王我漢\n中三傑既得六奇獻功章邯巳蕭何築宫周勃厚\n重朱虛至忠陳平作相徐總戎丙魏\n立志湯堯飾躬天漢之後表述非功\n20-\n0\n田\n史記卷二十二",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-022-c002-s007",
+          "simplified": "丙魏立志，汤尧饰躬。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0154"
+          ],
+          "traditional": "丙魏立志，湯堯飾躬。",
+          "translation": "丙吉、魏相树立操守，张汤、赵尧修饬自身品行。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-022-time-3ad6a83fd47c",
+              "mention_id": "shiji-juan-022-c002-s008-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "天漢"
+            }
+          ],
+          "raw_ocr": "卷二十二\n索隱述瓚曰高祖初起嘯命雄天下未定王我漢\n中三傑既得六奇獻功章邯巳蕭何築宫周勃厚\n重朱虛至忠陳平作相徐總戎丙魏\n立志湯堯飾躬天漢之後表述非功\n20-\n0\n田\n史記卷二十二",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-022-c002-s008",
+          "simplified": "天汉之后，表述非功。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0154"
+          ],
+          "traditional": "天漢之後，表述非功。",
+          "translation": "天汉年号以后继续列入表中的人物，并非都因功业而记。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "高祖初起，啸命群雄。",
+        "preview_traditional": "高祖初起，嘯命群雄。",
+        "section_id": "shiji-juan-022-c002:section:paratext-overview",
+        "section_type": "页封及篇题（未细分）",
+        "sentence_ids": [
+          "shiji-juan-022-c002-s001",
+          "shiji-juan-022-c002-s002",
+          "shiji-juan-022-c002-s003",
+          "shiji-juan-022-c002-s004",
+          "shiji-juan-022-c002-s005",
+          "shiji-juan-022-c002-s006",
+          "shiji-juan-022-c002-s007",
+          "shiji-juan-022-c002-s008"
+        ],
+        "source_span_ids": [
+          "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184",
+          "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185",
+          "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0154"
+        ],
+        "synthetic": true,
+        "title_simplified": "页封及篇题（未细分）",
+        "title_traditional": "页封及篇题（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-022-person-ee9100bbf1d2",
+            "mention_id": "shiji-juan-022-c002-s001-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "高祖"
+          }
+        ],
+        "raw_ocr": "月太僕音\n三\n御史大夫\n九月甲子御史十月乙光\n三\n大夫王音為車禄動于永意\n御史大夫\n騎將軍\n四\n日三四月庚辰宣\n漫元年\n為丞相\n索隱述賛曰\n天下未定\n高租初起▪命套雄\n六音献功\n王我漢中\n三傑既得\n-",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-022-c002-s001",
+        "simplified": "高祖初起，啸命群雄。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184"
+        ],
+        "traditional": "高祖初起，嘯命群雄。",
+        "translation": "高祖刚起兵时，呼啸号令各路英雄。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-022-place-fa543f98b181",
+            "mention_id": "shiji-juan-022-c002-s002-m001",
+            "start": 7,
+            "status": "candidate",
+            "surface": "漢中"
+          }
+        ],
+        "raw_ocr": "月太僕音\n三\n御史大夫\n九月甲子御史十月乙光\n三\n大夫王音為車禄動于永意\n御史大夫\n騎將軍\n四\n日三四月庚辰宣\n漫元年\n為丞相\n索隱述賛曰\n天下未定\n高租初起▪命套雄\n六音献功\n王我漢中\n三傑既得\n-",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-022-c002-s002",
+        "simplified": "天下未定，王我汉中。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184"
+        ],
+        "traditional": "天下未定，王我漢中。",
+        "translation": "天下尚未平定时，项羽把汉中封给高祖为王。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "月太僕音\n三\n御史大夫\n九月甲子御史十月乙光\n三\n大夫王音為車禄動于永意\n御史大夫\n騎將軍\n四\n日三四月庚辰宣\n漫元年\n為丞相\n索隱述賛曰\n天下未定\n高租初起▪命套雄\n六音献功\n王我漢中\n三傑既得\n-",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-022-c002-s003",
+        "simplified": "三杰既得，六奇献功。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184"
+        ],
+        "traditional": "三傑既得，六奇獻功。",
+        "translation": "萧何、张良、韩信三杰已经归附，陈平六出奇计建立功勋。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-022-person-f6464e0685a0",
+            "mention_id": "shiji-juan-022-c002-s004-m001",
+            "start": 5,
+            "status": "candidate",
+            "surface": "蕭何"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-022-person-dde426eb3e94",
+            "mention_id": "shiji-juan-022-c002-s004-m002",
+            "start": 0,
+            "status": "candidate",
+            "surface": "章邯"
+          }
+        ],
+        "raw_ocr": "章邯已破蕭何築宫\n周勃厚重\n平津作相\n朱虚至忠\n庆擦戎\n丙魏立志\n天漢之後\n湯竞飾躬\n表述非功\n漢興以來將相名臣年表第十\n史記二十一\n特相名臣年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-022-c002-s004",
+        "simplified": "章邯已破，萧何筑宫。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+        ],
+        "traditional": "章邯已破，蕭何築宮。",
+        "translation": "章邯已经被击破，萧何又营建宫室。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-022-person-16e6ac93f5be",
+            "mention_id": "shiji-juan-022-c002-s005-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "周勃"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-022-person-1e244609048a",
+            "mention_id": "shiji-juan-022-c002-s005-m002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "朱虛"
+          }
+        ],
+        "raw_ocr": "章邯已破蕭何築宫\n周勃厚重\n平津作相\n朱虚至忠\n庆擦戎\n丙魏立志\n天漢之後\n湯竞飾躬\n表述非功\n漢興以來將相名臣年表第十\n史記二十一\n特相名臣年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-022-c002-s005",
+        "simplified": "周勃厚重，朱虚至忠。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+        ],
+        "traditional": "周勃厚重，朱虛至忠。",
+        "translation": "周勃敦厚稳重，朱虚侯刘章极为忠诚。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-022-person-70c37f95068b",
+            "mention_id": "shiji-juan-022-c002-s006-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "平津"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-022-person-02a8de7eeef4",
+            "mention_id": "shiji-juan-022-c002-s006-m002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "條侯"
+          }
+        ],
+        "raw_ocr": "章邯已破蕭何築宫\n周勃厚重\n平津作相\n朱虚至忠\n庆擦戎\n丙魏立志\n天漢之後\n湯竞飾躬\n表述非功\n漢興以來將相名臣年表第十\n史記二十一\n特相名臣年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-022-c002-s006",
+        "simplified": "平津作相，条侯总戎。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+        ],
+        "traditional": "平津作相，條侯總戎。",
+        "translation": "平津侯公孙弘担任丞相，条侯周亚夫统领军队。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "卷二十二\n索隱述瓚曰高祖初起嘯命雄天下未定王我漢\n中三傑既得六奇獻功章邯巳蕭何築宫周勃厚\n重朱虛至忠陳平作相徐總戎丙魏\n立志湯堯飾躬天漢之後表述非功\n20-\n0\n田\n史記卷二十二",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-022-c002-s007",
+        "simplified": "丙魏立志，汤尧饰躬。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0154"
+        ],
+        "traditional": "丙魏立志，湯堯飾躬。",
+        "translation": "丙吉、魏相树立操守，张汤、赵尧修饬自身品行。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-022-time-3ad6a83fd47c",
+            "mention_id": "shiji-juan-022-c002-s008-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "天漢"
+          }
+        ],
+        "raw_ocr": "卷二十二\n索隱述瓚曰高祖初起嘯命雄天下未定王我漢\n中三傑既得六奇獻功章邯巳蕭何築宫周勃厚\n重朱虛至忠陳平作相徐總戎丙魏\n立志湯堯飾躬天漢之後表述非功\n20-\n0\n田\n史記卷二十二",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-022-c002-s008",
+        "simplified": "天汉之后，表述非功。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0154"
+        ],
+        "traditional": "天漢之後，表述非功。",
+        "translation": "天汉年号以后继续列入表中的人物，并非都因功业而记。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0184/page.webp",
+        "image_sha256": "70d278d20e9387b79400e83c0639294267735a902a770927d113192e0b2c451d",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0184",
+        "raw_text_sha256": "b16f0bcd7c0a896d53744a25a6c16d75b5e71ce6dbbdb61004576d1a376fbb97",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0184/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0185/page.webp",
+        "image_sha256": "3b6058bdc1dbe351fdda5d77f74d2d2662b0f045f027cf5e8a098e583dd7be3a",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0185",
+        "raw_text_sha256": "aa7271776b5cc03dc4b75fd4680c269d4b8b8a4798b44fbc773582027aaa5152",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0185/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0154/page.webp",
+        "image_sha256": "6aeea84c1f651b3bb921ac795c9cb4760d733df5a6468cb804733f19485c0e87",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0154",
+        "raw_text_sha256": "2ca7122f26821909c557022e53e24b83c756a92bc72bde9fbdf10538a30065c6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0154/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0154",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "韵语概括高祖创业、三杰六奇以及历代将相。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-022-c002",
+  "chapter_sha256": "78bc729f076fbd646100b43ef836f11305bdbc94343d8562d476928628758141",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-07dc138962cb11fafd29",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "平津",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133",
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185",
+        "volume-input-020-7f080036db93e70a",
+        "volume-input-022-15735010d9b20274"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-447e0f36a70053eef259",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "條侯",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji-juan-019-baina-ia-mirror-f1d4685f19a3--p0041",
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185",
+        "volume-input-019-c1e64e647cc721aa",
+        "volume-input-022-15735010d9b20274",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷19实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-7703e02bd6f9db30f3d6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "周勃",
+      "source_ref_count": 9,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0074",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0096",
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185",
+        "shiji-juan-057-primary-shiji--baina-ia-mirror--5f10f3f42bcd--p0074",
+        "shiji-juan-057-primary-shiji--baina-ia-mirror--5f10f3f42bcd--p0096",
+        "volume-input-009-3e7b2e8c58993dfb",
+        "volume-input-010-b2833f8a366cbd91",
+        "volume-input-022-15735010d9b20274"
+      ],
+      "summary": "依据冻结《史记》卷9实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a4347ed7d15701443dc0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "朱虛",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185",
+        "volume-input-022-15735010d9b20274"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a925592dbb102390808f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "高祖",
+      "source_ref_count": 195,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0068",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0069",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0002",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0007",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0010",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0074"
+      ],
+      "summary": "依据冻结《史记》卷9实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-79fe6a77fb89cab13cea",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢中",
+      "source_ref_count": 6,
+      "source_ref_ids": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184",
+        "volume-input-022-15735010d9b20274",
+        "volume-input-069-f5fa39db66fd5284",
+        "volume-input-070-464edaeba1904a3d",
+        "volume-input-093-f44c86ae088da9a0",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-time-c0685845788d6037ebdc",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "天漢",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0154",
+        "volume-input-022-15735010d9b20274",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-xiaohe",
+      "fact_count": 2,
+      "facts": [
+        {
+          "confidence": 0.91,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-6b24773d4eeba60356dc"
+          ],
+          "status": "confirmed",
+          "value": "萧何"
+        },
+        {
+          "confidence": 0.91,
+          "field": "passage_aliases",
+          "note": "仅记录本包正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-6b24773d4eeba60356dc"
+          ],
+          "status": "confirmed",
+          "value": [
+            "蕭何"
+          ]
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "萧何",
+      "source_ref_count": 20,
+      "source_ref_ids": [
+        "input-6c5e1fb7558eb102",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0071",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0108",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0109",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0157",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0158",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0178",
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+      ],
+      "summary": "汉初丞相、开国功臣，封酂侯。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-zhanghan",
+      "fact_count": 8,
+      "facts": [
+        {
+          "confidence": 0.93,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-7f348af0e311b745",
+            "source-wiki-759353cc52bf17eac085"
+          ],
+          "status": "confirmed",
+          "value": "章邯"
+        },
+        {
+          "confidence": 0.91,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-759353cc52bf17eac085"
+          ],
+          "status": "confirmed",
+          "value": "章邯"
+        },
+        {
+          "confidence": 0.93,
+          "field": "passage_aliases",
+          "note": "仅记录本包正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-7f348af0e311b745",
+            "source-wiki-759353cc52bf17eac085"
+          ],
+          "status": "confirmed",
+          "value": [
+            "章邯"
+          ]
+        },
+        {
+          "confidence": 0.91,
+          "field": "passage_aliases",
+          "note": "仅记录本包正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-759353cc52bf17eac085"
+          ],
+          "status": "confirmed",
+          "value": [
+            "章邯"
+          ]
+        },
+        {
+          "confidence": 0.96,
+          "field": "本文表面词",
+          "note": "直接人物页与正文对应。",
+          "source_ref_ids": [
+            "input-24756319c2345353",
+            "source-wiki-759353cc52bf17eac085"
+          ],
+          "status": "confirmed",
+          "value": "章邯"
+        },
+        {
+          "confidence": 0.96,
+          "field": "本文表面词",
+          "note": "仅标注正文出现表面词；不补写未证年龄、生卒或亲属。",
+          "source_ref_ids": [
+            "input-3b0d28873fa886da",
+            "source-wiki-759353cc52bf17eac085"
+          ],
+          "status": "confirmed",
+          "value": "章邯、章將軍"
+        },
+        {
+          "confidence": 0.96,
+          "field": "本段行动",
+          "note": "条目经历段与两版本正文对应。",
+          "source_ref_ids": [
+            "input-bc52e8cfafecac98",
+            "source-wiki-759353cc52bf17eac085"
+          ],
+          "status": "confirmed",
+          "value": "率秦军至栗，与项梁部将交战"
+        },
+        {
+          "confidence": 0.98,
+          "field": "身份",
+          "note": "章邯条目简介。",
+          "source_ref_ids": [
+            "source-wiki-759353cc52bf17eac085"
+          ],
+          "status": "confirmed",
+          "value": "秦末名将"
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "章邯",
+      "source_ref_count": 29,
+      "source_ref_ids": [
+        "input-24756319c2345353",
+        "input-3b0d28873fa886da",
+        "input-6c5e1fb7558eb102",
+        "input-7f348af0e311b745",
+        "input-bc52e8cfafecac98",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0003",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0006",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0075"
+      ],
+      "summary": "秦末名将；本段记其军至栗并与项梁部将交战。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "alias_group_id": "shiji-juan-022-person-han-gaozu",
+      "aliases": [
+        "刘邦",
+        "劉邦",
+        "汉高祖",
+        "漢高祖",
+        "高祖"
+      ],
+      "candidate_id": "shiji-juan-022-person-ee9100bbf1d2",
+      "canonical_candidate_id": "shiji-juan-022-person-ee9100bbf1d2",
+      "canonical_name_simplified": "汉高祖刘邦",
+      "canonical_name_traditional": "漢高祖劉邦",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-022-c002-s001",
+      "source_refs": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184"
+      ],
+      "status": "candidate",
+      "surface": "高祖",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-022-place-fa543f98b181",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-022-c002-s002",
+      "source_refs": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0184"
+      ],
+      "status": "candidate",
+      "surface": "漢中",
+      "type": "place"
+    },
+    {
+      "alias_group_id": "shiji-juan-022-person-xiaohe",
+      "aliases": [
+        "萧何",
+        "蕭何"
+      ],
+      "candidate_id": "shiji-juan-022-person-f6464e0685a0",
+      "canonical_candidate_id": "shiji-juan-022-person-f6464e0685a0",
+      "canonical_name_simplified": "萧何",
+      "canonical_name_traditional": "蕭何",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-022-c002-s004",
+      "source_refs": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+      ],
+      "status": "candidate",
+      "surface": "蕭何",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-022-person-dde426eb3e94",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-022-c002-s004",
+      "source_refs": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+      ],
+      "status": "candidate",
+      "surface": "章邯",
+      "type": "person"
+    },
+    {
+      "alias_group_id": "shiji-juan-022-person-zhoubo",
+      "aliases": [
+        "周勃",
+        "絳侯",
+        "绛侯"
+      ],
+      "candidate_id": "shiji-juan-022-person-16e6ac93f5be",
+      "canonical_candidate_id": "shiji-juan-022-person-16e6ac93f5be",
+      "canonical_name_simplified": "周勃",
+      "canonical_name_traditional": "周勃",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-022-c002-s005",
+      "source_refs": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+      ],
+      "status": "candidate",
+      "surface": "周勃",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-022-person-1e244609048a",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-022-c002-s005",
+      "source_refs": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+      ],
+      "status": "candidate",
+      "surface": "朱虛",
+      "type": "person"
+    },
+    {
+      "alias_group_id": "shiji-juan-022-person-gongsunhong",
+      "aliases": [
+        "公孙弘",
+        "公孫弘",
+        "平津",
+        "平津侯"
+      ],
+      "candidate_id": "shiji-juan-022-person-70c37f95068b",
+      "canonical_candidate_id": "shiji-juan-022-person-70c37f95068b",
+      "canonical_name_simplified": "平津侯公孙弘",
+      "canonical_name_traditional": "平津侯公孫弘",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-022-c002-s006",
+      "source_refs": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+      ],
+      "status": "candidate",
+      "surface": "平津",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-022-person-02a8de7eeef4",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-022-c002-s006",
+      "source_refs": [
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185"
+      ],
+      "status": "candidate",
+      "surface": "條侯",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-022-time-3ad6a83fd47c",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-022-c002-s008",
+      "source_refs": [
+        "shiji-juan-022-siku-quanshu-ia-zju-f293f04db312--p0154"
+      ],
+      "status": "candidate",
+      "surface": "天漢",
+      "type": "time"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "a35844270d9d20150c9df8907f62039955e9fa3ff08186ef46ac8275183d387c",
+    "volume_runtime_sha256": "0f1652cf3b7af23f3c261c0472bc00010a01f58ca775aab28972e55070286448"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-022-c001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "元前：206；纪年：高皇帝元年；大事纪。：春，沛…",
+          "preview_traditional": "元前：206；紀年：高皇帝元年；大事紀。：春，沛…",
+          "title_simplified": "汉兴以来将相名臣年表",
+          "title_traditional": "漢興以來將相名臣年表"
+        },
+        {
+          "chapter_id": "shiji-juan-022-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "高祖初起，啸命群雄。",
+          "preview_traditional": "高祖初起，嘯命群雄。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-022-c003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "汉兴以来将相名臣年表，与楚界洪渠。臣召南按：洪渠…",
+            "preview_traditional": "漢興以來將相名臣年表，與楚界洪渠。臣召南按：洪渠…",
+            "sentence_ids": [
+              "shiji-juan-022-c003-n001",
+              "shiji-juan-022-c003-n002",
+              "shiji-juan-022-c003-n003",
+              "shiji-juan-022-c003-n004",
+              "shiji-juan-022-c003-n005",
+              "shiji-juan-022-c003-n006",
+              "shiji-juan-022-c003-n007",
+              "shiji-juan-022-c003-n008",
+              "shiji-juan-022-c003-n009",
+              "shiji-juan-022-c003-n010",
+              "shiji-juan-022-c003-n011",
+              "shiji-juan-022-c003-n012",
+              "shiji-juan-022-c003-n013",
+              "shiji-juan-022-c003-n014",
+              "shiji-juan-022-c003-n015",
+              "shiji-juan-022-c003-n016"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "汉兴以来将相名臣年表，与楚界洪渠。臣召南按：洪渠…",
+          "preview_traditional": "漢興以來將相名臣年表，與楚界洪渠。臣召南按：洪渠…",
+          "title_simplified": "四库本卷二十二考证",
+          "title_traditional": "四庫本卷二十二考證"
+        }
+      ],
+      "preview_simplified": "元前：206；纪年：高皇帝元年；大事纪。：春，沛…",
+      "preview_traditional": "元前：206；紀年：高皇帝元年；大事紀。：春，沛…",
+      "volume_title_simplified": "汉兴以来将相名臣年表第十",
+      "volume_title_traditional": "漢興以來將相名臣年表第十"
+    },
+    "entity_alias_groups": [
+      {
+        "alias_group_id": "shiji-juan-022-person-han-gaozu",
+        "aliases": [
+          "刘邦",
+          "劉邦",
+          "汉高祖",
+          "漢高祖",
+          "高祖"
+        ],
+        "canonical_candidate_id": "shiji-juan-022-person-ee9100bbf1d2",
+        "canonical_name_simplified": "汉高祖刘邦",
+        "canonical_name_traditional": "漢高祖劉邦",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-022-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "shiji-juan-022-person-ee9100bbf1d2"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-022-person-xiaohe",
+        "aliases": [
+          "萧何",
+          "蕭何"
+        ],
+        "canonical_candidate_id": "shiji-juan-022-person-f6464e0685a0",
+        "canonical_name_simplified": "萧何",
+        "canonical_name_traditional": "蕭何",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-022-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "shiji-juan-022-person-f6464e0685a0"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-022-person-zhoubo",
+        "aliases": [
+          "周勃",
+          "絳侯",
+          "绛侯"
+        ],
+        "canonical_candidate_id": "shiji-juan-022-person-16e6ac93f5be",
+        "canonical_name_simplified": "周勃",
+        "canonical_name_traditional": "周勃",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-022-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "shiji-juan-022-person-16e6ac93f5be"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-022-person-gongsunhong",
+        "aliases": [
+          "公孙弘",
+          "公孫弘",
+          "平津",
+          "平津侯"
+        ],
+        "canonical_candidate_id": "shiji-juan-022-person-70c37f95068b",
+        "canonical_name_simplified": "平津侯公孙弘",
+        "canonical_name_traditional": "平津侯公孫弘",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-022-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "shiji-juan-022-person-70c37f95068b"
+        ],
+        "status": "explicit-merge-recorded"
+      }
+    ],
+    "juan_no": 22,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "汉兴以来将相名臣年表第十",
+    "title_traditional": "漢興以來將相名臣年表第十",
+    "volume_id": "shiji-juan-022",
+    "work_type": "table"
+  }
+}

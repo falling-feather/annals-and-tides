@@ -1,0 +1,952 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-021-c003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-021-c003:section:paratext-overview",
+          "preview_simplified": "汉氏之初，矫枉过正。",
+          "preview_traditional": "漢氏之初，矯枉過正。",
+          "sentence_ids": [
+            "shiji-juan-021-c003-s001",
+            "shiji-juan-021-c003-s002",
+            "shiji-juan-021-c003-s003",
+            "shiji-juan-021-c003-s004",
+            "shiji-juan-021-c003-s005",
+            "shiji-juan-021-c003-s006",
+            "shiji-juan-021-c003-s007",
+            "shiji-juan-021-c003-s008",
+            "shiji-juan-021-c003-s009",
+            "shiji-juan-021-c003-s010"
+          ],
+          "source_span_ids": [
+            "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142",
+            "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143",
+            "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085",
+            "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0086"
+          ],
+          "synthetic": true,
+          "title_simplified": "页封及篇题（未细分）",
+          "title_traditional": "页封及篇题（未细分）"
+        }
+      ],
+      "preview_simplified": "汉氏之初，矫枉过正。",
+      "preview_traditional": "漢氏之初，矯枉過正。",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-021.json",
+        "sha256": "30a09e368cb563fcde4ecf4ddc653d182a57249f0a6409f733298ebb284a2889"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-2c4e28a6692b05a3a7ac",
+        "keyword-place-137bcf1ced678440fe87",
+        "keyword-place-2d48c7c3f3d9a3e0f11a",
+        "keyword-place-edafb518c33dcee241d2",
+        "keyword-time-e16c2f5b5abf77a3d1ae"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-364bcbbe7884495f229b844e",
+        "mention-532b3f52a6c041b32f207549",
+        "mention-68095967d914a7d602a05775",
+        "mention-72795d31809dc2b698f2e64b",
+        "mention-e386e47f8ca06c101f994020"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [
+        "shiji-juan-021-c003-s001",
+        "shiji-juan-021-c003-s002",
+        "shiji-juan-021-c003-s003",
+        "shiji-juan-021-c003-s004",
+        "shiji-juan-021-c003-s005",
+        "shiji-juan-021-c003-s006",
+        "shiji-juan-021-c003-s007",
+        "shiji-juan-021-c003-s008",
+        "shiji-juan-021-c003-s009",
+        "shiji-juan-021-c003-s010"
+      ],
+      "sentences": [
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "祝兹\n膠東康\n元鼎\n索曰来志检子\n五年\n威在店亦作\n院兹表在琅耶\n弃印\n劉民云諸侯封\n年元延劉侯午丙月五年元\n名史漢表多有\n國\n不同不敢飘政\n今亦略檢表志\n除\n同異以備多識\n也\n索隱述寶曰\n欲大本权\n矯托過正\n漢氏之物\n建元已後\n先封同姓\n藩翰克盛",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s001",
+          "simplified": "汉氏之初，矫枉过正。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142"
+          ],
+          "traditional": "漢氏之初，矯枉過正。",
+          "translation": "汉朝建立之初，为纠正秦代的弊端而矫正得超过了适当限度。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "祝兹\n膠東康\n元鼎\n索曰来志检子\n五年\n威在店亦作\n院兹表在琅耶\n弃印\n劉民云諸侯封\n年元延劉侯午丙月五年元\n名史漢表多有\n國\n不同不敢飘政\n今亦略檢表志\n除\n同異以備多識\n也\n索隱述寶曰\n欲大本权\n矯托過正\n漢氏之物\n建元已後\n先封同姓\n藩翰克盛",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s002",
+          "simplified": "欲大本枝，先封同姓。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142"
+          ],
+          "traditional": "欲大本枝，先封同姓。",
+          "translation": "朝廷想使宗室根本和支系壮大，所以先分封同姓诸王。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-021-time-c8f403754a39",
+              "mention_id": "shiji-juan-021-c003-s003-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "建元"
+            }
+          ],
+          "raw_ocr": "祝兹\n膠東康\n元鼎\n索曰来志检子\n五年\n威在店亦作\n院兹表在琅耶\n弃印\n劉民云諸侯封\n年元延劉侯午丙月五年元\n名史漢表多有\n國\n不同不敢飘政\n今亦略檢表志\n除\n同異以備多識\n也\n索隱述寶曰\n欲大本权\n矯托過正\n漢氏之物\n建元已後\n先封同姓\n藩翰克盛",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s003",
+          "simplified": "建元已后，藩翰克盛。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142"
+          ],
+          "traditional": "建元已後，藩翰克盛。",
+          "translation": "建元以后，作为屏藩的宗室诸侯十分兴盛。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "長沙海北\n推令\n主父上信\n振振在詠\n中山趙敬\n分邑廣封\n睡映\n托城海\n百足不僵\n一人有慶\n建元巳來王子侯者年表第九史記二十一\n王子侯者年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s004",
+          "simplified": "主父上言，推恩下令。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143"
+          ],
+          "traditional": "主父上言，推恩下令。",
+          "translation": "主父偃向皇帝进言，朝廷于是颁下推恩令。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-021-place-79b65b0fcfd1",
+              "mention_id": "shiji-juan-021-c003-s005-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "長沙"
+            },
+            {
+              "end": 4,
+              "entity_id": "shiji-juan-021-place-d8d466d4e2f1",
+              "mention_id": "shiji-juan-021-c003-s005-m002",
+              "start": 2,
+              "status": "candidate",
+              "surface": "濟北"
+            },
+            {
+              "end": 7,
+              "entity_id": "shiji-juan-021-place-1eb933649ba0",
+              "mention_id": "shiji-juan-021-c003-s005-m003",
+              "start": 5,
+              "status": "candidate",
+              "surface": "中山"
+            },
+            {
+              "end": 9,
+              "entity_id": "shiji-juan-021-person-dd9e0eb1fe5d",
+              "mention_id": "shiji-juan-021-c003-s005-m004",
+              "start": 7,
+              "status": "candidate",
+              "surface": "趙敬"
+            }
+          ],
+          "raw_ocr": "長沙海北\n推令\n主父上信\n振振在詠\n中山趙敬\n分邑廣封\n睡映\n托城海\n百足不僵\n一人有慶\n建元巳來王子侯者年表第九史記二十一\n王子侯者年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s005",
+          "simplified": "长沙济北，中山赵敬。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143"
+          ],
+          "traditional": "長沙濟北，中山趙敬。",
+          "translation": "长沙王、济北王以及中山王、赵敬肃王等宗室都在表中列举。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "索隱按\n志\n松\n盧\n邪表作\n氏琅兹亦套\n云\n侯\n年元延劉侯四午丙月五年元\n除國敬不國出綬印棄坐延年五\n祝\n子王康東膠\n史漢表\n多有一\n同\n敷\n京\n表志\n具英\n多識也\n史記\n四H",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s006",
+          "simplified": "分邑广封。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085"
+          ],
+          "traditional": "分邑廣封。",
+          "translation": "朝廷分割诸侯封邑，广泛封授王子为侯。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "索隱按\n志\n松\n盧\n邪表作\n氏琅兹亦套\n云\n侯\n年元延劉侯四午丙月五年元\n除國敬不國出綬印棄坐延年五\n祝\n子王康東膠\n史漢表\n多有一\n同\n敷\n京\n表志\n具英\n多識也\n史記\n四H",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s007",
+          "simplified": "振振在咏。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085"
+          ],
+          "traditional": "振振在詠。",
+          "translation": "众多宗室子弟的盛貌，因此见于歌咏。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "索隱按\n志\n松\n盧\n邪表作\n氏琅兹亦套\n云\n侯\n年元延劉侯四午丙月五年元\n除國敬不國出綬印棄坐延年五\n祝\n子王康東膠\n史漢表\n多有一\n同\n敷\n京\n表志\n具英\n多識也\n史記\n四H",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s008",
+          "simplified": "扞城御海，晔晔辉映。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085"
+          ],
+          "traditional": "扞城禦海，曄曄輝映。",
+          "translation": "这些封侯如同守城御海的屏障，显赫地交相辉映。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "金庆区店\n卷二十\n隱述賁曰漢之初矯在過正欲大本先封\n姓建元已後藩翰克盛主父上言推恩下今長沙濟\n水中山趙敬邑廣封振根在城\nb\n禦海輝映百足不一人有\n史記卷二十一",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s009",
+          "simplified": "百足不僵。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0086"
+          ],
+          "traditional": "百足不僵。",
+          "translation": "庞大的宗室体系即使受削弱，也不至于立即倾覆。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "金庆区店\n卷二十\n隱述賁曰漢之初矯在過正欲大本先封\n姓建元已後藩翰克盛主父上言推恩下今長沙濟\n水中山趙敬邑廣封振根在城\nb\n禦海輝映百足不一人有\n史記卷二十一",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-021-c003-s010",
+          "simplified": "一人有庆。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0086"
+          ],
+          "traditional": "一人有慶。",
+          "translation": "天子一人有福庆，宗室与天下都蒙受其泽。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "汉氏之初，矫枉过正。",
+        "preview_traditional": "漢氏之初，矯枉過正。",
+        "section_id": "shiji-juan-021-c003:section:paratext-overview",
+        "section_type": "页封及篇题（未细分）",
+        "sentence_ids": [
+          "shiji-juan-021-c003-s001",
+          "shiji-juan-021-c003-s002",
+          "shiji-juan-021-c003-s003",
+          "shiji-juan-021-c003-s004",
+          "shiji-juan-021-c003-s005",
+          "shiji-juan-021-c003-s006",
+          "shiji-juan-021-c003-s007",
+          "shiji-juan-021-c003-s008",
+          "shiji-juan-021-c003-s009",
+          "shiji-juan-021-c003-s010"
+        ],
+        "source_span_ids": [
+          "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142",
+          "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143",
+          "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085",
+          "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0086"
+        ],
+        "synthetic": true,
+        "title_simplified": "页封及篇题（未细分）",
+        "title_traditional": "页封及篇题（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "祝兹\n膠東康\n元鼎\n索曰来志检子\n五年\n威在店亦作\n院兹表在琅耶\n弃印\n劉民云諸侯封\n年元延劉侯午丙月五年元\n名史漢表多有\n國\n不同不敢飘政\n今亦略檢表志\n除\n同異以備多識\n也\n索隱述寶曰\n欲大本权\n矯托過正\n漢氏之物\n建元已後\n先封同姓\n藩翰克盛",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s001",
+        "simplified": "汉氏之初，矫枉过正。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142"
+        ],
+        "traditional": "漢氏之初，矯枉過正。",
+        "translation": "汉朝建立之初，为纠正秦代的弊端而矫正得超过了适当限度。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "祝兹\n膠東康\n元鼎\n索曰来志检子\n五年\n威在店亦作\n院兹表在琅耶\n弃印\n劉民云諸侯封\n年元延劉侯午丙月五年元\n名史漢表多有\n國\n不同不敢飘政\n今亦略檢表志\n除\n同異以備多識\n也\n索隱述寶曰\n欲大本权\n矯托過正\n漢氏之物\n建元已後\n先封同姓\n藩翰克盛",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s002",
+        "simplified": "欲大本枝，先封同姓。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142"
+        ],
+        "traditional": "欲大本枝，先封同姓。",
+        "translation": "朝廷想使宗室根本和支系壮大，所以先分封同姓诸王。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-021-time-c8f403754a39",
+            "mention_id": "shiji-juan-021-c003-s003-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "建元"
+          }
+        ],
+        "raw_ocr": "祝兹\n膠東康\n元鼎\n索曰来志检子\n五年\n威在店亦作\n院兹表在琅耶\n弃印\n劉民云諸侯封\n年元延劉侯午丙月五年元\n名史漢表多有\n國\n不同不敢飘政\n今亦略檢表志\n除\n同異以備多識\n也\n索隱述寶曰\n欲大本权\n矯托過正\n漢氏之物\n建元已後\n先封同姓\n藩翰克盛",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s003",
+        "simplified": "建元已后，藩翰克盛。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142"
+        ],
+        "traditional": "建元已後，藩翰克盛。",
+        "translation": "建元以后，作为屏藩的宗室诸侯十分兴盛。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "長沙海北\n推令\n主父上信\n振振在詠\n中山趙敬\n分邑廣封\n睡映\n托城海\n百足不僵\n一人有慶\n建元巳來王子侯者年表第九史記二十一\n王子侯者年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s004",
+        "simplified": "主父上言，推恩下令。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143"
+        ],
+        "traditional": "主父上言，推恩下令。",
+        "translation": "主父偃向皇帝进言，朝廷于是颁下推恩令。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-021-place-79b65b0fcfd1",
+            "mention_id": "shiji-juan-021-c003-s005-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "長沙"
+          },
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-021-place-d8d466d4e2f1",
+            "mention_id": "shiji-juan-021-c003-s005-m002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "濟北"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-021-place-1eb933649ba0",
+            "mention_id": "shiji-juan-021-c003-s005-m003",
+            "start": 5,
+            "status": "candidate",
+            "surface": "中山"
+          },
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-021-person-dd9e0eb1fe5d",
+            "mention_id": "shiji-juan-021-c003-s005-m004",
+            "start": 7,
+            "status": "candidate",
+            "surface": "趙敬"
+          }
+        ],
+        "raw_ocr": "長沙海北\n推令\n主父上信\n振振在詠\n中山趙敬\n分邑廣封\n睡映\n托城海\n百足不僵\n一人有慶\n建元巳來王子侯者年表第九史記二十一\n王子侯者年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s005",
+        "simplified": "长沙济北，中山赵敬。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143"
+        ],
+        "traditional": "長沙濟北，中山趙敬。",
+        "translation": "长沙王、济北王以及中山王、赵敬肃王等宗室都在表中列举。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "索隱按\n志\n松\n盧\n邪表作\n氏琅兹亦套\n云\n侯\n年元延劉侯四午丙月五年元\n除國敬不國出綬印棄坐延年五\n祝\n子王康東膠\n史漢表\n多有一\n同\n敷\n京\n表志\n具英\n多識也\n史記\n四H",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s006",
+        "simplified": "分邑广封。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085"
+        ],
+        "traditional": "分邑廣封。",
+        "translation": "朝廷分割诸侯封邑，广泛封授王子为侯。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "索隱按\n志\n松\n盧\n邪表作\n氏琅兹亦套\n云\n侯\n年元延劉侯四午丙月五年元\n除國敬不國出綬印棄坐延年五\n祝\n子王康東膠\n史漢表\n多有一\n同\n敷\n京\n表志\n具英\n多識也\n史記\n四H",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s007",
+        "simplified": "振振在咏。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085"
+        ],
+        "traditional": "振振在詠。",
+        "translation": "众多宗室子弟的盛貌，因此见于歌咏。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "索隱按\n志\n松\n盧\n邪表作\n氏琅兹亦套\n云\n侯\n年元延劉侯四午丙月五年元\n除國敬不國出綬印棄坐延年五\n祝\n子王康東膠\n史漢表\n多有一\n同\n敷\n京\n表志\n具英\n多識也\n史記\n四H",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s008",
+        "simplified": "扞城御海，晔晔辉映。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085"
+        ],
+        "traditional": "扞城禦海，曄曄輝映。",
+        "translation": "这些封侯如同守城御海的屏障，显赫地交相辉映。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "金庆区店\n卷二十\n隱述賁曰漢之初矯在過正欲大本先封\n姓建元已後藩翰克盛主父上言推恩下今長沙濟\n水中山趙敬邑廣封振根在城\nb\n禦海輝映百足不一人有\n史記卷二十一",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s009",
+        "simplified": "百足不僵。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0086"
+        ],
+        "traditional": "百足不僵。",
+        "translation": "庞大的宗室体系即使受削弱，也不至于立即倾覆。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "金庆区店\n卷二十\n隱述賁曰漢之初矯在過正欲大本先封\n姓建元已後藩翰克盛主父上言推恩下今長沙濟\n水中山趙敬邑廣封振根在城\nb\n禦海輝映百足不一人有\n史記卷二十一",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c003-s010",
+        "simplified": "一人有庆。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0086"
+        ],
+        "traditional": "一人有慶。",
+        "translation": "天子一人有福庆，宗室与天下都蒙受其泽。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0142/page.webp",
+        "image_sha256": "f2dd854ac89be5d7a8d7732018db38554d14a1b9f3a26cfdbb81f44581800826",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0142",
+        "raw_text_sha256": "992c697139ec5d5bd98e69a8c6885d1fa14b610224bee65f8e549ff8c7103a0d",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0142/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0143/page.webp",
+        "image_sha256": "88c51bc803acd7af11b33bbdc8ed5a1bbfe6a1d6320780aa4c72b404a4ea07d0",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0143",
+        "raw_text_sha256": "8a94e14faf1aafc273854c4cf0058cf5f78eae1b53cf5201038581abb3b624b8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0143/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0085/page.webp",
+        "image_sha256": "3db565e29bbe5936239522aca9bad3b751f4f5b5949128aa4f118426db20c6f4",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0085",
+        "raw_text_sha256": "e23260c8d1e6599438dd7f378a034429dfc414e8c38e8458b2cc82e3e84253bb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0085/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0086/page.webp",
+        "image_sha256": "49ac987b7a4aa783340d2be816c32a37b61cd1bc1c134a2cea4b2c98306b6768",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0086",
+        "raw_text_sha256": "2e95ae5060ee710a18e8c45ff19263df61c76a24934f6a5548c1b930b8270b35",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0086/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0086",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "韵语概括汉初同姓分封、武帝推恩与宗室屏藩。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-021-c003",
+  "chapter_sha256": "25d00dfa0a8ec15e8785cd8266b8702138f08cfd358824e25c89f4b59b45b357",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-2c4e28a6692b05a3a7ac",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙敬",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143",
+        "volume-input-021-198cc7dd1a503182"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-137bcf1ced678440fe87",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "濟北",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143",
+        "volume-input-021-198cc7dd1a503182",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-2d48c7c3f3d9a3e0f11a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "長沙",
+      "source_ref_count": 14,
+      "source_ref_ids": [
+        "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0142",
+        "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0091",
+        "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0094",
+        "shiji-juan-019-baina-ia-mirror-f1d4685f19a3--p0002",
+        "shiji-juan-019-baina-ia-mirror-f1d4685f19a3--p0003",
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143",
+        "volume-input-017-4cfe0e086f00f51d",
+        "volume-input-019-c1e64e647cc721aa"
+      ],
+      "summary": "依据冻结《史记》卷17实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-edafb518c33dcee241d2",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "中山",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143",
+        "volume-input-021-198cc7dd1a503182",
+        "volume-input-089-3b42270c60b0a8bf",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-time-e16c2f5b5abf77a3d1ae",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "建元",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142",
+        "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0087",
+        "volume-input-021-198cc7dd1a503182"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-021-time-c8f403754a39",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-021-c003-s003",
+      "source_refs": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142"
+      ],
+      "status": "candidate",
+      "surface": "建元",
+      "type": "time"
+    },
+    {
+      "candidate_id": "shiji-juan-021-place-79b65b0fcfd1",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-021-c003-s005",
+      "source_refs": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143"
+      ],
+      "status": "candidate",
+      "surface": "長沙",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-021-place-d8d466d4e2f1",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-021-c003-s005",
+      "source_refs": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143"
+      ],
+      "status": "candidate",
+      "surface": "濟北",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-021-place-1eb933649ba0",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-021-c003-s005",
+      "source_refs": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143"
+      ],
+      "status": "candidate",
+      "surface": "中山",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-021-person-dd9e0eb1fe5d",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-021-c003-s005",
+      "source_refs": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143"
+      ],
+      "status": "candidate",
+      "surface": "趙敬",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "93b637a9504145727e47ecfd7dad7e6af9bdea84cbcf78f59ab8804994e9b6c5",
+    "volume_runtime_sha256": "a7f6a618b02d8e65e15d9b96a1c5e2baf6fdfc201767b2bdd4fe357eeb718c5e"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-021-c001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "制诏御史：诸侯王或欲推私恩分子弟邑者，令各条上，…",
+          "preview_traditional": "制詔御史：諸侯王或欲推私恩分子弟邑者，令各條上，…",
+          "title_simplified": "建元以来王子侯者年表序",
+          "title_traditional": "建元以來王子侯者年表序"
+        },
+        {
+          "chapter_id": "shiji-juan-021-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "国名：兹。；王子号：河闲献王子。；元光：二。五年…",
+          "preview_traditional": "國名：茲。；王子號：河閒獻王子。；元光：二。五年…",
+          "title_simplified": "建元以来王子侯者年表",
+          "title_traditional": "建元以來王子侯者年表"
+        },
+        {
+          "chapter_id": "shiji-juan-021-c003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "汉氏之初，矫枉过正。",
+          "preview_traditional": "漢氏之初，矯枉過正。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-021-c004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "建元以来王子侯者年表。臣召南按：《汉书》直题曰王…",
+            "preview_traditional": "建元以來王子侯者年表。臣召南按：《漢書》直題曰王…",
+            "sentence_ids": [
+              "shiji-juan-021-c004-n001",
+              "shiji-juan-021-c004-n002",
+              "shiji-juan-021-c004-n003",
+              "shiji-juan-021-c004-n004",
+              "shiji-juan-021-c004-n005",
+              "shiji-juan-021-c004-n006",
+              "shiji-juan-021-c004-n007",
+              "shiji-juan-021-c004-n008",
+              "shiji-juan-021-c004-n009",
+              "shiji-juan-021-c004-n010",
+              "shiji-juan-021-c004-n011",
+              "shiji-juan-021-c004-n012",
+              "shiji-juan-021-c004-n013",
+              "shiji-juan-021-c004-n014",
+              "shiji-juan-021-c004-n015",
+              "shiji-juan-021-c004-n016",
+              "shiji-juan-021-c004-n017",
+              "shiji-juan-021-c004-n018",
+              "shiji-juan-021-c004-n019",
+              "shiji-juan-021-c004-n020",
+              "shiji-juan-021-c004-n021",
+              "shiji-juan-021-c004-n022",
+              "shiji-juan-021-c004-n023",
+              "shiji-juan-021-c004-n024",
+              "shiji-juan-021-c004-n025",
+              "shiji-juan-021-c004-n026",
+              "shiji-juan-021-c004-n027",
+              "shiji-juan-021-c004-n028",
+              "shiji-juan-021-c004-n029",
+              "shiji-juan-021-c004-n030",
+              "shiji-juan-021-c004-n031",
+              "shiji-juan-021-c004-n032",
+              "shiji-juan-021-c004-n033",
+              "shiji-juan-021-c004-n034",
+              "shiji-juan-021-c004-n035"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "建元以来王子侯者年表。臣召南按：《汉书》直题曰王…",
+          "preview_traditional": "建元以來王子侯者年表。臣召南按：《漢書》直題曰王…",
+          "title_simplified": "四库本卷二十一考证",
+          "title_traditional": "四庫本卷二十一考證"
+        }
+      ],
+      "preview_simplified": "制诏御史：诸侯王或欲推私恩分子弟邑者，令各条上，…",
+      "preview_traditional": "制詔御史：諸侯王或欲推私恩分子弟邑者，令各條上，…",
+      "volume_title_simplified": "建元以来王子侯者年表第九",
+      "volume_title_traditional": "建元以來王子侯者年表第九"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 21,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "建元以来王子侯者年表第九",
+    "title_traditional": "建元以來王子侯者年表第九",
+    "volume_id": "shiji-juan-021",
+    "work_type": "table"
+  }
+}

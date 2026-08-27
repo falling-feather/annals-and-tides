@@ -1,0 +1,1627 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-026-chapter-005",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-026-chapter-005-body",
+          "preview_simplified": "至今上即位，招致方士，唐都分其天部，而巴落下闳运…",
+          "preview_traditional": "至今上即位，招致方士，唐都分其天部，而巴落下閎運…",
+          "sentence_ids": [
+            "shiji-juan-026-sentence-0044",
+            "shiji-juan-026-sentence-0045",
+            "shiji-juan-026-sentence-0046",
+            "shiji-juan-026-sentence-0047",
+            "shiji-juan-026-sentence-0048",
+            "shiji-juan-026-sentence-0049",
+            "shiji-juan-026-sentence-0050",
+            "shiji-juan-026-sentence-0051",
+            "shiji-juan-026-sentence-0052",
+            "shiji-juan-026-sentence-0053",
+            "shiji-juan-026-sentence-0054"
+          ],
+          "source_span_ids": [
+            "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+            "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0051",
+            "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052",
+            "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0040",
+            "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+            "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+          ],
+          "title_simplified": "editorial-text-layer",
+          "title_traditional": "editorial-text-layer"
+        }
+      ],
+      "preview_simplified": "至今上即位，招致方士，唐都分其天部，而巴落下闳运…",
+      "preview_traditional": "至今上即位，招致方士，唐都分其天部，而巴落下閎運…",
+      "title_simplified": "太初改历",
+      "title_traditional": "太初改歷"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-026.json",
+        "sha256": "7e9831cda3ed77115be1fda2d386371c75525f1463805e533cb8558adfe9944e"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-2c16cf0533fd4ef70e14",
+        "keyword-concept-390a02d04c10183a7e83",
+        "keyword-concept-6173e1a331f6e8ca6590",
+        "keyword-concept-6c422bf26f459302d05d",
+        "keyword-concept-b4b523d311ca2f13de32",
+        "keyword-concept-c5c01d6e8890ca86d8f5",
+        "keyword-concept-c8a6ca765afa864ddc56",
+        "keyword-office-9b76d2dceb601f2b9e10",
+        "keyword-person-505af77fb39247af35d0",
+        "keyword-person-fca8dac05195534fcd15",
+        "keyword-place-2a3f12f71dfef769023a",
+        "keyword-time-06845ab03a3812b9e270",
+        "keyword-time-8bd5e99c7321a4e28171",
+        "keyword-time-9a5e10913fecdea19f5b",
+        "keyword-time-c37b8cb7960af38c2244",
+        "person-huangdi-v2"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-1086b8af7a2e526cb733f94b",
+        "mention-24323b0de14c17ae1997855a",
+        "mention-258e98964596bea2f4daeba4",
+        "mention-5654287e96acf33a56dc2df4",
+        "mention-5eacc0d59f8e0b3b200f7c0e",
+        "mention-7dc83aa55cb2f4dc5a09744c",
+        "mention-8627413c2ef9bd548815f207",
+        "mention-8772d2716b619cec633e3cf4",
+        "mention-8dd78d893acd2929592e4869",
+        "mention-8f367e4bae4ac9608b2930e3",
+        "mention-9695873d6e3febe593195917",
+        "mention-9756a126f8af82ea1e04f5e2",
+        "mention-9e9421f26a34354474f50319",
+        "mention-a90e32eb7caf264356d90844",
+        "mention-a9da23a0f7d75d15dfb7c961",
+        "mention-c6b989535b307f594b4fdbf9",
+        "mention-ce1f866b2622124367732599",
+        "mention-d1bdf867eb3cb06732e52a53",
+        "mention-f87aff00b5e24f32e85a805b"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "至今上即位，招致方士，唐都分其天部，而巴落下闳运…",
+        "preview_traditional": "至今上即位，招致方士，唐都分其天部，而巴落下閎運…",
+        "section_id": "shiji-juan-026-chapter-005-body",
+        "section_type": "editorial-text-layer",
+        "sentence_ids": [
+          "shiji-juan-026-sentence-0044",
+          "shiji-juan-026-sentence-0045",
+          "shiji-juan-026-sentence-0046",
+          "shiji-juan-026-sentence-0047",
+          "shiji-juan-026-sentence-0048",
+          "shiji-juan-026-sentence-0049",
+          "shiji-juan-026-sentence-0050",
+          "shiji-juan-026-sentence-0051",
+          "shiji-juan-026-sentence-0052",
+          "shiji-juan-026-sentence-0053",
+          "shiji-juan-026-sentence-0054"
+        ],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0051",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052",
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0040",
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+        ],
+        "title_simplified": "editorial-text-layer",
+        "title_traditional": "editorial-text-layer"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 23,
+            "entity_id": "shiji-juan-026-entity-48c307d2a9c7",
+            "mention_id": "shiji-juan-026-sentence-0044-mention-001",
+            "start": 20,
+            "status": "candidate",
+            "surface": "落下閎"
+          },
+          {
+            "end": 13,
+            "entity_id": "shiji-juan-026-entity-8bc1ccb28459",
+            "mention_id": "shiji-juan-026-sentence-0044-mention-002",
+            "start": 11,
+            "status": "candidate",
+            "surface": "唐都"
+          },
+          {
+            "end": 36,
+            "entity_id": "shiji-juan-026-entity-f4bd12062f93",
+            "mention_id": "shiji-juan-026-sentence-0044-mention-003",
+            "start": 35,
+            "status": "candidate",
+            "surface": "夏"
+          }
+        ],
+        "raw_ocr": "至今上即位招致方士唐\n而巴落下閎運",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 143,
+          "start": 126
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0044",
+        "simplified": "至今上即位，招致方士，唐都分其天部，而巴落下闳运算转历，然后日辰之度与夏正同。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0051"
+        ],
+        "traditional": "至今上即位，招致方士，唐都分其天部，而巴落下閎運算轉曆，然後日辰之度與夏正同。",
+        "translation": "当今皇帝即位后招来方士，唐都划分天体区域，巴郡落下闳推算并改制历法，这才使日辰度数与夏历的正月相合。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-026-entity-841a782e74bb",
+            "mention_id": "shiji-juan-026-sentence-0045-mention-001",
+            "start": 9,
+            "status": "candidate",
+            "surface": "泰山"
+          }
+        ],
+        "raw_ocr": "與夏正同乃改元更官號封泰山因詔御史曰乃者有",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 37,
+          "start": 16
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0045",
+        "simplified": "乃改元，更官号，封泰山。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052"
+        ],
+        "traditional": "乃改元，更官號，封泰山。",
+        "translation": "于是朝廷改元、更换官号，并到泰山封禅。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-026-entity-eff991b85117",
+            "mention_id": "shiji-juan-026-sentence-0046-mention-001",
+            "start": 2,
+            "status": "candidate",
+            "surface": "御史"
+          }
+        ],
+        "raw_ocr": "乃改元更官號封泰山因詔御史曰乃者有\n盖聞\n徐廣作售常昭云比校也鄭德云相應為也\n昔者黃帝合而不死名察度驗定清濁起五部建氣物\n氣物分數",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 85,
+          "start": 20
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0046",
+        "simplified": "因诏御史曰：「乃者，有司言星度之未定也，广延宣问，以理星度，未能詹也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052"
+        ],
+        "traditional": "因詔御史曰：「乃者，有司言星度之未定也，廣延宣問，以理星度，未能詹也。",
+        "translation": "皇帝因此下诏御史说：近来主管官员报告星辰度数尚未确定，朝廷广泛延请询问，想厘清星度，却仍未能完全测定。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-026-entity-c34eb5fc6b35",
+            "mention_id": "shiji-juan-026-sentence-0047-mention-001",
+            "start": 4,
+            "status": "candidate",
+            "surface": "黃帝"
+          }
+        ],
+        "raw_ocr": "因詔御史曰乃者有\n盖聞\n徐廣作售常昭云比校也鄭德云相應為也\n昔者黃帝合而不死名察度驗定清濁起五部建氣物\n氣物分數",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 85,
+          "start": 29
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0047",
+        "simplified": "盖闻昔者黄帝合而不死，名察度验，定清浊，起五部，建气物分数。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0040",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052"
+        ],
+        "traditional": "蓋聞昔者黃帝合而不死，名察度驗，定清濁，起五部，建氣物分數。",
+        "translation": "听说从前黄帝会合阴阳而长生，审察名物、度数和征验，判定清浊，建立五部，并制定节气、物候与分数。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "昔者黃帝合而不死名察度驗定清濁起五部建氣物\n氣物分數",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 85,
+          "start": 59
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0048",
+        "simplified": "然盖尚矣。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0040",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052"
+        ],
+        "traditional": "然蓋尚矣。",
+        "translation": "不过那些事情已经极其久远。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "尚矣",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 120,
+          "start": 118
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0049",
+        "simplified": "书缺乐弛，朕甚闵焉。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0040",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0051"
+        ],
+        "traditional": "書缺樂弛，朕甚閔焉。",
+        "translation": "典籍残缺、乐制废弛，朕对此十分忧虑。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-026-entity-b72e559319a7",
+            "mention_id": "shiji-juan-026-sentence-0050-mention-001",
+            "start": 15,
+            "status": "candidate",
+            "surface": "水德"
+          }
+        ],
+        "raw_ocr": "今日順夏至\n黄鐘為宮林\n為應土德土勝水\n至冬至也\n鐘為徵太簇為商南呂為羽姑洗為角",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 133,
+          "start": 93
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0050",
+        "simplified": "朕唯未能循明也，䌷绩日分，率应水德之胜。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+        ],
+        "traditional": "朕唯未能循明也，紬績日分，率應水德之勝。",
+        "translation": "只是朕还不能完全循明旧法；如今连续推算日分，大体仍与水德相胜的说法相应。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-026-entity-03c20b3892eb",
+            "mention_id": "shiji-juan-026-sentence-0051-mention-001",
+            "start": 3,
+            "status": "candidate",
+            "surface": "夏至"
+          },
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-026-entity-97d18220a4e9",
+            "mention_id": "shiji-juan-026-sentence-0051-mention-002",
+            "start": 6,
+            "status": "candidate",
+            "surface": "黃鐘"
+          },
+          {
+            "end": 13,
+            "entity_id": "shiji-juan-026-entity-242e0f30d5a1",
+            "mention_id": "shiji-juan-026-sentence-0051-mention-003",
+            "start": 11,
+            "status": "candidate",
+            "surface": "林鐘"
+          },
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-026-entity-a1f4f6e9e2c4",
+            "mention_id": "shiji-juan-026-sentence-0051-mention-004",
+            "start": 16,
+            "status": "candidate",
+            "surface": "太蔟"
+          },
+          {
+            "end": 23,
+            "entity_id": "shiji-juan-026-entity-b4869677577b",
+            "mention_id": "shiji-juan-026-sentence-0051-mention-005",
+            "start": 21,
+            "status": "candidate",
+            "surface": "南呂"
+          },
+          {
+            "end": 28,
+            "entity_id": "shiji-juan-026-entity-208034a6674b",
+            "mention_id": "shiji-juan-026-sentence-0051-mention-006",
+            "start": 26,
+            "status": "candidate",
+            "surface": "姑洗"
+          }
+        ],
+        "raw_ocr": "今日順夏至\n黄鐘為宮林\n為應土德土勝水\n至冬至也\n鐘為徵太簇為商南呂為羽姑洗為角自是以後氣復\n正羽聲復清名復正變以至子日當冬至則陰陽離合\n之道行",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 165,
+          "start": 93
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0051",
+        "simplified": "今日顺夏至，黄钟为宫，林钟为征，太蔟为商，南吕为羽，姑洗为角。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+        ],
+        "traditional": "今日順夏至，黃鐘為宮，林鐘為徵，太蔟為商，南呂為羽，姑洗為角。",
+        "translation": "今天以夏至为准，使黄钟配宫声、林钟配徵声、太蔟配商声、南吕配羽声、姑洗配角声。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 26,
+            "entity_id": "shiji-juan-026-entity-e9508be5ab14",
+            "mention_id": "shiji-juan-026-sentence-0052-mention-001",
+            "start": 24,
+            "status": "candidate",
+            "surface": "冬至"
+          }
+        ],
+        "raw_ocr": "今日順夏至\n黄鐘為宮林\n為應土德土勝水\n至冬至也\n鐘為徵太簇為商南呂為羽姑洗為角自是以後氣復\n正羽聲復清名復正變以至子日當冬至則陰陽離合\n之道行馬十一月甲子朔旦冬至已詹其更以七年為",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 183,
+          "start": 93
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0052",
+        "simplified": "自是以后，气复正，羽声复清，名复正变，以至子日当冬至，则阴阳离合之道行焉。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+        ],
+        "traditional": "自是以後，氣復正，羽聲復清，名復正變，以至子日當冬至，則陰陽離合之道行焉。",
+        "translation": "从此节气恢复正常，羽声重新清亮，名分与变数也回归正位；等到子日正逢冬至，阴阳离合的规律便能够运行。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 22,
+            "entity_id": "shiji-juan-026-entity-c7fb23ece42f",
+            "mention_id": "shiji-juan-026-sentence-0053-mention-001",
+            "start": 18,
+            "status": "candidate",
+            "surface": "太初元年"
+          },
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-026-entity-e9508be5ab14",
+            "mention_id": "shiji-juan-026-sentence-0053-mention-002",
+            "start": 7,
+            "status": "candidate",
+            "surface": "冬至"
+          },
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-026-entity-87dc6376c641",
+            "mention_id": "shiji-juan-026-sentence-0053-mention-003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "甲子"
+          }
+        ],
+        "raw_ocr": "自是以後氣復\n正羽聲復清名復正變以至子日當冬至則陰陽離合\n之道行馬十一月甲子朔旦冬至已詹其更以七年為",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 183,
+          "start": 133
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0053",
+        "simplified": "十一月甲子朔旦冬至已詹，其更以七年为太初元年。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+        ],
+        "traditional": "十一月甲子朔旦冬至已詹，其更以七年為太初元年。",
+        "translation": "十一月甲子朔日夜半正值冬至已经测定，应把元封七年改为太初元年。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 28,
+            "entity_id": "shiji-juan-026-entity-e9508be5ab14",
+            "mention_id": "shiji-juan-026-sentence-0054-mention-001",
+            "start": 26,
+            "status": "candidate",
+            "surface": "冬至"
+          },
+          {
+            "end": 21,
+            "entity_id": "shiji-juan-026-entity-87dc6376c641",
+            "mention_id": "shiji-juan-026-sentence-0054-mention-002",
+            "start": 19,
+            "status": "candidate",
+            "surface": "甲子"
+          }
+        ],
+        "raw_ocr": "十一月甲子朔旦冬至已詹其更以七年為",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 183,
+          "start": 166
+        },
+        "section_ids": [
+          "shiji-juan-026-chapter-005-body"
+        ],
+        "sentence_id": "shiji-juan-026-sentence-0054",
+        "simplified": "年名『焉逢摄提格』，月名『毕聚』，日得甲子，夜半朔旦冬至。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+          "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+        ],
+        "traditional": "年名『焉逢攝提格』，月名『畢聚』，日得甲子，夜半朔旦冬至。」",
+        "translation": "这一年的岁名是“焉逢摄提格”，月名是“毕聚”，日干支为甲子，夜半朔旦恰逢冬至。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ec6e0a36fa24/page-0033/page.webp",
+        "image_sha256": "6bc8cc8547206ff1aaf3da6a77e9369d6d2c8077cd18afd312ae6bdc32c494f0",
+        "page_id": "shiji--baina-ia-mirror--ec6e0a36fa24--p0033",
+        "raw_text_sha256": "d18f3c1459df6f1167ef07ac406cf96c099e7010f9d013d61bf10e5e735f91c0",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ec6e0a36fa24/page-0033/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0051/page.webp",
+        "image_sha256": "fbe14140ab617a7f35398e21bf178195733b6f554242357d56a19887bcf90d74",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0051",
+        "raw_text_sha256": "dc977cd77ffb2fa02bfc5d27a9c2e5f46bc5aeed67e2e1628d49213dae8979a6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0051/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0051",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0052/page.webp",
+        "image_sha256": "ac40f0beec35e82e93d2a804089e18ba42d68fed50d2683d8fb3426480925669",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0052",
+        "raw_text_sha256": "19b3bcc06d65b014db8e2275d76f19e552dbea91ff325c511d62986fe017c5f3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0052/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ec6e0a36fa24/page-0040/page.webp",
+        "image_sha256": "e19279078c0600ed62a1cae88a79586fc89708422565feb9c2927e54558eb8e4",
+        "page_id": "shiji--baina-ia-mirror--ec6e0a36fa24--p0040",
+        "raw_text_sha256": "7f77d4100cdb92af03d0c9ed3080d21950dd02316473caeea5789791ca80a556",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ec6e0a36fa24/page-0040/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0040",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ec6e0a36fa24/page-0039/page.webp",
+        "image_sha256": "780a2e8b199907992634a5eb9f7f5fb08859961a65a9d152325f6dbfbbda99e4",
+        "page_id": "shiji--baina-ia-mirror--ec6e0a36fa24--p0039",
+        "raw_text_sha256": "996f20a20bc03fd87a04ea4b6fa1fa9445df6168ff7f49d9c656a3f6433ba20b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ec6e0a36fa24/page-0039/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0053/page.webp",
+        "image_sha256": "38ac0ccd829d96fe3d2f63bdd23290d23ab31c2c631088fa57ace7b7f7f00e04",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0053",
+        "raw_text_sha256": "ac3d4f1b85bf6f60445a84488454ba6af6e466be554411bc26c5992b56ac984f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0053/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "武帝召集历家、改元并确定太初历。",
+    "title_simplified": "太初改历",
+    "title_traditional": "太初改歷"
+  },
+  "chapter_id": "shiji-juan-026-chapter-005",
+  "chapter_sha256": "9eb46c87229cfcd1a542d78bf1bc62b59e82437a657802d49a1381719504ee98",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-2c16cf0533fd4ef70e14",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太蔟",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-390a02d04c10183a7e83",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "林鐘",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-6173e1a331f6e8ca6590",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "黃鐘",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-6c422bf26f459302d05d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "南呂",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-b4b523d311ca2f13de32",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "夏",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0078",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0004",
+        "volume-input-016-6a8be2bee31f5989",
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "依据冻结《史记》卷16实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-c5c01d6e8890ca86d8f5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "水德",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-c8a6ca765afa864ddc56",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "姑洗",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-9b76d2dceb601f2b9e10",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "御史",
+      "source_ref_count": 8,
+      "source_ref_ids": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0096",
+        "volume-input-021-198cc7dd1a503182",
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-081-5c14cbf719f70f3d",
+        "volume-input-087-040bcbd9d08e30a3",
+        "volume-input-088-f69ec6c04804c341",
+        "volume-input-093-f44c86ae088da9a0",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-505af77fb39247af35d0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "落下閎",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-fca8dac05195534fcd15",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "唐都",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-2a3f12f71dfef769023a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "泰山",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-018-baina-ia-mirror-d8dc47e77eca--p0002",
+        "volume-input-018-855bfaff929e61f2",
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷18实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-time-06845ab03a3812b9e270",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太初元年",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-time-8bd5e99c7321a4e28171",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "甲子",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-time-9a5e10913fecdea19f5b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "冬至",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-time-c37b8cb7960af38c2244",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "夏至",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-huangdi-v2",
+      "fact_count": 2,
+      "facts": [
+        {
+          "confidence": 0.98,
+          "field": "identity_or_candidate_mapping",
+          "note": "中文维基固定 revision 已通过 API 与规范页直接核验；记录为 AI 初筛候选，不代表人工确认。",
+          "source_ref_ids": [
+            "source-wiki-551250560bbe923de5cc"
+          ],
+          "status": "confirmed_candidate",
+          "value": "具体人物表面与直接核验页一致。"
+        },
+        {
+          "confidence": 0.84,
+          "field": "identity_or_candidate_mapping",
+          "note": "Directly opened canonical page and verified fixed revision metadata; this is a candidate or direct surface mapping, not human confirmation.",
+          "source_ref_ids": [
+            "source-wiki-551250560bbe923de5cc"
+          ],
+          "status": "confirmed_candidate",
+          "value": "黄帝人物页与两条候选表面对应；不增加年代或关系事实。"
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "黄帝",
+      "source_ref_count": 7,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0001-main-text",
+        "source-wiki-551250560bbe923de5cc",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "黄帝人物页与两条候选表面对应；不增加年代或关系事实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-c34eb5fc6b35",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0004",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0045",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0040",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0002",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0043",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0003",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0010"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0012",
+      "status": "candidate",
+      "surface": "黃帝",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-f4bd12062f93",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0017",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0048",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0018",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0051",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0002",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0043",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0004",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0045",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0092",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0093",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0094",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0095"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0024",
+      "status": "candidate",
+      "surface": "夏",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-b72e559319a7",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0023",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0050",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0024",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0034",
+      "status": "candidate",
+      "surface": "水德",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-48c307d2a9c7",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0051",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0004",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0045",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0009"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0044",
+      "status": "candidate",
+      "surface": "落下閎",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-8bc1ccb28459",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0051"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0044",
+      "status": "candidate",
+      "surface": "唐都",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-841a782e74bb",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0045",
+      "status": "candidate",
+      "surface": "泰山",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-eff991b85117",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0033",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0052"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0046",
+      "status": "candidate",
+      "surface": "御史",
+      "type": "office"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-03c20b3892eb",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0011"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0051",
+      "status": "candidate",
+      "surface": "夏至",
+      "type": "time"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-97d18220a4e9",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0014",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0056"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0051",
+      "status": "candidate",
+      "surface": "黃鐘",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-242e0f30d5a1",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0051",
+      "status": "candidate",
+      "surface": "林鐘",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-a1f4f6e9e2c4",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0051",
+      "status": "candidate",
+      "surface": "太蔟",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-b4869677577b",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0051",
+      "status": "candidate",
+      "surface": "南呂",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-208034a6674b",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0051",
+      "status": "candidate",
+      "surface": "姑洗",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-e9508be5ab14",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0054",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0040",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0090",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0002",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0043",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0007",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0049",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0011",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0012",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0055",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0013",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0056",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0014",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0057",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0059",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0015",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0016",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0060",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0092",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0093",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0094",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0095"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0052",
+      "status": "candidate",
+      "surface": "冬至",
+      "type": "time"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-c7fb23ece42f",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0054",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0058",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0011",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0014",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0057",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0015",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0016",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0060",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0092",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0093",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0094",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0095"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0053",
+      "status": "candidate",
+      "surface": "太初元年",
+      "type": "time"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-026-entity-87dc6376c641",
+      "description": "仅据本卷冻结文本建立候选；未写入无来源生卒年、年龄或人工状态。",
+      "fact_sources": [
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0039",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0053",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0054",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0003",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0045",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0011",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0012",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0055",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0013",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0056",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0014",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0057",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0058",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0015",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0059",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0016",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0060",
+        "shiji-juan-026-baina-ia-mirror-ec6e0a36fa24--p0037",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0064",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0092",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0093",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0094",
+        "shiji-juan-026-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0095"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-026-sentence-0053",
+      "status": "candidate",
+      "surface": "甲子",
+      "type": "time"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "2c5bbe097a538aa99ad05c52ee3c0f9435f4dc2319b65cc2718649b640da1471",
+    "volume_runtime_sha256": "181c4919018b112cba3275088240f5417de167331729581b9d1b8554cabe8329"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "treatise",
+      "category_sort_order": 3,
+      "category_title_simplified": "书",
+      "category_title_traditional": "書",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-026-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "昔自在古，历建正作于孟春。",
+          "preview_traditional": "昔自在古，曆建正作於孟春。",
+          "title_simplified": "建正与时序",
+          "title_traditional": "建正與時序"
+        },
+        {
+          "chapter_id": "shiji-juan-026-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：神农以前尚矣。",
+          "preview_traditional": "太史公曰：神農以前尚矣。",
+          "title_simplified": "古代历官",
+          "title_traditional": "古代歷官"
+        },
+        {
+          "chapter_id": "shiji-juan-026-chapter-003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "夏正以正月，殷正以十二月，周正以十一月。",
+          "preview_traditional": "夏正以正月，殷正以十二月，周正以十一月。",
+          "title_simplified": "三正与周衰",
+          "title_traditional": "三正與周衰"
+        },
+        {
+          "chapter_id": "shiji-juan-026-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "其后战国并争，在于彊国禽敌，救急解纷而已，岂遑念…",
+          "preview_traditional": "其後戰國并爭，在於彊國禽敵，救急解紛而已，豈遑念…",
+          "title_simplified": "秦汉改历",
+          "title_traditional": "秦漢改歷"
+        },
+        {
+          "chapter_id": "shiji-juan-026-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "至今上即位，招致方士，唐都分其天部，而巴落下闳运…",
+          "preview_traditional": "至今上即位，招致方士，唐都分其天部，而巴落下閎運…",
+          "title_simplified": "太初改历",
+          "title_traditional": "太初改歷"
+        },
+        {
+          "chapter_id": "shiji-juan-026-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太初元年，岁名「焉逢摄提格」，月名「毕聚」，日得…",
+          "preview_traditional": "太初元年，歲名「焉逢攝提格」，月名「畢聚」，日得…",
+          "title_simplified": "历术甲子篇",
+          "title_traditional": "歷術甲子篇"
+        },
+        {
+          "chapter_id": "shiji-juan-026-chapter-007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "历数之兴，其来尚矣。",
+          "preview_traditional": "曆數之興，其來尚矣。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-026-chapter-008",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "按：古历者，谓黄帝调历以前有上元太初历等，皆以建…",
+            "preview_traditional": "按：古曆者，謂黃帝調曆以前有上元太初曆等，皆以建…",
+            "sentence_ids": [
+              "shiji-juan-026-annotation-0001",
+              "shiji-juan-026-annotation-0002",
+              "shiji-juan-026-annotation-0003",
+              "shiji-juan-026-annotation-0004",
+              "shiji-juan-026-annotation-0005",
+              "shiji-juan-026-annotation-0006",
+              "shiji-juan-026-annotation-0007",
+              "shiji-juan-026-annotation-0008",
+              "shiji-juan-026-annotation-0009",
+              "shiji-juan-026-annotation-0010",
+              "shiji-juan-026-annotation-0011",
+              "shiji-juan-026-annotation-0012",
+              "shiji-juan-026-annotation-0013",
+              "shiji-juan-026-annotation-0014",
+              "shiji-juan-026-annotation-0015",
+              "shiji-juan-026-annotation-0016",
+              "shiji-juan-026-annotation-0017",
+              "shiji-juan-026-annotation-0018",
+              "shiji-juan-026-annotation-0019",
+              "shiji-juan-026-annotation-0020",
+              "shiji-juan-026-annotation-0021",
+              "shiji-juan-026-annotation-0022",
+              "shiji-juan-026-annotation-0023",
+              "shiji-juan-026-annotation-0024",
+              "shiji-juan-026-annotation-0025",
+              "shiji-juan-026-annotation-0026",
+              "shiji-juan-026-annotation-0027",
+              "shiji-juan-026-annotation-0028",
+              "shiji-juan-026-annotation-0029",
+              "shiji-juan-026-annotation-0030",
+              "shiji-juan-026-annotation-0031",
+              "shiji-juan-026-annotation-0032",
+              "shiji-juan-026-annotation-0033",
+              "shiji-juan-026-annotation-0034",
+              "shiji-juan-026-annotation-0035",
+              "shiji-juan-026-annotation-0036",
+              "shiji-juan-026-annotation-0037",
+              "shiji-juan-026-annotation-0038",
+              "shiji-juan-026-annotation-0039",
+              "shiji-juan-026-annotation-0040",
+              "shiji-juan-026-annotation-0041",
+              "shiji-juan-026-annotation-0042",
+              "shiji-juan-026-annotation-0043",
+              "shiji-juan-026-annotation-0044",
+              "shiji-juan-026-annotation-0045",
+              "shiji-juan-026-annotation-0046",
+              "shiji-juan-026-annotation-0047",
+              "shiji-juan-026-annotation-0048",
+              "shiji-juan-026-annotation-0049",
+              "shiji-juan-026-annotation-0050",
+              "shiji-juan-026-annotation-0051",
+              "shiji-juan-026-annotation-0052",
+              "shiji-juan-026-annotation-0053",
+              "shiji-juan-026-annotation-0054",
+              "shiji-juan-026-annotation-0055",
+              "shiji-juan-026-annotation-0056",
+              "shiji-juan-026-annotation-0057",
+              "shiji-juan-026-annotation-0058",
+              "shiji-juan-026-annotation-0059",
+              "shiji-juan-026-annotation-0060",
+              "shiji-juan-026-annotation-0061",
+              "shiji-juan-026-annotation-0062",
+              "shiji-juan-026-annotation-0063",
+              "shiji-juan-026-annotation-0064",
+              "shiji-juan-026-annotation-0065",
+              "shiji-juan-026-annotation-0066",
+              "shiji-juan-026-annotation-0067",
+              "shiji-juan-026-annotation-0068",
+              "shiji-juan-026-annotation-0069",
+              "shiji-juan-026-annotation-0070",
+              "shiji-juan-026-annotation-0071",
+              "shiji-juan-026-annotation-0072",
+              "shiji-juan-026-annotation-0073",
+              "shiji-juan-026-annotation-0074",
+              "shiji-juan-026-annotation-0075",
+              "shiji-juan-026-annotation-0076",
+              "shiji-juan-026-annotation-0077",
+              "shiji-juan-026-annotation-0078",
+              "shiji-juan-026-annotation-0079",
+              "shiji-juan-026-annotation-0080",
+              "shiji-juan-026-annotation-0081",
+              "shiji-juan-026-annotation-0082",
+              "shiji-juan-026-annotation-0083",
+              "shiji-juan-026-annotation-0084",
+              "shiji-juan-026-annotation-0085",
+              "shiji-juan-026-annotation-0086",
+              "shiji-juan-026-annotation-0087",
+              "shiji-juan-026-annotation-0088",
+              "shiji-juan-026-annotation-0089",
+              "shiji-juan-026-annotation-0090",
+              "shiji-juan-026-annotation-0091",
+              "shiji-juan-026-annotation-0092",
+              "shiji-juan-026-annotation-0093",
+              "shiji-juan-026-annotation-0094",
+              "shiji-juan-026-annotation-0095",
+              "shiji-juan-026-annotation-0096",
+              "shiji-juan-026-annotation-0097",
+              "shiji-juan-026-annotation-0098",
+              "shiji-juan-026-annotation-0099",
+              "shiji-juan-026-annotation-0100",
+              "shiji-juan-026-annotation-0101",
+              "shiji-juan-026-annotation-0102",
+              "shiji-juan-026-annotation-0103",
+              "shiji-juan-026-annotation-0104",
+              "shiji-juan-026-annotation-0105",
+              "shiji-juan-026-annotation-0106",
+              "shiji-juan-026-annotation-0107",
+              "shiji-juan-026-annotation-0108",
+              "shiji-juan-026-annotation-0109",
+              "shiji-juan-026-annotation-0110",
+              "shiji-juan-026-annotation-0111",
+              "shiji-juan-026-annotation-0112",
+              "shiji-juan-026-annotation-0113",
+              "shiji-juan-026-annotation-0114",
+              "shiji-juan-026-annotation-0115",
+              "shiji-juan-026-annotation-0116",
+              "shiji-juan-026-annotation-0117",
+              "shiji-juan-026-annotation-0118",
+              "shiji-juan-026-annotation-0119",
+              "shiji-juan-026-annotation-0120",
+              "shiji-juan-026-annotation-0121",
+              "shiji-juan-026-annotation-0122"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "按：古历者，谓黄帝调历以前有上元太初历等，皆以建…",
+          "preview_traditional": "按：古曆者，謂黃帝調曆以前有上元太初曆等，皆以建…",
+          "title_simplified": "三家注",
+          "title_traditional": "三家注"
+        },
+        {
+          "chapter_id": "shiji-juan-026-chapter-009",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "历书正闰余，正义一月之日二十九日八十一分日之四十…",
+            "preview_traditional": "歷書正閏餘，正義一月之日二十九日八十一分日之四十…",
+            "sentence_ids": [
+              "shiji-juan-026-collation-001",
+              "shiji-juan-026-collation-002",
+              "shiji-juan-026-collation-003",
+              "shiji-juan-026-collation-004"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "历书正闰余，正义一月之日二十九日八十一分日之四十…",
+          "preview_traditional": "歷書正閏餘，正義一月之日二十九日八十一分日之四十…",
+          "title_simplified": "四库卷二十六考证",
+          "title_traditional": "四庫卷二十六考證"
+        }
+      ],
+      "preview_simplified": "昔自在古，历建正作于孟春。",
+      "preview_traditional": "昔自在古，曆建正作於孟春。",
+      "volume_title_simplified": "历书第四",
+      "volume_title_traditional": "曆書第四"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 26,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "历书第四",
+    "title_traditional": "曆書第四",
+    "volume_id": "shiji-juan-026",
+    "work_type": "treatise"
+  }
+}

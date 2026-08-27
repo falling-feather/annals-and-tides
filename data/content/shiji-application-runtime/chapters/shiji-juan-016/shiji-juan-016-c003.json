@@ -1,0 +1,804 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-016-c003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-016-c003:section:paratext-overview",
+          "preview_simplified": "秦失其鹿，群雄竞逐。",
+          "preview_traditional": "秦失其鹿，羣雄競逐。",
+          "sentence_ids": [
+            "shiji-juan-016-c003-s001",
+            "shiji-juan-016-c003-s002",
+            "shiji-juan-016-c003-s003",
+            "shiji-juan-016-c003-s004",
+            "shiji-juan-016-c003-s005",
+            "shiji-juan-016-c003-s006",
+            "shiji-juan-016-c003-s007",
+            "shiji-juan-016-c003-s008"
+          ],
+          "source_span_ids": [
+            "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+            "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+          ],
+          "synthetic": true,
+          "title_simplified": "页封及篇题（未细分）",
+          "title_traditional": "页封及篇题（未细分）"
+        }
+      ],
+      "preview_simplified": "秦失其鹿，群雄竞逐。",
+      "preview_traditional": "秦失其鹿，羣雄競逐。",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-016.json",
+        "sha256": "f73e9d45af4812aa2491ecf7e9ac647ac9ef5e6ec192dbf945ee62f628fc5725"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-2cab1aeb68445819af24",
+        "keyword-person-63a6bec483c74b7c2313",
+        "keyword-place-a5489833c58ae66f4d76"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-74846eae09a3421cc1dba0d6",
+        "mention-966fbc10c109aca6c081404d",
+        "mention-ca2dbf493e994523b4deb9e4"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [
+        "shiji-juan-016-c003-s001",
+        "shiji-juan-016-c003-s002",
+        "shiji-juan-016-c003-s003",
+        "shiji-juan-016-c003-s004",
+        "shiji-juan-016-c003-s005",
+        "shiji-juan-016-c003-s006",
+        "shiji-juan-016-c003-s007",
+        "shiji-juan-016-c003-s008"
+      ],
+      "sentences": [
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 1,
+              "entity_id": "shiji-juan-016-concept-3e92359b8fa8",
+              "mention_id": "shiji-juan-016-c003-s001-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "秦"
+            }
+          ],
+          "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-016-c003-s001",
+          "simplified": "秦失其鹿，群雄竞逐。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+            "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+          ],
+          "traditional": "秦失其鹿，羣雄競逐。",
+          "translation": "秦朝失去天下，群雄竞相追逐争夺。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-016-c003-s002",
+          "simplified": "狐鸣楚祠，龙兴沛谷。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+            "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+          ],
+          "traditional": "狐鳴楚祠，龍興沛谷。",
+          "translation": "陈胜借狐鸣和楚地祭祠起事，汉高祖则从沛县一带兴起。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 1,
+              "entity_id": "shiji-juan-016-person-f5da0e5af44c",
+              "mention_id": "shiji-juan-016-c003-s003-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "武"
+            }
+          ],
+          "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-016-c003-s003",
+          "simplified": "武臣自王，魏豹必复。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+            "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+          ],
+          "traditional": "武臣自王，魏豹必復。",
+          "translation": "武臣自行称王，魏豹也一定要恢复魏国。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-016-c003-s004",
+          "simplified": "田儋据齐，英布居六。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+            "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+          ],
+          "traditional": "田儋據齊，英布居六。",
+          "translation": "田儋占据齐地，英布据有六县。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-016-c003-s005",
+          "simplified": "项王主命，义帝见戮。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+            "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+          ],
+          "traditional": "項王主命，義帝見戮。",
+          "translation": "项王主持天下号令，义帝却被杀害。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-016-c003-s006",
+          "simplified": "以月系年，道悠运速。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+            "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+          ],
+          "traditional": "以月繫年，道悠運速。",
+          "translation": "本表以月份系属于各年，世道变化深远而时运转移迅速。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-016-c003-s007",
+          "simplified": "汹汹天下，瞻乌谁屋？",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+            "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+          ],
+          "traditional": "洶洶天下，瞻烏誰屋？",
+          "translation": "天下纷乱不安，众人观望，不知最终将归附谁家。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 4,
+              "entity_id": "shiji-juan-016-place-4fb39645febc",
+              "mention_id": "shiji-juan-016-c003-s008-m001",
+              "start": 2,
+              "status": "candidate",
+              "surface": "霸上"
+            }
+          ],
+          "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-016-c003-s008",
+          "simplified": "真人霸上，卒享天禄。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+            "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+          ],
+          "traditional": "真人霸上，卒享天祿。",
+          "translation": "真正承受天命的人来到霸上，最终享有上天赐予的帝位。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "秦失其鹿，群雄竞逐。",
+        "preview_traditional": "秦失其鹿，羣雄競逐。",
+        "section_id": "shiji-juan-016-c003:section:paratext-overview",
+        "section_type": "页封及篇题（未细分）",
+        "sentence_ids": [
+          "shiji-juan-016-c003-s001",
+          "shiji-juan-016-c003-s002",
+          "shiji-juan-016-c003-s003",
+          "shiji-juan-016-c003-s004",
+          "shiji-juan-016-c003-s005",
+          "shiji-juan-016-c003-s006",
+          "shiji-juan-016-c003-s007",
+          "shiji-juan-016-c003-s008"
+        ],
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ],
+        "synthetic": true,
+        "title_simplified": "页封及篇题（未细分）",
+        "title_traditional": "页封及篇题（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 1,
+            "entity_id": "shiji-juan-016-concept-3e92359b8fa8",
+            "mention_id": "shiji-juan-016-c003-s001-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "秦"
+          }
+        ],
+        "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-016-c003-s001",
+        "simplified": "秦失其鹿，群雄竞逐。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ],
+        "traditional": "秦失其鹿，羣雄競逐。",
+        "translation": "秦朝失去天下，群雄竞相追逐争夺。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-016-c003-s002",
+        "simplified": "狐鸣楚祠，龙兴沛谷。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ],
+        "traditional": "狐鳴楚祠，龍興沛谷。",
+        "translation": "陈胜借狐鸣和楚地祭祠起事，汉高祖则从沛县一带兴起。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 1,
+            "entity_id": "shiji-juan-016-person-f5da0e5af44c",
+            "mention_id": "shiji-juan-016-c003-s003-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "武"
+          }
+        ],
+        "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-016-c003-s003",
+        "simplified": "武臣自王，魏豹必复。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ],
+        "traditional": "武臣自王，魏豹必復。",
+        "translation": "武臣自行称王，魏豹也一定要恢复魏国。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-016-c003-s004",
+        "simplified": "田儋据齐，英布居六。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ],
+        "traditional": "田儋據齊，英布居六。",
+        "translation": "田儋占据齐地，英布据有六县。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-016-c003-s005",
+        "simplified": "项王主命，义帝见戮。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ],
+        "traditional": "項王主命，義帝見戮。",
+        "translation": "项王主持天下号令，义帝却被杀害。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-016-c003-s006",
+        "simplified": "以月系年，道悠运速。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ],
+        "traditional": "以月繫年，道悠運速。",
+        "translation": "本表以月份系属于各年，世道变化深远而时运转移迅速。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-016-c003-s007",
+        "simplified": "汹汹天下，瞻乌谁屋？",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ],
+        "traditional": "洶洶天下，瞻烏誰屋？",
+        "translation": "天下纷乱不安，众人观望，不知最终将归附谁家。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-016-place-4fb39645febc",
+            "mention_id": "shiji-juan-016-c003-s008-m001",
+            "start": 2,
+            "status": "candidate",
+            "surface": "霸上"
+          }
+        ],
+        "raw_ocr": "尉太\n寅建閏應\n索隱述贊曰\n基雄競逐\n秦失其鹿\n抓楚祠\n龍典沛谷\n武臣自王\n魏豹必復\n田詹據齊\n项王主命\n英布居六\n義帝見戮\n以月擊年\n道運速\n瞻烏誰屋\n淘沟天下\n其人霸上\n卒享天禄\n八+\n限\n\n金\n卷十六\n索隱述贊曰秦失其鹿雄競逐狐鳴楚祠龍興沛\n谷武臣自王魏豹必復田儋據齊英布居六項王主\n命義帝見戮以月繫年道悠運速沟\n天下瞻烏誰屋眞人霸上卒享天祿\n史記卷十六",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-016-c003-s008",
+        "simplified": "真人霸上，卒享天禄。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ],
+        "traditional": "真人霸上，卒享天祿。",
+        "translation": "真正承受天命的人来到霸上，最终享有上天赐予的帝位。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a36e67f85ea4/page-0136/page.webp",
+        "image_sha256": "0b36f8e6cee4a1e9c572ecff537c9bd3e713b54408663b669c5c0c374df13a99",
+        "page_id": "shiji--baina-ia-mirror--a36e67f85ea4--p0136",
+        "raw_text_sha256": "4f0f075b0b9543704f2b3a7b750ded5fe88a98812db5b831400b2d2d5d85c7ee",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a36e67f85ea4/page-0136/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/5f8e9c35407f/page-0062/page.webp",
+        "image_sha256": "6d98fdeaa40fea91a022800ea70adb09e5c5ba6aee53e40dd832d13a8bca76f7",
+        "page_id": "shiji--siku-quanshu-ia-zju--5f8e9c35407f--p0062",
+        "raw_text_sha256": "1c05b814303a746e6a80d1a3ee70650e781ab8191bdc2612e1dcae76b7809f5c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/5f8e9c35407f/page-0062/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "以韵语收束秦失天下、群雄竞逐与汉兴。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-016-c003",
+  "chapter_sha256": "68eb437e8287caa5c1233f4c2022e6e929b4f09342ed1c5bf27aaee0f09d931d",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-2cab1aeb68445819af24",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "秦",
+      "source_ref_count": 12,
+      "source_ref_ids": [
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0078",
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0079",
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0080",
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0003",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0004",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0005",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+      ],
+      "summary": "依据冻结《史记》卷16实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-63a6bec483c74b7c2313",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "武",
+      "source_ref_count": 6,
+      "source_ref_ids": [
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0079",
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0004",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062",
+        "volume-input-016-6a8be2bee31f5989",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷16实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-a5489833c58ae66f4d76",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "霸上",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062",
+        "volume-input-016-6a8be2bee31f5989",
+        "volume-input-073-991e73d5909f19db",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷16实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-016-concept-3e92359b8fa8",
+      "confidence": 0.82,
+      "provenance": {
+        "review": "AI初筛完成 / 人类待检查",
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ]
+      },
+      "sentence_id": "shiji-juan-016-c003-s001",
+      "source_refs": [
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+      ],
+      "status": "candidate",
+      "surface": "秦",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-016-person-f5da0e5af44c",
+      "confidence": 0.82,
+      "provenance": {
+        "review": "AI初筛完成 / 人类待检查",
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ]
+      },
+      "sentence_id": "shiji-juan-016-c003-s003",
+      "source_refs": [
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+      ],
+      "status": "candidate",
+      "surface": "武",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-016-place-4fb39645febc",
+      "confidence": 0.82,
+      "provenance": {
+        "review": "AI初筛完成 / 人类待检查",
+        "source_span_ids": [
+          "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+          "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+        ]
+      },
+      "sentence_id": "shiji-juan-016-c003-s008",
+      "source_refs": [
+        "shiji-juan-016-baina-ia-mirror-a36e67f85ea4--p0136",
+        "shiji-juan-016-siku-quanshu-ia-zju-5f8e9c35407f--p0062"
+      ],
+      "status": "candidate",
+      "surface": "霸上",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "6a101ec8e6cacdd54854ac7ae0f7354d470850a9c600d295b47f89b9ac70cdbc",
+    "volume_runtime_sha256": "dc63f2748e7d0a3d6f4ef77c95cd699d96f5b54af99ba7742129d2f798939abd"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-016-c001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公读秦楚之际，曰：初作难，发于陈涉；虐戾灭秦…",
+          "preview_traditional": "太史公讀秦楚之際，曰：初作難，發於陳涉；虐戾滅秦…",
+          "title_simplified": "秦楚之际月表序",
+          "title_traditional": "秦楚之際月表序"
+        },
+        {
+          "chapter_id": "shiji-juan-016-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "公元前：209；秦：二世元年；七月；楚：楚隐王陈…",
+          "preview_traditional": "公元前：209；秦：二世元年；七月；楚：楚隱王陳…",
+          "title_simplified": "秦二世至汉高祖五年月表",
+          "title_traditional": "秦二世至漢高祖五年月表"
+        },
+        {
+          "chapter_id": "shiji-juan-016-c003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "秦失其鹿，群雄竞逐。",
+          "preview_traditional": "秦失其鹿，羣雄競逐。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-016-c004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷十六考证 篇帙便于省览然表宜卷轴篇帙转不便…",
+            "preview_traditional": "史記卷十六考證 篇帙便於省覽然表宜卷軸篇帙轉不便…",
+            "sentence_ids": [
+              "shiji-juan-016-c004-p0063",
+              "shiji-juan-016-c004-p0064",
+              "shiji-juan-016-c004-p0065",
+              "shiji-juan-016-c004-p0066",
+              "shiji-juan-016-c004-p0067",
+              "shiji-juan-016-c004-p0068",
+              "shiji-juan-016-c004-p0069",
+              "shiji-juan-016-c004-p0070",
+              "shiji-juan-016-c004-p0071",
+              "shiji-juan-016-c004-p0072",
+              "shiji-juan-016-c004-p0073",
+              "shiji-juan-016-c004-p0074",
+              "shiji-juan-016-c004-p0075",
+              "shiji-juan-016-c004-p0076",
+              "shiji-juan-016-c004-p0077",
+              "shiji-juan-016-c004-p0078",
+              "shiji-juan-016-c004-p0079",
+              "shiji-juan-016-c004-p0080",
+              "shiji-juan-016-c004-p0081",
+              "shiji-juan-016-c004-p0082",
+              "shiji-juan-016-c004-p0083",
+              "shiji-juan-016-c004-p0084",
+              "shiji-juan-016-c004-p0085",
+              "shiji-juan-016-c004-p0086",
+              "shiji-juan-016-c004-p0087",
+              "shiji-juan-016-c004-p0088",
+              "shiji-juan-016-c004-p0089",
+              "shiji-juan-016-c004-p0090"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷十六考证 篇帙便于省览然表宜卷轴篇帙转不便…",
+          "preview_traditional": "史記卷十六考證 篇帙便於省覽然表宜卷軸篇帙轉不便…",
+          "title_simplified": "四库本卷十六考证",
+          "title_traditional": "四庫本卷十六考證"
+        }
+      ],
+      "preview_simplified": "太史公读秦楚之际，曰：初作难，发于陈涉；虐戾灭秦…",
+      "preview_traditional": "太史公讀秦楚之際，曰：初作難，發於陳涉；虐戾滅秦…",
+      "volume_title_simplified": "秦楚之际月表第四",
+      "volume_title_traditional": "秦楚之際月表第四"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 16,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "秦楚之际月表第四",
+    "title_traditional": "秦楚之際月表第四",
+    "volume_id": "shiji-juan-016",
+    "work_type": "table"
+  }
+}

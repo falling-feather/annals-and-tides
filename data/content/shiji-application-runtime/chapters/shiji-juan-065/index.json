@@ -1,0 +1,54 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-065:chapter:001",
+      "chapter_sha256": "b18ab46103f404d5e64eeda35ce76f53a58d2dff977d7268df52dcfe95ddaa6f",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "正义曰魏武帝云孙子者齐人事于。",
+        "preview_traditional": "正義曰魏武帝云孫子者齊人事於。",
+        "sentence_ids": [
+          "shiji-juan-065:sentence:0002",
+          "shiji-juan-065:sentence:0044",
+          "shiji-juan-065:sentence:0054",
+          "shiji-juan-065:sentence:0060",
+          "shiji-juan-065:sentence:0069",
+          "shiji-juan-065:sentence:0109",
+          "shiji-juan-065:sentence:0144",
+          "shiji-juan-065:sentence:0180",
+          "shiji-juan-065:sentence:0181",
+          "shiji-juan-065:sentence:0182",
+          "shiji-juan-065:sentence:0183",
+          "shiji-juan-065:sentence:0184",
+          "shiji-juan-065:sentence:0185",
+          "shiji-juan-065:sentence:0186",
+          "shiji-juan-065:sentence:0187",
+          "shiji-juan-065:sentence:0188"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "孙子武者，齐人也。",
+      "preview_traditional": "孫子武者，齊人也。",
+      "runtime_path": "chapters/shiji-juan-065/shiji-juan-065%3Achapter%3A001.json",
+      "title_simplified": "孙子吴起列传第五",
+      "title_traditional": "孫子吳起列傳第五"
+    }
+  ],
+  "index_sha256": "36b2d2b2389240e9747d139d78f1640d9cd3592075c84c89a0cfd624a2938efe",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "df35dd2be000f698b967d5e9d7e393d3659936fad30335ee89221a43545a4c53"
+  },
+  "volume_id": "shiji-juan-065"
+}

@@ -1,0 +1,43 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-088:chapter:001",
+      "chapter_sha256": "fda9fbfa5988e0a039d1eaf3f5fe58e5f9facdb17a39a8aea9b07498cf4e5926",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "正义口寮东郡在辽水东始皇。",
+        "preview_traditional": "正義口寮東郡在遼水東始皇。",
+        "sentence_ids": [
+          "shiji-juan-088:sentence:0015",
+          "shiji-juan-088:sentence:0017",
+          "shiji-juan-088:sentence:0023",
+          "shiji-juan-088:sentence:0040",
+          "shiji-juan-088:sentence:0109"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "蒙恬者，其先齐人也。",
+      "preview_traditional": "蒙恬者，其先齊人也。",
+      "runtime_path": "chapters/shiji-juan-088/shiji-juan-088%3Achapter%3A001.json",
+      "title_simplified": "蒙恬列传第二十八",
+      "title_traditional": "蒙恬列傳第二十八"
+    }
+  ],
+  "index_sha256": "7e204ffb821336b184d21e02d4bbc9ca69186e3596a4d279bb965f9c0b5d50c3",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "a595c75faad7bebdbda89b9f35ec5df5acfe690e08dcef4a58688070f78d4120"
+  },
+  "volume_id": "shiji-juan-088"
+}

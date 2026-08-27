@@ -1,0 +1,394 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-125:chapter:005",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-125:chapter:005:section:001",
+          "preview_simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞…",
+          "preview_traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞…",
+          "sentence_ids": [
+            "shiji-juan-125:sentence:0011"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0133"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "preview_simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞…",
+      "preview_traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞…",
+      "title_simplified": "太史公曰",
+      "title_traditional": "太史公曰"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-125.json",
+        "sha256": "22088051d121ca90fce152677f280cd56006045b04e699ccac589248fe1f4cd4"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-d2e1a0d4e5e31ea945c7"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-6102d2513d7d719ba4ab3fc6"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞…",
+        "preview_traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞…",
+        "section_id": "shiji-juan-125:chapter:005:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-125:sentence:0011"
+        ],
+        "source_span_ids": [
+          "shiji-juan-125:span:baina-ia-mirror:p0133"
+        ],
+        "title_simplified": "评论",
+        "title_traditional": "評論"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-125:entity:0011",
+            "mention_id": "shiji-juan-125:sentence:0011:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "太史公曰其哉愛憎之時彌子瑕之行足以觀\n索隱日彌子瑕衛靈\n後人佞幸矣雖百世可知也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 41,
+          "start": 2
+        },
+        "section_ids": [
+          "shiji-juan-125:chapter:005:section:001"
+        ],
+        "sentence_id": "shiji-juan-125:sentence:0011",
+        "simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞幸矣。虽百世可知也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-125:span:baina-ia-mirror:p0133"
+        ],
+        "traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞幸矣。雖百世可知也。",
+        "translation": "太史公说：帝王宠爱和憎恶的时机太可怕了！从弥子瑕的经历完全可以看到后代佞幸之人的结局啊。哪怕是百代以后，也是可以知道的。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0133/page.webp",
+        "image_sha256": "012c07839b2ae460c108157593fdd84f160b131af3889a4a97747f4b9e9ac855",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0133",
+        "raw_text_sha256": "dc32eb54c182340eef65f05184d702fba502b9b843769fbe5db9eaa2e304f474",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0133/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0133",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0087/page.webp",
+        "image_sha256": "30350b1f741d38918bf7521b0514cf0bee95d52441236a8bcf9c61984b883844",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0087",
+        "raw_text_sha256": "e0f7f612e062f0f5ff6c3c95a7d19b1fbcd13542cc4ec219182289db3bae2d65",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0087/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0087",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0088/page.webp",
+        "image_sha256": "7f1d74c85f6802ea88cc3936dbf3a99657e5345b316e0d1fe73ff664ce140756",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0088",
+        "raw_text_sha256": "5e33749c3770262002d4c1ce03bd2c4eccf0adf2b054c56407509d3a7b8de49d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0088/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0088",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0089/page.webp",
+        "image_sha256": "f30f45049235aa570d184f7f003c16ae2da26af635b76db3b99c0c379075992e",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0089",
+        "raw_text_sha256": "b0a50ef919655d44b70869f8bb27b5d1fb4af6c16743b0fd657a7b634ba6a6e8",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0089/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0089",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《佞幸列傳》太史公曰：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "太史公曰",
+    "title_traditional": "太史公曰"
+  },
+  "chapter_id": "shiji-juan-125:chapter:005",
+  "chapter_sha256": "9cbf88c1acb4e2d756dfe870a02d2c2ef0c84108053c687c2bc378134b06e4d9",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-d2e1a0d4e5e31ea945c7",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0133",
+        "shiji-juan-125:span:baina-ia-mirror:p0133",
+        "volume-input-125-b51150a606ed3e17"
+      ],
+      "summary": "依据冻结《史记》卷125实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-125:entity:0011",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0011:mention:001"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0011",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0133"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0133"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "052e7e526060d040fb47b520f5eba937ab334b7f71ee71f951ddd61ecf403883",
+    "volume_runtime_sha256": "f4a069b58f8e038be1b6699b811d14a3cdd5393f908462049fd03fa9fd6c6cae"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-125:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+          "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-125:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "邓通，蜀郡南安人也，以濯舩为黄头郎。",
+          "preview_traditional": "鄧通，蜀郡南安人也，以濯舩為黃頭郎。",
+          "title_simplified": "邓通",
+          "title_traditional": "鄧通"
+        },
+        {
+          "chapter_id": "shiji-juan-125:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "嫣者，弓高侯孽孙也。",
+          "preview_traditional": "嫣者，弓高侯孽孫也。",
+          "title_simplified": "韩嫣",
+          "title_traditional": "韩嫣"
+        },
+        {
+          "chapter_id": "shiji-juan-125:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "李延年，中山人也。",
+          "preview_traditional": "李延年，中山人也。",
+          "title_simplified": "李延年",
+          "title_traditional": "李延年"
+        },
+        {
+          "chapter_id": "shiji-juan-125:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞…",
+          "preview_traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        }
+      ],
+      "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+      "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+      "volume_title_simplified": "佞幸列传",
+      "volume_title_traditional": "佞幸列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 125,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "佞幸列传",
+    "title_traditional": "佞幸列傳",
+    "volume_id": "shiji-juan-125",
+    "work_type": "biography"
+  }
+}

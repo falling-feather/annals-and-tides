@@ -1,0 +1,471 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-108:chapter:002",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-108:chapter:002:section:001",
+          "preview_simplified": "太史公曰：余与壶遂定律暦，观韩长孺之义，壶遂之深…",
+          "preview_traditional": "太史公曰：余與壺遂定律暦，觀韓長孺之義，壺遂之深…",
+          "sentence_ids": [
+            "shiji-juan-108:sentence:0013"
+          ],
+          "source_span_ids": [
+            "shiji-juan-108:span:baina-ia-mirror:p0073",
+            "shiji-juan-108:span:baina-ia-mirror:p0074"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "preview_simplified": "太史公曰：余与壶遂定律暦，观韩长孺之义，壶遂之深…",
+      "preview_traditional": "太史公曰：余與壺遂定律暦，觀韓長孺之義，壺遂之深…",
+      "title_simplified": "太史公曰",
+      "title_traditional": "太史公曰"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-108.json",
+        "sha256": "1a485b0463178ec51313265230881887c783a9405946bee320ee72eb831978c7"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-49eb529673bff2f0ccc3",
+        "keyword-place-eff15aafb0644ea400af"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0fddff9399decbb816c9ca4a",
+        "mention-9d0866322c58b905447ba8b5"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：余与壶遂定律暦，观韩长孺之义，壶遂之深…",
+        "preview_traditional": "太史公曰：余與壺遂定律暦，觀韓長孺之義，壺遂之深…",
+        "section_id": "shiji-juan-108:chapter:002:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-108:sentence:0013"
+        ],
+        "source_span_ids": [
+          "shiji-juan-108:span:baina-ia-mirror:p0073",
+          "shiji-juan-108:span:baina-ia-mirror:p0074"
+        ],
+        "title_simplified": "评论",
+        "title_traditional": "評論"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-108:entity:0014",
+            "mention_id": "shiji-juan-108:sentence:0013:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 54,
+            "entity_id": "shiji-juan-108:entity:0007",
+            "mention_id": "shiji-juan-108:sentence:0013:mention:002",
+            "start": 53,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "太史公曰余與壷遂定律歷觀韓長孺之義壷\n徐廣曰一云\n世之言梁多長者不\n隊之深中隱厚\n廉正忠厚\n韓長務博\n---\n虚哉童遂官至事天子方以為漢相會逐\n卒不然壶逐之內廉行情斯鞠躬君子也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-108:chapter:002:section:001"
+        ],
+        "sentence_id": "shiji-juan-108:sentence:0013",
+        "simplified": "太史公曰：余与壶遂定律暦，观韩长孺之义，壶遂之深中隐厚。世之言梁多长者，不虚哉！壶遂官至詹事，天子方倚以为汉相，会遂卒。不然，壶遂之内廉行修，斯鞠躬君子也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-108:span:baina-ia-mirror:p0073",
+          "shiji-juan-108:span:baina-ia-mirror:p0074"
+        ],
+        "traditional": "太史公曰：余與壺遂定律暦，觀韓長孺之義，壺遂之深中隱厚。世之言梁多長者，不虛哉！壺遂官至詹事，天子方倚以爲漢相，會遂卒。不然，壺遂之內廉行修，斯鞠躬君子也。",
+        "translation": "太史公说：我和壶遂审定律历，观察韩长孺的义行，也看到壶遂深沉含藏而厚道。世人说梁地多有长者，这话确实不假啊！壶遂官至詹事，天子正要倚仗他做汉朝的丞相，恰逢壶遂去世。否则，以壶遂内心廉洁、行为端正来看，他真是谦恭谨慎的君子。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0073/page.webp",
+        "image_sha256": "7b3d8483494d8221fadbe95b057be47b755bca3a0a63e2c561a0d9c7adaab8d7",
+        "page_id": "shiji--baina-ia-mirror--a6a5dee6e710--p0073",
+        "raw_text_sha256": "195ef0a1d30ac8699d3dc35d95a79cba3deb609a0fe494c8c18458a67a8b4bb9",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0073/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:baina-ia-mirror:p0073",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0074/page.webp",
+        "image_sha256": "f7d40c2fe035f153e7f5a6fd75efce9ba1eb089a1f446e2108590c323a66bc69",
+        "page_id": "shiji--baina-ia-mirror--a6a5dee6e710--p0074",
+        "raw_text_sha256": "b806bb3e9f551dbe07e0359472a76494f34116d57a89e119d0183d1218990d15",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0074/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:baina-ia-mirror:p0074",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0155/page.webp",
+        "image_sha256": "5a8511346037992122f8eb6f14c0049570aaaeff669d322d29e897d74b6302e7",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0155",
+        "raw_text_sha256": "1e45f7e6426922f6ba2b9852e4be119a5160c2bac65a9cc2f56fc3d904f4969e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0155/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0155",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0156/page.webp",
+        "image_sha256": "8d058cd3c32593cf4b25c1af28c3008ee02b50096213f9dafcbaf3abc69d6547",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0156",
+        "raw_text_sha256": "195aad44a9e3dc425454e4d18ba84363a1b358c61b5a4bb40e327334992648e3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0156/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0156",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0157/page.webp",
+        "image_sha256": "43e195a22cca4d67b656125e424733ecb23d452d0a778044f0b42a55ad531e9d",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0157",
+        "raw_text_sha256": "f215294012b79161532fdff74d464cca249dca077f9cc90f77bd9984eb40f1fc",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0157/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0157",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0158/page.webp",
+        "image_sha256": "46d48d0f4760680a551a88d041778240a2ec320b66c9b61ce9c4dd3fbc63ce9d",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0158",
+        "raw_text_sha256": "42b4be2dd705622ac1b7b5abcdb9fe7a7f8ba3debb1cc011afd26fe59ee5f77f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0158/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0158",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0159/page.webp",
+        "image_sha256": "955ee9baa62c5a9d7e242c3e613845c09e6cb8122285d18a48565c29eae4b0f8",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0159",
+        "raw_text_sha256": "2830ca7ba7d8adc7330503a0ef1cd54ef316db38b40fdd8e623d9506be86a173",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0159/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0159",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0160/page.webp",
+        "image_sha256": "094fa66705fe7d009e6984ad19fed49aa73ff9daa5c16364443e4c140db2a26d",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0160",
+        "raw_text_sha256": "9a598c414d3bbe0f3b564490a775616aa8ad529096993f3828d92ee25dcdc4bb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0160/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0160",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《韓長孺列傳》太史公曰：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "太史公曰",
+    "title_traditional": "太史公曰"
+  },
+  "chapter_id": "shiji-juan-108:chapter:002",
+  "chapter_sha256": "4f28a9a3fbf863055046b3eceb45c60028a420da5fa48e9630be2913cb61d2e0",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-49eb529673bff2f0ccc3",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0073",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0074",
+        "shiji-juan-108:span:baina-ia-mirror:p0073",
+        "shiji-juan-108:span:baina-ia-mirror:p0074",
+        "volume-input-108-643bd18ff6036098"
+      ],
+      "summary": "依据冻结《史记》卷108实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-108:entity:0007",
+      "mention_count": 11,
+      "mention_ids": [
+        "shiji-juan-108:sentence:0002:mention:008",
+        "shiji-juan-108:sentence:0003:mention:001",
+        "shiji-juan-108:sentence:0005:mention:001",
+        "shiji-juan-108:sentence:0005:mention:002",
+        "shiji-juan-108:sentence:0005:mention:003",
+        "shiji-juan-108:sentence:0005:mention:005",
+        "shiji-juan-108:sentence:0006:mention:001",
+        "shiji-juan-108:sentence:0006:mention:003",
+        "shiji-juan-108:sentence:0007:mention:003",
+        "shiji-juan-108:sentence:0008:mention:002",
+        "shiji-juan-108:sentence:0013:mention:002"
+      ],
+      "sentence_id": "shiji-juan-108:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0060",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0061",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0062",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0063",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0064",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0065",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0066",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0067",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0068",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0073",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0074"
+      ],
+      "source_span_ids": [
+        "shiji-juan-108:span:baina-ia-mirror:p0060",
+        "shiji-juan-108:span:baina-ia-mirror:p0061",
+        "shiji-juan-108:span:baina-ia-mirror:p0062",
+        "shiji-juan-108:span:baina-ia-mirror:p0063",
+        "shiji-juan-108:span:baina-ia-mirror:p0064",
+        "shiji-juan-108:span:baina-ia-mirror:p0065",
+        "shiji-juan-108:span:baina-ia-mirror:p0066",
+        "shiji-juan-108:span:baina-ia-mirror:p0067",
+        "shiji-juan-108:span:baina-ia-mirror:p0068",
+        "shiji-juan-108:span:baina-ia-mirror:p0069",
+        "shiji-juan-108:span:baina-ia-mirror:p0073",
+        "shiji-juan-108:span:baina-ia-mirror:p0074"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-108:entity:0014",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-108:sentence:0013:mention:001"
+      ],
+      "sentence_id": "shiji-juan-108:sentence:0013",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0073",
+        "shiji--baina-ia-mirror--a6a5dee6e710--p0074"
+      ],
+      "source_span_ids": [
+        "shiji-juan-108:span:baina-ia-mirror:p0073",
+        "shiji-juan-108:span:baina-ia-mirror:p0074"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "cf6666e802f4e493c727bd1cf10297359e84099d7a7c87b4b5e5ced01cf56ffd",
+    "volume_runtime_sha256": "5b7cd0ccc75a51287e27e7e3b532541bf3bed39e233eb730496a92ef9ff4df31"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-108:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "御史大夫韩安国者，梁成安人也，后徙睢阳。尝受韩子…",
+          "preview_traditional": "御史大夫韓安國者，梁成安人也，後徙睢陽。嘗受韓子…",
+          "title_simplified": "韩安国",
+          "title_traditional": "韓安國"
+        },
+        {
+          "chapter_id": "shiji-juan-108:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：余与壶遂定律暦，观韩长孺之义，壶遂之深…",
+          "preview_traditional": "太史公曰：余與壺遂定律暦，觀韓長孺之義，壺遂之深…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-108:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐述赞】",
+            "preview_traditional": "索隱述贊】",
+            "sentence_ids": [
+              "shiji-juan-108:sentence:0014"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "安国忠厚，初为梁将。因事坐法，免徒起相。死灰更然…",
+          "preview_traditional": "安國忠厚，初爲梁將。因事坐法，免徒起相。死灰更然…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "御史大夫韩安国者，梁成安人也，后徙睢阳。尝受韩子…",
+      "preview_traditional": "御史大夫韓安國者，梁成安人也，後徙睢陽。嘗受韓子…",
+      "volume_title_simplified": "韩长孺列传",
+      "volume_title_traditional": "韓長孺列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 108,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "韩长孺列传",
+    "title_traditional": "韓長孺列傳",
+    "volume_id": "shiji-juan-108",
+    "work_type": "biography"
+  }
+}

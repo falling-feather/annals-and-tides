@@ -1,0 +1,431 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-108:chapter:003",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-108:sentence:0014"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [],
+          "raw_ocr": "索隱述賛曰\n初為梁樂\n因事坐法\n",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 50,
+            "start": 34
+          },
+          "section_ids": [
+            "shiji-juan-108:chapter:003:section:commentary-migrated-001"
+          ],
+          "sentence_id": "shiji-juan-108:sentence:0014",
+          "simplified": "索隐述赞】",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-108:span:baina-ia-mirror:p0074"
+          ],
+          "traditional": "索隱述贊】",
+          "translation": "这里标出篇末的索隐赞语。"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "索隐述赞】",
+        "preview_traditional": "索隱述贊】",
+        "sentence_ids": [
+          "shiji-juan-108:sentence:0014"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-108:chapter:003:section:001",
+          "preview_simplified": "安国忠厚，初为梁将。因事坐法，免徒起相。死灰更然…",
+          "preview_traditional": "安國忠厚，初爲梁將。因事坐法，免徒起相。死灰更然…",
+          "sentence_ids": [
+            "shiji-juan-108:sentence:0015"
+          ],
+          "source_span_ids": [
+            "shiji-juan-108:span:baina-ia-mirror:p0074"
+          ],
+          "title_simplified": "述赞",
+          "title_traditional": "述贊"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-108:chapter:003:section:commentary-migrated-001",
+          "preview_simplified": "索隐述赞】",
+          "preview_traditional": "索隱述贊】",
+          "sentence_ids": [
+            "shiji-juan-108:sentence:0014"
+          ],
+          "source_span_ids": [
+            "shiji-juan-108:span:baina-ia-mirror:p0074"
+          ],
+          "title_simplified": "注文（迁移）",
+          "title_traditional": "注文（遷移）"
+        }
+      ],
+      "preview_simplified": "安国忠厚，初为梁将。因事坐法，免徒起相。死灰更然…",
+      "preview_traditional": "安國忠厚，初爲梁將。因事坐法，免徒起相。死灰更然…",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-108.json",
+        "sha256": "1a485b0463178ec51313265230881887c783a9405946bee320ee72eb831978c7"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [],
+      "human_status": "人类待检查",
+      "mention_ids": [],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "安国忠厚，初为梁将。因事坐法，免徒起相。死灰更然…",
+        "preview_traditional": "安國忠厚，初爲梁將。因事坐法，免徒起相。死灰更然…",
+        "section_id": "shiji-juan-108:chapter:003:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-108:sentence:0015"
+        ],
+        "source_span_ids": [
+          "shiji-juan-108:span:baina-ia-mirror:p0074"
+        ],
+        "title_simplified": "述赞",
+        "title_traditional": "述贊"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-108:sentence:0014"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-108:chapter:003:section:commentary-migrated-001",
+        "section_type": "注文",
+        "sentence_ids": [
+          "shiji-juan-108:sentence:0014"
+        ],
+        "source_span_ids": [
+          "shiji-juan-108:span:baina-ia-mirror:p0074"
+        ],
+        "title_simplified": "注文（迁移）",
+        "title_traditional": "注文（遷移）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [],
+        "raw_ocr": "索隱述賛曰\n初為梁樂\n因事坐法\n",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 50,
+          "start": 34
+        },
+        "section_ids": [
+          "shiji-juan-108:chapter:003:section:commentary-migrated-001"
+        ],
+        "sentence_id": "shiji-juan-108:sentence:0014",
+        "simplified": "索隐述赞】",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-108:span:baina-ia-mirror:p0074"
+        ],
+        "traditional": "索隱述贊】",
+        "translation": "这里标出篇末的索隐赞语。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "安國忠厚\n1\n生廣失防\n免徒起相\n死灭更然\n推賢見重\n雪泣悟主\n賄金胎謗\n臣節可亮",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 91,
+          "start": 50
+        },
+        "section_ids": [
+          "shiji-juan-108:chapter:003:section:001"
+        ],
+        "sentence_id": "shiji-juan-108:sentence:0015",
+        "simplified": "安国忠厚，初为梁将。因事坐法，免徒起相。死灰更然，生虏失防。推贤见重，贿金贻谤。雪泣悟主，臣节可亮。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-108:span:baina-ia-mirror:p0074"
+        ],
+        "traditional": "安國忠厚，初爲梁將。因事坐法，免徒起相。死灰更然，生虜失防。推賢見重，賄金貽謗。雪泣悟主，臣節可亮。",
+        "translation": "安国忠厚，起初做梁国将领。因事犯法，免罪后又起用为丞相。死灰重新复燃，活捉敌人却失去防备。推举贤人受到重视，却因贿金留下毁谤。痛哭使君主醒悟，臣子的节操足以彰明。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0074/page.webp",
+        "image_sha256": "f7d40c2fe035f153e7f5a6fd75efce9ba1eb089a1f446e2108590c323a66bc69",
+        "page_id": "shiji--baina-ia-mirror--a6a5dee6e710--p0074",
+        "raw_text_sha256": "b806bb3e9f551dbe07e0359472a76494f34116d57a89e119d0183d1218990d15",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0074/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:baina-ia-mirror:p0074",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0075/page.webp",
+        "image_sha256": "6d8a1aa94608db7c179bc2232acfff4afb69a295f75507780286107e6efc925e",
+        "page_id": "shiji--baina-ia-mirror--a6a5dee6e710--p0075",
+        "raw_text_sha256": "590012f63cef533d1ba79a72c87907f48297e833091700a34f7ad6489b6892af",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a6a5dee6e710/page-0075/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:baina-ia-mirror:p0075",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0161/page.webp",
+        "image_sha256": "01b5b09e0d36b2c12c95f3e08893bcd7131be5654b2194a55783153dd482cacd",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0161",
+        "raw_text_sha256": "f492778828b410f93013e5e72ab9724940269f54e15241b2470a6e14f2b25896",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0161/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0161",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0162/page.webp",
+        "image_sha256": "43368f3a091ac05b8caa0f308f444eb1155ad9423794dbd75fd97f305967aaff",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0162",
+        "raw_text_sha256": "efce55a8710fca2d78af05334501487569ed6c2dbe2ed10a47c9705417544068",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0162/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0162",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0163/page.webp",
+        "image_sha256": "442395852c7da159bdc043ed84fc80dde1a035554e01b30ff8336be61ec63075",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0163",
+        "raw_text_sha256": "644156bf2e6ba158d4e7deb93cb6053eab7964a17c3c254f00d9390636633b33",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0163/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0163",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0164/page.webp",
+        "image_sha256": "9bd84ab7946e6ccacc58e46e68fc6674db376ad694eefe01ecd03ecdb98e036d",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0164",
+        "raw_text_sha256": "06468b462d26dcc83717f97aee350beb91336d42930fd28cc35c48e55f5202d4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0164/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0164",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0165/page.webp",
+        "image_sha256": "dbc7990abdf1480c2383f61e8826dd974c85f1a49e80f4732c1ad29a5d2b3511",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0165",
+        "raw_text_sha256": "3349e81dc1175ec7e19ea9005f749da8eac2fe73cde57db283c86bb1ad75cbbf",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0165/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0165",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0166/page.webp",
+        "image_sha256": "44c089faedde20c6fb261321eadd26e2fdc310690474e552c41019187e830e44",
+        "page_id": "shiji--siku-quanshu-ia-zju--98ffe1562fe4--p0166",
+        "raw_text_sha256": "748492bd1d441bfd995c3b222ff2dabdde5a7af78c59d678d1fa5a53a98f18e4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/98ffe1562fe4/page-0166/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-108:span:siku-quanshu-ia-zju:p0166",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《韓長孺列傳》索隱述贊：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-108:chapter:003",
+  "chapter_sha256": "07bbcd1f9de53d811e38e71c30c2f139d672934bd00761e97f03e47085971ce7",
+  "entities": [],
+  "entity_candidates": [],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "cf6666e802f4e493c727bd1cf10297359e84099d7a7c87b4b5e5ced01cf56ffd",
+    "volume_runtime_sha256": "5b7cd0ccc75a51287e27e7e3b532541bf3bed39e233eb730496a92ef9ff4df31"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-108:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "御史大夫韩安国者，梁成安人也，后徙睢阳。尝受韩子…",
+          "preview_traditional": "御史大夫韓安國者，梁成安人也，後徙睢陽。嘗受韓子…",
+          "title_simplified": "韩安国",
+          "title_traditional": "韓安國"
+        },
+        {
+          "chapter_id": "shiji-juan-108:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：余与壶遂定律暦，观韩长孺之义，壶遂之深…",
+          "preview_traditional": "太史公曰：余與壺遂定律暦，觀韓長孺之義，壺遂之深…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-108:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐述赞】",
+            "preview_traditional": "索隱述贊】",
+            "sentence_ids": [
+              "shiji-juan-108:sentence:0014"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "安国忠厚，初为梁将。因事坐法，免徒起相。死灰更然…",
+          "preview_traditional": "安國忠厚，初爲梁將。因事坐法，免徒起相。死灰更然…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "御史大夫韩安国者，梁成安人也，后徙睢阳。尝受韩子…",
+      "preview_traditional": "御史大夫韓安國者，梁成安人也，後徙睢陽。嘗受韓子…",
+      "volume_title_simplified": "韩长孺列传",
+      "volume_title_traditional": "韓長孺列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 108,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "韩长孺列传",
+    "title_traditional": "韓長孺列傳",
+    "volume_id": "shiji-juan-108",
+    "work_type": "biography"
+  }
+}

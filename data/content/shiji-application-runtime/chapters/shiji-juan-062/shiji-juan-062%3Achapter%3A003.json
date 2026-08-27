@@ -1,0 +1,939 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-062:chapter:003",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-062:sentence:0060"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [],
+          "raw_ocr": "索隠述賛曰\n夷吾成霸平仲稱賢粟乃實廩\n豆不掩有\n轉禍為福危言獲全\n孔頼左社\n史忻鞭成禮而去\n人望存焉",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-062:chapter:003:section:praise-commentary"
+          ],
+          "sentence_id": "shiji-juan-062:sentence:0060",
+          "simplified": "《索隐》述赞曰：「夷吾成霸，平仲称贤，粟乃实廪，豆不掩肩；转祸为福，危言获全；孔赖左衽，史忻执鞭，成礼而去，人望存焉。」",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-062:span:0010"
+          ],
+          "traditional": "《索隱》述贊曰：「夷吾成霸，平仲稱賢，粟乃實廩，豆不掩肩；轉禍為福，危言獲全；孔賴左衽，史忻執鞭，成禮而去，人望存焉。」",
+          "translation": "《索隐》述赞说：“夷吾成就霸业，平仲以贤能著称；管仲使粮仓充实，晏子的祭器不以肉食遮过肩头，显出俭约；他们都能转祸为福，直言而得以保全。孔子因管仲而免于披发左衽，太史公欣慕晏子，愿为他执鞭。礼成后离去，人们对他的仰望长存。”"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "《索隐》述赞曰：「夷吾成霸，平仲称贤，粟乃实廪，…",
+        "preview_traditional": "《索隱》述贊曰：「夷吾成霸，平仲稱賢，粟乃實廩，…",
+        "sentence_ids": [
+          "shiji-juan-062:sentence:0060"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-062:chapter:003:section:taishi-main",
+          "preview_simplified": "太史公曰：「吾读管氏牧民、山高、乘马、轻重、九府…",
+          "preview_traditional": "太史公曰：「吾讀管氏牧民、山高、乘馬、輕重、九府…",
+          "sentence_ids": [
+            "shiji-juan-062:sentence:0049",
+            "shiji-juan-062:sentence:0050",
+            "shiji-juan-062:sentence:0051",
+            "shiji-juan-062:sentence:0052",
+            "shiji-juan-062:sentence:0053",
+            "shiji-juan-062:sentence:0054",
+            "shiji-juan-062:sentence:0055",
+            "shiji-juan-062:sentence:0056",
+            "shiji-juan-062:sentence:0057",
+            "shiji-juan-062:sentence:0058",
+            "shiji-juan-062:sentence:0059"
+          ],
+          "source_span_ids": [
+            "shiji-juan-062:span:0008",
+            "shiji-juan-062:span:0009"
+          ],
+          "title_simplified": "太史公论管晏",
+          "title_traditional": "太史公論管晏"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-062:chapter:003:section:praise-commentary",
+          "preview_simplified": "《索隐》述赞曰：「夷吾成霸，平仲称贤，粟乃实廪，…",
+          "preview_traditional": "《索隱》述贊曰：「夷吾成霸，平仲稱賢，粟乃實廩，…",
+          "sentence_ids": [
+            "shiji-juan-062:sentence:0060"
+          ],
+          "source_span_ids": [
+            "shiji-juan-062:span:0010"
+          ],
+          "title_simplified": "注文／索隐述赞",
+          "title_traditional": "注文／索隱述贊"
+        }
+      ],
+      "preview_simplified": "太史公曰：「吾读管氏牧民、山高、乘马、轻重、九府…",
+      "preview_traditional": "太史公曰：「吾讀管氏牧民、山高、乘馬、輕重、九府…",
+      "title_simplified": "太史公论与索隐述赞",
+      "title_traditional": "太史公論與索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-062.json",
+        "sha256": "bd33475c73833c8cc23003ab710d414cdad42c1e5cb9d755f74bb592a50c799d"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-03f54fabfb749e6b9883",
+        "keyword-person-19a5437699870e3bf0f5",
+        "keyword-person-66b5fce4ff748a1dfcc9",
+        "keyword-person-992224137f3f1bec8140",
+        "shiji-person-5bba51a3e7710bc0",
+        "shiji-person-604cc633dc4dd5b4"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-023a3f9566f161942638372c",
+        "mention-5ddc86fc2b23dca3c228a65c",
+        "mention-60c9c301f217fc1362dedbe4",
+        "mention-87cc11ee089167c18a740801",
+        "mention-9f9660e06d7b55630de4b5e7",
+        "mention-b213ced4c0826cf7c1a5893a",
+        "mention-b7216d6d8142805c0b506240",
+        "mention-bbfce66eff4b9767f5dfebcd",
+        "mention-f4cba6d594ad9eb091b3adc1"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：「吾读管氏牧民、山高、乘马、轻重、九府…",
+        "preview_traditional": "太史公曰：「吾讀管氏牧民、山高、乘馬、輕重、九府…",
+        "section_id": "shiji-juan-062:chapter:003:section:taishi-main",
+        "section_type": "body",
+        "sentence_ids": [
+          "shiji-juan-062:sentence:0049",
+          "shiji-juan-062:sentence:0050",
+          "shiji-juan-062:sentence:0051",
+          "shiji-juan-062:sentence:0052",
+          "shiji-juan-062:sentence:0053",
+          "shiji-juan-062:sentence:0054",
+          "shiji-juan-062:sentence:0055",
+          "shiji-juan-062:sentence:0056",
+          "shiji-juan-062:sentence:0057",
+          "shiji-juan-062:sentence:0058",
+          "shiji-juan-062:sentence:0059"
+        ],
+        "source_span_ids": [
+          "shiji-juan-062:span:0008",
+          "shiji-juan-062:span:0009"
+        ],
+        "title_simplified": "太史公论管晏",
+        "title_traditional": "太史公論管晏"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-062:sentence:0060"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-062:chapter:003:section:praise-commentary",
+        "section_type": "commentary",
+        "sentence_ids": [
+          "shiji-juan-062:sentence:0060"
+        ],
+        "source_span_ids": [
+          "shiji-juan-062:span:0010"
+        ],
+        "title_simplified": "注文／索隐述赞",
+        "title_traditional": "注文／索隱述贊"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-062-person-sima-qian",
+            "mention_id": "shiji-juan-062:sentence:0049-person-link-qian-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "太史公曰吾讀管氏牧民山高乗馬輕重九府\n管仲著書篇名九府盖錢之府藏其書論鑄錢之輕重故云",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0049",
+        "simplified": "太史公曰：「吾读管氏牧民、山高、乘马、轻重、九府，",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "traditional": "太史公曰：「吾讀管氏牧民、山高、乘馬、輕重、九府，",
+        "translation": "太史公说：“我读过《管子》的《牧民》《山高》《乘马》《轻重》《九府》；"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "及晏子春秋\n旧七略云管子十八篇在法家\n嬰所书\n言之也見其者書欲觀其行事故次其傳至\n江義司",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0050",
+        "simplified": "及晏子春秋，详哉其言之也。既见其著书，欲观其行事，故次其传。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "traditional": "及晏子春秋，詳哉其言之也。既見其著書，欲觀其行事，故次其傳。",
+        "translation": "以及《晏子春秋》，其中的言论真是详尽啊。既然见到他们写的书，想观察他们的行事，所以编次这篇列传。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "其書世多有之是以不論論其軼事\n管\n軼音逸\n仲世所謂賢臣然孔子小之豈以為周道衰微",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0051",
+        "simplified": "至其书，世多有之，是以不论；论其轶事。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "traditional": "至其書，世多有之，是以不論；論其軼事。",
+        "translation": "至于这些书，世上大多已有流传，所以不再论述，只论他们的轶事。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-062-person-guan-zhong",
+            "mention_id": "shiji-juan-062:sentence:0052-person-link-zhong-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "管仲"
+          },
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-062-person-confucius",
+            "mention_id": "shiji-juan-062:sentence:0052-person-link-confucius-0009",
+            "start": 9,
+            "status": "candidate",
+            "surface": "孔子"
+          }
+        ],
+        "raw_ocr": "仲世所謂賢臣然孔子小之豈以為周道衰微\n管晏傳\n---\n正義曰言管\n桓公賢而不勉之至王乃稱覇哉\n仲世所謂賢",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0052",
+        "simplified": "管仲世所谓贤臣，然孔子小之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "traditional": "管仲世所謂賢臣，然孔子小之。",
+        "translation": "管仲是世人所说的贤臣，然而孔子却轻视他。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-062-person-qi-huan-gong",
+            "mention_id": "shiji-juan-062:sentence:0053-person-link-gong-0008",
+            "start": 8,
+            "status": "candidate",
+            "surface": "桓公"
+          }
+        ],
+        "raw_ocr": "仲世所謂賢臣然孔子小之豈以為周道衰微\n管晏傳\n---\n桓公賢而不勉之至王乃稱覇哉\n仲世所謂賢\n姬子所以小之者盖以為周道衰桓公賢主管仲何不勤",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0053",
+        "simplified": "岂以为周道衰微，桓公既贤而不勉之至王，乃称霸哉？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "traditional": "豈以為周道衰微，桓公既賢而不勉之至王，乃稱霸哉？",
+        "translation": "难道是因为周道衰微，桓公既然贤明，管仲却不勉励他成就王业，竟只让他称霸吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "姬子所以小之者盖以為周道衰桓公賢主管仲何不勤\n仲為此\n親也\n家之令君臣百姓相親者是管之能也\n為無勇者邪至其謙說犯君之顏此所謂進思\n盡忠退思補過者哉假令晏子而在余雖為之",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0054",
+        "simplified": "语曰：「将顺其美，匡救其恶，故上下能相亲也。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0009"
+        ],
+        "traditional": "語曰：「將順其美，匡救其惡，故上下能相親也。」",
+        "translation": "古语说：“顺着对方的美善，匡正、补救他的过失，所以上下才能相互亲近。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-062-person-guan-zhong",
+            "mention_id": "shiji-juan-062:sentence:0055-person-link-zhong-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "管仲"
+          }
+        ],
+        "raw_ocr": "姬子所以小之者盖以為周道衰桓公賢主管仲何不勤\n仲為此\n親也\n家之令君臣百姓相親者是管之能也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0055",
+        "simplified": "岂管仲之谓乎？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0009"
+        ],
+        "traditional": "豈管仲之謂乎？",
+        "translation": "难道说的就是管仲吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0056-person-link-ying-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "晏子"
+          },
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-062-person-qi-zhuang-gong",
+            "mention_id": "shiji-juan-062:sentence:0056-person-link-gong-0004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "莊公"
+          }
+        ],
+        "raw_ocr": "為無勇者邪至其謙說犯君之顏此所謂進思\n盡忠退思補過者哉假令晏子而在余雖為之\n索曰太史公之美慕仰企坪仲之行",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0056",
+        "simplified": "方晏子伏庄公尸，哭之成礼，然后去。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0009"
+        ],
+        "traditional": "方晏子伏莊公尸，哭之成禮，然後去。",
+        "translation": "晏子曾伏在庄公尸体上，按礼哭吊，然后才离去。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "為無勇者邪至其謙說犯君之顏此所謂進思\n盡忠退思補過者哉假令晏子而在余雖為之\n索曰太史公之美慕仰企坪仲之行",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0057",
+        "simplified": "岂所谓见义不为无勇者邪？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0009"
+        ],
+        "traditional": "豈所謂見義不為無勇者邪？",
+        "translation": "这难道就是所说的见到义而不去做便是没有勇气吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "為無勇者邪至其謙說犯君之顏此所謂進思\n盡忠退思補過者哉假令晏子而在余雖為之\n索曰太史公之美慕仰企坪仲之行\n鞭所忻慕焉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0058",
+        "simplified": "至其谏说犯君之颜，此所谓进思尽忠，退思补过者哉！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0009"
+        ],
+        "traditional": "至其諫說犯君之顏，此所謂進思盡忠，退思補過者哉！",
+        "translation": "等到他进谏劝说，触犯君王的威严，这不正是所说的“在朝廷便思竭尽忠诚，退居便思弥补过失”吗！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-062-person-yan-ying",
+            "mention_id": "shiji-juan-062:sentence:0059-person-link-ying-0002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "晏子"
+          }
+        ],
+        "raw_ocr": "假令晏生在世已雖與之為僕讓爲之\n灘亦所所慕其好賢樂如此\n腎哉良史可以示人臣之戒也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:taishi-main"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0059",
+        "simplified": "假令晏子而在，余虽为之执鞭，所忻慕焉。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0009"
+        ],
+        "traditional": "假令晏子而在，余雖為之執鞭，所忻慕焉。",
+        "translation": "假如晏子还活着，我即使替他执鞭赶车，也是心中欣慕的。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [],
+        "raw_ocr": "索隠述賛曰\n夷吾成霸平仲稱賢粟乃實廩\n豆不掩有\n轉禍為福危言獲全\n孔頼左社\n史忻鞭成禮而去\n人望存焉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-062:chapter:003:section:praise-commentary"
+        ],
+        "sentence_id": "shiji-juan-062:sentence:0060",
+        "simplified": "《索隐》述赞曰：「夷吾成霸，平仲称贤，粟乃实廪，豆不掩肩；转祸为福，危言获全；孔赖左衽，史忻执鞭，成礼而去，人望存焉。」",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-062:span:0010"
+        ],
+        "traditional": "《索隱》述贊曰：「夷吾成霸，平仲稱賢，粟乃實廩，豆不掩肩；轉禍為福，危言獲全；孔賴左衽，史忻執鞭，成禮而去，人望存焉。」",
+        "translation": "《索隐》述赞说：“夷吾成就霸业，平仲以贤能著称；管仲使粮仓充实，晏子的祭器不以肉食遮过肩头，显出俭约；他们都能转祸为福，直言而得以保全。孔子因管仲而免于披发左衽，太史公欣慕晏子，愿为他执鞭。礼成后离去，人们对他的仰望长存。”"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0031/page.webp",
+        "image_sha256": "63ef6125dbb1e8f82cecec773016cb9028d14e6e6d741223394015a2d900a1f4",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0031",
+        "raw_text_sha256": "1637ce10428b8af5708e166a246c774b07e5cc48fe5e84fe4b5d444ebda035ea",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0031/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-062:span:0008",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0032/page.webp",
+        "image_sha256": "b81032bc7d6ffa92035dc035bb1faa27524f6c2ce6ec497045393f7ec4d7f401",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0032",
+        "raw_text_sha256": "e7f9a8a878fb2982b2b64537cbb87e861ca08032854261bc77242a74f5ac2432",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0032/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-062:span:0009",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0033/page.webp",
+        "image_sha256": "7fa8feda8c136225f56c990086738f1e9f6ee29a172195eb73622dfd0df2cc77",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0033",
+        "raw_text_sha256": "ca8d20ce9b5cef7354b061af3a1801808ca88c0f30bd76fd7c6aaac9b1e0d469",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/ce8fddd23d1b/page-0033/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-062:span:0010",
+        "version_id": "baina-ia-mirror"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "太史公论管仲、晏子及卷尾述赞",
+    "title_simplified": "太史公论与索隐述赞",
+    "title_traditional": "太史公論與索隱述贊"
+  },
+  "chapter_id": "shiji-juan-062:chapter:003",
+  "chapter_sha256": "a89c4d6dc152c50cccd9379dcb8aa36d2b1e702a0e7e69ef0d2d1243cbc3386f",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-03f54fabfb749e6b9883",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0008",
+        "volume-input-062-f1de2dc5757defd7"
+      ],
+      "summary": "依据冻结《史记》卷62实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-19a5437699870e3bf0f5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孔子",
+      "source_ref_count": 144,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0013",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0014",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "shiji--baina-ia-mirror--ddb01f191323--p0002"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-66b5fce4ff748a1dfcc9",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "夷吾",
+      "source_ref_count": 8,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0001",
+        "shiji-juan-062:span:0010",
+        "shiji-span-031-baina-ia-mirror-b563f97b48f6fea7",
+        "shiji-span-031-siku-quanshu-ia-zju-929f395c409fb8cf",
+        "volume-input-014-edf9d05b8b901b64",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-062-f1de2dc5757defd7",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷14实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-992224137f3f1bec8140",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "管仲",
+      "source_ref_count": 20,
+      "source_ref_ids": [
+        "shiji-juan-062:span:0001",
+        "shiji-juan-062:span:0002",
+        "shiji-juan-062:span:0003",
+        "shiji-juan-062:span:0004",
+        "shiji-juan-062:span:0005",
+        "shiji-juan-062:span:0008",
+        "shiji-juan-062:span:0009",
+        "shiji-span-032-baina-ia-mirror-19cc8c025f7e821c"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-5bba51a3e7710bc0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "桓公",
+      "source_ref_count": 23,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--9ba293f70a47--p0167",
+        "shiji-juan-046-primary-shiji-baina-ia-mirror-9ba293f70a47-p0166",
+        "shiji-juan-046-primary-shiji-baina-ia-mirror-9ba293f70a47-p0167",
+        "shiji-juan-062:span:0001",
+        "shiji-juan-062:span:0004",
+        "shiji-juan-062:span:0008",
+        "shiji-juan-062:span:0009",
+        "shiji-span-032-baina-ia-mirror-339805c54172dea8"
+      ],
+      "summary": "依据冻结《史记》卷32实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-604cc633dc4dd5b4",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "晏子",
+      "source_ref_count": 14,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--9ba293f70a47--p0157",
+        "shiji--baina-ia-mirror--9ba293f70a47--p0158",
+        "shiji-juan-046-primary-shiji-baina-ia-mirror-9ba293f70a47-p0157",
+        "shiji-juan-046-primary-shiji-baina-ia-mirror-9ba293f70a47-p0158",
+        "shiji-juan-062:span:0005",
+        "shiji-juan-062:span:0006",
+        "shiji-juan-062:span:0007",
+        "shiji-juan-062:span:0008"
+      ],
+      "summary": "依据冻结《史记》卷32实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [
+        "夷吾",
+        "管仲",
+        "管仲夷吾"
+      ],
+      "candidate_id": "shiji-juan-062-person-guan-zhong",
+      "entity_id": "shiji-juan-062-person-guan-zhong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0001"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0002",
+      "status": "candidate",
+      "surface": "管仲",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "公子小白",
+        "小白",
+        "桓公",
+        "齊桓公"
+      ],
+      "candidate_id": "shiji-juan-062-person-qi-huan-gong",
+      "entity_id": "shiji-juan-062-person-qi-huan-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0001"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0005",
+      "status": "candidate",
+      "surface": "公子小白",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "嬰",
+        "平仲",
+        "晏子",
+        "晏平仲嬰"
+      ],
+      "candidate_id": "shiji-juan-062-person-yan-ying",
+      "entity_id": "shiji-juan-062-person-yan-ying",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0005"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0028",
+      "status": "candidate",
+      "surface": "晏平仲嬰",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "莊公",
+        "齊莊公"
+      ],
+      "candidate_id": "shiji-juan-062-person-qi-zhuang-gong",
+      "entity_id": "shiji-juan-062-person-qi-zhuang-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0005"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0029",
+      "status": "candidate",
+      "surface": "莊公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "司馬遷",
+        "太史公"
+      ],
+      "candidate_id": "shiji-juan-062-person-sima-qian",
+      "entity_id": "shiji-juan-062-person-sima-qian",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0049",
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "仲尼",
+        "夫子",
+        "孔子"
+      ],
+      "candidate_id": "shiji-juan-062-person-confucius",
+      "entity_id": "shiji-juan-062-person-confucius",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-062-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-062:span:0008"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷062"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-062:sentence:0052",
+      "status": "candidate",
+      "surface": "孔子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "70b415111455168642efd8027f596bbc2b9345938c0389c7d6f90d94ef5f8aaf",
+    "volume_runtime_sha256": "92093c4a14980e971f435bc7ccf3e088876f31b314b4dde208584bf918e6a802"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-062:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "管晏列传第二",
+          "preview_traditional": "管晏列傳第二",
+          "title_simplified": "管仲列传：鲍叔知贤与相齐政术",
+          "title_traditional": "管仲列傳：鮑叔知賢與相齊政術"
+        },
+        {
+          "chapter_id": "shiji-juan-062:chapter:002",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《索隐》曰：《晏子春秋》云：晏子之晋，至中牟，睹…",
+            "preview_traditional": "《索隱》曰：《晏子春秋》云：晏子之晉，至中牟，睹…",
+            "sentence_ids": [
+              "shiji-juan-062:sentence:0034"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "晏平仲婴者，莱之夷维人也。",
+          "preview_traditional": "晏平仲嬰者，萊之夷維人也。",
+          "title_simplified": "晏子列传：节俭力行与知己",
+          "title_traditional": "晏子列傳：節儉力行與知己"
+        },
+        {
+          "chapter_id": "shiji-juan-062:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《索隐》述赞曰：「夷吾成霸，平仲称贤，粟乃实廪，…",
+            "preview_traditional": "《索隱》述贊曰：「夷吾成霸，平仲稱賢，粟乃實廩，…",
+            "sentence_ids": [
+              "shiji-juan-062:sentence:0060"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：「吾读管氏牧民、山高、乘马、轻重、九府…",
+          "preview_traditional": "太史公曰：「吾讀管氏牧民、山高、乘馬、輕重、九府…",
+          "title_simplified": "太史公论与索隐述赞",
+          "title_traditional": "太史公論與索隱述贊"
+        }
+      ],
+      "preview_simplified": "管晏列传第二",
+      "preview_traditional": "管晏列傳第二",
+      "volume_title_simplified": "管晏列传第二",
+      "volume_title_traditional": "管晏列傳第二"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 62,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "管晏列传第二",
+    "title_traditional": "管晏列傳第二",
+    "volume_id": "shiji-juan-062",
+    "work_type": "biography"
+  }
+}

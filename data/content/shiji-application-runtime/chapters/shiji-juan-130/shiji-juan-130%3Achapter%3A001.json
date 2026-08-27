@@ -1,0 +1,1735 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-130:chapter:001",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-130:chapter:001:section:001",
+          "preview_simplified": "昔在颛顼，命南正重以司天，北正黎以司地。唐虞之际…",
+          "preview_traditional": "昔在顓頊，命南正重以司天，北正黎以司地。唐虞之際…",
+          "sentence_ids": [
+            "shiji-juan-130:sentence:0001"
+          ],
+          "source_span_ids": [
+            "shiji-juan-130:span:baina-ia-mirror:p0117",
+            "shiji-juan-130:span:baina-ia-mirror:p0118"
+          ],
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-130:chapter:001:section:body-overview",
+          "preview_simplified": "自司马氏去周适晋，分散，或在卫，或在赵，或在秦。",
+          "preview_traditional": "自司馬氏去周適晉，分散，或在衛，或在趙，或在秦。",
+          "sentence_ids": [
+            "shiji-juan-130:sentence:0002-split-01",
+            "shiji-juan-130:sentence:0002-split-02",
+            "shiji-juan-130:sentence:0002-split-03",
+            "shiji-juan-130:sentence:0002-split-04",
+            "shiji-juan-130:sentence:0002-split-05",
+            "shiji-juan-130:sentence:0002-split-06",
+            "shiji-juan-130:sentence:0002-split-07",
+            "shiji-juan-130:sentence:0002-split-08",
+            "shiji-juan-130:sentence:0002-split-09",
+            "shiji-juan-130:sentence:0002-split-10",
+            "shiji-juan-130:sentence:0002-split-11",
+            "shiji-juan-130:sentence:0002-split-12",
+            "shiji-juan-130:sentence:0002-split-13",
+            "shiji-juan-130:sentence:0002-split-14"
+          ],
+          "source_span_ids": [
+            "shiji-juan-130:span:baina-ia-mirror:p0117",
+            "shiji-juan-130:span:baina-ia-mirror:p0118"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "昔在颛顼，命南正重以司天，北正黎以司地。唐虞之际…",
+      "preview_traditional": "昔在顓頊，命南正重以司天，北正黎以司地。唐虞之際…",
+      "title_simplified": "太史公自序",
+      "title_traditional": "太史公自序"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-130.json",
+        "sha256": "17e598a989e3a4e273c3dd253cb469ad7a71797f8b846333f2b2eec9e6a7e587"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-a245a383d67d06817acf",
+        "keyword-place-015380448ea877187541",
+        "keyword-place-02a8abaac7e8dad382a8",
+        "keyword-place-71c02a1d00e6578a2cec",
+        "keyword-place-eff15aafb0644ea400af",
+        "shiji-office-dafu",
+        "shiji-person-64809253ca9ab62b"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0eb067aa4ca030d165664534",
+        "mention-30d7f72ec1b4fcba9286d659",
+        "mention-4931d212e63dcc671f08fe93",
+        "mention-69217d14bb12d4eeb1b09711",
+        "mention-6b855484ba439a08c4308f16",
+        "mention-79301e341dd90cf8417462c4",
+        "mention-7ebac854517530a2fbbe5b73",
+        "mention-b5a869f8d2f480f118a8bc1b",
+        "mention-c9f56e5455e779a7f8177116",
+        "mention-e32fadf56ee9f32bd140476b",
+        "mention-efea2765344823d2a9c09749",
+        "mention-f18dab50a3813282737ee681",
+        "mention-f5e4173ee1326bd0ed9a6c08"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "昔在颛顼，命南正重以司天，北正黎以司地。唐虞之际…",
+        "preview_traditional": "昔在顓頊，命南正重以司天，北正黎以司地。唐虞之際…",
+        "section_id": "shiji-juan-130:chapter:001:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-130:sentence:0001"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "title_simplified": "序",
+        "title_traditional": "序"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "自司马氏去周适晋，分散，或在卫，或在赵，或在秦。",
+        "preview_traditional": "自司馬氏去周適晉，分散，或在衛，或在趙，或在秦。",
+        "section_id": "shiji-juan-130:chapter:001:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-130:sentence:0002-split-01",
+          "shiji-juan-130:sentence:0002-split-02",
+          "shiji-juan-130:sentence:0002-split-03",
+          "shiji-juan-130:sentence:0002-split-04",
+          "shiji-juan-130:sentence:0002-split-05",
+          "shiji-juan-130:sentence:0002-split-06",
+          "shiji-juan-130:sentence:0002-split-07",
+          "shiji-juan-130:sentence:0002-split-08",
+          "shiji-juan-130:sentence:0002-split-09",
+          "shiji-juan-130:sentence:0002-split-10",
+          "shiji-juan-130:sentence:0002-split-11",
+          "shiji-juan-130:sentence:0002-split-12",
+          "shiji-juan-130:sentence:0002-split-13",
+          "shiji-juan-130:sentence:0002-split-14"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 105,
+            "entity_id": "shiji-juan-130:entity:0001",
+            "mention_id": "shiji-juan-130:sentence:0001:mention:001",
+            "start": 104,
+            "status": "candidate",
+            "surface": "秦"
+          }
+        ],
+        "raw_ocr": "在崩项命南正重以司天北正黎以司地園\n張晏云南方陽也火水配也水為陰故命南方正重司天\n唐\n大光照四海又幽通賦云黎淳耀高辛則火正為是也\n之際紹重称之後使復典之至千夏商故重\n應劭\n黎民世序天地其在周程伯休甫其後也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 121,
+          "start": 19
+        },
+        "section_ids": [
+          "shiji-juan-130:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-130:sentence:0001",
+        "simplified": "昔在颛顼，命南正重以司天，北正黎以司地。唐虞之际，绍重黎之后，使复典之，至于夏商，故重黎氏世序天地。其在周，程伯休甫其后也。当周宣王时，失其守而为司马氏。司马氏世典周史。惠襄之闲，司马氏去周适晋。晋中军随会奔秦，而司马氏入少梁。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117"
+        ],
+        "traditional": "昔在顓頊，命南正重以司天，北正黎以司地。唐虞之際，紹重黎之後，使復典之，至于夏商，故重黎氏世序天地。其在周，程伯休甫其後也。當周宣王時，失其守而為司馬氏。司馬氏世典周史。惠襄之閒，司馬氏去周適晉。晉中軍隨會奔秦，而司馬氏入少梁。",
+        "translation": "从前颛顼（ｚｈｕāｎ ｘū 专须）统治天下时，任命南正重掌管天文，北正黎掌管地理。唐虞之际，又让重、黎的后代继续掌管天文、地理，直到夏商时期，所以，重黎氏世代掌管天文地理。周朝时候，程林休甫就是他们的后裔。当周宣王时，重黎氏因失去官守而成为司马氏。司马氏世代掌管周史。周惠王和周襄王统治时期，司马迁离开周都，到了晋国。后来，晋国中军元帅随会逃奔秦国，司马氏也迁居少梁。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-130:entity:0002",
+            "mention_id": "shiji-juan-130:sentence:0002-split-01-person-link-0015",
+            "start": 18,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 23,
+            "entity_id": "shiji-juan-130:entity:0001",
+            "mention_id": "shiji-juan-130:sentence:0002-split-01-person-link-0018",
+            "start": 22,
+            "status": "candidate",
+            "surface": "秦"
+          }
+        ],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-01",
+        "simplified": "自司马氏去周适晋，分散，或在卫，或在赵，或在秦。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "自司馬氏去周適晉，分散，或在衛，或在趙，或在秦。",
+        "translation": "自从司马氏离周到晋之后，族人分散各地，有的在卫国，有的在赵国，有的在秦国。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-02",
+        "simplified": "其在卫者，相中山。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "其在衛者，相中山。",
+        "translation": "在卫国的，做了中山国的相。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-130:entity:0002",
+            "mention_id": "shiji-juan-130:sentence:0002-split-03-person-link-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "趙"
+          }
+        ],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-03",
+        "simplified": "在赵者，以传剑论显，蒯聩其后也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "在趙者，以傳劍論顯，蒯聵其後也。",
+        "translation": "在赵国的，以传授剑术理论而显扬于世，蒯聩（ｋｕǎｉ ｋｕì 愧）就是他们的后代。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-130:entity:0001",
+            "mention_id": "shiji-juan-130:sentence:0002-split-04-person-link-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "秦"
+          }
+        ],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-04",
+        "simplified": "在秦者名错，与张仪争论，于是惠王使错将伐蜀，遂拔，因而守之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "在秦者名錯，與張儀爭論，於是惠王使錯將伐蜀，遂拔，因而守之。",
+        "translation": "在秦国的名叫司马错，曾与张仪发生争论，于是秦惠王派司马错率军攻打蜀国，攻取后，又让他做了蜀地郡守。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-05",
+        "simplified": "错孙靳，事武安君白起。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "錯孫靳，事武安君白起。",
+        "translation": "司马错之孙司马靳，奉事武安君白起。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-06",
+        "simplified": "而少梁更名曰夏阳。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "而少梁更名曰夏陽。",
+        "translation": "而少梁已更名为夏阳。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-07",
+        "simplified": "靳与武安君阬赵长平军，还而与之俱赐死杜邮，葬于华池。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "靳與武安君阬趙長平軍，還而與之俱賜死杜郵，葬於華池。",
+        "translation": "司马靳与武安君坑杀赵国长平军，回来后与武安君一起被赐死于杜邮，埋葬在华池。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-130:entity:0001",
+            "mention_id": "shiji-juan-130:sentence:0002-split-08-person-link-0005",
+            "start": 6,
+            "status": "candidate",
+            "surface": "秦"
+          }
+        ],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-08",
+        "simplified": "靳孙昌，昌为秦主铁官，当始皇之时。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "靳孫昌，昌為秦主鐵官，當始皇之時。",
+        "translation": "司马靳之孙司马昌，是秦国主管冶铸铁器的官员，生活在秦始皇时代。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-09",
+        "simplified": "蒯聩玄孙卬为武信君将而徇朝歌。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "蒯聵玄孫卬為武信君將而徇朝歌。",
+        "translation": "蒯聩玄孙司马卬（áｎｇ 昂），曾为武安君部将并带兵攻占朝歌。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-130:entity:0003",
+            "mention_id": "shiji-juan-130:sentence:0002-split-10-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "諸侯"
+          }
+        ],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-10",
+        "simplified": "诸侯之相王，王卬于殷。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "諸侯之相王，王卬於殷。",
+        "translation": "诸侯争相为王时，司马卬在殷地称王。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 1,
+            "entity_id": "shiji-juan-130:entity:0004",
+            "mention_id": "shiji-juan-130:sentence:0002-split-11-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "漢"
+          },
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-130:entity:0005",
+            "mention_id": "shiji-juan-130:sentence:0002-split-11-person-link-0003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-130:entity:0004",
+            "mention_id": "shiji-juan-130:sentence:0002-split-11-person-link-0006",
+            "start": 7,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-11",
+        "simplified": "汉之伐楚，卬归汉，以其地为河内郡。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "漢之伐楚，卬歸漢，以其地為河內郡。",
+        "translation": "汉王刘邦攻打楚霸王项羽之际，司马卬归降汉王，汉以殷地为河内郡。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-130:entity:0004",
+            "mention_id": "shiji-juan-130:sentence:0002-split-12-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-12",
+        "simplified": "昌生无泽，无泽为汉市长。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "昌生無澤，無澤為漢市長。",
+        "translation": "司马昌生司马无泽，司马无泽担任汉朝市长之职。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-130:entity:0006",
+            "mention_id": "shiji-juan-130:sentence:0002-split-13-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-13",
+        "simplified": "无泽生喜，喜为五大夫，卒，皆葬高门。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "無澤生喜，喜為五大夫，卒，皆葬高門。",
+        "translation": "无泽生司马喜，司马喜封爵五大夫，死后都埋葬在高门。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-130:entity:0007",
+            "mention_id": "shiji-juan-130:sentence:0002-split-14-person-link-0005",
+            "start": 6,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "自司馬氏去周適晉分散或在\n二里是時蜀晉\n及司馬氏系本名凱\n正義曰何法盛晉書及晋王司\n在趙者\n中山\n馬無忌司馬氏孫本皆云名凱\n名也\n以傳翅論顯",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 135
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-130:sentence:0002-split-14",
+        "simplified": "喜生谈，谈为太史公。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-130:span:baina-ia-mirror:p0117",
+          "shiji-juan-130:span:baina-ia-mirror:p0118"
+        ],
+        "traditional": "喜生談，談為太史公。",
+        "translation": "司马喜生司马谈，司马谈做了太史公。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0117/page.webp",
+        "image_sha256": "9d350aa1109bae248ab835d502c533075177c0ed0a1f245a735bc430dd970265",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0117",
+        "raw_text_sha256": "7b9614f48e620478e24903125e2ba1cb1f5ab3acf5573837b0b69d358bfe5ce2",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0117/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:baina-ia-mirror:p0117",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0118/page.webp",
+        "image_sha256": "69f16be4567c54fdd63e711febc34d4eb065a7652b95ca327ad2041f288b4404",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0118",
+        "raw_text_sha256": "4b23a482e2914184caa23cd49b7fd06fbf2ceaffc73a9465ce494e5dea27b705",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0118/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:baina-ia-mirror:p0118",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0003/page.webp",
+        "image_sha256": "c722e24b78045b38396515b5d211f5b0d73e5f96c624ece85486f1f1c454954f",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0003",
+        "raw_text_sha256": "8b499be8fcb6a8e0807b11bbfd7359fd1e801df65181115fd378908162ca7ec8",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0003/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0003",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0004/page.webp",
+        "image_sha256": "5422e34c497d35dd68cd96889b645d87869ddda3f4e5b214f623c4b85875d507",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0004",
+        "raw_text_sha256": "865bc04306fa646075c33146a9ba5baa1bc0a30c07b02abbbdcce5ddbde68388",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0004/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0004",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0005/page.webp",
+        "image_sha256": "ad49fad473d10ba06d29da7087a19723b13a9e14f66eb7ee1361002f225c9734",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0005",
+        "raw_text_sha256": "42c1fd013d7fedacd8e3ab018afae946b4775c45d2b623a2c4009cd416574c61",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0005/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0005",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0006/page.webp",
+        "image_sha256": "0311794c404eb551ba2328ab08d13e22b1b78c8413ba625e461a0c22ba55df14",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0006",
+        "raw_text_sha256": "7548979b4454025548c1533002342606a89cc88f7c1d4a3a3f59cbc39789aac4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0006/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0006",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0007/page.webp",
+        "image_sha256": "179f7215d4a5c9bc8bcea86d6053c0e8e7a0760eb7203856dd2ef26a06422336",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0007",
+        "raw_text_sha256": "9794584531cb28b60e4d8e476b2b60f0f8ebeefd9194d2e019049060d967c6d4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0007/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0007",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0008/page.webp",
+        "image_sha256": "984d25f25d907700d7298614c24a12c7b4e8141a7d3cc4ad53e7f52ab02c9274",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0008",
+        "raw_text_sha256": "c6847d2a79d1090a7ead22d87c37392293f2d48aea638faa527d0550e0e7de9c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0008/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0008",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0009/page.webp",
+        "image_sha256": "99672a1d331fc9fc1fa0cfff3aa3c74155c1f8692235287f81509284cb53fa4a",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0009",
+        "raw_text_sha256": "db0eb2f06855447fedd0c9882b37f2b80aa41de7962deefcbd095cbbe9cf3d9f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0009/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0009",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0010/page.webp",
+        "image_sha256": "d53a86790bf4177c75b2112b177d59840ce8932d62577f3c0e86471536b255c6",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0010",
+        "raw_text_sha256": "912b030f9ccce2e33a6ecb4d46809a2c59336268c0ed4a5bbd276f80bb9cfa77",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0010/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0010",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0011/page.webp",
+        "image_sha256": "fa626c6d1d45f9e912523777674f04180e980a5c8d078f123025b23d29ea4877",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0011",
+        "raw_text_sha256": "01fc1c8b3386ed7025c333ec2c751814902d88a0227a119a4e16888b0a3bebec",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0011/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0011",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0012/page.webp",
+        "image_sha256": "97f130f164ab004b35a2308ce5aa9af7639fbcbc28c722b75319492b5ee16f63",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0012",
+        "raw_text_sha256": "103b64e7e57e5b70020f2d446411fb99d26e6b629dc17fa82770bf866fbe9d6d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0012/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0012",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0013/page.webp",
+        "image_sha256": "20a2ebee54117ed2b1e618786763f074259775ba1a5d3fc0866fda148e19eec1",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0013",
+        "raw_text_sha256": "9d3f6eec437adb96b97cc42e0990a08ef6a81e746eda406605e70c55a00046e1",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0013/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0013",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0014/page.webp",
+        "image_sha256": "9920ef30be3a2df9e67f2643038092668c8b1d50b3f6304c758c2eaadf865d82",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0014",
+        "raw_text_sha256": "ff9bacf062eb795c980b3c5f27c65ec0f422f7c0e17e409219ca9ad95902cf81",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0014/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0014",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0015/page.webp",
+        "image_sha256": "4500f85577d11b1ea93d318c7199c2920f74236e7cc33a9f03e122ae6c7d3990",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0015",
+        "raw_text_sha256": "75b79089808261c2ec239213f720547b698c514e7024beff25748351ad651363",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0015/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0015",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0016/page.webp",
+        "image_sha256": "f22bee3f1cac214cc71dbea3b89fb190a06c1ac6d16b752d53982af20b20070d",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0016",
+        "raw_text_sha256": "19fc85e709fadd2d6e803fb686d549048488176726ef5e3b96a09e17d4f0269b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0016/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0016",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0017/page.webp",
+        "image_sha256": "11a499c8904000c71956c40d4f211d4f710b93de794fce12b26c8b0177cbe5a2",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0017",
+        "raw_text_sha256": "3fe0bfeafc0b685cbddd3a3267417a0f87aa613c6155a47283097e30fd6fc0ac",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0017/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0017",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0018/page.webp",
+        "image_sha256": "3d75f2ba9eb35d978e417a0fbe8c7aa13cfc67ac20c35f8892cb2a5c22a1799a",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0018",
+        "raw_text_sha256": "e7736b1283c4e608a9c576ce1aa63671766872717e9d16a534a483d72c05418e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0018/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0018",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0019/page.webp",
+        "image_sha256": "706e4bf78a77f5e860f6ea60ebc02997af4aed6f588fcb57e58446f1211b19e2",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0019",
+        "raw_text_sha256": "75e5802f77d3a1d8ae6078ea1f1fe1f161038472f7d172b46b796214306ad3d4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0019/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0019",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0020/page.webp",
+        "image_sha256": "800ad7b7b2c27d1e1519e4ff3da417c51e059a39b8c3d45ee32d972d542c97d6",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0020",
+        "raw_text_sha256": "7506db16ed6e5c89217f263033b98849f4e972305fabd69140e132197c68a652",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0020/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0020",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0021/page.webp",
+        "image_sha256": "0d44abde26f7b27a08010dd8d75f4a8333ac1378a661dd4aff60ceb147297735",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0021",
+        "raw_text_sha256": "56504ef917bde7cb2adf5ca8bdb0fa8801d4edbb434ca91a57f23f21c2ca7fdc",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0021/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0021",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0022/page.webp",
+        "image_sha256": "68e9e879aabd0f7d76fe10b280e4a78c61ef99f3dd48c9c2d34947863ea0a2a4",
+        "page_id": "shiji--siku-quanshu-ia-zju--ee78626852ee--p0022",
+        "raw_text_sha256": "ed6caa19ad0900c5980726d02148db3c972b653efc5a479386c5729c0422efad",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/ee78626852ee/page-0022/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-130:span:siku-quanshu-ia-zju:p0022",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《太史公自序》太史公自序：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "太史公自序",
+    "title_traditional": "太史公自序"
+  },
+  "chapter_id": "shiji-juan-130:chapter:001",
+  "chapter_sha256": "232736d226efe152d81ace308e31ae351da2c41cb105444a33efb7365a2cd258",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a245a383d67d06817acf",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 37,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0118",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0119",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0126",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0127",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0128",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0129",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0130",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0131"
+      ],
+      "summary": "依据冻结《史记》卷130实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-015380448ea877187541",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "秦",
+      "source_ref_count": 552,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0034",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0035",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0036",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-02a8abaac7e8dad382a8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙",
+      "source_ref_count": 441,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-dafu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "大夫",
+      "source_ref_count": 489,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-64809253ca9ab62b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "諸侯",
+      "source_ref_count": 523,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0015",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0016",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0030",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0031",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0032"
+      ],
+      "summary": "依据冻结《史记》卷32实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-130:entity:0001",
+      "mention_count": 32,
+      "mention_ids": [
+        "shiji-juan-130:sentence:0001:mention:001",
+        "shiji-juan-130:sentence:0002:mention:002",
+        "shiji-juan-130:sentence:0002:mention:004",
+        "shiji-juan-130:sentence:0002:mention:005",
+        "shiji-juan-130:sentence:0017:mention:006",
+        "shiji-juan-130:sentence:0022:mention:001",
+        "shiji-juan-130:sentence:0023:mention:001",
+        "shiji-juan-130:sentence:0024:mention:001",
+        "shiji-juan-130:sentence:0025:mention:004",
+        "shiji-juan-130:sentence:0032:mention:002",
+        "shiji-juan-130:sentence:0033:mention:001",
+        "shiji-juan-130:sentence:0033:mention:004",
+        "shiji-juan-130:sentence:0055:mention:002",
+        "shiji-juan-130:sentence:0058:mention:003",
+        "shiji-juan-130:sentence:0059:mention:002",
+        "shiji-juan-130:sentence:0062:mention:002",
+        "shiji-juan-130:sentence:0062:mention:004",
+        "shiji-juan-130:sentence:0081:mention:001",
+        "shiji-juan-130:sentence:0082:mention:001",
+        "shiji-juan-130:sentence:0083:mention:001",
+        "shiji-juan-130:sentence:0084:mention:001",
+        "shiji-juan-130:sentence:0085:mention:002",
+        "shiji-juan-130:sentence:0090:mention:001",
+        "shiji-juan-130:sentence:0090:mention:005",
+        "shiji-juan-130:sentence:0092:mention:001",
+        "shiji-juan-130:sentence:0096:mention:003",
+        "shiji-juan-130:sentence:0098:mention:001",
+        "shiji-juan-130:sentence:0099:mention:001",
+        "shiji-juan-130:sentence:0109:mention:001",
+        "shiji-juan-130:sentence:0133:mention:005",
+        "shiji-juan-130:sentence:0135:mention:002",
+        "shiji-juan-130:sentence:0139:mention:001"
+      ],
+      "sentence_id": "shiji-juan-130:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0117",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0118",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0137",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0138",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0139",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0140",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0141",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0142",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0143",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0151",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0152",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0154",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0155",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0156",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0162",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0163",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0164",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0165",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0166",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0168",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0169",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0175",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0176",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0177",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0178",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0179"
+      ],
+      "source_span_ids": [
+        "shiji-juan-130:span:baina-ia-mirror:p0117",
+        "shiji-juan-130:span:baina-ia-mirror:p0118",
+        "shiji-juan-130:span:baina-ia-mirror:p0136",
+        "shiji-juan-130:span:baina-ia-mirror:p0137",
+        "shiji-juan-130:span:baina-ia-mirror:p0138",
+        "shiji-juan-130:span:baina-ia-mirror:p0139",
+        "shiji-juan-130:span:baina-ia-mirror:p0140",
+        "shiji-juan-130:span:baina-ia-mirror:p0141",
+        "shiji-juan-130:span:baina-ia-mirror:p0142",
+        "shiji-juan-130:span:baina-ia-mirror:p0151",
+        "shiji-juan-130:span:baina-ia-mirror:p0153",
+        "shiji-juan-130:span:baina-ia-mirror:p0154",
+        "shiji-juan-130:span:baina-ia-mirror:p0155",
+        "shiji-juan-130:span:baina-ia-mirror:p0161",
+        "shiji-juan-130:span:baina-ia-mirror:p0162",
+        "shiji-juan-130:span:baina-ia-mirror:p0163",
+        "shiji-juan-130:span:baina-ia-mirror:p0164",
+        "shiji-juan-130:span:baina-ia-mirror:p0165",
+        "shiji-juan-130:span:baina-ia-mirror:p0166",
+        "shiji-juan-130:span:baina-ia-mirror:p0169",
+        "shiji-juan-130:span:baina-ia-mirror:p0176",
+        "shiji-juan-130:span:baina-ia-mirror:p0177",
+        "shiji-juan-130:span:baina-ia-mirror:p0178",
+        "shiji-juan-130:span:baina-ia-mirror:p0179"
+      ],
+      "status": "candidate",
+      "surface": "秦",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-130:entity:0002",
+      "mention_count": 12,
+      "mention_ids": [
+        "shiji-juan-130:sentence:0002:mention:001",
+        "shiji-juan-130:sentence:0002:mention:003",
+        "shiji-juan-130:sentence:0024:mention:002",
+        "shiji-juan-130:sentence:0057:mention:001",
+        "shiji-juan-130:sentence:0057:mention:002",
+        "shiji-juan-130:sentence:0059:mention:001",
+        "shiji-juan-130:sentence:0068:mention:002",
+        "shiji-juan-130:sentence:0071:mention:003",
+        "shiji-juan-130:sentence:0086:mention:001",
+        "shiji-juan-130:sentence:0100:mention:001",
+        "shiji-juan-130:sentence:0103:mention:003",
+        "shiji-juan-130:sentence:0133:mention:006"
+      ],
+      "sentence_id": "shiji-juan-130:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0118",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0140",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0153",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0154",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0158",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0159",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0163",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0167",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0175",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0176",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0177"
+      ],
+      "source_span_ids": [
+        "shiji-juan-130:span:baina-ia-mirror:p0117",
+        "shiji-juan-130:span:baina-ia-mirror:p0118",
+        "shiji-juan-130:span:baina-ia-mirror:p0139",
+        "shiji-juan-130:span:baina-ia-mirror:p0140",
+        "shiji-juan-130:span:baina-ia-mirror:p0152",
+        "shiji-juan-130:span:baina-ia-mirror:p0153",
+        "shiji-juan-130:span:baina-ia-mirror:p0154",
+        "shiji-juan-130:span:baina-ia-mirror:p0157",
+        "shiji-juan-130:span:baina-ia-mirror:p0158",
+        "shiji-juan-130:span:baina-ia-mirror:p0162",
+        "shiji-juan-130:span:baina-ia-mirror:p0166",
+        "shiji-juan-130:span:baina-ia-mirror:p0167",
+        "shiji-juan-130:span:baina-ia-mirror:p0168",
+        "shiji-juan-130:span:baina-ia-mirror:p0176",
+        "shiji-juan-130:span:baina-ia-mirror:p0177"
+      ],
+      "status": "candidate",
+      "surface": "趙",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-130:entity:0003",
+      "mention_count": 30,
+      "mention_ids": [
+        "shiji-juan-130:sentence:0002:mention:006",
+        "shiji-juan-130:sentence:0012:mention:008",
+        "shiji-juan-130:sentence:0014:mention:006",
+        "shiji-juan-130:sentence:0014:mention:009",
+        "shiji-juan-130:sentence:0014:mention:012",
+        "shiji-juan-130:sentence:0020:mention:001",
+        "shiji-juan-130:sentence:0024:mention:003",
+        "shiji-juan-130:sentence:0026:mention:001",
+        "shiji-juan-130:sentence:0028:mention:001",
+        "shiji-juan-130:sentence:0031:mention:001",
+        "shiji-juan-130:sentence:0034:mention:002",
+        "shiji-juan-130:sentence:0037:mention:001",
+        "shiji-juan-130:sentence:0048:mention:001",
+        "shiji-juan-130:sentence:0049:mention:002",
+        "shiji-juan-130:sentence:0058:mention:004",
+        "shiji-juan-130:sentence:0061:mention:001",
+        "shiji-juan-130:sentence:0062:mention:003",
+        "shiji-juan-130:sentence:0070:mention:001",
+        "shiji-juan-130:sentence:0072:mention:001",
+        "shiji-juan-130:sentence:0082:mention:002",
+        "shiji-juan-130:sentence:0083:mention:002",
+        "shiji-juan-130:sentence:0084:mention:002",
+        "shiji-juan-130:sentence:0085:mention:001",
+        "shiji-juan-130:sentence:0088:mention:002",
+        "shiji-juan-130:sentence:0092:mention:002",
+        "shiji-juan-130:sentence:0096:mention:002",
+        "shiji-juan-130:sentence:0105:mention:001",
+        "shiji-juan-130:sentence:0108:mention:001",
+        "shiji-juan-130:sentence:0108:mention:002",
+        "shiji-juan-130:sentence:0109:mention:004"
+      ],
+      "sentence_id": "shiji-juan-130:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0118",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0127",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0128",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0129",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0130",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0131",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0132",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0133",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0134",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0135",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0138",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0139",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0140",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0141",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0142",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0143",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0144",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0148",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0154",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0155",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0156",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0158",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0159",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0160",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0162",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0163",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0164",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0165",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0166",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0168",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0169"
+      ],
+      "source_span_ids": [
+        "shiji-juan-130:span:baina-ia-mirror:p0117",
+        "shiji-juan-130:span:baina-ia-mirror:p0118",
+        "shiji-juan-130:span:baina-ia-mirror:p0127",
+        "shiji-juan-130:span:baina-ia-mirror:p0128",
+        "shiji-juan-130:span:baina-ia-mirror:p0129",
+        "shiji-juan-130:span:baina-ia-mirror:p0130",
+        "shiji-juan-130:span:baina-ia-mirror:p0131",
+        "shiji-juan-130:span:baina-ia-mirror:p0132",
+        "shiji-juan-130:span:baina-ia-mirror:p0133",
+        "shiji-juan-130:span:baina-ia-mirror:p0134",
+        "shiji-juan-130:span:baina-ia-mirror:p0138",
+        "shiji-juan-130:span:baina-ia-mirror:p0139",
+        "shiji-juan-130:span:baina-ia-mirror:p0140",
+        "shiji-juan-130:span:baina-ia-mirror:p0141",
+        "shiji-juan-130:span:baina-ia-mirror:p0142",
+        "shiji-juan-130:span:baina-ia-mirror:p0143",
+        "shiji-juan-130:span:baina-ia-mirror:p0147",
+        "shiji-juan-130:span:baina-ia-mirror:p0148",
+        "shiji-juan-130:span:baina-ia-mirror:p0153",
+        "shiji-juan-130:span:baina-ia-mirror:p0154",
+        "shiji-juan-130:span:baina-ia-mirror:p0155",
+        "shiji-juan-130:span:baina-ia-mirror:p0157",
+        "shiji-juan-130:span:baina-ia-mirror:p0158",
+        "shiji-juan-130:span:baina-ia-mirror:p0159",
+        "shiji-juan-130:span:baina-ia-mirror:p0161",
+        "shiji-juan-130:span:baina-ia-mirror:p0162",
+        "shiji-juan-130:span:baina-ia-mirror:p0163",
+        "shiji-juan-130:span:baina-ia-mirror:p0164",
+        "shiji-juan-130:span:baina-ia-mirror:p0165",
+        "shiji-juan-130:span:baina-ia-mirror:p0168",
+        "shiji-juan-130:span:baina-ia-mirror:p0169"
+      ],
+      "status": "candidate",
+      "surface": "諸侯",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-130:entity:0004",
+      "mention_count": 33,
+      "mention_ids": [
+        "shiji-juan-130:sentence:0002:mention:007",
+        "shiji-juan-130:sentence:0002:mention:009",
+        "shiji-juan-130:sentence:0002:mention:010",
+        "shiji-juan-130:sentence:0012:mention:001",
+        "shiji-juan-130:sentence:0012:mention:009",
+        "shiji-juan-130:sentence:0016:mention:003",
+        "shiji-juan-130:sentence:0025:mention:001",
+        "shiji-juan-130:sentence:0025:mention:003",
+        "shiji-juan-130:sentence:0027:mention:001",
+        "shiji-juan-130:sentence:0029:mention:001",
+        "shiji-juan-130:sentence:0033:mention:003",
+        "shiji-juan-130:sentence:0034:mention:001",
+        "shiji-juan-130:sentence:0034:mention:003",
+        "shiji-juan-130:sentence:0038:mention:001",
+        "shiji-juan-130:sentence:0038:mention:002",
+        "shiji-juan-130:sentence:0064:mention:001",
+        "shiji-juan-130:sentence:0064:mention:003",
+        "shiji-juan-130:sentence:0065:mention:003",
+        "shiji-juan-130:sentence:0067:mention:003",
+        "shiji-juan-130:sentence:0070:mention:002",
+        "shiji-juan-130:sentence:0102:mention:002",
+        "shiji-juan-130:sentence:0102:mention:003",
+        "shiji-juan-130:sentence:0103:mention:006",
+        "shiji-juan-130:sentence:0104:mention:002",
+        "shiji-juan-130:sentence:0105:mention:003",
+        "shiji-juan-130:sentence:0107:mention:001",
+        "shiji-juan-130:sentence:0108:mention:003",
+        "shiji-juan-130:sentence:0117:mention:001",
+        "shiji-juan-130:sentence:0124:mention:001",
+        "shiji-juan-130:sentence:0133:mention:001",
+        "shiji-juan-130:sentence:0135:mention:001",
+        "shiji-juan-130:sentence:0136:mention:001",
+        "shiji-juan-130:sentence:0139:mention:002"
+      ],
+      "sentence_id": "shiji-juan-130:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0118",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0127",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0128",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0129",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0130",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0135",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0136",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0137",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0140",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0141",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0142",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0143",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0144",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0156",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0157",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0158",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0159",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0167",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0168",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0170",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0171",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0172",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0173",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0175",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0176",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0177",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0178",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0179"
+      ],
+      "source_span_ids": [
+        "shiji-juan-130:span:baina-ia-mirror:p0117",
+        "shiji-juan-130:span:baina-ia-mirror:p0118",
+        "shiji-juan-130:span:baina-ia-mirror:p0127",
+        "shiji-juan-130:span:baina-ia-mirror:p0128",
+        "shiji-juan-130:span:baina-ia-mirror:p0129",
+        "shiji-juan-130:span:baina-ia-mirror:p0135",
+        "shiji-juan-130:span:baina-ia-mirror:p0136",
+        "shiji-juan-130:span:baina-ia-mirror:p0140",
+        "shiji-juan-130:span:baina-ia-mirror:p0141",
+        "shiji-juan-130:span:baina-ia-mirror:p0142",
+        "shiji-juan-130:span:baina-ia-mirror:p0143",
+        "shiji-juan-130:span:baina-ia-mirror:p0144",
+        "shiji-juan-130:span:baina-ia-mirror:p0155",
+        "shiji-juan-130:span:baina-ia-mirror:p0156",
+        "shiji-juan-130:span:baina-ia-mirror:p0157",
+        "shiji-juan-130:span:baina-ia-mirror:p0158",
+        "shiji-juan-130:span:baina-ia-mirror:p0167",
+        "shiji-juan-130:span:baina-ia-mirror:p0168",
+        "shiji-juan-130:span:baina-ia-mirror:p0169",
+        "shiji-juan-130:span:baina-ia-mirror:p0171",
+        "shiji-juan-130:span:baina-ia-mirror:p0173",
+        "shiji-juan-130:span:baina-ia-mirror:p0176",
+        "shiji-juan-130:span:baina-ia-mirror:p0177",
+        "shiji-juan-130:span:baina-ia-mirror:p0178",
+        "shiji-juan-130:span:baina-ia-mirror:p0179"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-130:entity:0005",
+      "mention_count": 27,
+      "mention_ids": [
+        "shiji-juan-130:sentence:0002:mention:008",
+        "shiji-juan-130:sentence:0011:mention:003",
+        "shiji-juan-130:sentence:0033:mention:002",
+        "shiji-juan-130:sentence:0033:mention:005",
+        "shiji-juan-130:sentence:0047:mention:001",
+        "shiji-juan-130:sentence:0052:mention:001",
+        "shiji-juan-130:sentence:0055:mention:001",
+        "shiji-juan-130:sentence:0056:mention:001",
+        "shiji-juan-130:sentence:0064:mention:002",
+        "shiji-juan-130:sentence:0064:mention:004",
+        "shiji-juan-130:sentence:0067:mention:001",
+        "shiji-juan-130:sentence:0067:mention:004",
+        "shiji-juan-130:sentence:0068:mention:004",
+        "shiji-juan-130:sentence:0071:mention:001",
+        "shiji-juan-130:sentence:0071:mention:004",
+        "shiji-juan-130:sentence:0087:mention:002",
+        "shiji-juan-130:sentence:0088:mention:001",
+        "shiji-juan-130:sentence:0090:mention:002",
+        "shiji-juan-130:sentence:0096:mention:001",
+        "shiji-juan-130:sentence:0100:mention:002",
+        "shiji-juan-130:sentence:0102:mention:001",
+        "shiji-juan-130:sentence:0103:mention:001",
+        "shiji-juan-130:sentence:0104:mention:001",
+        "shiji-juan-130:sentence:0109:mention:002",
+        "shiji-juan-130:sentence:0118:mention:001",
+        "shiji-juan-130:sentence:0128:mention:001",
+        "shiji-juan-130:sentence:0133:mention:004"
+      ],
+      "sentence_id": "shiji-juan-130:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0118",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0126",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0127",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0142",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0143",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0147",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0148",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0149",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0150",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0151",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0152",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0153",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0156",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0157",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0158",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0159",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0163",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0164",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0166",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0167",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0168",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0169",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0171",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0174",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0175",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0176",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0177"
+      ],
+      "source_span_ids": [
+        "shiji-juan-130:span:baina-ia-mirror:p0117",
+        "shiji-juan-130:span:baina-ia-mirror:p0118",
+        "shiji-juan-130:span:baina-ia-mirror:p0126",
+        "shiji-juan-130:span:baina-ia-mirror:p0127",
+        "shiji-juan-130:span:baina-ia-mirror:p0142",
+        "shiji-juan-130:span:baina-ia-mirror:p0146",
+        "shiji-juan-130:span:baina-ia-mirror:p0147",
+        "shiji-juan-130:span:baina-ia-mirror:p0149",
+        "shiji-juan-130:span:baina-ia-mirror:p0150",
+        "shiji-juan-130:span:baina-ia-mirror:p0151",
+        "shiji-juan-130:span:baina-ia-mirror:p0152",
+        "shiji-juan-130:span:baina-ia-mirror:p0155",
+        "shiji-juan-130:span:baina-ia-mirror:p0156",
+        "shiji-juan-130:span:baina-ia-mirror:p0157",
+        "shiji-juan-130:span:baina-ia-mirror:p0158",
+        "shiji-juan-130:span:baina-ia-mirror:p0162",
+        "shiji-juan-130:span:baina-ia-mirror:p0163",
+        "shiji-juan-130:span:baina-ia-mirror:p0164",
+        "shiji-juan-130:span:baina-ia-mirror:p0165",
+        "shiji-juan-130:span:baina-ia-mirror:p0166",
+        "shiji-juan-130:span:baina-ia-mirror:p0167",
+        "shiji-juan-130:span:baina-ia-mirror:p0168",
+        "shiji-juan-130:span:baina-ia-mirror:p0169",
+        "shiji-juan-130:span:baina-ia-mirror:p0171",
+        "shiji-juan-130:span:baina-ia-mirror:p0172",
+        "shiji-juan-130:span:baina-ia-mirror:p0174",
+        "shiji-juan-130:span:baina-ia-mirror:p0175",
+        "shiji-juan-130:span:baina-ia-mirror:p0176",
+        "shiji-juan-130:span:baina-ia-mirror:p0177"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-130:entity:0006",
+      "mention_count": 5,
+      "mention_ids": [
+        "shiji-juan-130:sentence:0002:mention:011",
+        "shiji-juan-130:sentence:0014:mention:001",
+        "shiji-juan-130:sentence:0014:mention:007",
+        "shiji-juan-130:sentence:0014:mention:010",
+        "shiji-juan-130:sentence:0016:mention:005"
+      ],
+      "sentence_id": "shiji-juan-130:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0118",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0130",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0131",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0132",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0133",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0134",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0135",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0136",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0137"
+      ],
+      "source_span_ids": [
+        "shiji-juan-130:span:baina-ia-mirror:p0117",
+        "shiji-juan-130:span:baina-ia-mirror:p0118",
+        "shiji-juan-130:span:baina-ia-mirror:p0130",
+        "shiji-juan-130:span:baina-ia-mirror:p0131",
+        "shiji-juan-130:span:baina-ia-mirror:p0132",
+        "shiji-juan-130:span:baina-ia-mirror:p0133",
+        "shiji-juan-130:span:baina-ia-mirror:p0134",
+        "shiji-juan-130:span:baina-ia-mirror:p0135",
+        "shiji-juan-130:span:baina-ia-mirror:p0136"
+      ],
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-130:entity:0007",
+      "mention_count": 14,
+      "mention_ids": [
+        "shiji-juan-130:sentence:0002:mention:012",
+        "shiji-juan-130:sentence:0003:mention:001",
+        "shiji-juan-130:sentence:0003:mention:003",
+        "shiji-juan-130:sentence:0010:mention:001",
+        "shiji-juan-130:sentence:0012:mention:002",
+        "shiji-juan-130:sentence:0012:mention:003",
+        "shiji-juan-130:sentence:0013:mention:001",
+        "shiji-juan-130:sentence:0014:mention:004",
+        "shiji-juan-130:sentence:0016:mention:001",
+        "shiji-juan-130:sentence:0017:mention:002",
+        "shiji-juan-130:sentence:0137:mention:002",
+        "shiji-juan-130:sentence:0137:mention:003",
+        "shiji-juan-130:sentence:0140:mention:001",
+        "shiji-juan-130:sentence:0141:mention:001"
+      ],
+      "sentence_id": "shiji-juan-130:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0118",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0119",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0126",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0127",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0128",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0129",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0130",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0131",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0132",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0133",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0134",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0135",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0136",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0137",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0138",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0178",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0179",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0180"
+      ],
+      "source_span_ids": [
+        "shiji-juan-130:span:baina-ia-mirror:p0117",
+        "shiji-juan-130:span:baina-ia-mirror:p0118",
+        "shiji-juan-130:span:baina-ia-mirror:p0119",
+        "shiji-juan-130:span:baina-ia-mirror:p0126",
+        "shiji-juan-130:span:baina-ia-mirror:p0127",
+        "shiji-juan-130:span:baina-ia-mirror:p0128",
+        "shiji-juan-130:span:baina-ia-mirror:p0129",
+        "shiji-juan-130:span:baina-ia-mirror:p0130",
+        "shiji-juan-130:span:baina-ia-mirror:p0131",
+        "shiji-juan-130:span:baina-ia-mirror:p0132",
+        "shiji-juan-130:span:baina-ia-mirror:p0133",
+        "shiji-juan-130:span:baina-ia-mirror:p0134",
+        "shiji-juan-130:span:baina-ia-mirror:p0135",
+        "shiji-juan-130:span:baina-ia-mirror:p0136",
+        "shiji-juan-130:span:baina-ia-mirror:p0137",
+        "shiji-juan-130:span:baina-ia-mirror:p0178",
+        "shiji-juan-130:span:baina-ia-mirror:p0179",
+        "shiji-juan-130:span:baina-ia-mirror:p0180"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "1e44e01dc027af855a56efc5c9a7a7e62ae7b92f6227851c7354c898ff1dbd9e",
+    "volume_runtime_sha256": "97ff082945e676e3914813b49dd4b425df501c8bf33de5b80b6d240a320ad1c5"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-130:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "昔在颛顼，命南正重以司天，北正黎以司地。唐虞之际…",
+          "preview_traditional": "昔在顓頊，命南正重以司天，北正黎以司地。唐虞之際…",
+          "title_simplified": "太史公自序",
+          "title_traditional": "太史公自序"
+        },
+        {
+          "chapter_id": "shiji-juan-130:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公学天官于唐都，受易于杨何，习道论于黄子。太…",
+          "preview_traditional": "太史公學天官於唐都，受易於楊何，習道論於黃子。太…",
+          "title_simplified": "司马谈",
+          "title_traditional": "司馬談"
+        },
+        {
+          "chapter_id": "shiji-juan-130:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "迁生龙门，耕牧河山之阳。",
+          "preview_traditional": "遷生龍門，耕牧河山之陽。",
+          "title_simplified": "司马迁",
+          "title_traditional": "司馬遷"
+        },
+        {
+          "chapter_id": "shiji-juan-130:chapter:004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "传第二十四。结子楚亲，使诸侯之士斐然争入事秦。作…",
+            "preview_traditional": "傳第二十四。結子楚親，使諸侯之士斐然爭入事秦。作…",
+            "sentence_ids": [
+              "shiji-juan-130:sentence:0096"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "维昔黄帝，法天则地，四圣遵序，各成法度；唐尧逊位…",
+          "preview_traditional": "維昔黃帝，法天則地，四聖遵序，各成法度；唐堯遜位…",
+          "title_simplified": "目录",
+          "title_traditional": "目錄"
+        }
+      ],
+      "preview_simplified": "昔在颛顼，命南正重以司天，北正黎以司地。唐虞之际…",
+      "preview_traditional": "昔在顓頊，命南正重以司天，北正黎以司地。唐虞之際…",
+      "volume_title_simplified": "太史公自序",
+      "volume_title_traditional": "太史公自序"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 130,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "太史公自序",
+    "title_traditional": "太史公自序",
+    "volume_id": "shiji-juan-130",
+    "work_type": "biography"
+  }
+}

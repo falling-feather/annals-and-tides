@@ -1,0 +1,1120 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-044-chapter-001",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-044-chapter-001-body",
+          "preview_simplified": "魏之先，毕公髙之-{后}-也。",
+          "preview_traditional": "魏之先，畢公髙之-{後}-也。",
+          "sentence_ids": [
+            "shiji-juan-044-sentence-0001",
+            "shiji-juan-044-sentence-0002",
+            "shiji-juan-044-sentence-0003",
+            "shiji-juan-044-sentence-0004"
+          ],
+          "source_span_ids": [
+            "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+          ],
+          "title_simplified": "正文候选层",
+          "title_traditional": "正文候选层"
+        }
+      ],
+      "preview_simplified": "魏之先，毕公髙之-{后}-也。",
+      "preview_traditional": "魏之先，畢公髙之-{後}-也。",
+      "title_simplified": "魏先祖",
+      "title_traditional": "魏先祖"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-044.json",
+        "sha256": "c3006901ed2d8bc5f86b5a87b258fd4df9520c0af5b3790e0536c0025c339230"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-5e91fe2e3f94439e763d",
+        "keyword-person-e7cbe4859af1dd33a93a",
+        "shiji-person-5c553ec3f6db54f0",
+        "shiji-person-75e69392284016e9",
+        "shiji-person-b9e2deead0643716",
+        "shiji-person-ea3d3ef91ce67276"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-3f2da4239ebaab957f4e6bf0",
+        "mention-94f62a2580d8c867516aae09",
+        "mention-9f1cecd95c6c75b487628b14",
+        "mention-a5996d8552d8dc55ec3f41f7",
+        "mention-d455c579cfc9c9ce7b34e97d",
+        "mention-ff3453f86d2373a1abbacdcc"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "魏之先，毕公髙之-{后}-也。",
+        "preview_traditional": "魏之先，畢公髙之-{後}-也。",
+        "section_id": "shiji-juan-044-chapter-001-body",
+        "section_type": "正文候选层",
+        "sentence_ids": [
+          "shiji-juan-044-sentence-0001",
+          "shiji-juan-044-sentence-0002",
+          "shiji-juan-044-sentence-0003",
+          "shiji-juan-044-sentence-0004"
+        ],
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "title_simplified": "正文候选层",
+        "title_traditional": "正文候选层"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 1,
+            "entity_id": "candidate-shiji-person-b9e2deead0643716",
+            "mention_id": "shiji-juan-044-sentence-0001-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "魏"
+          }
+        ],
+        "raw_ocr": "之先畢公",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 16,
+          "start": 12
+        },
+        "section_ids": [
+          "shiji-juan-044-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-044-sentence-0001",
+        "simplified": "魏之先，毕公髙之-{后}-也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "traditional": "魏之先，畢公髙之-{後}-也。",
+        "translation": "魏国的先祖，是毕公高的后代。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "candidate-shiji-person-5c553ec3f6db54f0",
+            "mention_id": "shiji-juan-044-sentence-0002-mention-001",
+            "start": 4,
+            "status": "candidate",
+            "surface": "周"
+          }
+        ],
+        "raw_ocr": "與周同姓",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 27,
+          "start": 23
+        },
+        "section_ids": [
+          "shiji-juan-044-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-044-sentence-0002",
+        "simplified": "毕公髙与周同姓。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "traditional": "畢公髙與周同姓。",
+        "translation": "毕公高和周王室同姓。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "candidate-shiji-person-8892ffeef10cf2dc",
+            "mention_id": "shiji-juan-044-sentence-0003-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "武王"
+          },
+          {
+            "end": 5,
+            "entity_id": "candidate-shiji-person-933e0c8e387afbd1",
+            "mention_id": "shiji-juan-044-sentence-0003-mention-002",
+            "start": 4,
+            "status": "candidate",
+            "surface": "紂"
+          }
+        ],
+        "raw_ocr": "\n慎周同姓似不用左氏之說馬融亦云毛文王子\n0",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 74,
+          "start": 52
+        },
+        "section_ids": [
+          "shiji-juan-044-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-044-sentence-0003",
+        "simplified": "武王之伐纣，而髙封-{于}-毕，-{于}-是为毕姓。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "traditional": "武王之伐紂，而髙封-{於}-畢，-{於}-是爲畢姓。",
+        "translation": "周武王讨伐商纣时，把毕公高封在毕地，于是这一支成为毕姓。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 17,
+            "entity_id": "candidate-shiji-person-75e69392284016e9",
+            "mention_id": "shiji-juan-044-sentence-0004-mention-001",
+            "start": 15,
+            "status": "candidate",
+            "surface": "中國"
+          },
+          {
+            "end": 22,
+            "entity_id": "candidate-shiji-person-ea3d3ef91ce67276",
+            "mention_id": "shiji-juan-044-sentence-0004-mention-002",
+            "start": 20,
+            "status": "candidate",
+            "surface": "夷狄"
+          }
+        ],
+        "raw_ocr": "在中國或在夷",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 118,
+          "start": 112
+        },
+        "section_ids": [
+          "shiji-juan-044-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-044-sentence-0004",
+        "simplified": "其-{后}-绝封，为庶人，或在中国，或在夷狄。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "traditional": "其-{後}-絶封，爲庶人，或在中國，或在夷狄。",
+        "translation": "后来封国断绝，沦为平民，有的住在中原，有的住在夷狄之地。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "bc8b4a02a7aac13d8e3db9e5080fdb64edbab6a6b3c49eed4ede2bbce161f204",
+        "page_id": "shiji--baina-ia-mirror--9ba293f70a47--p0088",
+        "raw_text_sha256": "391c5ad7425fb669d5275776d191bf2b657e56efbe94f75068cba08223dfaa94",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000200-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc",
+        "version_id": "baina-ia-mirror"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "正文候选层",
+    "title_simplified": "魏先祖",
+    "title_traditional": "魏先祖"
+  },
+  "chapter_id": "shiji-juan-044-chapter-001",
+  "chapter_sha256": "03fefa364b66908a1af2952cd6cfe742bbf701a68ac91ba94ed43c63c6e47e03",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-5e91fe2e3f94439e763d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "武王",
+      "source_ref_count": 32,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0015",
+        "shiji-juan-013-baina-pdf-0006-table-body",
+        "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0139",
+        "shiji-span-33-baina-ia-mirror-bb6c8de548ad6a9c",
+        "shiji-span-33-siku-quanshu-ia-zju-b1ba2b7caec6cd2a",
+        "shiji-span-35-baina-ia-mirror-c6cea124402472b2",
+        "shiji-span-35-siku-quanshu-ia-zju-168687f2734e59e1",
+        "shiji-span-38-baina-ia-mirror-535859d7a97a79ce"
+      ],
+      "summary": "依据冻结《史记》卷4实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-e7cbe4859af1dd33a93a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "紂",
+      "source_ref_count": 14,
+      "source_ref_ids": [
+        "shiji-span-38-baina-ia-mirror-ae6a5156011576e3",
+        "shiji-span-38-siku-quanshu-ia-zju-20f84b73d9d86909",
+        "shiji-span-40-baina-ia-mirror-274933e48677ceaa",
+        "shiji-span-40-siku-quanshu-ia-zju-fbe0d5686e0937b7",
+        "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc",
+        "volume-input-014-edf9d05b8b901b64",
+        "volume-input-023-dc31b2e6c888ed8b",
+        "volume-input-024-7ae1b325a1045e1c"
+      ],
+      "summary": "依据冻结《史记》卷14实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-5c553ec3f6db54f0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "周",
+      "source_ref_count": 19,
+      "source_ref_ids": [
+        "shiji-span-032-baina-ia-mirror-19cc8c025f7e821c",
+        "shiji-span-032-siku-quanshu-ia-zju-4dbd280529e7f036",
+        "shiji-span-34-baina-ia-mirror-15fa859153303887",
+        "shiji-span-38-baina-ia-mirror-f47afa1dd5ecfd80",
+        "shiji-span-38-siku-quanshu-ia-zju-cf871a26f25f5adb",
+        "shiji-span-39-baina-ia-mirror-1c18851b27b1d6ab",
+        "shiji-span-39-siku-quanshu-ia-zju-00d6987aa3ec47a4",
+        "shiji-span-40-baina-ia-mirror-f49e5fd437cf9e32"
+      ],
+      "summary": "依据冻结《史记》卷32实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-75e69392284016e9",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "中國",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji-span-40-baina-ia-mirror-a3e393403af6906e",
+        "shiji-span-40-siku-quanshu-ia-zju-ae1f6edec5bc4181",
+        "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc",
+        "volume-input-040-0aa0c2c7e1924be7",
+        "volume-input-044-b9ce53c5ef7b4ff3"
+      ],
+      "summary": "依据冻结《史记》卷40实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-b9e2deead0643716",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "魏",
+      "source_ref_count": 10,
+      "source_ref_ids": [
+        "shiji-span-40-baina-ia-mirror-6eca185982abe410",
+        "shiji-span-40-siku-quanshu-ia-zju-2add2ad8560ae85a",
+        "shiji-span-43-baina-ia-mirror-edd26ecbb32b0fa2",
+        "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc",
+        "shiji-span-45-baina-ia-mirror-f3c2dc499e7fc612",
+        "shiji-span-45-siku-quanshu-ia-zju-06a9b2fb0cfd382e",
+        "volume-input-040-0aa0c2c7e1924be7",
+        "volume-input-043-70097f04bcf73268"
+      ],
+      "summary": "依据冻结《史记》卷40实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-ea3d3ef91ce67276",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "夷狄",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc",
+        "volume-input-044-b9ce53c5ef7b4ff3"
+      ],
+      "summary": "依据冻结《史记》卷44实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [
+        "魏"
+      ],
+      "candidate_id": "candidate-shiji-person-b9e2deead0643716",
+      "entity_id": "shiji-person-b9e2deead0643716",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7044"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-044-sentence-0001",
+      "status": "candidate",
+      "surface": "魏",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "周"
+      ],
+      "candidate_id": "candidate-shiji-person-5c553ec3f6db54f0",
+      "entity_id": "shiji-person-5c553ec3f6db54f0",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7044"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-044-sentence-0002",
+      "status": "candidate",
+      "surface": "周",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "武王"
+      ],
+      "candidate_id": "candidate-shiji-person-8892ffeef10cf2dc",
+      "entity_id": "shiji-person-8892ffeef10cf2dc",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7044"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-044-sentence-0003",
+      "status": "candidate",
+      "surface": "武王",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "紂"
+      ],
+      "candidate_id": "candidate-shiji-person-933e0c8e387afbd1",
+      "entity_id": "shiji-person-933e0c8e387afbd1",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7044"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-044-sentence-0003",
+      "status": "candidate",
+      "surface": "紂",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "中國"
+      ],
+      "candidate_id": "candidate-shiji-person-75e69392284016e9",
+      "entity_id": "shiji-person-75e69392284016e9",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7044"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-044-sentence-0004",
+      "status": "candidate",
+      "surface": "中國",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "夷狄"
+      ],
+      "candidate_id": "candidate-shiji-person-ea3d3ef91ce67276",
+      "entity_id": "shiji-person-ea3d3ef91ce67276",
+      "facts": [],
+      "provenance": {
+        "accessed_at": "2026-08-24",
+        "source_span_ids": [
+          "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%2F%E5%8D%B7044"
+      },
+      "relation_to_volume": "本卷文本提及候选",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-044-sentence-0004",
+      "status": "candidate",
+      "surface": "夷狄",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "9391d1960ab6353c3d30c8820a879a130716d45bcd1dd2c417c15c3c747d964c",
+    "volume_runtime_sha256": "a66ea3992e5e5fa2ad27eff99e07f9f4d605d628dd4e79055da2b598a6e386ce"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "hereditary-house",
+      "category_sort_order": 4,
+      "category_title_simplified": "世家",
+      "category_title_traditional": "世家",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-044-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "魏之先，毕公髙之-{后}-也。",
+          "preview_traditional": "魏之先，畢公髙之-{後}-也。",
+          "title_simplified": "魏先祖",
+          "title_traditional": "魏先祖"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "其苗裔曰毕万，事晋献公。",
+          "preview_traditional": "其苗裔曰畢萬，事晉獻公。",
+          "title_simplified": "毕万",
+          "title_traditional": "畢萬"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "魏武子以魏诸子事晋公子重耳。",
+          "preview_traditional": "魏武子以魏諸子事晉公子重耳。",
+          "title_simplified": "魏武子",
+          "title_traditional": "魏武子"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "魏悼子徙治霍。",
+          "preview_traditional": "魏悼子徙治霍。",
+          "title_simplified": "魏悼子",
+          "title_traditional": "魏悼子"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "魏绛事晋悼公。",
+          "preview_traditional": "魏絳事晉悼公。",
+          "title_simplified": "魏昭子",
+          "title_traditional": "魏昭子"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "献子事晋昭公。",
+          "preview_traditional": "獻子事晉昭公。",
+          "title_simplified": "魏献子",
+          "title_traditional": "魏獻子"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "魏侈之孙曰魏桓子，与韩康子、赵襄子共伐灭知伯，分…",
+          "preview_traditional": "魏侈之孫曰魏桓子，與韓康子、趙襄子共伐滅知伯，分…",
+          "title_simplified": "魏桓子",
+          "title_traditional": "魏桓子"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "桓子之孙曰文侯都。",
+          "preview_traditional": "桓子之孫曰文侯都。",
+          "title_simplified": "魏文侯",
+          "title_traditional": "魏文侯"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-009",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "魏武侯元年，赵敬侯初立，公子朔为乱，不胜，奔魏，…",
+          "preview_traditional": "魏武侯元年，趙敬侯初立，公子朔爲亂，不勝，奔魏，…",
+          "title_simplified": "魏武侯",
+          "title_traditional": "魏武侯"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-010",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "惠王元年，初，武侯卒也，子䓨与公中缓争为太子。",
+          "preview_traditional": "惠王元年，初，武侯卒也，子罃與公中緩爭爲太子。",
+          "title_simplified": "魏惠王",
+          "title_traditional": "魏惠王"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-011",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "襄王元年，与诸侯会徐州，相王也。",
+          "preview_traditional": "襄王元年，與諸侯會徐州，相王也。",
+          "title_simplified": "魏襄王",
+          "title_traditional": "魏襄王"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-012",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "哀王元年，五国共攻秦，不胜而去。",
+          "preview_traditional": "哀王元年，五國共攻秦，不勝而去。",
+          "title_simplified": "魏哀王",
+          "title_traditional": "魏哀王"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-013",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "昭王元年，秦拔我襄城。",
+          "preview_traditional": "昭王元年，秦拔我襄城。",
+          "title_simplified": "魏昭王",
+          "title_traditional": "魏昭王"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-014",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "安厘王元年，秦拔我两城。",
+          "preview_traditional": "安釐王元年，秦拔我兩城。",
+          "title_simplified": "魏安厘王",
+          "title_traditional": "魏安釐王"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-015",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "景湣王元年，秦拔我廿城，以为秦东郡。",
+          "preview_traditional": "景湣王元年，秦拔我廿城，以爲秦東郡。",
+          "title_simplified": "魏景湣王",
+          "title_traditional": "魏景湣王"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-016",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王假元年，燕太子丹使荆轲刺秦王，秦王觉之。",
+          "preview_traditional": "王假元年，燕太子丹使荊軻刺秦王，秦王覺之。",
+          "title_simplified": "魏王假",
+          "title_traditional": "魏王假"
+        },
+        {
+          "chapter_id": "shiji-juan-044-chapter-017",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：吾-{适}-故大梁之墟，墟中人曰：『秦…",
+          "preview_traditional": "太史公曰：吾-{適}-故大梁之墟，墟中人曰：『秦…",
+          "title_simplified": "司马迁评",
+          "title_traditional": "司馬遷評"
+        },
+        {
+          "chapter_id": "shiji-juan-044-commentary",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记四十四 进家第十四 之先毕公高之后也毕公高与…",
+            "preview_traditional": "史記四十四 进家第十四 之先畢公高之後也畢公高與…",
+            "sentence_ids": [
+              "shiji-juan-044-commentary-0001",
+              "shiji-juan-044-commentary-0002",
+              "shiji-juan-044-commentary-0003",
+              "shiji-juan-044-commentary-0004",
+              "shiji-juan-044-commentary-0005",
+              "shiji-juan-044-commentary-0006",
+              "shiji-juan-044-commentary-0007",
+              "shiji-juan-044-commentary-0008",
+              "shiji-juan-044-commentary-0009",
+              "shiji-juan-044-commentary-0010",
+              "shiji-juan-044-commentary-0011",
+              "shiji-juan-044-commentary-0012",
+              "shiji-juan-044-commentary-0013",
+              "shiji-juan-044-commentary-0014",
+              "shiji-juan-044-commentary-0015",
+              "shiji-juan-044-commentary-0016",
+              "shiji-juan-044-commentary-0017",
+              "shiji-juan-044-commentary-0018",
+              "shiji-juan-044-commentary-0019",
+              "shiji-juan-044-commentary-0020",
+              "shiji-juan-044-commentary-0021",
+              "shiji-juan-044-commentary-0022",
+              "shiji-juan-044-commentary-0023",
+              "shiji-juan-044-commentary-0024",
+              "shiji-juan-044-commentary-0025",
+              "shiji-juan-044-commentary-0026",
+              "shiji-juan-044-commentary-0027",
+              "shiji-juan-044-commentary-0028",
+              "shiji-juan-044-commentary-0029",
+              "shiji-juan-044-commentary-0030",
+              "shiji-juan-044-commentary-0031",
+              "shiji-juan-044-commentary-0032",
+              "shiji-juan-044-commentary-0033",
+              "shiji-juan-044-commentary-0034",
+              "shiji-juan-044-commentary-0035",
+              "shiji-juan-044-commentary-0036",
+              "shiji-juan-044-commentary-0037",
+              "shiji-juan-044-commentary-0038",
+              "shiji-juan-044-commentary-0039",
+              "shiji-juan-044-commentary-0040",
+              "shiji-juan-044-commentary-0041",
+              "shiji-juan-044-commentary-0042",
+              "shiji-juan-044-commentary-0043",
+              "shiji-juan-044-commentary-0044",
+              "shiji-juan-044-commentary-0045",
+              "shiji-juan-044-commentary-0046",
+              "shiji-juan-044-commentary-0047",
+              "shiji-juan-044-commentary-0048",
+              "shiji-juan-044-commentary-0049",
+              "shiji-juan-044-commentary-0050",
+              "shiji-juan-044-commentary-0051",
+              "shiji-juan-044-commentary-0052",
+              "shiji-juan-044-commentary-0053",
+              "shiji-juan-044-commentary-0054",
+              "shiji-juan-044-commentary-0055",
+              "shiji-juan-044-commentary-0059"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记四十四 进家第十四 之先毕公高之后也毕公高与…",
+          "preview_traditional": "史記四十四 进家第十四 之先畢公高之後也畢公高與…",
+          "title_simplified": "注文候选层",
+          "title_traditional": "注文候选层"
+        },
+        {
+          "chapter_id": "shiji-juan-044-research",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷四十四考证 魏世家生武子索隐代亦不同同监本…",
+            "preview_traditional": "史記卷四十四考證 魏世家生武子索隐代亦不同同監本…",
+            "sentence_ids": [
+              "shiji-juan-044-commentary-0056",
+              "shiji-juan-044-commentary-0057",
+              "shiji-juan-044-commentary-0058",
+              "shiji-juan-044-commentary-0060"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷四十四考证 魏世家生武子索隐代亦不同同监本…",
+          "preview_traditional": "史記卷四十四考證 魏世家生武子索隐代亦不同同監本…",
+          "title_simplified": "卷内考证候选层",
+          "title_traditional": "卷内考证候选层"
+        }
+      ],
+      "preview_simplified": "魏之先，毕公髙之-{后}-也。",
+      "preview_traditional": "魏之先，畢公髙之-{後}-也。",
+      "volume_title_simplified": "魏世家",
+      "volume_title_traditional": "魏世家"
+    },
+    "entity_alias_groups": [
+      {
+        "alias_group_id": "shiji-juan-044-alias-tian-zi-fang",
+        "aliases": [
+          "子方",
+          "田子方"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-4513fca14d61bdcd",
+        "canonical_name_simplified": "田子方",
+        "canonical_name_traditional": "田子方",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-044-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-4513fca14d61bdcd",
+          "candidate-shiji-person-2ee95b06bcb1a209"
+        ],
+        "status": "explicit-merge-recorded"
+      }
+    ],
+    "juan_no": 44,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "魏世家",
+    "title_traditional": "魏世家",
+    "volume_id": "shiji-juan-044",
+    "work_type": "hereditary-house"
+  }
+}

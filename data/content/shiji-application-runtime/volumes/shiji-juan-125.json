@@ -1,0 +1,3211 @@
+{
+  "annotation_warnings": {},
+  "artifact_type": "shiji_application_volume_runtime",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "annotation_warnings": {},
+      "chapter_id": "shiji-juan-125:chapter:001",
+      "commentary": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "directory": {
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "pages": [
+          {
+            "kind": "content_page",
+            "page_id": "shiji-juan-125:chapter:001:section:001",
+            "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+            "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+            "sentence_ids": [
+              "shiji-juan-125:sentence:0001",
+              "shiji-juan-125:sentence:0002",
+              "shiji-juan-125:sentence:0003"
+            ],
+            "source_span_ids": [
+              "shiji-juan-125:span:baina-ia-mirror:p0126",
+              "shiji-juan-125:span:baina-ia-mirror:p0127"
+            ],
+            "title_simplified": "序",
+            "title_traditional": "序"
+          }
+        ],
+        "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+        "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+        "title_simplified": "序",
+        "title_traditional": "序"
+      },
+      "historical_map": {
+        "availability": "candidate_only",
+        "chapter_candidate_count": 1,
+        "coverage_state": "frozen_input_available",
+        "curated_scenes": [],
+        "missing_state": {
+          "curation_states": [
+            "unreviewed_candidate"
+          ],
+          "reasons": []
+        },
+        "volume_index": {
+          "path": "data/content/shiji-maps/indexes/volumes/juan-125.json",
+          "sha256": "22088051d121ca90fce152677f280cd56006045b04e699ccac589248fe1f4cd4"
+        },
+        "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+      },
+      "knowledge": {
+        "ai_status": "AI初筛完成",
+        "availability": "available",
+        "dictionary": {
+          "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+          "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+        },
+        "entity_ids": [
+          "keyword-person-15458d5665d67ca8dc90",
+          "keyword-person-a925592dbb102390808f",
+          "keyword-place-02a8abaac7e8dad382a8",
+          "keyword-place-eff15aafb0644ea400af"
+        ],
+        "human_status": "人类待检查",
+        "mention_ids": [
+          "mention-029091617a86d3b32109b32c",
+          "mention-59425c13dacabc3c72ebcf81",
+          "mention-69f91d17a090f39972c681d7",
+          "mention-7e5aecef1b5fb2c427f56787",
+          "mention-a123226f7fad9f50e10672ee"
+        ],
+        "unresolved_mention_count": 0,
+        "warning": null
+      },
+      "mixed": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "paratext": {
+        "sentence_ids": [],
+        "sentences": []
+      },
+      "sections": [
+        {
+          "commentary": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "mixed": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+          "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+          "section_id": "shiji-juan-125:chapter:001:section:001",
+          "section_type": "正文",
+          "sentence_ids": [
+            "shiji-juan-125:sentence:0001",
+            "shiji-juan-125:sentence:0002",
+            "shiji-juan-125:sentence:0003"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0126",
+            "shiji-juan-125:span:baina-ia-mirror:p0127"
+          ],
+          "title_simplified": "序",
+          "title_traditional": "序"
+        }
+      ],
+      "sentences": [
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "諺曰力田不如逢年善仕不如遇合庸\n無虚言非獨女以色媚而士官亦有之昔以色",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 59,
+            "start": 25
+          },
+          "section_ids": [
+            "shiji-juan-125:chapter:001:section:001"
+          ],
+          "sentence_id": "shiji-juan-125:sentence:0001",
+          "simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非独女以色媚，而士宦亦有之。",
+          "source_layer": "body",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0126"
+          ],
+          "traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非獨女以色媚，而士宦亦有之。",
+          "translation": "俗语说：“努力种田，不如遇到丰年。好好为官，不如碰到赏识自己的君王。”这不是没有根据的空话。不但是女子用美色谄媚取宠，就是士人和宦者也有这种情况。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 10,
+              "entity_id": "shiji-juan-125:entity:0001",
+              "mention_id": "shiji-juan-125:sentence:0002:mention:001",
+              "start": 9,
+              "status": "candidate",
+              "surface": "漢"
+            },
+            {
+              "end": 14,
+              "entity_id": "shiji-juan-125:entity:0002",
+              "mention_id": "shiji-juan-125:sentence:0002:mention:002",
+              "start": 12,
+              "status": "candidate",
+              "surface": "高祖"
+            }
+          ],
+          "raw_ocr": "\n索田杭音日苦\n幸者多矣至漢典高祖至暴抗也\n浪反言暴猛抗\n正義曰籍間皆\n名也孺幼小也\n此两人非有材能徒以婉使貴幸與上卧起公\n郷皆因關說\n詞劉氏云有所言談皆關由之\n漢書音義口从鵝鳥\n惠時郎侍中皆冠雞貝帶\n以具\n名以毛羽飾冠\n服貝魏漢官儀云秦破趙以其冠賜侍中三蒼云縛\n神島地飛光\n化閣籍之屬也兩人",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 205,
+            "start": 59
+          },
+          "section_ids": [
+            "shiji-juan-125:chapter:001:section:001"
+          ],
+          "sentence_id": "shiji-juan-125:sentence:0002",
+          "simplified": "昔以色幸者多矣。至汉兴，高祖至暴抗也，然籍孺以佞幸；孝惠时有闳孺。此两人非有材能，徒以婉佞贵幸，与上卧起，公卿皆因关说。故孝惠时郎侍中皆冠鵕䴊，贝带，傅脂粉，化闳、籍之属也。两人徙家安陵。",
+          "source_layer": "body",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0126"
+          ],
+          "traditional": "昔以色幸者多矣。至漢興，高祖至暴抗也，然籍孺以佞幸；孝惠時有閎孺。此兩人非有材能，徒以婉佞貴幸，與上臥起，公卿皆因關說。故孝惠時郎侍中皆冠鵕䴊，貝帶，傅脂粉，化閎、籍之屬也。兩人徙家安陵。",
+          "translation": "从前用美色取得宠幸的人很多。到汉朝建国时，高祖为人极暴猛刚直，但却有籍孺以谄媚得宠。孝惠帝时有个闳孺也是这样。这两个人并没有才能，只是靠婉顺和谄媚得到了显贵和宠爱，竟同皇上同起同卧，连公卿大臣都要通过他们去向皇上沟通自己的说词。所以汉惠帝时，郎官和侍中都戴着用鵕鸟毛装饰的帽子，系着饰有贝壳的衣带，涂脂抹粉，这是受了闳孺和籍孺之流感染影响的结果。后来，闳孺和籍孺都把家搬到了安陵。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 17,
+              "entity_id": "shiji-juan-125:entity:0003",
+              "mention_id": "shiji-juan-125:sentence:0003:mention:001",
+              "start": 16,
+              "status": "candidate",
+              "surface": "趙"
+            },
+            {
+              "end": 36,
+              "entity_id": "shiji-juan-125:entity:0003",
+              "mention_id": "shiji-juan-125:sentence:0003:mention:002",
+              "start": 35,
+              "status": "candidate",
+              "surface": "趙"
+            },
+            {
+              "end": 46,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0003:mention:003",
+              "start": 44,
+              "status": "candidate",
+              "surface": "文帝"
+            }
+          ],
+          "raw_ocr": "徙家安陵\n孝文時中寵臣士人則鄧\n帝陵品\n索隱曰案漢書作趙談此\n通官者則趙同\n云同者避太史公父名也\n正義曰頭云姓此宫名伯子\n北宫伯子以愛人長者\n也按佰子名武宮之官者也\n而趙同以星幸常為文帝參乗鄧通無能",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 110,
+            "start": 11
+          },
+          "section_ids": [
+            "shiji-juan-125:chapter:001:section:001"
+          ],
+          "sentence_id": "shiji-juan-125:sentence:0003",
+          "simplified": "孝文时中宠臣，士人则邓通，宦者则赵同、北宫伯子。北宫伯子以爱人长者；而赵同以星气幸，常为文帝参乘；邓通无伎能。",
+          "source_layer": "body",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0126",
+            "shiji-juan-125:span:baina-ia-mirror:p0127"
+          ],
+          "traditional": "孝文時中寵臣，士人則鄧通，宦者則趙同、北宮伯子。北宮伯子以愛人長者；而趙同以星氣幸，常為文帝參乘；鄧通無伎能。",
+          "translation": "汉文帝时的宠臣中，士人是邓通，宦者是赵同、北宫伯子。北宫伯子以爱护他人、具有长者风范得宠；赵同凭星气之术受宠，常给文帝陪乘；邓通没有技艺。"
+        }
+      ],
+      "source_anchors": [
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0126/page.webp",
+          "image_sha256": "c4ddbe67f39260317097a2c653d9ef90b54ce59372f57b811c26e05af35de106",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0126",
+          "raw_text_sha256": "ac2967ecead0bb712b0df638c95885842f10aef90b034f755dbadf746741f4b2",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0126/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0126",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0127/page.webp",
+          "image_sha256": "15710b6ab0710925936c4578f86a80f67a52ec65395bf510f83e5a7434f314b2",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0127",
+          "raw_text_sha256": "a78b379c105e66969ea531dc8e1229dd621b1380a5f590896431a2e6ee1d0e50",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0127/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0127",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0078/page.webp",
+          "image_sha256": "9564a58ba08c33fbe8308e044337d6ec5a9f320cd3984fa295eff2e791d8495d",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0078",
+          "raw_text_sha256": "a3184fe5b0b6ba940ce1c9934fcdfae219bca593101791eb047a705810bc5ea8",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0078/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0078",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0079/page.webp",
+          "image_sha256": "da7b849436ed2a9d679fda0aa4829262d5391586d4882e393af5165b1a4d1c58",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0079",
+          "raw_text_sha256": "bea9258a86bf099ca87be9ed5038e40f41008a9363a2c6336e2603caf400f68e",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0079/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0079",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0080/page.webp",
+          "image_sha256": "6c429db668bfd626ac8edb5fe56f45ee0e9277e9215f07ad07ab7cdaa6fa1120",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0080",
+          "raw_text_sha256": "cf4ef70b26fd5be98f4deac6bbf9dab68b95f518a59e97687ce000a24953f104",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0080/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0080",
+          "version_id": "siku-quanshu-ia-zju"
+        }
+      ],
+      "source_warnings": {},
+      "theme": "《佞幸列傳》序：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+      "title_simplified": "序",
+      "title_traditional": "序"
+    },
+    {
+      "annotation_warnings": {},
+      "chapter_id": "shiji-juan-125:chapter:002",
+      "commentary": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "directory": {
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "pages": [
+          {
+            "kind": "content_page",
+            "page_id": "shiji-juan-125:chapter:002:section:001",
+            "preview_simplified": "孝景帝时，中无宠臣，然独郎中令周文仁，仁宠最过庸…",
+            "preview_traditional": "孝景帝時，中無寵臣，然獨郎中令周文仁，仁寵最過庸…",
+            "sentence_ids": [
+              "shiji-juan-125:sentence:0006",
+              "shiji-juan-125:sentence:0007"
+            ],
+            "source_span_ids": [
+              "shiji-juan-125:span:baina-ia-mirror:p0127",
+              "shiji-juan-125:span:baina-ia-mirror:p0128",
+              "shiji-juan-125:span:baina-ia-mirror:p0129"
+            ],
+            "title_simplified": "正文",
+            "title_traditional": "正文"
+          },
+          {
+            "kind": "content_page",
+            "page_id": "shiji-juan-125:chapter:002:section:body-overview",
+            "preview_simplified": "邓通，蜀郡南安人也，以濯舩为黄头郎。",
+            "preview_traditional": "鄧通，蜀郡南安人也，以濯舩為黃頭郎。",
+            "sentence_ids": [
+              "shiji-juan-125:sentence:0004-split-01",
+              "shiji-juan-125:sentence:0004-split-02",
+              "shiji-juan-125:sentence:0004-split-03",
+              "shiji-juan-125:sentence:0004-split-04",
+              "shiji-juan-125:sentence:0004-split-05",
+              "shiji-juan-125:sentence:0004-split-06",
+              "shiji-juan-125:sentence:0004-split-07",
+              "shiji-juan-125:sentence:0004-split-08",
+              "shiji-juan-125:sentence:0004-split-09",
+              "shiji-juan-125:sentence:0004-split-10",
+              "shiji-juan-125:sentence:0004-split-11",
+              "shiji-juan-125:sentence:0004-split-12",
+              "shiji-juan-125:sentence:0004-split-13",
+              "shiji-juan-125:sentence:0005-split-01",
+              "shiji-juan-125:sentence:0005-split-02",
+              "shiji-juan-125:sentence:0005-split-03",
+              "shiji-juan-125:sentence:0005-split-04",
+              "shiji-juan-125:sentence:0005-split-05",
+              "shiji-juan-125:sentence:0005-split-06",
+              "shiji-juan-125:sentence:0005-split-07",
+              "shiji-juan-125:sentence:0005-split-08",
+              "shiji-juan-125:sentence:0005-split-09",
+              "shiji-juan-125:sentence:0005-split-10",
+              "shiji-juan-125:sentence:0005-split-11"
+            ],
+            "source_span_ids": [
+              "shiji-juan-125:span:baina-ia-mirror:p0127",
+              "shiji-juan-125:span:baina-ia-mirror:p0128",
+              "shiji-juan-125:span:baina-ia-mirror:p0129"
+            ],
+            "synthetic": true,
+            "title_simplified": "正文（未细分）",
+            "title_traditional": "正文（未细分）"
+          }
+        ],
+        "preview_simplified": "邓通，蜀郡南安人也，以濯舩为黄头郎。",
+        "preview_traditional": "鄧通，蜀郡南安人也，以濯舩為黃頭郎。",
+        "title_simplified": "邓通",
+        "title_traditional": "鄧通"
+      },
+      "historical_map": {
+        "availability": "candidate_only",
+        "chapter_candidate_count": 1,
+        "coverage_state": "frozen_input_available",
+        "curated_scenes": [],
+        "missing_state": {
+          "curation_states": [
+            "unreviewed_candidate"
+          ],
+          "reasons": []
+        },
+        "volume_index": {
+          "path": "data/content/shiji-maps/indexes/volumes/juan-125.json",
+          "sha256": "22088051d121ca90fce152677f280cd56006045b04e699ccac589248fe1f4cd4"
+        },
+        "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+      },
+      "knowledge": {
+        "ai_status": "AI初筛完成",
+        "availability": "available",
+        "dictionary": {
+          "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+          "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+        },
+        "entity_ids": [
+          "keyword-person-15458d5665d67ca8dc90",
+          "keyword-person-6555defbc21c0d6a41d8",
+          "keyword-place-4cd78683fd7fdabfa448",
+          "shiji-office-dafu"
+        ],
+        "human_status": "人类待检查",
+        "mention_ids": [
+          "mention-0862b1aca0273754e890d2b9",
+          "mention-15eb392fe1952f805cf57249",
+          "mention-1bbe92078823a6abacc172e6",
+          "mention-58d9766f070cc4ede3704adc",
+          "mention-6072a9461f1561c5d762926c",
+          "mention-61d74140017c47f788816f14",
+          "mention-776cc480019514cfc5cd5064",
+          "mention-7a7c97204c047ea645054be8",
+          "mention-c20971d98a8954b62e4e6775",
+          "mention-d1b2ff989e7d22895d5a6c66",
+          "mention-daa4e8f16d1d7aec6bbf0c2a",
+          "mention-e49627771de16283285d6022",
+          "mention-f08694ac6c08e5e720ba02fc"
+        ],
+        "unresolved_mention_count": 0,
+        "warning": null
+      },
+      "mixed": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "paratext": {
+        "sentence_ids": [],
+        "sentences": []
+      },
+      "sections": [
+        {
+          "commentary": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "mixed": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孝景帝时，中无宠臣，然独郎中令周文仁，仁宠最过庸…",
+          "preview_traditional": "孝景帝時，中無寵臣，然獨郎中令周文仁，仁寵最過庸…",
+          "section_id": "shiji-juan-125:chapter:002:section:001",
+          "section_type": "正文",
+          "sentence_ids": [
+            "shiji-juan-125:sentence:0006",
+            "shiji-juan-125:sentence:0007"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "commentary": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "mixed": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "邓通，蜀郡南安人也，以濯舩为黄头郎。",
+          "preview_traditional": "鄧通，蜀郡南安人也，以濯舩為黃頭郎。",
+          "section_id": "shiji-juan-125:chapter:002:section:body-overview",
+          "section_type": "正文",
+          "sentence_ids": [
+            "shiji-juan-125:sentence:0004-split-01",
+            "shiji-juan-125:sentence:0004-split-02",
+            "shiji-juan-125:sentence:0004-split-03",
+            "shiji-juan-125:sentence:0004-split-04",
+            "shiji-juan-125:sentence:0004-split-05",
+            "shiji-juan-125:sentence:0004-split-06",
+            "shiji-juan-125:sentence:0004-split-07",
+            "shiji-juan-125:sentence:0004-split-08",
+            "shiji-juan-125:sentence:0004-split-09",
+            "shiji-juan-125:sentence:0004-split-10",
+            "shiji-juan-125:sentence:0004-split-11",
+            "shiji-juan-125:sentence:0004-split-12",
+            "shiji-juan-125:sentence:0004-split-13",
+            "shiji-juan-125:sentence:0005-split-01",
+            "shiji-juan-125:sentence:0005-split-02",
+            "shiji-juan-125:sentence:0005-split-03",
+            "shiji-juan-125:sentence:0005-split-04",
+            "shiji-juan-125:sentence:0005-split-05",
+            "shiji-juan-125:sentence:0005-split-06",
+            "shiji-juan-125:sentence:0005-split-07",
+            "shiji-juan-125:sentence:0005-split-08",
+            "shiji-juan-125:sentence:0005-split-09",
+            "shiji-juan-125:sentence:0005-split-10",
+            "shiji-juan-125:sentence:0005-split-11"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "sentences": [
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 4,
+              "entity_id": "shiji-juan-125:entity:0005",
+              "mention_id": "shiji-juan-125:sentence:0004-split-01-person-link-0002",
+              "start": 3,
+              "status": "candidate",
+              "surface": "蜀"
+            }
+          ],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-01",
+          "simplified": "邓通，蜀郡南安人也，以濯舩为黄头郎。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "鄧通，蜀郡南安人也，以濯舩為黃頭郎。",
+          "translation": "汉文帝时的宫中宠臣，"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 3,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0004-split-02-person-link-0001",
+              "start": 1,
+              "status": "candidate",
+              "surface": "文帝"
+            }
+          ],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-02",
+          "simplified": "孝文帝梦欲上天，不能，有一黄头郎从后推之上天，顾见其衣裻带后穿。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "孝文帝夢欲上天，不能，有一黃頭郎從後推之上天，顧見其衣裻帶后穿。",
+          "translation": "士人有邓通，"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-03",
+          "simplified": "觉而之渐台，以梦中阴目求推者郎，即见邓通，其衣后穿，梦中所见也。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "覺而之漸臺，以夢中陰目求推者郎，即見鄧通，其衣后穿，夢中所見也。",
+          "translation": "宦官有赵同、"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 15,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0004-split-04-person-link-0010",
+              "start": 13,
+              "status": "candidate",
+              "surface": "文帝"
+            }
+          ],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-04",
+          "simplified": "召问其名姓，姓邓氏，名通，文帝说焉，尊幸之日异。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "召問其名姓，姓鄧氏，名通，文帝說焉，尊幸之日異。",
+          "translation": "北宫伯子。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-05",
+          "simplified": "通亦愿谨，不好外交，虽赐洗沐，不欲出。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "通亦願謹，不好外交，雖賜洗沐，不欲出。",
+          "translation": "北宫伯子因为是仁爱的长者而受到宠幸；"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 4,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0004-split-06-person-link-0002",
+              "start": 2,
+              "status": "candidate",
+              "surface": "文帝"
+            },
+            {
+              "end": 18,
+              "entity_id": "shiji-juan-125:entity:0006",
+              "mention_id": "shiji-juan-125:sentence:0004-split-06-person-link-0015",
+              "start": 16,
+              "status": "candidate",
+              "surface": "大夫"
+            }
+          ],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-06",
+          "simplified": "于是文帝赏赐通巨万以十数，官至上大夫。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "於是文帝賞賜通巨萬以十數，官至上大夫。",
+          "translation": "赵同因善于观察星象和望气而受到宠幸，"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0004-split-07-person-link-0000",
+              "start": 0,
+              "status": "candidate",
+              "surface": "文帝"
+            }
+          ],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-07",
+          "simplified": "文帝时时如邓通家游戏。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "文帝時時如鄧通家遊戲。",
+          "translation": "常常做文帝的陪乘；"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-08",
+          "simplified": "然邓通无他能，不能有所荐士，独自谨其身以媚上而已。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "然鄧通無他能，不能有所薦士，獨自謹其身以媚上而已。",
+          "translation": "邓"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-09",
+          "simplified": "上使善相者相通，曰「当贫饿死」。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "上使善相者相通，曰「當貧餓死」。",
+          "translation": "通"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0004-split-10-person-link-0000",
+              "start": 0,
+              "status": "candidate",
+              "surface": "文帝"
+            }
+          ],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-10",
+          "simplified": "文帝曰：「能富通者在我也。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "文帝曰：「能富通者在我也。",
+          "translation": "没"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-11",
+          "simplified": "何谓贫乎？",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "何謂貧乎？",
+          "translation": "有"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 6,
+              "entity_id": "shiji-juan-125:entity:0005",
+              "mention_id": "shiji-juan-125:sentence:0004-split-12-person-link-0005",
+              "start": 5,
+              "status": "candidate",
+              "surface": "蜀"
+            }
+          ],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-12",
+          "simplified": "于是赐邓通蜀严道铜山，得自铸钱，「邓氏钱」布天下。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "於是賜鄧通蜀嚴道銅山，得自鑄錢，「鄧氏錢」布天下。",
+          "translation": "技"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "鄧通蜀郡南安人也\n蜀犍為\n徐廣口黃帽也来漢書音義曰善耀中地一\n能特權行也土\n黄頭郎索隱\n孝文帝夢欲上天不能有一黄\n日音棉澤教反\n徐庸曰一無此\n頭郎從後推之上天顧見其衣繫\n字0索隐曰数\n隱口覺音教\n日萬数衫\n带後穿覺而之漸臺\n正義日括地志云\n漸臺在長安故城中中記云未央宫\n以夢中陰自求\n西有誉池池中有漸臺王莽死於此臺\n安幸序\n---\n推者郎即見鄧通其衣後穿夢中所見也召問\n索隱日漢書云上\n其名姓姓鄧氏名通文帝說焉\n日部猶登也悦之\n尊幸之日異通亦愿謹不好外交雖賜洗沐不\n正義日言賜\n欲出於是文帝賞賜通巨萬以十數\n通巨萬以至\n官至上大夫文帝時時如鄧通家遊戲然\n也\n鄧通無他能不能有所万士獨自謹其身以媚\n上而已上使善相者相通曰當貧餓死文帝曰\n能富通者在我也何調貧乎於是賜鄧通蜀嚴\n得自\n山即都通得賜铜山鑄錢者邑榮經即最道\n正義日錢譜云文字\n布天下其富如",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0004-split-13",
+          "simplified": "其富如此。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0127",
+            "shiji-juan-125:span:baina-ia-mirror:p0128"
+          ],
+          "traditional": "其富如此。",
+          "translation": "能。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0005-split-01-person-link-0000",
+              "start": 0,
+              "status": "candidate",
+              "surface": "文帝"
+            }
+          ],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-01",
+          "simplified": "文帝尝病痈，邓通常为帝唶吮之。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "文帝嘗病癰，鄧通常為帝唶吮之。",
+          "translation": "邓通是蜀郡南安人，因善于划船当了黄头郎。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0005-split-02-person-link-0000",
+              "start": 0,
+              "status": "candidate",
+              "surface": "文帝"
+            }
+          ],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-02",
+          "simplified": "文帝不乐，从容问通曰：「天下谁最爱我者乎？",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "文帝不樂，從容問通曰：「天下誰最愛我者乎？",
+          "translation": "汉文帝做梦想升天，不能上，有个黄头郎从背后推着他上了天，他回头看见那人衣衫的横腰部分，衣带在背后打了结。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-03",
+          "simplified": "通曰：「宜莫如太子。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "通曰：「宜莫如太子。",
+          "translation": "梦醒后，文帝前往渐台，按梦中所见暗自寻找推他上天的黄头郎。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 8,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0005-split-04-person-link-0005",
+              "start": 6,
+              "status": "candidate",
+              "surface": "文帝"
+            }
+          ],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-04",
+          "simplified": "太子入问病，文帝使唶痈，唶痈而色难之。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "太子入問病，文帝使唶癰，唶癰而色難之。",
+          "translation": "果然看到邓通，他的衣带在身后打了结，正是梦中所见的那人。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-05",
+          "simplified": "已而闻邓通常为帝唶吮之，心惭，由此怨通矣。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "已而聞鄧通常為帝唶吮之，心慚，由此怨通矣。",
+          "translation": "文帝把他召来询问他的姓名，他姓邓名通，文帝喜欢他，一天比一天地更加尊重和宠爱他。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 3,
+              "entity_id": "shiji-juan-125:entity:0004",
+              "mention_id": "shiji-juan-125:sentence:0005-split-06-person-link-0001",
+              "start": 1,
+              "status": "candidate",
+              "surface": "文帝"
+            }
+          ],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-06",
+          "simplified": "及文帝崩，景帝立，邓通免，家居。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "及文帝崩，景帝立，鄧通免，家居。",
+          "translation": "邓通也老实谨慎，不喜欢和外人交往，虽然皇帝给予休假的恩赐，他也不想外出。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-07",
+          "simplified": "居无何，人有告邓通盗出徼外铸钱。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "居無何，人有告鄧通盜出徼外鑄錢。",
+          "translation": "这时皇帝赏赐他十多次，总共上亿的金钱，官职升到上大夫。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-08",
+          "simplified": "下吏验问，颇有之，遂竟案，尽没入邓通家，尚负责数巨万。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "下吏驗問，頗有之，遂竟案，盡沒入鄧通家，尚負責數巨萬。",
+          "translation": "文帝常常到邓通家玩耍。但是邓通没有别的什么才能，不能推荐贤士，只是自己处事谨慎，谄媚皇上而已。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-09",
+          "simplified": "长公主赐邓通，吏辄随没入之，一簪不得著身。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "長公主賜鄧通，吏輒隨沒入之，一簪不得著身。",
+          "translation": "有一次，皇上让善于相面的人给邓通相面，那人相面以后说：“邓通当贫饿而死。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-10",
+          "simplified": "于是长公主乃令假衣食。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "於是長公主乃令假衣食。",
+          "translation": "”文帝说：“能使邓通富有的就在我，怎能说他会贫困呢？"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "此文帝掌病鄧通常為帝曹吮之\n晋任格反\n文帝不樂從容問通曰天下誰最愛我\n流反\n者乎通曰宜莫如太子太子入問病文帝使\n癱而色難之已而聞鄧通常為帝惜吮之\n心勲由此通矣及文帝崩景帝立鄧通免家\n居居無何人有告鄧通盗出徽外鑄錢下吏驗\n問頗有之遂竟案盡没入鄧通家尚夏責數巨\n章昭口景帝姊也索\n萬長公王賜鄧通\n:\n索隱曰謂長公王別有\n一籍不得著身於是\n双人之\n物吏鞭设入以充腻也\n索隱口謂公王\n竟不得名一\n長公主乃令假衣食",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 207,
+            "start": 5
+          },
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0005-split-11",
+          "simplified": "竟不得名一钱，寄死人家。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0128",
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "竟不得名一錢，寄死人家。",
+          "translation": "”于是文帝把蜀郡严道的铜山赐给了邓通，并给他自己铸钱的特权，从此“邓氏钱”流传全国。他的富有达到了这个程度。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-125:entity:0007",
+              "mention_id": "shiji-juan-125:sentence:0006:mention:001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "孝景"
+            }
+          ],
+          "raw_ocr": "長公主乃令假衣食\n冷人假與衣食\n安幸\n---\n索隱曰始天下名御氏錢今\n寄死人家孝景帝時\n錢名之中\n索隱曰案漢書稱\n中無寵臣然獨郎中令周文仁\n周仁此上稱周文",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-125:chapter:002:section:001"
+          ],
+          "sentence_id": "shiji-juan-125:sentence:0006",
+          "simplified": "孝景帝时，中无宠臣，然独郎中令周文仁，仁宠最过庸，乃不甚笃。",
+          "source_layer": "body",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "孝景帝時，中無寵臣，然獨郎中令周文仁，仁寵最過庸，乃不甚篤。",
+          "translation": "文帝曾经得了痈疽病，邓通常为文帝吮吸脓血。文帝心中不高兴，从容地问邓通说：“天下谁最爱我呢？”邓通说：“应该没有谁比得上太子更爱你的了。”太子前来看望文帝病情，文帝让他给吮吸脓血，太子虽然吮吸了脓血，可是脸上却显露出难为情的样子。过后太子听说邓通常为文帝吮吸脓血，心里感到惭愧，也因此而怨恨邓通。等到文帝死去，汉景帝即位，邓通被免职，在家闲居。过了不久，有人告发邓通偷盗了境外的铸钱。景帝把这事交给法官审理，结果确有此事，于是就结案，把邓通家的钱财全部没收充公，还欠好几亿钱。长公主刘嫖赏赐邓通钱财，官吏就马上没收顶债，连一只簪子也不让邓通戴在身上。于是长公主就命令手下的人只借给邓通衣食的费用。竟使他不能占有一个钱，寄食在别人家里，直到死去。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "\n索隐曰案\n不甚篤如韓嫣也\n索隱曰音偃\n王孫嫣\n官者則李延年\n又晋势建反\n徐廣曰韓王信\n今上為膠\n",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 103,
+            "start": 54
+          },
+          "section_ids": [
+            "shiji-juan-125:chapter:002:section:001"
+          ],
+          "sentence_id": "shiji-juan-125:sentence:0007",
+          "simplified": "今天子中宠臣，士人则韩王孙嫣，宦者则李延年。",
+          "source_layer": "body",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129"
+          ],
+          "traditional": "今天子中寵臣，士人則韓王孫嫣，宦者則李延年。",
+          "translation": "当今天子的宠臣中，士人是韩王孙嫣，宦者是李延年。"
+        }
+      ],
+      "source_anchors": [
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0127/page.webp",
+          "image_sha256": "15710b6ab0710925936c4578f86a80f67a52ec65395bf510f83e5a7434f314b2",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0127",
+          "raw_text_sha256": "a78b379c105e66969ea531dc8e1229dd621b1380a5f590896431a2e6ee1d0e50",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0127/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0127",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0128/page.webp",
+          "image_sha256": "3f8ccd72ba5594323696432a0fa87ea4d730a39818d46aeb48140ddb8476a22a",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0128",
+          "raw_text_sha256": "b8853230acd3315ccaa1992244a20b65c5927ed7ac2e4383e8d64b0b1720077a",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0128/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0128",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0129/page.webp",
+          "image_sha256": "f8896c5e9d679099230efc9e0ceede5d3d4344778cf1964573e8069e27a3692d",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0129",
+          "raw_text_sha256": "00ebd1a8ddb1d62546a80e3b3f8c6279f8227350dd2368c5f8653834dabd2535",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0129/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0129",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0080/page.webp",
+          "image_sha256": "6c429db668bfd626ac8edb5fe56f45ee0e9277e9215f07ad07ab7cdaa6fa1120",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0080",
+          "raw_text_sha256": "cf4ef70b26fd5be98f4deac6bbf9dab68b95f518a59e97687ce000a24953f104",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0080/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0080",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0081/page.webp",
+          "image_sha256": "2dfc7e83d1410ae5bd24e782d54acf501b94108b64a219e52d8271bfc4bc10f2",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0081",
+          "raw_text_sha256": "a251def586e436bcbe3a200f695309a0dfe4acf7898f8f5b4a7d37f79ac4c89b",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0081/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0081",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0082/page.webp",
+          "image_sha256": "47bc7d8608609683bcf253a6219c813ff8919fd9c789ec7baac3b8687b7ebd31",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0082",
+          "raw_text_sha256": "8b485655fcb0c33c5c6e39d005d066bc67237fd1693da49e918fac1a17f308fd",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0082/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0082",
+          "version_id": "siku-quanshu-ia-zju"
+        }
+      ],
+      "source_warnings": {},
+      "theme": "《佞幸列傳》鄧通：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+      "title_simplified": "邓通",
+      "title_traditional": "鄧通"
+    },
+    {
+      "annotation_warnings": {},
+      "chapter_id": "shiji-juan-125:chapter:003",
+      "commentary": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "directory": {
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "pages": [
+          {
+            "kind": "content_page",
+            "page_id": "shiji-juan-125:chapter:003:section:body-overview",
+            "preview_simplified": "嫣者，弓高侯孽孙也。",
+            "preview_traditional": "嫣者，弓高侯孽孫也。",
+            "sentence_ids": [
+              "shiji-juan-125:sentence:0008-split-01",
+              "shiji-juan-125:sentence:0008-split-02",
+              "shiji-juan-125:sentence:0008-split-03",
+              "shiji-juan-125:sentence:0008-split-04",
+              "shiji-juan-125:sentence:0008-split-05",
+              "shiji-juan-125:sentence:0008-split-06",
+              "shiji-juan-125:sentence:0008-split-07",
+              "shiji-juan-125:sentence:0008-split-08",
+              "shiji-juan-125:sentence:0008-split-09",
+              "shiji-juan-125:sentence:0008-split-10",
+              "shiji-juan-125:sentence:0008-split-11",
+              "shiji-juan-125:sentence:0008-split-12",
+              "shiji-juan-125:sentence:0008-split-13",
+              "shiji-juan-125:sentence:0008-split-14",
+              "shiji-juan-125:sentence:0008-split-15",
+              "shiji-juan-125:sentence:0008-split-16"
+            ],
+            "source_span_ids": [
+              "shiji-juan-125:span:baina-ia-mirror:p0129",
+              "shiji-juan-125:span:baina-ia-mirror:p0130",
+              "shiji-juan-125:span:baina-ia-mirror:p0131"
+            ],
+            "synthetic": true,
+            "title_simplified": "正文（未细分）",
+            "title_traditional": "正文（未细分）"
+          }
+        ],
+        "preview_simplified": "嫣者，弓高侯孽孙也。",
+        "preview_traditional": "嫣者，弓高侯孽孫也。",
+        "title_simplified": "韩嫣",
+        "title_traditional": "韩嫣"
+      },
+      "historical_map": {
+        "availability": "candidate_only",
+        "chapter_candidate_count": 1,
+        "coverage_state": "frozen_input_available",
+        "curated_scenes": [],
+        "missing_state": {
+          "curation_states": [
+            "unreviewed_candidate"
+          ],
+          "reasons": []
+        },
+        "volume_index": {
+          "path": "data/content/shiji-maps/indexes/volumes/juan-125.json",
+          "sha256": "22088051d121ca90fce152677f280cd56006045b04e699ccac589248fe1f4cd4"
+        },
+        "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+      },
+      "knowledge": {
+        "ai_status": "AI初筛完成",
+        "availability": "available",
+        "dictionary": {
+          "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+          "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+        },
+        "entity_ids": [
+          "keyword-place-63541c7905f44c143111",
+          "shiji-office-dafu"
+        ],
+        "human_status": "人类待检查",
+        "mention_ids": [
+          "mention-48dd3bd4f8fbcc1e1a5f0ec7",
+          "mention-b8d1bf520d754c9c279872c0"
+        ],
+        "unresolved_mention_count": 0,
+        "warning": null
+      },
+      "mixed": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "paratext": {
+        "sentence_ids": [],
+        "sentences": []
+      },
+      "sections": [
+        {
+          "commentary": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "mixed": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "嫣者，弓高侯孽孙也。",
+          "preview_traditional": "嫣者，弓高侯孽孫也。",
+          "section_id": "shiji-juan-125:chapter:003:section:body-overview",
+          "section_type": "正文",
+          "sentence_ids": [
+            "shiji-juan-125:sentence:0008-split-01",
+            "shiji-juan-125:sentence:0008-split-02",
+            "shiji-juan-125:sentence:0008-split-03",
+            "shiji-juan-125:sentence:0008-split-04",
+            "shiji-juan-125:sentence:0008-split-05",
+            "shiji-juan-125:sentence:0008-split-06",
+            "shiji-juan-125:sentence:0008-split-07",
+            "shiji-juan-125:sentence:0008-split-08",
+            "shiji-juan-125:sentence:0008-split-09",
+            "shiji-juan-125:sentence:0008-split-10",
+            "shiji-juan-125:sentence:0008-split-11",
+            "shiji-juan-125:sentence:0008-split-12",
+            "shiji-juan-125:sentence:0008-split-13",
+            "shiji-juan-125:sentence:0008-split-14",
+            "shiji-juan-125:sentence:0008-split-15",
+            "shiji-juan-125:sentence:0008-split-16"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "sentences": [
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-01",
+          "simplified": "嫣者，弓高侯孽孙也。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "嫣者，弓高侯孽孫也。",
+          "translation": "孝景帝时，"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-02",
+          "simplified": "今上为胶东王时，嫣与上学书相爱。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "今上為膠東王時，嫣與上學書相愛。",
+          "translation": "宫中没有受宠的臣子，"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-03",
+          "simplified": "及上为太子，愈益亲嫣。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "及上為太子，愈益親嫣。",
+          "translation": "但只有郎中令周仁，"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-04",
+          "simplified": "嫣善骑射，善佞。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "嫣善騎射，善佞。",
+          "translation": "他最受宠爱，"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 9,
+              "entity_id": "shiji-juan-125:entity:0008",
+              "mention_id": "shiji-juan-125:sentence:0008-split-05-person-link-0006",
+              "start": 7,
+              "status": "candidate",
+              "surface": "匈奴"
+            },
+            {
+              "end": 28,
+              "entity_id": "shiji-juan-125:entity:0006",
+              "mention_id": "shiji-juan-125:sentence:0008-split-05-person-link-0022",
+              "start": 26,
+              "status": "candidate",
+              "surface": "大夫"
+            }
+          ],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-05",
+          "simplified": "上即位，欲事伐匈奴，而嫣先习胡兵，以故益尊贵，官至上大夫，赏赐拟于邓通。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "上即位，欲事伐匈奴，而嫣先習胡兵，以故益尊貴，官至上大夫，賞賜擬於鄧通。",
+          "translation": "超"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-06",
+          "simplified": "时嫣常与上卧起。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "時嫣常與上臥起。",
+          "translation": "过"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-07",
+          "simplified": "江都王入朝，有诏得从入猎上林中。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "江都王入朝，有詔得從入獵上林中。",
+          "translation": "一"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-08",
+          "simplified": "天子车驾跸道未行，而先使嫣乘副车，从数十百骑，骛驰视兽。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "天子車駕蹕道未行，而先使嫣乘副車，從數十百騎，騖馳視獸。",
+          "translation": "般"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-09",
+          "simplified": "江都王望见，以为天子，辟从者，伏谒道傍。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "江都王望見，以為天子，辟從者，伏謁道傍。",
+          "translation": "人，"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-10",
+          "simplified": "嫣驱不见。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "嫣驅不見。",
+          "translation": "然"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-11",
+          "simplified": "既过，江都王怒，为皇太后泣曰：「请得归国入宿卫，比韩嫣。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "既過，江都王怒，為皇太后泣曰：「請得歸國入宿衛，比韓嫣。",
+          "translation": "而"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-12",
+          "simplified": "太后由此嗛嫣。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "太后由此嗛嫣。",
+          "translation": "仍"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-13",
+          "simplified": "嫣侍上，出入永巷不禁，以奸闻皇太后。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "嫣侍上，出入永巷不禁，以姦聞皇太后。",
+          "translation": "不"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-14",
+          "simplified": "皇太后怒，使使赐嫣死。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "皇太后怒，使使賜嫣死。",
+          "translation": "深"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-15",
+          "simplified": "上为谢，终不能得，嫣遂死。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "上為謝，終不能得，嫣遂死。",
+          "translation": "厚"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "嫣者弓高侯薛孫也\n之子類當也\n東王時媽與上學書相愛及上為太子愈益親\n媽媽善野射善伊上即位欲事伐匈奴而嫣先\n通時嫣常與上卧起江都王入朝有詔得從入\n---\n中\n獵上林中天子車駕脚道未行而先使媽乗副\n車從數十百騎舊馳視獸江都王望見以為天\n子辟從者伏弱道傍嫣驅不見既過江都王怒\n索隱\n為皇太后泣曰請得歸國入宿衛比韓嫣\n謂\n同漢書依街字\n入宿衛\n而精\n侍上出入水巷不禁以姦聞皇太后皇太后怒\n使使賜嫣死上為謝終不能得嫣遂死而案道\n隱口\n疾韓說其弟也亦安幸",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0008-split-16",
+          "simplified": "而案道侯韩说，其弟也，亦佞幸。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0129",
+            "shiji-juan-125:span:baina-ia-mirror:p0130",
+            "shiji-juan-125:span:baina-ia-mirror:p0131"
+          ],
+          "traditional": "而案道侯韓說，其弟也，亦佞幸。",
+          "translation": "。"
+        }
+      ],
+      "source_anchors": [
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0129/page.webp",
+          "image_sha256": "f8896c5e9d679099230efc9e0ceede5d3d4344778cf1964573e8069e27a3692d",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0129",
+          "raw_text_sha256": "00ebd1a8ddb1d62546a80e3b3f8c6279f8227350dd2368c5f8653834dabd2535",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0129/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0129",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0130/page.webp",
+          "image_sha256": "fd8b0afc73367c39c60f75bb3ea813e34a18f44adf93b6d435af7a0f00398f5a",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0130",
+          "raw_text_sha256": "30b36e85e2e3312bad401f005da66715f71d4706e6764a990eaef26975d78d69",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0130/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0130",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0131/page.webp",
+          "image_sha256": "759361fc20ac9804f231c9f7a6af0cc966974a79cef15abc70aa1b604caaebf3",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0131",
+          "raw_text_sha256": "7497e8daa7915d09e55ea10612f8cd3edc24fb9f66be1b03e429692e56ce2668",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0131/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0131",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0082/page.webp",
+          "image_sha256": "47bc7d8608609683bcf253a6219c813ff8919fd9c789ec7baac3b8687b7ebd31",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0082",
+          "raw_text_sha256": "8b485655fcb0c33c5c6e39d005d066bc67237fd1693da49e918fac1a17f308fd",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0082/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0082",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0083/page.webp",
+          "image_sha256": "c49a0ad6dbfaf865f6ce63a88992d37e4b704e8ae7181d048a7fdf4650d75081",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0083",
+          "raw_text_sha256": "29c28966e47b5f4fd715754855c30e11b3cf5b5046c6f377344d6e399dcaa8f7",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0083/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0083",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0084/page.webp",
+          "image_sha256": "32a5eb29eef2c3c81c6cee5670acaf9a3aaef1c59e4ee3bdf0e3152cd289c17b",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0084",
+          "raw_text_sha256": "4020f43fcfaf6e7d3d793fe11525b0a6890f373833b91e7854c67a3bdd4517e5",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0084/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0084",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0085/page.webp",
+          "image_sha256": "da95abf3596867e4fc7d267dd03a8f199025b5afc7b8689fa970bc6f5f010e95",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0085",
+          "raw_text_sha256": "54b943ba65cdc938564b52ae25ff1ab998ea193f8819a4e1eea467581ddb095b",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0085/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0085",
+          "version_id": "siku-quanshu-ia-zju"
+        }
+      ],
+      "source_warnings": {},
+      "theme": "《佞幸列傳》韩嫣：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+      "title_simplified": "韩嫣",
+      "title_traditional": "韩嫣"
+    },
+    {
+      "annotation_warnings": {},
+      "chapter_id": "shiji-juan-125:chapter:004",
+      "commentary": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "directory": {
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "pages": [
+          {
+            "kind": "content_page",
+            "page_id": "shiji-juan-125:chapter:004:section:001",
+            "preview_simplified": "自是之后，内宠嬖臣大底外戚之家，然不足数也。卫青…",
+            "preview_traditional": "自是之后，內寵嬖臣大底外戚之家，然不足數也。衛青…",
+            "sentence_ids": [
+              "shiji-juan-125:sentence:0010"
+            ],
+            "source_span_ids": [
+              "shiji-juan-125:span:baina-ia-mirror:p0131",
+              "shiji-juan-125:span:baina-ia-mirror:p0132",
+              "shiji-juan-125:span:baina-ia-mirror:p0133"
+            ],
+            "title_simplified": "正文",
+            "title_traditional": "正文"
+          },
+          {
+            "kind": "content_page",
+            "page_id": "shiji-juan-125:chapter:004:section:body-overview",
+            "preview_simplified": "李延年，中山人也。",
+            "preview_traditional": "李延年，中山人也。",
+            "sentence_ids": [
+              "shiji-juan-125:sentence:0009-split-01",
+              "shiji-juan-125:sentence:0009-split-02",
+              "shiji-juan-125:sentence:0009-split-03",
+              "shiji-juan-125:sentence:0009-split-04",
+              "shiji-juan-125:sentence:0009-split-05",
+              "shiji-juan-125:sentence:0009-split-06",
+              "shiji-juan-125:sentence:0009-split-07",
+              "shiji-juan-125:sentence:0009-split-08",
+              "shiji-juan-125:sentence:0009-split-09",
+              "shiji-juan-125:sentence:0009-split-10",
+              "shiji-juan-125:sentence:0009-split-11"
+            ],
+            "source_span_ids": [
+              "shiji-juan-125:span:baina-ia-mirror:p0131",
+              "shiji-juan-125:span:baina-ia-mirror:p0132"
+            ],
+            "synthetic": true,
+            "title_simplified": "正文（未细分）",
+            "title_traditional": "正文（未细分）"
+          }
+        ],
+        "preview_simplified": "李延年，中山人也。",
+        "preview_traditional": "李延年，中山人也。",
+        "title_simplified": "李延年",
+        "title_traditional": "李延年"
+      },
+      "historical_map": {
+        "availability": "candidate_only",
+        "chapter_candidate_count": 1,
+        "coverage_state": "frozen_input_available",
+        "curated_scenes": [],
+        "missing_state": {
+          "curation_states": [
+            "unreviewed_candidate"
+          ],
+          "reasons": []
+        },
+        "volume_index": {
+          "path": "data/content/shiji-maps/indexes/volumes/juan-125.json",
+          "sha256": "22088051d121ca90fce152677f280cd56006045b04e699ccac589248fe1f4cd4"
+        },
+        "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+      },
+      "knowledge": {
+        "ai_status": "AI初筛完成",
+        "availability": "available",
+        "dictionary": {
+          "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+          "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+        },
+        "entity_ids": [
+          "keyword-person-6db0ebf970fd89937af6",
+          "keyword-person-81230647b835d2a02fad"
+        ],
+        "human_status": "人类待检查",
+        "mention_ids": [
+          "mention-1a09d498c0a9e7f50cfd6dfd",
+          "mention-3d3a4319eb8dd77703b39a0a"
+        ],
+        "unresolved_mention_count": 0,
+        "warning": null
+      },
+      "mixed": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "paratext": {
+        "sentence_ids": [],
+        "sentences": []
+      },
+      "sections": [
+        {
+          "commentary": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "mixed": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "自是之后，内宠嬖臣大底外戚之家，然不足数也。卫青…",
+          "preview_traditional": "自是之后，內寵嬖臣大底外戚之家，然不足數也。衛青…",
+          "section_id": "shiji-juan-125:chapter:004:section:001",
+          "section_type": "正文",
+          "sentence_ids": [
+            "shiji-juan-125:sentence:0010"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132",
+            "shiji-juan-125:span:baina-ia-mirror:p0133"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "commentary": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "mixed": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "李延年，中山人也。",
+          "preview_traditional": "李延年，中山人也。",
+          "section_id": "shiji-juan-125:chapter:004:section:body-overview",
+          "section_type": "正文",
+          "sentence_ids": [
+            "shiji-juan-125:sentence:0009-split-01",
+            "shiji-juan-125:sentence:0009-split-02",
+            "shiji-juan-125:sentence:0009-split-03",
+            "shiji-juan-125:sentence:0009-split-04",
+            "shiji-juan-125:sentence:0009-split-05",
+            "shiji-juan-125:sentence:0009-split-06",
+            "shiji-juan-125:sentence:0009-split-07",
+            "shiji-juan-125:sentence:0009-split-08",
+            "shiji-juan-125:sentence:0009-split-09",
+            "shiji-juan-125:sentence:0009-split-10",
+            "shiji-juan-125:sentence:0009-split-11"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "sentences": [
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-01",
+          "simplified": "李延年，中山人也。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "李延年，中山人也。",
+          "translation": "当今天子汉武帝的宫中受宠的臣子，士人则有韩王的子孙韩嫣，宦官则有李延年。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-02",
+          "simplified": "父母及身兄弟及女，皆故倡也。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "父母及身兄弟及女，皆故倡也。",
+          "translation": "韩嫣是弓高侯韩颓当的庶孙。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-03",
+          "simplified": "延年坐法腐，给事狗中。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "延年坐法腐，給事狗中。",
+          "translation": "当今皇上做胶东王时，韩嫣同皇上一同学书法而相互友爱。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-04",
+          "simplified": "而平阳公主言延年女弟善舞，上见，心说之，及入永巷，而召贵延年。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "而平陽公主言延年女弟善舞，上見，心說之，及入永巷，而召貴延年。",
+          "translation": "等到皇上当了太子时，越发亲近韩嫣。嫣善于骑马射箭，善于谄媚。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-05",
+          "simplified": "延年善歌，为变新声，而上方兴天地祠，欲造乐诗歌弦之。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "延年善歌，為變新聲，而上方興天地祠，欲造樂詩歌弦之。",
+          "translation": "皇上即位，想讨伐匈奴，韩嫣就首先练习匈奴的兵器，因为这个原因，他越来越尊贵，官职升为上大夫，皇上的赏赐比拟于邓通。当时，韩嫣常常和皇上同睡同起。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-06",
+          "simplified": "延年善承意，弦次初诗。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "延年善承意，弦次初詩。",
+          "translation": "一次，江都王刘非进京朝见武帝，皇帝有令，他可随皇帝到上林苑打猎。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-07",
+          "simplified": "其女弟亦幸，有子男。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "其女弟亦幸，有子男。",
+          "translation": "皇上的车驾因为清道的关系还没有出发，就先派韩嫣乘坐副车，后边跟随着上百个骑兵，狂奔向前，去观察兽类的情况。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-08",
+          "simplified": "延年佩二千石印，号协声律。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "延年佩二千石印，號協聲律。",
+          "translation": "江都王远远望见，以为是皇上前来，便让随从者躲避起来，自己趴伏在路旁拜见。韩嫣却打马急驰而过，不见江都王。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-09",
+          "simplified": "与上卧起，甚贵幸，埒如韩嫣也。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "與上臥起，甚貴幸，埒如韓嫣也。",
+          "translation": "韩嫣过去后，江都王感到愤怒，就向皇太后哭着说：“请允许我把封国归还朝廷，回到皇宫当个值宿警卫，和韩嫣一样。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-10",
+          "simplified": "久之，寖与中人乱，出入骄恣。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "久之，寖與中人亂，出入驕恣。",
+          "translation": "”太后由此怀恨韩嫣。韩嫣侍奉皇上，出入永巷不受禁止，他的*情终于被太后知道。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [],
+          "raw_ocr": "李延年中山人也父母及身兄单及女皆故倡\n也延年坐法腐給事狗中\n索隱曰或大监\n安幸\n---\n陽公主言延年女弟善舞上見心說之及入永\n巷而召貴延年延年善歌為新聲而上方典\n天地祠欲造樂詩歌弦之延年善承意弦收初\n其女弟亦幸有子男延年佩二千\n詩詩\n石印號協聲律與上卧起其貴平埒如韓嫣也\n徐广日\n徐廣日埒等也蜀都賦口卓\n之侵與中人亂\n鄭埒名又云埒者疇等之名\n季興出入驕恣及其女弟李夫人卒後愛\n中人\n則禽誅延年昆弟也自是之後内寵壁臣大底",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-125:sentence:0009-split-11",
+          "simplified": "及其女弟李夫人卒后，爱弛，则禽诛延年昆弟也。",
+          "source_layer": "body",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0131",
+            "shiji-juan-125:span:baina-ia-mirror:p0132"
+          ],
+          "traditional": "及其女弟李夫人卒后，愛弛，則禽誅延年昆弟也。",
+          "translation": "皇太后大怒，派使者命令韩嫣自杀。武帝替他向太后谢罪，终于没被接受，韩嫣自杀了。案道侯韩说是他的弟弟，也因谄媚而得到宠爱。"
+        },
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 24,
+              "entity_id": "shiji-juan-125:entity:0009",
+              "mention_id": "shiji-juan-125:sentence:0010:mention:001",
+              "start": 22,
+              "status": "candidate",
+              "surface": "衛青"
+            },
+            {
+              "end": 28,
+              "entity_id": "shiji-juan-125:entity:0010",
+              "mention_id": "shiji-juan-125:sentence:0010:mention:002",
+              "start": 25,
+              "status": "candidate",
+              "surface": "霍去病"
+            }
+          ],
+          "raw_ocr": "後内寵壁臣大底\n外戚之家然不足數也衞青霍去病亦以外戚\n贵具幸然頭用材能自進",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 195,
+            "start": 158
+          },
+          "section_ids": [
+            "shiji-juan-125:chapter:004:section:001"
+          ],
+          "sentence_id": "shiji-juan-125:sentence:0010",
+          "simplified": "自是之后，内宠嬖臣大底外戚之家，然不足数也。卫青、霍去病亦以外戚贵幸，然颇用材能自进。",
+          "source_layer": "body",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0132",
+            "shiji-juan-125:span:baina-ia-mirror:p0133"
+          ],
+          "traditional": "自是之后，內寵嬖臣大底外戚之家，然不足數也。衛青、霍去病亦以外戚貴幸，然頗用材能自進。",
+          "translation": "李延年是中山国的人，他父母和他以及兄弟姐妹们，原来都是歌舞演员。李延年因犯法被宫刑，然后到狗监任职。武帝的姐姐平阳公主向武帝说起李延年妹妹善长舞蹈的事，武帝见到李延年的妹妹，心里很喜欢她。待到李延年妹妹被召进宫中后，又召李延年进宫，使他显贵起来。李延年善于唱歌，创作了新的歌曲，这时皇上正修造天地庙，想创作歌词配乐歌唱。李延年善于迎合皇上的心意办事，配合乐曲唱了新作的歌词。他妹妹也得到武帝的宠幸，生了男孩子。李延年佩带二千石官职的印章，称作“协声律”。他同皇上同卧同起，非常显贵，而且受宠爱，和韩嫣受到的宠幸相似。过了很长时间，李延年渐渐和宫女有yín乱行为，出入皇宫骄傲放纵。待到他妹妹李夫人死后，皇帝对他的宠爱衰减了，于是李延年及其兄弟们被拘捕而杀死。"
+        }
+      ],
+      "source_anchors": [
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0131/page.webp",
+          "image_sha256": "759361fc20ac9804f231c9f7a6af0cc966974a79cef15abc70aa1b604caaebf3",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0131",
+          "raw_text_sha256": "7497e8daa7915d09e55ea10612f8cd3edc24fb9f66be1b03e429692e56ce2668",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0131/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0131",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0132/page.webp",
+          "image_sha256": "cb65d62a503eabb333e94902f9852ee90a146d5434054c0a61f0d655c06c7bbf",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0132",
+          "raw_text_sha256": "7b12e061e39f649748e6c6efc845643fa3cbbf9c4482347d9860664a1472dcb5",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0132/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0132",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0133/page.webp",
+          "image_sha256": "012c07839b2ae460c108157593fdd84f160b131af3889a4a97747f4b9e9ac855",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0133",
+          "raw_text_sha256": "dc32eb54c182340eef65f05184d702fba502b9b843769fbe5db9eaa2e304f474",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0133/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0133",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0085/page.webp",
+          "image_sha256": "da95abf3596867e4fc7d267dd03a8f199025b5afc7b8689fa970bc6f5f010e95",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0085",
+          "raw_text_sha256": "54b943ba65cdc938564b52ae25ff1ab998ea193f8819a4e1eea467581ddb095b",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0085/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0085",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0086/page.webp",
+          "image_sha256": "c14bd1208d3abedacbf2cb3fd20f7bd095366cab0b60cf5f25fb19d47c54b65c",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0086",
+          "raw_text_sha256": "8847919fe9c46233746ecec3768730c63476ade7863e28b8dc52f22d4a6061c4",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0086/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0086",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0087/page.webp",
+          "image_sha256": "30350b1f741d38918bf7521b0514cf0bee95d52441236a8bcf9c61984b883844",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0087",
+          "raw_text_sha256": "e0f7f612e062f0f5ff6c3c95a7d19b1fbcd13542cc4ec219182289db3bae2d65",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0087/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0087",
+          "version_id": "siku-quanshu-ia-zju"
+        }
+      ],
+      "source_warnings": {},
+      "theme": "《佞幸列傳》李延年：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+      "title_simplified": "李延年",
+      "title_traditional": "李延年"
+    },
+    {
+      "annotation_warnings": {},
+      "chapter_id": "shiji-juan-125:chapter:005",
+      "commentary": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "directory": {
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "pages": [
+          {
+            "kind": "content_page",
+            "page_id": "shiji-juan-125:chapter:005:section:001",
+            "preview_simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞…",
+            "preview_traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞…",
+            "sentence_ids": [
+              "shiji-juan-125:sentence:0011"
+            ],
+            "source_span_ids": [
+              "shiji-juan-125:span:baina-ia-mirror:p0133"
+            ],
+            "title_simplified": "评论",
+            "title_traditional": "評論"
+          }
+        ],
+        "preview_simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞…",
+        "preview_traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞…",
+        "title_simplified": "太史公曰",
+        "title_traditional": "太史公曰"
+      },
+      "historical_map": {
+        "availability": "candidate_only",
+        "chapter_candidate_count": 1,
+        "coverage_state": "frozen_input_available",
+        "curated_scenes": [],
+        "missing_state": {
+          "curation_states": [
+            "unreviewed_candidate"
+          ],
+          "reasons": []
+        },
+        "volume_index": {
+          "path": "data/content/shiji-maps/indexes/volumes/juan-125.json",
+          "sha256": "22088051d121ca90fce152677f280cd56006045b04e699ccac589248fe1f4cd4"
+        },
+        "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+      },
+      "knowledge": {
+        "ai_status": "AI初筛完成",
+        "availability": "available",
+        "dictionary": {
+          "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+          "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+        },
+        "entity_ids": [
+          "keyword-person-d2e1a0d4e5e31ea945c7"
+        ],
+        "human_status": "人类待检查",
+        "mention_ids": [
+          "mention-6102d2513d7d719ba4ab3fc6"
+        ],
+        "unresolved_mention_count": 0,
+        "warning": null
+      },
+      "mixed": {
+        "sentence_ids": [],
+        "sentences": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "paratext": {
+        "sentence_ids": [],
+        "sentences": []
+      },
+      "sections": [
+        {
+          "commentary": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "mixed": {
+            "available": false,
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞…",
+          "preview_traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞…",
+          "section_id": "shiji-juan-125:chapter:005:section:001",
+          "section_type": "正文",
+          "sentence_ids": [
+            "shiji-juan-125:sentence:0011"
+          ],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0133"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "sentences": [
+        {
+          "content_layer": "body",
+          "entity_mentions": [
+            {
+              "end": 3,
+              "entity_id": "shiji-juan-125:entity:0011",
+              "mention_id": "shiji-juan-125:sentence:0011:mention:001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "太史公"
+            }
+          ],
+          "raw_ocr": "太史公曰其哉愛憎之時彌子瑕之行足以觀\n索隱日彌子瑕衛靈\n後人佞幸矣雖百世可知也",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 41,
+            "start": 2
+          },
+          "section_ids": [
+            "shiji-juan-125:chapter:005:section:001"
+          ],
+          "sentence_id": "shiji-juan-125:sentence:0011",
+          "simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞幸矣。虽百世可知也。",
+          "source_layer": "body",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-125:span:baina-ia-mirror:p0133"
+          ],
+          "traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞幸矣。雖百世可知也。",
+          "translation": "太史公说：帝王宠爱和憎恶的时机太可怕了！从弥子瑕的经历完全可以看到后代佞幸之人的结局啊。哪怕是百代以后，也是可以知道的。"
+        }
+      ],
+      "source_anchors": [
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0133/page.webp",
+          "image_sha256": "012c07839b2ae460c108157593fdd84f160b131af3889a4a97747f4b9e9ac855",
+          "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0133",
+          "raw_text_sha256": "dc32eb54c182340eef65f05184d702fba502b9b843769fbe5db9eaa2e304f474",
+          "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0133/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:baina-ia-mirror:p0133",
+          "version_id": "baina-ia-mirror"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0087/page.webp",
+          "image_sha256": "30350b1f741d38918bf7521b0514cf0bee95d52441236a8bcf9c61984b883844",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0087",
+          "raw_text_sha256": "e0f7f612e062f0f5ff6c3c95a7d19b1fbcd13542cc4ec219182289db3bae2d65",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0087/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0087",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0088/page.webp",
+          "image_sha256": "7f1d74c85f6802ea88cc3936dbf3a99657e5345b316e0d1fe73ff664ce140756",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0088",
+          "raw_text_sha256": "5e33749c3770262002d4c1ce03bd2c4eccf0adf2b054c56407509d3a7b8de49d",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0088/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0088",
+          "version_id": "siku-quanshu-ia-zju"
+        },
+        {
+          "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0089/page.webp",
+          "image_sha256": "f30f45049235aa570d184f7f003c16ae2da26af635b76db3b99c0c379075992e",
+          "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0089",
+          "raw_text_sha256": "b0a50ef919655d44b70869f8bb27b5d1fb4af6c16743b0fd657a7b634ba6a6e8",
+          "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0089/page.json",
+          "region": null,
+          "source_span_id": "shiji-juan-125:span:siku-quanshu-ia-zju:p0089",
+          "version_id": "siku-quanshu-ia-zju"
+        }
+      ],
+      "source_warnings": {},
+      "theme": "《佞幸列傳》太史公曰：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+      "title_simplified": "太史公曰",
+      "title_traditional": "太史公曰"
+    }
+  ],
+  "directory": {
+    "book_id": "shiji",
+    "category_id": "biography",
+    "category_sort_order": 5,
+    "category_title_simplified": "列传",
+    "category_title_traditional": "列傳",
+    "chapters": [
+      {
+        "chapter_id": "shiji-juan-125:chapter:001",
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+        "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+        "title_simplified": "序",
+        "title_traditional": "序"
+      },
+      {
+        "chapter_id": "shiji-juan-125:chapter:002",
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "邓通，蜀郡南安人也，以濯舩为黄头郎。",
+        "preview_traditional": "鄧通，蜀郡南安人也，以濯舩為黃頭郎。",
+        "title_simplified": "邓通",
+        "title_traditional": "鄧通"
+      },
+      {
+        "chapter_id": "shiji-juan-125:chapter:003",
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "嫣者，弓高侯孽孙也。",
+        "preview_traditional": "嫣者，弓高侯孽孫也。",
+        "title_simplified": "韩嫣",
+        "title_traditional": "韩嫣"
+      },
+      {
+        "chapter_id": "shiji-juan-125:chapter:004",
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "李延年，中山人也。",
+        "preview_traditional": "李延年，中山人也。",
+        "title_simplified": "李延年",
+        "title_traditional": "李延年"
+      },
+      {
+        "chapter_id": "shiji-juan-125:chapter:005",
+        "commentary": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "kind": "content_page",
+        "mixed": {
+          "available": false,
+          "preview_simplified": "",
+          "preview_traditional": "",
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：甚哉爱憎之时！弥子瑕之行，足以观后人佞…",
+        "preview_traditional": "太史公曰：甚哉愛憎之時！彌子瑕之行，足以觀后人佞…",
+        "title_simplified": "太史公曰",
+        "title_traditional": "太史公曰"
+      }
+    ],
+    "preview_simplified": "谚曰「力田不如逢年，善仕不如遇合」，固无虚言。非…",
+    "preview_traditional": "諺曰「力田不如逢年，善仕不如遇合」，固無虛言。非…",
+    "volume_title_simplified": "佞幸列传",
+    "volume_title_traditional": "佞幸列傳"
+  },
+  "entities": [
+    {
+      "candidate_id": "shiji-juan-125:entity:0001",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0002:mention:001"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0126"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0126"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0002",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0002:mention:002"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0126"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0126"
+      ],
+      "status": "candidate",
+      "surface": "高祖",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0003",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0003:mention:001",
+        "shiji-juan-125:sentence:0003:mention:002"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0127"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0126",
+        "shiji-juan-125:span:baina-ia-mirror:p0127"
+      ],
+      "status": "candidate",
+      "surface": "趙",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0004",
+      "mention_count": 10,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0003:mention:003",
+        "shiji-juan-125:sentence:0004:mention:002",
+        "shiji-juan-125:sentence:0004:mention:003",
+        "shiji-juan-125:sentence:0004:mention:004",
+        "shiji-juan-125:sentence:0004:mention:006",
+        "shiji-juan-125:sentence:0004:mention:007",
+        "shiji-juan-125:sentence:0005:mention:001",
+        "shiji-juan-125:sentence:0005:mention:002",
+        "shiji-juan-125:sentence:0005:mention:003",
+        "shiji-juan-125:sentence:0005:mention:004"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0127",
+        "shiji--baina-ia-mirror--a9a90d097805--p0128",
+        "shiji--baina-ia-mirror--a9a90d097805--p0129"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0126",
+        "shiji-juan-125:span:baina-ia-mirror:p0127",
+        "shiji-juan-125:span:baina-ia-mirror:p0128",
+        "shiji-juan-125:span:baina-ia-mirror:p0129"
+      ],
+      "status": "candidate",
+      "surface": "文帝",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0005",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0004:mention:001",
+        "shiji-juan-125:sentence:0004:mention:008"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0004",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0127",
+        "shiji--baina-ia-mirror--a9a90d097805--p0128"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0127",
+        "shiji-juan-125:span:baina-ia-mirror:p0128"
+      ],
+      "status": "candidate",
+      "surface": "蜀",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0006",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0004:mention:005",
+        "shiji-juan-125:sentence:0008:mention:002"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0004",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0127",
+        "shiji--baina-ia-mirror--a9a90d097805--p0128",
+        "shiji--baina-ia-mirror--a9a90d097805--p0130",
+        "shiji--baina-ia-mirror--a9a90d097805--p0131"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0127",
+        "shiji-juan-125:span:baina-ia-mirror:p0128",
+        "shiji-juan-125:span:baina-ia-mirror:p0129",
+        "shiji-juan-125:span:baina-ia-mirror:p0130",
+        "shiji-juan-125:span:baina-ia-mirror:p0131"
+      ],
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0007",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0006:mention:001"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0006",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0129",
+        "shiji--baina-ia-mirror--a9a90d097805--p0130"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0129"
+      ],
+      "status": "candidate",
+      "surface": "孝景",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0008",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0008:mention:001"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0008",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0130",
+        "shiji--baina-ia-mirror--a9a90d097805--p0131"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0129",
+        "shiji-juan-125:span:baina-ia-mirror:p0130",
+        "shiji-juan-125:span:baina-ia-mirror:p0131"
+      ],
+      "status": "candidate",
+      "surface": "匈奴",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0009",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0010:mention:001"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0010",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0132"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0132",
+        "shiji-juan-125:span:baina-ia-mirror:p0133"
+      ],
+      "status": "candidate",
+      "surface": "衛青",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0010",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0010:mention:002"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0010",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0132"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0132",
+        "shiji-juan-125:span:baina-ia-mirror:p0133"
+      ],
+      "status": "candidate",
+      "surface": "霍去病",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-125:entity:0011",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-125:sentence:0011:mention:001"
+      ],
+      "sentence_id": "shiji-juan-125:sentence:0011",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0133"
+      ],
+      "source_span_ids": [
+        "shiji-juan-125:span:baina-ia-mirror:p0133"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "entity_alias_groups": [],
+  "historical_map": {
+    "availability": "candidate_only",
+    "chapter_candidate_count": 5,
+    "coverage_state": "frozen_input_available",
+    "curated_scenes": [],
+    "missing_state": {
+      "curation_states": [
+        "unreviewed_candidate"
+      ],
+      "reasons": []
+    },
+    "volume_index": {
+      "path": "data/content/shiji-maps/indexes/volumes/juan-125.json",
+      "sha256": "22088051d121ca90fce152677f280cd56006045b04e699ccac589248fe1f4cd4"
+    },
+    "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+  },
+  "juan_no": 125,
+  "knowledge": {
+    "ai_status": "AI初筛完成",
+    "availability": "available",
+    "dictionary": {
+      "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+      "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+    },
+    "entity_ids": [
+      "keyword-person-15458d5665d67ca8dc90",
+      "keyword-person-6555defbc21c0d6a41d8",
+      "keyword-person-6db0ebf970fd89937af6",
+      "keyword-person-81230647b835d2a02fad",
+      "keyword-person-a925592dbb102390808f",
+      "keyword-person-d2e1a0d4e5e31ea945c7",
+      "keyword-place-02a8abaac7e8dad382a8",
+      "keyword-place-4cd78683fd7fdabfa448",
+      "keyword-place-63541c7905f44c143111",
+      "keyword-place-eff15aafb0644ea400af",
+      "shiji-office-dafu"
+    ],
+    "human_status": "人类待检查",
+    "mention_ids": [
+      "mention-029091617a86d3b32109b32c",
+      "mention-0862b1aca0273754e890d2b9",
+      "mention-15eb392fe1952f805cf57249",
+      "mention-1a09d498c0a9e7f50cfd6dfd",
+      "mention-1bbe92078823a6abacc172e6",
+      "mention-3d3a4319eb8dd77703b39a0a",
+      "mention-48dd3bd4f8fbcc1e1a5f0ec7",
+      "mention-58d9766f070cc4ede3704adc",
+      "mention-59425c13dacabc3c72ebcf81",
+      "mention-6072a9461f1561c5d762926c",
+      "mention-6102d2513d7d719ba4ab3fc6",
+      "mention-61d74140017c47f788816f14",
+      "mention-69f91d17a090f39972c681d7",
+      "mention-776cc480019514cfc5cd5064",
+      "mention-7a7c97204c047ea645054be8",
+      "mention-7e5aecef1b5fb2c427f56787",
+      "mention-a123226f7fad9f50e10672ee",
+      "mention-b8d1bf520d754c9c279872c0",
+      "mention-c20971d98a8954b62e4e6775",
+      "mention-d1b2ff989e7d22895d5a6c66",
+      "mention-daa4e8f16d1d7aec6bbf0c2a",
+      "mention-e49627771de16283285d6022",
+      "mention-f08694ac6c08e5e720ba02fc"
+    ],
+    "unresolved_mention_count": 0,
+    "warning": null
+  },
+  "publication": {
+    "ai_status": "AI初筛完成",
+    "human_status": "人类待检查",
+    "state": "application_ready"
+  },
+  "runtime_sha256": "f4a069b58f8e038be1b6699b811d14a3cdd5393f908462049fd03fa9fd6c6cae",
+  "schema_version": 1,
+  "source": {
+    "editorial_output_sha256": "fb350c0e351f6340035a3ad93841577ec60914df5efae25028da51ce75f735a8",
+    "editorial_path": "content/shiji-editorial/volumes/T06/shiji-juan-125.json",
+    "editorial_sha256": "052e7e526060d040fb47b520f5eba937ab334b7f71ee71f951ddd61ecf403883"
+  },
+  "source_page_refs": [
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0126/page.webp",
+      "image_sha256": "c4ddbe67f39260317097a2c653d9ef90b54ce59372f57b811c26e05af35de106",
+      "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0126",
+      "raw_text_sha256": "ac2967ecead0bb712b0df638c95885842f10aef90b034f755dbadf746741f4b2",
+      "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0126/page.json",
+      "record_sha256": "fa771163162ce371117d6574593a214f2bd47525dc141643465a98f22f466c79",
+      "version_id": "baina-ia-mirror"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0127/page.webp",
+      "image_sha256": "15710b6ab0710925936c4578f86a80f67a52ec65395bf510f83e5a7434f314b2",
+      "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0127",
+      "raw_text_sha256": "a78b379c105e66969ea531dc8e1229dd621b1380a5f590896431a2e6ee1d0e50",
+      "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0127/page.json",
+      "record_sha256": "f5613eb637813eb48336539f15d8ed9ad888b2403193a993c7c397b4a1af1d2f",
+      "version_id": "baina-ia-mirror"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0128/page.webp",
+      "image_sha256": "3f8ccd72ba5594323696432a0fa87ea4d730a39818d46aeb48140ddb8476a22a",
+      "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0128",
+      "raw_text_sha256": "b8853230acd3315ccaa1992244a20b65c5927ed7ac2e4383e8d64b0b1720077a",
+      "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0128/page.json",
+      "record_sha256": "c27175aba9ba8f210911caece8a67a5780ebd232db9b899e2f34a24e3436597a",
+      "version_id": "baina-ia-mirror"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0129/page.webp",
+      "image_sha256": "f8896c5e9d679099230efc9e0ceede5d3d4344778cf1964573e8069e27a3692d",
+      "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0129",
+      "raw_text_sha256": "00ebd1a8ddb1d62546a80e3b3f8c6279f8227350dd2368c5f8653834dabd2535",
+      "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0129/page.json",
+      "record_sha256": "b19303fd3e4b336fadb92afd801dd363aceabae288eee85373e1a670ce1f48bc",
+      "version_id": "baina-ia-mirror"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0130/page.webp",
+      "image_sha256": "fd8b0afc73367c39c60f75bb3ea813e34a18f44adf93b6d435af7a0f00398f5a",
+      "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0130",
+      "raw_text_sha256": "30b36e85e2e3312bad401f005da66715f71d4706e6764a990eaef26975d78d69",
+      "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0130/page.json",
+      "record_sha256": "7312b109a8e5d41c549302855c24fc2f0dc1a9718a3ee751a7095fd0da9d6b48",
+      "version_id": "baina-ia-mirror"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0131/page.webp",
+      "image_sha256": "759361fc20ac9804f231c9f7a6af0cc966974a79cef15abc70aa1b604caaebf3",
+      "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0131",
+      "raw_text_sha256": "7497e8daa7915d09e55ea10612f8cd3edc24fb9f66be1b03e429692e56ce2668",
+      "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0131/page.json",
+      "record_sha256": "b32cbe4209540dbbe1c6797bb18808245f34fc403b01fc22843af175e1a63859",
+      "version_id": "baina-ia-mirror"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0132/page.webp",
+      "image_sha256": "cb65d62a503eabb333e94902f9852ee90a146d5434054c0a61f0d655c06c7bbf",
+      "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0132",
+      "raw_text_sha256": "7b12e061e39f649748e6c6efc845643fa3cbbf9c4482347d9860664a1472dcb5",
+      "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0132/page.json",
+      "record_sha256": "82cbb4e87b864e31ea962ea27e0686ed01c03e3789b28dcc97264edc5542f94a",
+      "version_id": "baina-ia-mirror"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0133/page.webp",
+      "image_sha256": "012c07839b2ae460c108157593fdd84f160b131af3889a4a97747f4b9e9ac855",
+      "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0133",
+      "raw_text_sha256": "dc32eb54c182340eef65f05184d702fba502b9b843769fbe5db9eaa2e304f474",
+      "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0133/page.json",
+      "record_sha256": "046ec2a90064e57e86f22914664dfb757027a4686716163d8fc2b03f97e19f7e",
+      "version_id": "baina-ia-mirror"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0078/page.webp",
+      "image_sha256": "9564a58ba08c33fbe8308e044337d6ec5a9f320cd3984fa295eff2e791d8495d",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0078",
+      "raw_text_sha256": "a3184fe5b0b6ba940ce1c9934fcdfae219bca593101791eb047a705810bc5ea8",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0078/page.json",
+      "record_sha256": "9ac6ffa3f61c8014f6556415d82ed5813c8326b42e4422ea638ebcc88b3e6be8",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0079/page.webp",
+      "image_sha256": "da7b849436ed2a9d679fda0aa4829262d5391586d4882e393af5165b1a4d1c58",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0079",
+      "raw_text_sha256": "bea9258a86bf099ca87be9ed5038e40f41008a9363a2c6336e2603caf400f68e",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0079/page.json",
+      "record_sha256": "242ebd91e5a1f17d44e2501bf62ce3550a87a206cc769495b11c7d7c854c035b",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0080/page.webp",
+      "image_sha256": "6c429db668bfd626ac8edb5fe56f45ee0e9277e9215f07ad07ab7cdaa6fa1120",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0080",
+      "raw_text_sha256": "cf4ef70b26fd5be98f4deac6bbf9dab68b95f518a59e97687ce000a24953f104",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0080/page.json",
+      "record_sha256": "a9c38e95026f0a9369358ff63698672b1b8bb5a01183d1d28d2221f3bb8fbab0",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0081/page.webp",
+      "image_sha256": "2dfc7e83d1410ae5bd24e782d54acf501b94108b64a219e52d8271bfc4bc10f2",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0081",
+      "raw_text_sha256": "a251def586e436bcbe3a200f695309a0dfe4acf7898f8f5b4a7d37f79ac4c89b",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0081/page.json",
+      "record_sha256": "779659124a9fa5e8c3f160360ea47bc6b4b6d7077edee7cc876e532e3456b566",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0082/page.webp",
+      "image_sha256": "47bc7d8608609683bcf253a6219c813ff8919fd9c789ec7baac3b8687b7ebd31",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0082",
+      "raw_text_sha256": "8b485655fcb0c33c5c6e39d005d066bc67237fd1693da49e918fac1a17f308fd",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0082/page.json",
+      "record_sha256": "4504d517ac7d7f829e1967b5a550bd09809151560b365c8452459852e78ba862",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0083/page.webp",
+      "image_sha256": "c49a0ad6dbfaf865f6ce63a88992d37e4b704e8ae7181d048a7fdf4650d75081",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0083",
+      "raw_text_sha256": "29c28966e47b5f4fd715754855c30e11b3cf5b5046c6f377344d6e399dcaa8f7",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0083/page.json",
+      "record_sha256": "a4eb0beb05293b7fafff4d686e9396928a2ad1667681f73e28c5d141abd9a32b",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0084/page.webp",
+      "image_sha256": "32a5eb29eef2c3c81c6cee5670acaf9a3aaef1c59e4ee3bdf0e3152cd289c17b",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0084",
+      "raw_text_sha256": "4020f43fcfaf6e7d3d793fe11525b0a6890f373833b91e7854c67a3bdd4517e5",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0084/page.json",
+      "record_sha256": "9a1c58ab484292914d1642f74ddfa6f296e0a0636fbb9091e0b9338f9326c841",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0085/page.webp",
+      "image_sha256": "da95abf3596867e4fc7d267dd03a8f199025b5afc7b8689fa970bc6f5f010e95",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0085",
+      "raw_text_sha256": "54b943ba65cdc938564b52ae25ff1ab998ea193f8819a4e1eea467581ddb095b",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0085/page.json",
+      "record_sha256": "6a90897f8f9274e553a75072eb13ef50b20ac92eaf80d1230c65b96aa586cf12",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0086/page.webp",
+      "image_sha256": "c14bd1208d3abedacbf2cb3fd20f7bd095366cab0b60cf5f25fb19d47c54b65c",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0086",
+      "raw_text_sha256": "8847919fe9c46233746ecec3768730c63476ade7863e28b8dc52f22d4a6061c4",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0086/page.json",
+      "record_sha256": "33a29314a093dcbbac91269411ae572f4a40c242124f7babcc879e7e81dfc209",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0087/page.webp",
+      "image_sha256": "30350b1f741d38918bf7521b0514cf0bee95d52441236a8bcf9c61984b883844",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0087",
+      "raw_text_sha256": "e0f7f612e062f0f5ff6c3c95a7d19b1fbcd13542cc4ec219182289db3bae2d65",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0087/page.json",
+      "record_sha256": "33b19fe743987cf497add7a71dc67dd469fcd32f97627a0228c9724a79fa2a66",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0088/page.webp",
+      "image_sha256": "7f1d74c85f6802ea88cc3936dbf3a99657e5345b316e0d1fe73ff664ce140756",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0088",
+      "raw_text_sha256": "5e33749c3770262002d4c1ce03bd2c4eccf0adf2b054c56407509d3a7b8de49d",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0088/page.json",
+      "record_sha256": "20def70e497d9de972b057ed2ea16428910913bc0c8eb1fa713973312a01bbc9",
+      "version_id": "siku-quanshu-ia-zju"
+    },
+    {
+      "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0089/page.webp",
+      "image_sha256": "f30f45049235aa570d184f7f003c16ae2da26af635b76db3b99c0c379075992e",
+      "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0089",
+      "raw_text_sha256": "b0a50ef919655d44b70869f8bb27b5d1fb4af6c16743b0fd657a7b634ba6a6e8",
+      "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0089/page.json",
+      "record_sha256": "c9cde9684a8ac86d4ae8783dca1922e727e799b55cf7c10ec3c6b2c6b7017726",
+      "version_id": "siku-quanshu-ia-zju"
+    }
+  ],
+  "source_warnings": {},
+  "title_simplified": "佞幸列传",
+  "title_traditional": "佞幸列傳",
+  "volume_id": "shiji-juan-125",
+  "work_type": "biography"
+}

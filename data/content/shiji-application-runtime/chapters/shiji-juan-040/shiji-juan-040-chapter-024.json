@@ -1,0 +1,1351 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-040-chapter-024",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-040-chapter-024-body",
+          "preview_simplified": "肃王四年，蜀伐楚，取兹方。",
+          "preview_traditional": "肅王四年，蜀伐楚，取茲方。",
+          "sentence_ids": [
+            "shiji-juan-040-sentence-0451",
+            "shiji-juan-040-sentence-0452",
+            "shiji-juan-040-sentence-0453",
+            "shiji-juan-040-sentence-0454"
+          ],
+          "source_span_ids": [
+            "shiji-span-40-baina-ia-mirror-7007e77ec79cf91a",
+            "shiji-span-40-siku-quanshu-ia-zju-76355d0651a5f2b9"
+          ],
+          "title_simplified": "正文候选层",
+          "title_traditional": "正文候选层"
+        }
+      ],
+      "preview_simplified": "肃王四年，蜀伐楚，取兹方。",
+      "preview_traditional": "肅王四年，蜀伐楚，取茲方。",
+      "title_simplified": "楚肃王",
+      "title_traditional": "楚肅王"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-040.json",
+        "sha256": "7eeb3fe94c995c9284ffcb572bc6c218d1a33a2fcc747cb81eae6e1e2a51ce5e"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [],
+      "human_status": "人类待检查",
+      "mention_ids": [],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "肃王四年，蜀伐楚，取兹方。",
+        "preview_traditional": "肅王四年，蜀伐楚，取茲方。",
+        "section_id": "shiji-juan-040-chapter-024-body",
+        "section_type": "正文候选层",
+        "sentence_ids": [
+          "shiji-juan-040-sentence-0451",
+          "shiji-juan-040-sentence-0452",
+          "shiji-juan-040-sentence-0453",
+          "shiji-juan-040-sentence-0454"
+        ],
+        "source_span_ids": [
+          "shiji-span-40-baina-ia-mirror-7007e77ec79cf91a",
+          "shiji-span-40-siku-quanshu-ia-zju-76355d0651a5f2b9"
+        ],
+        "title_simplified": "正文候选层",
+        "title_traditional": "正文候选层"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "初立行王事恐",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 15,
+          "start": 9
+        },
+        "section_ids": [
+          "shiji-juan-040-chapter-024-body"
+        ],
+        "sentence_id": "shiji-juan-040-sentence-0451",
+        "simplified": "肃王四年，蜀伐楚，取兹方。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-40-baina-ia-mirror-7007e77ec79cf91a"
+        ],
+        "traditional": "肅王四年，蜀伐楚，取茲方。",
+        "translation": "肃王四年，蜀国讨伐楚国，夺取兹方。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "立行王事恐不",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 16,
+          "start": 10
+        },
+        "section_ids": [
+          "shiji-juan-040-chapter-024-body"
+        ],
+        "sentence_id": "shiji-juan-040-sentence-0452",
+        "simplified": "于是楚为捍关以距之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-40-baina-ia-mirror-7007e77ec79cf91a"
+        ],
+        "traditional": "於是楚爲捍關以距之。",
+        "translation": "于是楚国修筑捍关来抵御蜀国。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "行王事恐不\n",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 17,
+          "start": 11
+        },
+        "section_ids": [
+          "shiji-juan-040-chapter-024-body"
+        ],
+        "sentence_id": "shiji-juan-040-sentence-0453",
+        "simplified": "十年，魏取我鲁阳。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-40-baina-ia-mirror-7007e77ec79cf91a",
+          "shiji-span-40-siku-quanshu-ia-zju-76355d0651a5f2b9"
+        ],
+        "traditional": "十年，魏取我魯陽。",
+        "translation": "十年，魏国夺取我方的鲁阳。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "王事恐不\n主",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 18,
+          "start": 12
+        },
+        "section_ids": [
+          "shiji-juan-040-chapter-024-body"
+        ],
+        "sentence_id": "shiji-juan-040-sentence-0454",
+        "simplified": "十一年，肃王卒，无子，立其弟熊良夫，是为宣王。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-span-40-baina-ia-mirror-7007e77ec79cf91a",
+          "shiji-span-40-siku-quanshu-ia-zju-76355d0651a5f2b9"
+        ],
+        "traditional": "十一年，肅王卒，無子，立其弟熊良夫，是爲宣王。",
+        "translation": "十一年，肃王去世，没有儿子；他的弟弟熊良夫即位，这就是宣王。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "27c6d0788d721f29ffa9ba4c71db5731ca7fe679ef11d8e182e6612a8b118509",
+        "page_id": "shiji--baina-ia-mirror--0f77eca3a05a--p0064",
+        "raw_text_sha256": "42b2229b8ccba9298218ff075acd71a05ae025f1c2877b338a5bd52a07979658",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000186-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-40-baina-ia-mirror-7007e77ec79cf91a",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "dff968b451e0794b43f675d10c428d08efd9246e148db8db13a181b3d9970f13",
+        "page_id": "shiji--siku-quanshu-ia-zju--c4be846d6d50--p0055",
+        "raw_text_sha256": "7fceda2750bfb67848fe444f1227346981e36c580a6f2d7aca1b0ff80c07acf8",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-siku-quanshu-ia-zju-000268-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-span-40-siku-quanshu-ia-zju-76355d0651a5f2b9",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "正文候选层",
+    "title_simplified": "楚肃王",
+    "title_traditional": "楚肅王"
+  },
+  "chapter_id": "shiji-juan-040-chapter-024",
+  "chapter_sha256": "67150bb7fadeb40218700610c9bbe3af1e1cecf7875295abf8d3aa8dac64a08b",
+  "entities": [],
+  "entity_candidates": [],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "15e4bc0202e6e9f46b0dfa8b16260816a4b54b1af5fe21370a337f343d018f61",
+    "volume_runtime_sha256": "0901f6f89b788f0eeb1500af2904fb3770a6a88a5db399226b826f19d6e9f632"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "hereditary-house",
+      "category_sort_order": 4,
+      "category_title_simplified": "世家",
+      "category_title_traditional": "世家",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-040-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "楚之先祖出自帝颛顼髙阳。",
+          "preview_traditional": "楚之先祖出自帝顓頊髙陽。",
+          "title_simplified": "楚先祖",
+          "title_traditional": "楚先祖"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "熊勇六年，而周人作乱，攻厉王，厉王出奔彘。",
+          "preview_traditional": "熊勇六年，而周人作亂，攻厲王，厲王出奔彘。",
+          "title_simplified": "熊勇",
+          "title_traditional": "熊勇"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "熊严十年，卒。",
+          "preview_traditional": "熊嚴十年，卒。",
+          "title_simplified": "熊严",
+          "title_traditional": "熊嚴"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "熊霜元年，周宣王初立。",
+          "preview_traditional": "熊霜元年，周宣王初立。",
+          "title_simplified": "熊霜",
+          "title_traditional": "熊霜"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "若敖二十年，周幽王为犬戎所弑，周东徙，而秦襄公始…",
+          "preview_traditional": "若敖二十年，周幽王爲犬戎所弒，周東徙，而秦襄公始…",
+          "title_simplified": "楚若敖",
+          "title_traditional": "楚若敖"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "霄敖六年，卒，子熊眴立，是为蚡冒。",
+          "preview_traditional": "霄敖六年，卒，子熊眴立，是爲蚡冒。",
+          "title_simplified": "楚霄敖",
+          "title_traditional": "楚霄敖"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "蚡冒十三年，晋始乱，以曲沃之故。",
+          "preview_traditional": "蚡冒十三年，晉始亂，以曲沃之故。",
+          "title_simplified": "楚蚡冒",
+          "title_traditional": "楚蚡冒"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武王十七年，晋之曲沃庄伯弑主国晋孝侯。",
+          "preview_traditional": "武王十七年，晉之曲沃莊伯弒主國晉孝侯。",
+          "title_simplified": "楚武王",
+          "title_traditional": "楚武王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-009",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "文王二年，伐申过邓，邓人曰「楚王易取」，邓侯不许…",
+          "preview_traditional": "文王二年，伐申過鄧，鄧人曰「楚王易取」，鄧侯不許…",
+          "title_simplified": "楚文王",
+          "title_traditional": "楚文王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-010",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "庄敖五年，欲杀其弟熊恽，恽奔随，与随袭弑庄敖代立…",
+          "preview_traditional": "莊敖五年，欲殺其弟熊惲，惲奔隨，與隨襲弒莊敖代立…",
+          "title_simplified": "楚庄敖",
+          "title_traditional": "楚莊敖"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-011",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "成王恽元年，初即位，布德施惠，结旧好于诸侯。",
+          "preview_traditional": "成王惲元年，初卽位，布德施惠，結舊好於諸侯。",
+          "title_simplified": "楚成王",
+          "title_traditional": "楚成王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-012",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "穆王立，以其太子宫予潘崇，使为太师，掌国事。",
+          "preview_traditional": "穆王立，以其太子宮予潘崇，使爲太師，掌國事。",
+          "title_simplified": "楚穆王",
+          "title_traditional": "楚穆王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-013",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "庄王即位三年，不出号令，日夜为乐，令国中曰：「有…",
+          "preview_traditional": "莊王卽位三年，不出號令，日夜爲樂，令國中曰：「有…",
+          "title_simplified": "楚庄王",
+          "title_traditional": "楚莊王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-014",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "共王十六年，晋伐郑。",
+          "preview_traditional": "共王十六年，晉伐鄭。",
+          "title_simplified": "楚共王",
+          "title_traditional": "楚共王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-015",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "康王立十五年卒，子员立，是为郏敖。",
+          "preview_traditional": "康王立十五年卒，子員立，是爲郟敖。",
+          "title_simplified": "楚康王",
+          "title_traditional": "楚康王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-016",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "康王宠弟公子围、子比、子皙、弃疾。",
+          "preview_traditional": "康王寵弟公子圍、子比、子皙、棄疾。",
+          "title_simplified": "楚郏敖",
+          "title_traditional": "楚郟敖"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-017",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "灵王三年六月，楚使使告晋，欲会诸侯。",
+          "preview_traditional": "靈王三年六月，楚使使告晉，欲會諸侯。",
+          "title_simplified": "楚灵王",
+          "title_traditional": "楚靈王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-018",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "平王以诈弑两王而自立，恐国人及诸侯叛之，乃施惠百…",
+          "preview_traditional": "平王以詐弒兩王而自立，恐國人及諸侯叛之，乃施惠百…",
+          "title_simplified": "楚平王",
+          "title_traditional": "楚平王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-019",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "昭王元年，楚众不说费无忌，以其谗亡太子建，杀伍奢…",
+          "preview_traditional": "昭王元年，楚衆不説費無忌，以其讒亡太子建，殺伍奢…",
+          "title_simplified": "楚昭王",
+          "title_traditional": "楚昭王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-020",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "惠王二年，子西召故平王太子建之子胜于呉，以为巣大…",
+          "preview_traditional": "惠王二年，子西召故平王太子建之子勝於呉，以爲巣大…",
+          "title_simplified": "楚惠王",
+          "title_traditional": "楚惠王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-021",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "简王元年，北伐灭莒。",
+          "preview_traditional": "簡王元年，北伐滅莒。",
+          "title_simplified": "楚简王",
+          "title_traditional": "楚簡王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-022",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "声王六年，盗杀声王，子悼王熊疑立。",
+          "preview_traditional": "聲王六年，盜殺聲王，子悼王熊疑立。",
+          "title_simplified": "楚声王",
+          "title_traditional": "楚聲王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-023",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "悼王二年，三晋来伐楚，至乘丘而还。",
+          "preview_traditional": "悼王二年，三晉來伐楚，至乘丘而還。",
+          "title_simplified": "楚悼王",
+          "title_traditional": "楚悼王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-024",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "肃王四年，蜀伐楚，取兹方。",
+          "preview_traditional": "肅王四年，蜀伐楚，取茲方。",
+          "title_simplified": "楚肃王",
+          "title_traditional": "楚肅王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-025",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "宣王六年，周天子贺秦献公。",
+          "preview_traditional": "宣王六年，周天子賀秦獻公。",
+          "title_simplified": "楚宣王",
+          "title_traditional": "楚宣王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-026",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "威王六年，周显王致文武胙于秦惠王。",
+          "preview_traditional": "威王六年，周顯王致文武胙於秦惠王。",
+          "title_simplified": "楚威王",
+          "title_traditional": "楚威王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-027",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "怀王元年，张仪始相秦惠王。",
+          "preview_traditional": "懷王元年，張儀始相秦惠王。",
+          "title_simplified": "楚怀王",
+          "title_traditional": "楚懷王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-028",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《周书》曰『欲起无先』，故器南则兵至矣。",
+            "preview_traditional": "《周書》曰『欲起無先』，故器南則兵至矣。",
+            "sentence_ids": [
+              "shiji-juan-040-sentence-0693"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "顷襄王横元年，秦要怀王不可得地，楚立王以应秦，秦…",
+          "preview_traditional": "頃襄王橫元年，秦要懷王不可得地，楚立王以應秦，秦…",
+          "title_simplified": "楚顷襄王",
+          "title_traditional": "楚頃襄王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-029",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "考烈王元年，纳州于秦以平。",
+          "preview_traditional": "考烈王元年，納州于秦以平。",
+          "title_simplified": "楚考烈王",
+          "title_traditional": "楚考烈王"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-030",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王负刍元年，燕太子丹使荆轲刺秦王。",
+          "preview_traditional": "王負芻元年，燕太子丹使荊軻刺秦王。",
+          "title_simplified": "楚王负刍",
+          "title_traditional": "楚王負芻"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-031",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：楚灵王方会诸侯于申，诛齐庆封，作章华台…",
+          "preview_traditional": "太史公曰：楚靈王方會諸侯於申，誅齊慶封，作章華臺…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-040-chapter-032",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "鬻熊之嗣，周封于楚。",
+          "preview_traditional": "鬻熊之嗣，周封於楚。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-040-commentary",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记四十 楚世家第十 楚之先祖出自帝灏项高阳高阳…",
+            "preview_traditional": "史記四十 楚世家第十 楚之先祖出自帝灝項高陽高陽…",
+            "sentence_ids": [
+              "shiji-juan-040-commentary-0001",
+              "shiji-juan-040-commentary-0002",
+              "shiji-juan-040-commentary-0003",
+              "shiji-juan-040-commentary-0004",
+              "shiji-juan-040-commentary-0005",
+              "shiji-juan-040-commentary-0006",
+              "shiji-juan-040-commentary-0007",
+              "shiji-juan-040-commentary-0008",
+              "shiji-juan-040-commentary-0009",
+              "shiji-juan-040-commentary-0010",
+              "shiji-juan-040-commentary-0011",
+              "shiji-juan-040-commentary-0012",
+              "shiji-juan-040-commentary-0013",
+              "shiji-juan-040-commentary-0014",
+              "shiji-juan-040-commentary-0015",
+              "shiji-juan-040-commentary-0016",
+              "shiji-juan-040-commentary-0017",
+              "shiji-juan-040-commentary-0018",
+              "shiji-juan-040-commentary-0019",
+              "shiji-juan-040-commentary-0020",
+              "shiji-juan-040-commentary-0021",
+              "shiji-juan-040-commentary-0022",
+              "shiji-juan-040-commentary-0023",
+              "shiji-juan-040-commentary-0024",
+              "shiji-juan-040-commentary-0025",
+              "shiji-juan-040-commentary-0026",
+              "shiji-juan-040-commentary-0027",
+              "shiji-juan-040-commentary-0028",
+              "shiji-juan-040-commentary-0029",
+              "shiji-juan-040-commentary-0030",
+              "shiji-juan-040-commentary-0031",
+              "shiji-juan-040-commentary-0032",
+              "shiji-juan-040-commentary-0033",
+              "shiji-juan-040-commentary-0034",
+              "shiji-juan-040-commentary-0035",
+              "shiji-juan-040-commentary-0036",
+              "shiji-juan-040-commentary-0037",
+              "shiji-juan-040-commentary-0038",
+              "shiji-juan-040-commentary-0039",
+              "shiji-juan-040-commentary-0040",
+              "shiji-juan-040-commentary-0041",
+              "shiji-juan-040-commentary-0042",
+              "shiji-juan-040-commentary-0043",
+              "shiji-juan-040-commentary-0044",
+              "shiji-juan-040-commentary-0045",
+              "shiji-juan-040-commentary-0046",
+              "shiji-juan-040-commentary-0047",
+              "shiji-juan-040-commentary-0048",
+              "shiji-juan-040-commentary-0049",
+              "shiji-juan-040-commentary-0050",
+              "shiji-juan-040-commentary-0051",
+              "shiji-juan-040-commentary-0052",
+              "shiji-juan-040-commentary-0053",
+              "shiji-juan-040-commentary-0054",
+              "shiji-juan-040-commentary-0055",
+              "shiji-juan-040-commentary-0056",
+              "shiji-juan-040-commentary-0057",
+              "shiji-juan-040-commentary-0058",
+              "shiji-juan-040-commentary-0059",
+              "shiji-juan-040-commentary-0060",
+              "shiji-juan-040-commentary-0061",
+              "shiji-juan-040-commentary-0062",
+              "shiji-juan-040-commentary-0063",
+              "shiji-juan-040-commentary-0064",
+              "shiji-juan-040-commentary-0065",
+              "shiji-juan-040-commentary-0066",
+              "shiji-juan-040-commentary-0067",
+              "shiji-juan-040-commentary-0068",
+              "shiji-juan-040-commentary-0069",
+              "shiji-juan-040-commentary-0070",
+              "shiji-juan-040-commentary-0071",
+              "shiji-juan-040-commentary-0072",
+              "shiji-juan-040-commentary-0073",
+              "shiji-juan-040-commentary-0074",
+              "shiji-juan-040-commentary-0075",
+              "shiji-juan-040-commentary-0076",
+              "shiji-juan-040-commentary-0077",
+              "shiji-juan-040-commentary-0078",
+              "shiji-juan-040-commentary-0079",
+              "shiji-juan-040-commentary-0080",
+              "shiji-juan-040-commentary-0081",
+              "shiji-juan-040-commentary-0082",
+              "shiji-juan-040-commentary-0083",
+              "shiji-juan-040-commentary-0084",
+              "shiji-juan-040-commentary-0085",
+              "shiji-juan-040-commentary-0086",
+              "shiji-juan-040-commentary-0087",
+              "shiji-juan-040-commentary-0088",
+              "shiji-juan-040-commentary-0089",
+              "shiji-juan-040-commentary-0090",
+              "shiji-juan-040-commentary-0091",
+              "shiji-juan-040-commentary-0092",
+              "shiji-juan-040-commentary-0093",
+              "shiji-juan-040-commentary-0094",
+              "shiji-juan-040-commentary-0095",
+              "shiji-juan-040-commentary-0096",
+              "shiji-juan-040-commentary-0097",
+              "shiji-juan-040-commentary-0098",
+              "shiji-juan-040-commentary-0099",
+              "shiji-juan-040-commentary-0100",
+              "shiji-juan-040-commentary-0101",
+              "shiji-juan-040-commentary-0102",
+              "shiji-juan-040-commentary-0103",
+              "shiji-juan-040-commentary-0104",
+              "shiji-juan-040-commentary-0110",
+              "shiji-juan-040-commentary-0111",
+              "shiji-juan-040-commentary-0112"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记四十 楚世家第十 楚之先祖出自帝灏项高阳高阳…",
+          "preview_traditional": "史記四十 楚世家第十 楚之先祖出自帝灝項高陽高陽…",
+          "title_simplified": "注文候选层",
+          "title_traditional": "注文候选层"
+        },
+        {
+          "chapter_id": "shiji-juan-040-research",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷四十考证 楚世家卷章生重黎〇尚书疏曰按昭二…",
+            "preview_traditional": "史記卷四十考證 楚世家卷章生重黎〇尚書疏曰按昭二…",
+            "sentence_ids": [
+              "shiji-juan-040-commentary-0105",
+              "shiji-juan-040-commentary-0106",
+              "shiji-juan-040-commentary-0107",
+              "shiji-juan-040-commentary-0108",
+              "shiji-juan-040-commentary-0109",
+              "shiji-juan-040-commentary-0113",
+              "shiji-juan-040-commentary-0114"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷四十考证 楚世家卷章生重黎〇尚书疏曰按昭二…",
+          "preview_traditional": "史記卷四十考證 楚世家卷章生重黎〇尚書疏曰按昭二…",
+          "title_simplified": "卷内考证候选层",
+          "title_traditional": "卷内考证候选层"
+        }
+      ],
+      "preview_simplified": "楚之先祖出自帝颛顼髙阳。",
+      "preview_traditional": "楚之先祖出自帝顓頊髙陽。",
+      "volume_title_simplified": "楚世家",
+      "volume_title_traditional": "楚世家"
+    },
+    "entity_alias_groups": [
+      {
+        "alias_group_id": "shiji-juan-040-person-alias-xiongyi-ruao",
+        "aliases": [
+          "熊儀",
+          "若敖"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-a5f410888d1a7cb3",
+        "canonical_name_simplified": "熊仪",
+        "canonical_name_traditional": "熊儀",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-040-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-a5f410888d1a7cb3",
+          "candidate-shiji-person-588f9be8f3b57646"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-040-person-alias-xiongtong",
+        "aliases": [
+          "楚熊通",
+          "熊通"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-9bfb896ea214b8d7",
+        "canonical_name_simplified": "熊通",
+        "canonical_name_traditional": "熊通",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-040-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-9bfb896ea214b8d7",
+          "candidate-shiji-person-525de8bd8de984b5"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-040-person-alias-qiji",
+        "aliases": [
+          "平王",
+          "棄疾",
+          "熊居"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-7bacc3e53cbaafe2",
+        "canonical_name_simplified": "弃疾",
+        "canonical_name_traditional": "棄疾",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-040-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-7bacc3e53cbaafe2",
+          "candidate-shiji-person-88231466f89f62d3",
+          "candidate-shiji-person-5953bce145be5795"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-040-person-alias-zibi",
+        "aliases": [
+          "子比",
+          "王比"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-bbf034b0ffa0942a",
+        "canonical_name_simplified": "子比",
+        "canonical_name_traditional": "子比",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-040-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-bbf034b0ffa0942a",
+          "candidate-shiji-person-9e04226313240764"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-040-person-alias-lingwang",
+        "aliases": [
+          "楚靈王",
+          "靈王"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-83507f9b26b3eabd",
+        "canonical_name_simplified": "楚灵王",
+        "canonical_name_traditional": "楚靈王",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-040-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-83507f9b26b3eabd",
+          "candidate-shiji-person-975c28662dcedb61"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-040-person-alias-qingfeng",
+        "aliases": [
+          "慶封",
+          "齊慶封"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-161ee8702dea5c0b",
+        "canonical_name_simplified": "庆封",
+        "canonical_name_traditional": "慶封",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-040-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-161ee8702dea5c0b",
+          "candidate-shiji-person-631739d5868542c7"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-040-person-alias-qingxiangwang",
+        "aliases": [
+          "楚襄王",
+          "襄王",
+          "頃襄",
+          "頃襄王"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-454c5daea8dbbe1a",
+        "canonical_name_simplified": "顷襄王",
+        "canonical_name_traditional": "頃襄王",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-040-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-454c5daea8dbbe1a",
+          "candidate-shiji-person-ecea67ab47ab557d",
+          "candidate-shiji-person-6c87b8143c7fa3a3",
+          "candidate-shiji-person-6eec0536eb05c21b"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-040-person-alias-kaoliewang",
+        "aliases": [
+          "考烈",
+          "考烈王"
+        ],
+        "canonical_candidate_id": "candidate-shiji-person-32c3ae659cd9bf1a",
+        "canonical_name_simplified": "考烈王",
+        "canonical_name_traditional": "考烈王",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-040-person-alias-merges-001.json",
+        "member_candidate_ids": [
+          "candidate-shiji-person-32c3ae659cd9bf1a",
+          "candidate-shiji-person-426b4069d884a1e5"
+        ],
+        "status": "explicit-merge-recorded"
+      }
+    ],
+    "juan_no": 40,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "楚世家",
+    "title_traditional": "楚世家",
+    "volume_id": "shiji-juan-040",
+    "work_type": "hereditary-house"
+  }
+}

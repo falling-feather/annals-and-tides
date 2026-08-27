@@ -1,0 +1,514 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {
+      "mention_surface_mismatch": 1
+    },
+    "chapter_id": "shiji-juan-013-c003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-013-c003:section:body-overview",
+          "preview_simplified": "周，成王诵。鲁，周公旦、鲁公伯禽。齐，太公望。晋…",
+          "preview_traditional": "周，成王誦。魯，周公旦、魯公伯禽。齊，太公望。晉…",
+          "sentence_ids": [
+            "shiji-juan-013-c003-s001",
+            "shiji-juan-013-c003-s002",
+            "shiji-juan-013-c003-s003"
+          ],
+          "source_span_ids": [
+            "shiji-juan-013-baina-pdf-0011-table-body",
+            "shiji-juan-013-baina-pdf-0012-table-body",
+            "shiji-juan-013-baina-pdf-0013-table-body"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "周，成王诵。鲁，周公旦、鲁公伯禽。齐，太公望。晋…",
+      "preview_traditional": "周，成王誦。魯，周公旦、魯公伯禽。齊，太公望。晉…",
+      "title_simplified": "周初诸侯世系",
+      "title_traditional": "周初諸侯世系"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-013.json",
+        "sha256": "b8b4c4147f85e250fb528f2e8376f70a0733df7693bbb7a72c77260d3983e651"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-event-cc04beef431d814f189f",
+        "keyword-time-ea53156faea81c3e6540",
+        "person-zhougongdan-v2"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-63541ef625392fea5dfb807a",
+        "mention-c74bc1cfe6e0e70fe8bdcbed",
+        "mention-cd0bcaacc78a81105cc83b81"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "周，成王诵。鲁，周公旦、鲁公伯禽。齐，太公望。晋…",
+        "preview_traditional": "周，成王誦。魯，周公旦、魯公伯禽。齊，太公望。晉…",
+        "section_id": "shiji-juan-013-c003:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-013-c003-s001",
+          "shiji-juan-013-c003-s002",
+          "shiji-juan-013-c003-s003"
+        ],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0011-table-body",
+          "shiji-juan-013-baina-pdf-0012-table-body",
+          "shiji-juan-013-baina-pdf-0013-table-body"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-013-person-zhougongdan",
+            "mention_id": "shiji-juan-013-c003-s001-m-person-zhougongdan-01",
+            "start": 8,
+            "status": "candidate",
+            "surface": "周公旦"
+          }
+        ],
+        "raw_ocr": "魯齊晉秦楚宋衛陳蔡曹燕\n公\n一公\n叔公度振\n成王誦\n尚公\n啟\n繹\n.\n旦\n蒲\n繹\n索隱曰本或\n父飛\n父\n作庸非\n熊鬻\n廉有\n力\n初封初封物封初封初封物封初封物封初计物封初封\n事舜武武周\n弟王武\n王丈",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-013-c003-s001",
+        "simplified": "周，成王诵。鲁，周公旦、鲁公伯禽。齐，太公望。晋，唐叔虞。秦，非子。楚，熊绎。宋，微子启。卫，康叔。陈，胡公满。蔡，叔度。曹，叔振铎。燕，召公奭。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0011-table-body"
+        ],
+        "traditional": "周，成王誦。魯，周公旦、魯公伯禽。齊，太公望。晉，唐叔虞。秦，非子。楚，熊繹。宋，微子啟。衛，康叔。陳，胡公滿。蔡，叔度。曹，叔振鐸。燕，召公奭。",
+        "translation": "周：成王诵。鲁：周公旦、鲁公伯禽。齐：太公望。晋：唐叔虞。秦：非子。楚：熊绎。宋：微子启。卫：康叔。陈：胡公满。蔡：叔度。曹：叔振铎。燕：召公奭。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "安平三\n九\n曹公丁公晉侯女防能义微仲康伯申公蔡中\n康王到\n惠\n啓弟素應\n伯禽吕级爕\n刑錯四十餘年\n康\n侯\n叔子\n索隱曰克尭反\n王\n又音昭\n牟父\n也\n昭王瑕\n宋公孝伯相公蔡伯太\n-\n考公乙公武旁皐\n熊\n南巡不返不赴講\n古\n之〇索曰音遐\n感反\n朱袁云昭王南戌\n双徒\nb\n禁辛由摩為左\n汉社\n漢中流而慎申\n减反\n承王遂交不復周\n氏\n乃供其後于西程\n又\n也\n野音\n穆王薄\n赐公癸公成侯大儿能勝丁公嗣伯孝公宫侯仲君\n作甫刑荒服不至考公\n弟\n三代世表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-013-c003-s002",
+        "simplified": "康王钊；昭王瑕，南巡不返；穆王满，作《甫刑》，荒服不至。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0012-table-body"
+        ],
+        "traditional": "康王釗；昭王瑕，南巡不返；穆王滿，作《甫刑》，荒服不至。",
+        "translation": "康王钊；昭王瑕，南巡后没有回来；穆王满，制定《甫刑》，远方荒服之国不再来朝。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-013-time-gonghe",
+            "mention_id": "shiji-juan-013-c003-s003-m-time-gonghe-01",
+            "start": 17,
+            "status": "candidate",
+            "surface": "共和"
+          }
+        ],
+        "raw_ocr": "恭王伊扈幽公哀公厲僕大路能資捷省慎公厲侯宮\n丁公素\n日音\n弟\n捷\n魏公胡公靖侯非子能陽公靖伯幽公武类孝伯\n懿王堅\n源公\n周道衰詩\n系\n弟\n本作\n人作刺\n微公\n名弗\n其\n万公獻公\n孝主方\n秦侯能無厲公貞伯釐\n春\n康\n懿王弟\n斌胡\n公\n獻数\n夷王燮\n公熊\n釐公項侯\n勢\n属公\n懿王子\n紅\n弟",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-013-c003-s003",
+        "simplified": "共王繄扈；懿王坚；夷王燮；厉王胡；共和，周、召二伯行政；宣王静；幽王宫，周道衰，诗人作刺。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0013-table-body"
+        ],
+        "traditional": "共王繄扈；懿王堅；夷王燮；厲王胡；共和，周、召二伯行政；宣王靜；幽王宮，周道衰，詩人作刺。",
+        "translation": "共王繄扈、懿王坚、夷王燮、厉王胡；共和时期由周公、召公两位伯共同执政；宣王静；幽王宫。到幽王时，周道衰落，诗人作诗讽刺。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0011/page.webp",
+        "image_sha256": "08e9fdbf66acab06b46e02d8d9d0bf75e0542159b7d68650fc293f3e2f5cf75f",
+        "page_id": "shiji--baina-ia-mirror--074e9c079c40--p0011",
+        "raw_text_sha256": "36164094f138d1ddf7c88192defb5d63622b2122371243a6bff36f632d71522b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0011/page.json",
+        "region": "table-body",
+        "source_span_id": "shiji-juan-013-baina-pdf-0011-table-body",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0012/page.webp",
+        "image_sha256": "5560ac2e616d1ab549470e5c5987ab703f5a1e8df5bc1a1a9f1213c30fa0e2cf",
+        "page_id": "shiji--baina-ia-mirror--074e9c079c40--p0012",
+        "raw_text_sha256": "a3d85377501875f4c199617a939a72c2fa80e0a4dd551eca54f2ed3b38f707f5",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0012/page.json",
+        "region": "table-body",
+        "source_span_id": "shiji-juan-013-baina-pdf-0012-table-body",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0013/page.webp",
+        "image_sha256": "f44c3c8c80edc09e65175e9ace7fef840d48161abfa8e6c5526e92662eded8d7",
+        "page_id": "shiji--baina-ia-mirror--074e9c079c40--p0013",
+        "raw_text_sha256": "6b15c9b76674f4e21ff075be9a2144d89f376199d51b5684475a5ba0cdb4e8d5",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0013/page.json",
+        "region": "table-body",
+        "source_span_id": "shiji-juan-013-baina-pdf-0013-table-body",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0014/page.webp",
+        "image_sha256": "e29126a41ef9e54cd9e7b4653b7aa2a5af4e671ea4f166951e5717be72946cd0",
+        "page_id": "shiji--baina-ia-mirror--074e9c079c40--p0014",
+        "raw_text_sha256": "ee3de8c1c8e742aea11db55fa4a1d93d60b71fecd786b10bd8ceb46fe41eb04b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0014/page.json",
+        "region": "table-left",
+        "source_span_id": "shiji-juan-013-baina-pdf-0014-table-left",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/15498c6704d5/page-0030/page.webp",
+        "image_sha256": "965bd81ebfa85510213a4f3444124fcd3539a61cf86e2550db5f0f6bb2392313",
+        "page_id": "shiji--siku-quanshu-ia-zju--15498c6704d5--p0030",
+        "raw_text_sha256": "5cc57ae77edeee881eae419ebb9519027191942b0dee26cbb3cce42747477599",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/15498c6704d5/page-0030/page.json",
+        "region": "kaozheng",
+        "source_span_id": "shiji-juan-013-siku-pdf-0030-kaozheng",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "列周王与鲁、齐、晋、秦、楚、宋、卫、陈、蔡、曹、燕诸侯始封及早期世次。",
+    "title_simplified": "周初诸侯世系",
+    "title_traditional": "周初諸侯世系"
+  },
+  "chapter_id": "shiji-juan-013-c003",
+  "chapter_sha256": "8d509dc29aa471ef8dc30ca3f464d30a961c898bb03a87c4b17f1a3591cff49c",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-event-cc04beef431d814f189f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "周召二伯行政",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0013-table-body",
+        "volume-input-013-0be5d5413e4b92bc"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "event"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-time-ea53156faea81c3e6540",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "共和",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0002-main-text",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-014-edf9d05b8b901b64"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-zhougongdan-v2",
+      "fact_count": 1,
+      "facts": [
+        {
+          "confidence": 0.99,
+          "field": "identity_or_candidate_mapping",
+          "note": "中文维基固定 revision 已通过 API 与规范页直接核验；仅记录为 AI 初筛候选，不代表人工确认。",
+          "source_ref_ids": [
+            "source-wiki-d5936500ce4ef5b04fb1"
+          ],
+          "status": "confirmed_candidate",
+          "value": "固定 revision 人物页与正文表面姓名一致。"
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "周公旦",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0011-table-body",
+        "source-wiki-d5936500ce4ef5b04fb1",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-088-f69ec6c04804c341"
+      ],
+      "summary": "固定 revision 人物页与正文表面姓名一致。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-013-person-zhougongdan",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c003-s001",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0011-table-body"
+      ],
+      "status": "candidate",
+      "surface": "周公旦",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-013-time-gonghe",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c001-s005",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0002-main-text"
+      ],
+      "status": "candidate",
+      "surface": "共和",
+      "type": "time"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "d02da8285d68aef780488e14845430f79f70a6b6bc77391987c529e0dd4c1d13",
+    "volume_runtime_sha256": "a2f135ca11a9c91c83ed0019089c0dab6f6277a4208966f90d61e1f95313a94b"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-013-c001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：五帝三代之记尚矣。",
+          "preview_traditional": "太史公曰：五帝三代之記尚矣。",
+          "title_simplified": "太史公序三代世表",
+          "title_traditional": "太史公序三代世表"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "黄帝，号有熊。黄帝生昌意，昌意生颛顼，号高阳氏。…",
+          "preview_traditional": "黃帝，號有熊。黃帝生昌意，昌意生顓頊，號高陽氏。…",
+          "title_simplified": "五帝至三代世系",
+          "title_traditional": "五帝至三代世系"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "周，成王诵。鲁，周公旦、鲁公伯禽。齐，太公望。晋…",
+          "preview_traditional": "周，成王誦。魯，周公旦、魯公伯禽。齊，太公望。晉…",
+          "title_simplified": "周初诸侯世系",
+          "title_traditional": "周初諸侯世系"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《诗》言契生于卵、后稷人迹者，欲见其有天命精诚之…",
+            "preview_traditional": "《詩》言契生於卵、后稷人跡者，欲見其有天命精誠之…",
+            "sentence_ids": [
+              "shiji-juan-013-c004-s002",
+              "shiji-juan-013-c004-s005",
+              "shiji-juan-013-c004-s019"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "张夫子问褚先生曰：「成王之时，周公吐哺而天下归之…",
+          "preview_traditional": "張夫子問褚先生曰：「成王之時，周公吐哺而天下歸之…",
+          "title_simplified": "褚少孙释契稷世系",
+          "title_traditional": "褚少孫釋契稷世系"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c005",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽…",
+            "preview_traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐…",
+            "sentence_ids": [
+              "shiji-juan-013-c005-s001"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽…",
+          "preview_traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "太史公曰：五帝三代之记尚矣。",
+      "preview_traditional": "太史公曰：五帝三代之記尚矣。",
+      "volume_title_simplified": "三代世表第一",
+      "volume_title_traditional": "三代世表第一"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 13,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "三代世表第一",
+    "title_traditional": "三代世表第一",
+    "volume_id": "shiji-juan-013",
+    "work_type": "table"
+  }
+}

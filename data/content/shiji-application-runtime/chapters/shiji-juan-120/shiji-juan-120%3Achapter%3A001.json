@@ -1,0 +1,4023 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-120:chapter:001",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-120:sentence:0009"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 35,
+              "entity_id": "shiji-juan-120:entity:0007",
+              "mention_id": "shiji-juan-120:sentence:0009:mention:001",
+              "start": 33,
+              "status": "candidate",
+              "surface": "丞相"
+            }
+          ],
+          "raw_ocr": "数有功黯\n之言益不用",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 157,
+            "start": 147
+          },
+          "section_ids": [
+            "shiji-juan-120:chapter:001:section:commentary-migrated-001"
+          ],
+          "sentence_id": "shiji-juan-120:sentence:0009",
+          "simplified": "于平生。淮南王谋反，惮黯，曰：「好直谏，守节死义，难惑以非。至如说丞相弘，如发蒙",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-120:span:baina-ia-mirror:p0156"
+          ],
+          "traditional": "於平生。淮南王謀反，憚黯，曰：「好直諫，守節死義，難惑以非。至如說丞相弘，如發蒙",
+          "translation": "淮南王刘安阴谋反叛，畏惧汲黯，说：“汲黯爱直言相谏，固守志节而宁愿为正义捐躯，很难用不正当的事情诱惑他。至于游说丞相公孙弘，就像揭掉盖东西的蒙布或者把快落的树叶振掉那么容易了。”"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "于平生。淮南王谋反，惮黯，曰：「好直谏，守节死义…",
+        "preview_traditional": "於平生。淮南王謀反，憚黯，曰：「好直諫，守節死義…",
+        "sentence_ids": [
+          "shiji-juan-120:sentence:0009"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-120:chapter:001:section:001",
+          "preview_simplified": "黯为人性倨，少礼，面折，不能容人之过。合己者善待…",
+          "preview_traditional": "黯為人性倨，少禮，面折，不能容人之過。合己者善待…",
+          "sentence_ids": [
+            "shiji-juan-120:sentence:0002",
+            "shiji-juan-120:sentence:0004",
+            "shiji-juan-120:sentence:0005",
+            "shiji-juan-120:sentence:0008",
+            "shiji-juan-120:sentence:0010",
+            "shiji-juan-120:sentence:0014"
+          ],
+          "source_span_ids": [
+            "shiji-juan-120:span:baina-ia-mirror:p0150",
+            "shiji-juan-120:span:baina-ia-mirror:p0151",
+            "shiji-juan-120:span:baina-ia-mirror:p0152",
+            "shiji-juan-120:span:baina-ia-mirror:p0153",
+            "shiji-juan-120:span:baina-ia-mirror:p0154",
+            "shiji-juan-120:span:baina-ia-mirror:p0155",
+            "shiji-juan-120:span:baina-ia-mirror:p0156",
+            "shiji-juan-120:span:baina-ia-mirror:p0157",
+            "shiji-juan-120:span:baina-ia-mirror:p0158",
+            "shiji-juan-120:span:baina-ia-mirror:p0159",
+            "shiji-juan-120:span:baina-ia-mirror:p0160",
+            "shiji-juan-120:span:baina-ia-mirror:p0161",
+            "shiji-juan-120:span:baina-ia-mirror:p0162"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-120:chapter:001:section:commentary-migrated-001",
+          "preview_simplified": "于平生。淮南王谋反，惮黯，曰：「好直谏，守节死义…",
+          "preview_traditional": "於平生。淮南王謀反，憚黯，曰：「好直諫，守節死義…",
+          "sentence_ids": [
+            "shiji-juan-120:sentence:0009"
+          ],
+          "source_span_ids": [
+            "shiji-juan-120:span:baina-ia-mirror:p0156"
+          ],
+          "title_simplified": "注文（迁移）",
+          "title_traditional": "注文（遷移）"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-120:chapter:001:section:body-overview",
+          "preview_simplified": "汲黯字长孺，濮阳人也。",
+          "preview_traditional": "汲黯字長孺，濮陽人也。",
+          "sentence_ids": [
+            "shiji-juan-120:sentence:0001-split-01",
+            "shiji-juan-120:sentence:0001-split-02",
+            "shiji-juan-120:sentence:0001-split-03",
+            "shiji-juan-120:sentence:0001-split-04",
+            "shiji-juan-120:sentence:0001-split-05",
+            "shiji-juan-120:sentence:0001-split-06",
+            "shiji-juan-120:sentence:0001-split-07",
+            "shiji-juan-120:sentence:0001-split-08",
+            "shiji-juan-120:sentence:0001-split-09",
+            "shiji-juan-120:sentence:0001-split-10",
+            "shiji-juan-120:sentence:0001-split-11",
+            "shiji-juan-120:sentence:0001-split-12",
+            "shiji-juan-120:sentence:0001-split-13",
+            "shiji-juan-120:sentence:0001-split-14",
+            "shiji-juan-120:sentence:0001-split-15",
+            "shiji-juan-120:sentence:0001-split-16",
+            "shiji-juan-120:sentence:0001-split-17",
+            "shiji-juan-120:sentence:0001-split-18",
+            "shiji-juan-120:sentence:0001-split-19",
+            "shiji-juan-120:sentence:0001-split-20",
+            "shiji-juan-120:sentence:0001-split-21",
+            "shiji-juan-120:sentence:0001-split-22",
+            "shiji-juan-120:sentence:0003-split-01",
+            "shiji-juan-120:sentence:0003-split-02",
+            "shiji-juan-120:sentence:0003-split-03",
+            "shiji-juan-120:sentence:0003-split-04",
+            "shiji-juan-120:sentence:0003-split-05",
+            "shiji-juan-120:sentence:0003-split-06",
+            "shiji-juan-120:sentence:0003-split-07",
+            "shiji-juan-120:sentence:0003-split-08",
+            "shiji-juan-120:sentence:0006-split-01",
+            "shiji-juan-120:sentence:0006-split-02",
+            "shiji-juan-120:sentence:0006-split-03",
+            "shiji-juan-120:sentence:0006-split-04",
+            "shiji-juan-120:sentence:0006-split-05",
+            "shiji-juan-120:sentence:0006-split-06",
+            "shiji-juan-120:sentence:0007-split-01",
+            "shiji-juan-120:sentence:0007-split-02",
+            "shiji-juan-120:sentence:0007-split-03",
+            "shiji-juan-120:sentence:0007-split-04",
+            "shiji-juan-120:sentence:0007-split-05",
+            "shiji-juan-120:sentence:0007-split-06",
+            "shiji-juan-120:sentence:0007-split-07",
+            "shiji-juan-120:sentence:0007-split-08",
+            "shiji-juan-120:sentence:0007-split-09",
+            "shiji-juan-120:sentence:0007-split-10",
+            "shiji-juan-120:sentence:0011-split-01",
+            "shiji-juan-120:sentence:0011-split-02",
+            "shiji-juan-120:sentence:0011-split-03",
+            "shiji-juan-120:sentence:0011-split-04",
+            "shiji-juan-120:sentence:0011-split-05",
+            "shiji-juan-120:sentence:0011-split-06",
+            "shiji-juan-120:sentence:0011-split-07",
+            "shiji-juan-120:sentence:0012-split-01",
+            "shiji-juan-120:sentence:0012-split-02",
+            "shiji-juan-120:sentence:0012-split-03",
+            "shiji-juan-120:sentence:0012-split-04",
+            "shiji-juan-120:sentence:0012-split-05",
+            "shiji-juan-120:sentence:0012-split-06",
+            "shiji-juan-120:sentence:0012-split-07",
+            "shiji-juan-120:sentence:0012-split-08",
+            "shiji-juan-120:sentence:0012-split-09",
+            "shiji-juan-120:sentence:0012-split-10",
+            "shiji-juan-120:sentence:0012-split-11",
+            "shiji-juan-120:sentence:0012-split-12",
+            "shiji-juan-120:sentence:0012-split-13",
+            "shiji-juan-120:sentence:0012-split-14",
+            "shiji-juan-120:sentence:0012-split-15",
+            "shiji-juan-120:sentence:0012-split-16",
+            "shiji-juan-120:sentence:0012-split-17",
+            "shiji-juan-120:sentence:0013-split-01",
+            "shiji-juan-120:sentence:0013-split-02",
+            "shiji-juan-120:sentence:0013-split-03",
+            "shiji-juan-120:sentence:0013-split-04",
+            "shiji-juan-120:sentence:0013-split-05",
+            "shiji-juan-120:sentence:0013-split-06",
+            "shiji-juan-120:sentence:0013-split-07",
+            "shiji-juan-120:sentence:0013-split-08",
+            "shiji-juan-120:sentence:0013-split-09",
+            "shiji-juan-120:sentence:0013-split-10",
+            "shiji-juan-120:sentence:0013-split-11",
+            "shiji-juan-120:sentence:0013-split-12",
+            "shiji-juan-120:sentence:0013-split-13",
+            "shiji-juan-120:sentence:0013-split-14",
+            "shiji-juan-120:sentence:0013-split-15",
+            "shiji-juan-120:sentence:0013-split-16",
+            "shiji-juan-120:sentence:0013-split-17",
+            "shiji-juan-120:sentence:0013-split-18"
+          ],
+          "source_span_ids": [
+            "shiji-juan-120:span:baina-ia-mirror:p0150",
+            "shiji-juan-120:span:baina-ia-mirror:p0151",
+            "shiji-juan-120:span:baina-ia-mirror:p0152",
+            "shiji-juan-120:span:baina-ia-mirror:p0153",
+            "shiji-juan-120:span:baina-ia-mirror:p0154",
+            "shiji-juan-120:span:baina-ia-mirror:p0155",
+            "shiji-juan-120:span:baina-ia-mirror:p0156",
+            "shiji-juan-120:span:baina-ia-mirror:p0157",
+            "shiji-juan-120:span:baina-ia-mirror:p0158",
+            "shiji-juan-120:span:baina-ia-mirror:p0159",
+            "shiji-juan-120:span:baina-ia-mirror:p0160",
+            "shiji-juan-120:span:baina-ia-mirror:p0161"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "汲黯字长孺，濮阳人也。",
+      "preview_traditional": "汲黯字長孺，濮陽人也。",
+      "title_simplified": "汲黯",
+      "title_traditional": "汲黯"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-120.json",
+        "sha256": "3184a610ee836ce7adf4ad28a5ef5e79834a7f40e49c6e8bed4862ca4548d600"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-23c31d165c840299b44a",
+        "keyword-office-314cf98dd492122fd373",
+        "keyword-office-4ed217b6ada835126820",
+        "keyword-office-847a21676a70c9891ae9",
+        "keyword-person-1aee893da400581542dd",
+        "keyword-person-209c4cc077a742f711f0",
+        "keyword-person-6555defbc21c0d6a41d8",
+        "keyword-person-a63f5fb6a2644c9c04b7",
+        "keyword-place-03404982ccb8b241e3e7",
+        "keyword-place-63541c7905f44c143111",
+        "keyword-place-71c02a1d00e6578a2cec",
+        "keyword-place-835b9b3388f630336f7e",
+        "keyword-place-eff15aafb0644ea400af",
+        "shiji-office-dafu",
+        "shiji-person-64809253ca9ab62b",
+        "shiji-place-f3e2433ef9ca89de"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-00535ebf92d723d681b83aed",
+        "mention-016dc8534a311b7563611b97",
+        "mention-01e13c852609cfa49f57f1d4",
+        "mention-02024a3fba0c8698cec39fa5",
+        "mention-06dcb15792524d1d3b364bc4",
+        "mention-08e16fbfd1579e04d08ab578",
+        "mention-13cdb12037c1634110790713",
+        "mention-14225aa3cff852a0347e19e9",
+        "mention-1920ce7150e2d1a99efaf1e2",
+        "mention-1dc987557f19ad255c24bcf4",
+        "mention-2005124ac4a4ae552fb0c08e",
+        "mention-20a13da29448736f26dd2b7e",
+        "mention-22b27ec64bda366365f05fd7",
+        "mention-22dcd2100d54419eaab5c542",
+        "mention-2973f08d20f786df2663255b",
+        "mention-2b10cd0554255509009021cd",
+        "mention-30ec75d97cf485d9ed6c1034",
+        "mention-3c4aff6d588a101d4d0c6741",
+        "mention-415f0107ac2ed73f0dcf588a",
+        "mention-4eb9b9d4c87830f9e3327d19",
+        "mention-5404e0e3eadbcb2a33370719",
+        "mention-578aef1185a283bb9bf30676",
+        "mention-57f7e7c9b77d0cb49dfb889c",
+        "mention-5a3ac1ba9d0f950a8352eff6",
+        "mention-5f1aead434f81b5044ffdaeb",
+        "mention-6dfadd2f51a43ecc85858c32",
+        "mention-710655da27714ec0e93f6b99",
+        "mention-71cb1efabed3ffb0a4a369fb",
+        "mention-79943597c26e2728c433f7ce",
+        "mention-7fb726238c75bd53a8ed054a",
+        "mention-82436d87a2ac2297d09c4187",
+        "mention-85b0565d92e2f2d4449333f6",
+        "mention-863f93e4d4b83d00f6083e2f",
+        "mention-87ed4191f37dd9c8be17dfea",
+        "mention-8ce953339940b5f421f63a1a",
+        "mention-a57d1201f104eb84e3518447",
+        "mention-a6e9102efd6a7897f327e089",
+        "mention-afa38243e1543868b64edc00",
+        "mention-d54f006389cd02c410af65da",
+        "mention-d939a71a96b196c57282f703",
+        "mention-db29cee0e2dd42d79b1b28e7",
+        "mention-db65b32aab0c795c12e6afd9",
+        "mention-defc7d688713833ecf36006a",
+        "mention-e72b12cbc6dd5e1470c01dca",
+        "mention-eb4d6fefac9fccfe5d4755de",
+        "mention-ece1d1fd86760feb4434ab41",
+        "mention-ef213dc905dff4fc158c195f",
+        "mention-f6da39152fb0b7fe451e3935",
+        "mention-f74adc17dfa04fadc0031fa6"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "黯为人性倨，少礼，面折，不能容人之过。合己者善待…",
+        "preview_traditional": "黯為人性倨，少禮，面折，不能容人之過。合己者善待…",
+        "section_id": "shiji-juan-120:chapter:001:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-120:sentence:0002",
+          "shiji-juan-120:sentence:0004",
+          "shiji-juan-120:sentence:0005",
+          "shiji-juan-120:sentence:0008",
+          "shiji-juan-120:sentence:0010",
+          "shiji-juan-120:sentence:0014"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151",
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153",
+          "shiji-juan-120:span:baina-ia-mirror:p0154",
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156",
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161",
+          "shiji-juan-120:span:baina-ia-mirror:p0162"
+        ],
+        "title_simplified": "正文",
+        "title_traditional": "正文"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-120:sentence:0009"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-120:chapter:001:section:commentary-migrated-001",
+        "section_type": "注文",
+        "sentence_ids": [
+          "shiji-juan-120:sentence:0009"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "title_simplified": "注文（迁移）",
+        "title_traditional": "注文（遷移）"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "汲黯字长孺，濮阳人也。",
+        "preview_traditional": "汲黯字長孺，濮陽人也。",
+        "section_id": "shiji-juan-120:chapter:001:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-120:sentence:0001-split-01",
+          "shiji-juan-120:sentence:0001-split-02",
+          "shiji-juan-120:sentence:0001-split-03",
+          "shiji-juan-120:sentence:0001-split-04",
+          "shiji-juan-120:sentence:0001-split-05",
+          "shiji-juan-120:sentence:0001-split-06",
+          "shiji-juan-120:sentence:0001-split-07",
+          "shiji-juan-120:sentence:0001-split-08",
+          "shiji-juan-120:sentence:0001-split-09",
+          "shiji-juan-120:sentence:0001-split-10",
+          "shiji-juan-120:sentence:0001-split-11",
+          "shiji-juan-120:sentence:0001-split-12",
+          "shiji-juan-120:sentence:0001-split-13",
+          "shiji-juan-120:sentence:0001-split-14",
+          "shiji-juan-120:sentence:0001-split-15",
+          "shiji-juan-120:sentence:0001-split-16",
+          "shiji-juan-120:sentence:0001-split-17",
+          "shiji-juan-120:sentence:0001-split-18",
+          "shiji-juan-120:sentence:0001-split-19",
+          "shiji-juan-120:sentence:0001-split-20",
+          "shiji-juan-120:sentence:0001-split-21",
+          "shiji-juan-120:sentence:0001-split-22",
+          "shiji-juan-120:sentence:0003-split-01",
+          "shiji-juan-120:sentence:0003-split-02",
+          "shiji-juan-120:sentence:0003-split-03",
+          "shiji-juan-120:sentence:0003-split-04",
+          "shiji-juan-120:sentence:0003-split-05",
+          "shiji-juan-120:sentence:0003-split-06",
+          "shiji-juan-120:sentence:0003-split-07",
+          "shiji-juan-120:sentence:0003-split-08",
+          "shiji-juan-120:sentence:0006-split-01",
+          "shiji-juan-120:sentence:0006-split-02",
+          "shiji-juan-120:sentence:0006-split-03",
+          "shiji-juan-120:sentence:0006-split-04",
+          "shiji-juan-120:sentence:0006-split-05",
+          "shiji-juan-120:sentence:0006-split-06",
+          "shiji-juan-120:sentence:0007-split-01",
+          "shiji-juan-120:sentence:0007-split-02",
+          "shiji-juan-120:sentence:0007-split-03",
+          "shiji-juan-120:sentence:0007-split-04",
+          "shiji-juan-120:sentence:0007-split-05",
+          "shiji-juan-120:sentence:0007-split-06",
+          "shiji-juan-120:sentence:0007-split-07",
+          "shiji-juan-120:sentence:0007-split-08",
+          "shiji-juan-120:sentence:0007-split-09",
+          "shiji-juan-120:sentence:0007-split-10",
+          "shiji-juan-120:sentence:0011-split-01",
+          "shiji-juan-120:sentence:0011-split-02",
+          "shiji-juan-120:sentence:0011-split-03",
+          "shiji-juan-120:sentence:0011-split-04",
+          "shiji-juan-120:sentence:0011-split-05",
+          "shiji-juan-120:sentence:0011-split-06",
+          "shiji-juan-120:sentence:0011-split-07",
+          "shiji-juan-120:sentence:0012-split-01",
+          "shiji-juan-120:sentence:0012-split-02",
+          "shiji-juan-120:sentence:0012-split-03",
+          "shiji-juan-120:sentence:0012-split-04",
+          "shiji-juan-120:sentence:0012-split-05",
+          "shiji-juan-120:sentence:0012-split-06",
+          "shiji-juan-120:sentence:0012-split-07",
+          "shiji-juan-120:sentence:0012-split-08",
+          "shiji-juan-120:sentence:0012-split-09",
+          "shiji-juan-120:sentence:0012-split-10",
+          "shiji-juan-120:sentence:0012-split-11",
+          "shiji-juan-120:sentence:0012-split-12",
+          "shiji-juan-120:sentence:0012-split-13",
+          "shiji-juan-120:sentence:0012-split-14",
+          "shiji-juan-120:sentence:0012-split-15",
+          "shiji-juan-120:sentence:0012-split-16",
+          "shiji-juan-120:sentence:0012-split-17",
+          "shiji-juan-120:sentence:0013-split-01",
+          "shiji-juan-120:sentence:0013-split-02",
+          "shiji-juan-120:sentence:0013-split-03",
+          "shiji-juan-120:sentence:0013-split-04",
+          "shiji-juan-120:sentence:0013-split-05",
+          "shiji-juan-120:sentence:0013-split-06",
+          "shiji-juan-120:sentence:0013-split-07",
+          "shiji-juan-120:sentence:0013-split-08",
+          "shiji-juan-120:sentence:0013-split-09",
+          "shiji-juan-120:sentence:0013-split-10",
+          "shiji-juan-120:sentence:0013-split-11",
+          "shiji-juan-120:sentence:0013-split-12",
+          "shiji-juan-120:sentence:0013-split-13",
+          "shiji-juan-120:sentence:0013-split-14",
+          "shiji-juan-120:sentence:0013-split-15",
+          "shiji-juan-120:sentence:0013-split-16",
+          "shiji-juan-120:sentence:0013-split-17",
+          "shiji-juan-120:sentence:0013-split-18"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151",
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153",
+          "shiji-juan-120:span:baina-ia-mirror:p0154",
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156",
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-120:entity:0001",
+            "mention_id": "shiji-juan-120:sentence:0001-split-01-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "汲黯"
+          }
+        ],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-01",
+        "simplified": "汲黯字长孺，濮阳人也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "汲黯字長孺，濮陽人也。",
+        "translation": "汲黯字长孺，濮阳县人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-02",
+        "simplified": "其先有宠于古之卫君。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "其先有寵於古之衛君。",
+        "translation": "他的祖先曾受古卫国国君恩宠。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-120:entity:0002",
+            "mention_id": "shiji-juan-120:sentence:0001-split-03-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-03",
+        "simplified": "至黯七世，世为卿大夫。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "至黯七世，世為卿大夫。",
+        "translation": "到他已是第七代，代代都在朝中荣任卿、大夫之职。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-120:entity:0003",
+            "mention_id": "shiji-juan-120:sentence:0001-split-04-person-link-0004",
+            "start": 5,
+            "status": "candidate",
+            "surface": "孝景"
+          }
+        ],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-04",
+        "simplified": "黯以父任，孝景时为太子洗马，以庄见惮。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "黯以父任，孝景時為太子洗馬，以莊見憚。",
+        "translation": "*父亲保举，孝景帝时汲黯当了太子洗马，因为人严正而被人敬畏。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-120:entity:0003",
+            "mention_id": "shiji-juan-120:sentence:0001-split-05-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "孝景"
+          }
+        ],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-05",
+        "simplified": "孝景帝崩，太子即位，黯为谒者。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "孝景帝崩，太子即位，黯為謁者。",
+        "translation": "景帝死后，太子继位，任命他做谒者之官。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-120:entity:0004",
+            "mention_id": "shiji-juan-120:sentence:0001-split-06-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "東越"
+          }
+        ],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-06",
+        "simplified": "东越相攻，上使黯往视之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "東越相攻，上使黯往視之。",
+        "translation": "东越的闽越人和瓯越人发生攻战，皇上派汲黯前往视察。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-07",
+        "simplified": "不至，至吴而还，报曰：「越人相攻，固其俗然，不足以辱天子之使。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "不至，至吳而還，報曰：「越人相攻，固其俗然，不足以辱天子之使。",
+        "translation": "他未到达东越，行至吴县便折返而归，禀报说：“东越人相攻，是当地民俗本来就如此好斗，不值得烦劳天子的使臣去过问。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-08",
+        "simplified": "河内失火，延烧千余家，上使黯往视之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "河內失火，延燒千餘家，上使黯往視之。",
+        "translation": "”河内郡发生了火灾，绵延烧及一千余户人家，皇上又派汲黯去视察。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-09",
+        "simplified": "还报曰：「家人失火，屋比延烧，不足忧也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "還報曰：「家人失火，屋比延燒，不足憂也。",
+        "translation": "他回来报告说：“那里普通人家不慎失火，由于住房密集，火势便蔓延开去，不必多忧。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-10",
+        "simplified": "臣过河南，河南贫人伤水旱万余家，或父子相食，臣谨以便宜，持节发河南仓粟以振贫民。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "臣過河南，河南貧人傷水旱萬餘家，或父子相食，臣謹以便宜，持節發河南倉粟以振貧民。",
+        "translation": "我路过河南郡时，眼见当地贫民饱受水旱灾害之苦，灾民多达万余家，有的竟至于父子相食，我就趁便凭所持的符节，下令发放了河南郡官仓的储粮，赈济当地灾民。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-11",
+        "simplified": "臣请归节，伏矫制之罪。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "臣請歸節，伏矯制之罪。",
+        "translation": "现在我请求缴还符节，承受假传圣旨的罪责。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-12",
+        "simplified": "上贤而释之，迁为荥阳令。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "上賢而釋之，遷為滎陽令。",
+        "translation": "”皇上认为汲黯贤良，免他无罪，调任为荥阳县令。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-13",
+        "simplified": "黯耻为令，病归田里。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "黯恥為令，病歸田里。",
+        "translation": "汲黯认为当县令耻辱，便称病辞官还乡。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-120:entity:0002",
+            "mention_id": "shiji-juan-120:sentence:0001-split-14-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-14",
+        "simplified": "上闻，乃召拜为中大夫。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "上聞，乃召拜為中大夫。",
+        "translation": "皇上闻讯，召汲黯朝任中大夫。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-120:entity:0005",
+            "mention_id": "shiji-juan-120:sentence:0001-split-15-person-link-0013",
+            "start": 15,
+            "status": "candidate",
+            "surface": "太守"
+          }
+        ],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-15",
+        "simplified": "以数切谏，不得久留内，迁为东海太守。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "以數切諫，不得久留內，遷為東海太守。",
+        "translation": "由于屡次向皇上直言谏诤，他仍不得久留朝中，被外放当了东海郡太守。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-16",
+        "simplified": "黯学黄老之言，治官理民，好清静，择丞史而任之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "黯學黃老之言，治官理民，好清靜，擇丞史而任之。",
+        "translation": "汲黯崇仰道家学说，治理官府和处理民事，喜好清静少事，把事情都交托自己挑选出的得力的郡丞和书史去办。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-17",
+        "simplified": "其治，责大指而已，不苛小。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "其治，責大指而已，不苛小。",
+        "translation": "他治理郡务，不过是督查下属按大原则行事罢了，并不苛求小节。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-18",
+        "simplified": "黯多病，卧闺合内不出。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "黯多病，臥閨閤內不出。",
+        "translation": "他体弱多病，经常躺在卧室内休息不出门。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-19",
+        "simplified": "岁余，东海大治。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "歲餘，東海大治。",
+        "translation": "一年多的时间，东海郡便十分清明太平，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-20",
+        "simplified": "称之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "稱之。",
+        "translation": "人们都很称赞他。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-21",
+        "simplified": "上闻，召以为主爵都尉，列于九卿。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "上聞，召以為主爵都尉，列於九卿。",
+        "translation": "皇上得知后，召汲黯回京任主爵都尉，比照九卿的待遇。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "汲鄭列傅第六十\n汲字長孺濮陽人也其先有寵於古之衞君\n紋潁阳松國\n至購七世世為卿大夫黯以父任孝\n時衞但稱君\n景時為太子洗馬以莊見憚\n威也自漢明帝諱莊故\n已後莊\n孝景帝崩太子即位黯為謁者東越相攻\n皆云嚴\n上使黯往視之不至至吴而還報曰越人相攻\n固其俗然不足以辱天子之使河内失火延燒\n千餘家上使黯往視之還報曰家人失火星此\n索隱日\n不足憂也臣過河南河南資人傷\n延燒謂\n水早萬餘家或父子相食臣謹以便宜持節發\n大\n---\n交下\n小\n河南倉栗以振貧民臣請歸節伏橋制之罪上\n賢而釋之遷為榮陽令購耶為令病歸田里上一\n聞乃召拜為中大夫以數切諫不得留内遷\n為東海太守黯學黄老之言治官理民好清静\n擇丞史而任之\n為擇郡丞及史使任之鄭當時\n其治責大指而已不\n為大震推官屬丞史亦是也\n苛小黯多病卧閤内不出歲餘東海大治稱\n之上聞召以為主爵都尉列於九卿治務在無\n為而已弘大體不拘文法黯為人性倨少禮面\n折不能容人之過合己者善待之不合己者不",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0001-split-22",
+        "simplified": "治务在无为而已，弘大体，不拘文法。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0150",
+          "shiji-juan-120:span:baina-ia-mirror:p0151"
+        ],
+        "traditional": "治務在無為而已，弘大體，不拘文法。",
+        "translation": "他为政力求无为而治，弘其大要而不拘守法令条文。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 89,
+            "entity_id": "shiji-juan-120:entity:0006",
+            "mention_id": "shiji-juan-120:sentence:0002:mention:001",
+            "start": 86,
+            "status": "candidate",
+            "surface": "鄭當時"
+          }
+        ],
+        "raw_ocr": "折不能容人之過合己者善待之不合己者不\n汉黯\n---\n能忍見士亦以此不附焉然好學游使任氣\n內行脩契好直謙數犯主之顏色常慕傅柏表\n盎之為人也\n直索隱口傅音付人姓柏名\n徐廣曰一云名棄疾0\n直謙不得父居位當是時太后弟武安侯為",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-120:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-120:sentence:0002",
+        "simplified": "黯为人性倨，少礼，面折，不能容人之过。合己者善待之，不合己者不能忍见，士亦以此不附焉。然好学，游侠，任气节，内行修絜，好直谏，数犯主之颜色，常慕傅柏、袁盎之为人也。善灌夫、郑当时及宗正刘弃。亦以数直谏，不得久居位。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0151",
+          "shiji-juan-120:span:baina-ia-mirror:p0152"
+        ],
+        "traditional": "黯為人性倨，少禮，面折，不能容人之過。合己者善待之，不合己者不能忍見，士亦以此不附焉。然好學，游俠，任氣節，內行修絜，好直諫，數犯主之顏色，常慕傅柏、袁盎之為人也。善灌夫、鄭當時及宗正劉棄。亦以數直諫，不得久居位。",
+        "translation": "汲黯与人相处很傲慢，不讲究礼数，当面顶撞人，容不得别人的过错。与自己心性相投的，他就亲近友善；与自己合不来的，就不耐烦相见，士人也因此不愿依附他。但是汲黯好学，又好仗义行侠，很注重志气节操。他平日居家，品行美好纯正；入朝，喜欢直言劝谏，屡次触犯皇上的面子，时常仰慕傅柏和袁盎的为人。他与灌夫、郑当时和宗正刘弃交好。他们也因为多次直谏而不得久居其官位。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-120:entity:0007",
+            "mention_id": "shiji-juan-120:sentence:0003-split-01-person-link-0011",
+            "start": 12,
+            "status": "candidate",
+            "surface": "丞相"
+          }
+        ],
+        "raw_ocr": "直謙不得父居位當是時太后弟武安侯為\n丞相中一千石来拜調不為禮然見末\n奈何欲效唐震之治乎上默默怒舍色而罷朝\n公皆為黯懼上退謂左右曰其矣汲黯之戇\n---\n索隱曰戇愚\n君域數黯曰天子置公輔\n地\n也音陟降反\n其位縱愛身奈辱朝廷何黯多病病且满三月",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0003-split-01",
+        "simplified": "当是时，太后弟武安侯蚡为丞相，中二千石来拜谒，蚡不为礼。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "當是時，太后弟武安侯蚡為丞相，中二千石來拜謁，蚡不為禮。",
+        "translation": "就在汲黯任主爵都尉而位列九卿的时候，窦太后的弟弟武安侯田蚡（ｆéｎ，坟）做了宰相。年俸中二千石的高官来谒见时都行跪拜之礼，田蚡竟然不予还礼。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "直謙不得父居位當是時太后弟武安侯為\n丞相中一千石来拜調不為禮然見末\n奈何欲效唐震之治乎上默默怒舍色而罷朝\n公皆為黯懼上退謂左右曰其矣汲黯之戇\n---\n索隱曰戇愚\n君域數黯曰天子置公輔\n地\n也音陟降反\n其位縱愛身奈辱朝廷何黯多病病且满三月",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0003-split-02",
+        "simplified": "然黯见蚡未尝拜，常揖之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "然黯見蚡未嘗拜，常揖之。",
+        "translation": "而汲黯求见田蚡时从不下拜，经常向他拱手作揖完事。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "直謙不得父居位當是時太后弟武安侯為\n丞相中一千石来拜調不為禮然見末\n奈何欲效唐震之治乎上默默怒舍色而罷朝\n公皆為黯懼上退謂左右曰其矣汲黯之戇\n---\n索隱曰戇愚\n君域數黯曰天子置公輔\n地\n也音陟降反\n其位縱愛身奈辱朝廷何黯多病病且满三月",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0003-split-03",
+        "simplified": "天子方招文学儒者，上曰吾欲云云，黯对曰：「陛下内多欲而外施仁义，柰何欲效唐虞之治乎！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "天子方招文學儒者，上曰吾欲云云，黯對曰：「陛下內多欲而外施仁義，柰何欲效唐虞之治乎！",
+        "translation": "这时皇上正在招揽文学之士和崇奉儒学的儒生，说我想要如何如何，汲黯便答道：“陛下心里欲望很多，只在表面上施行仁义，怎么能真正仿效唐尧虞舜的政绩呢！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "直謙不得父居位當是時太后弟武安侯為\n丞相中一千石来拜調不為禮然見末\n奈何欲效唐震之治乎上默默怒舍色而罷朝\n公皆為黯懼上退謂左右曰其矣汲黯之戇\n---\n索隱曰戇愚\n君域數黯曰天子置公輔\n地\n也音陟降反\n其位縱愛身奈辱朝廷何黯多病病且满三月",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0003-split-04",
+        "simplified": "上默然，怒，变色而罢朝。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "上默然，怒，變色而罷朝。",
+        "translation": "”皇上沉默不语，心中恼怒，脸一变就罢朝了，公卿大臣都为汲黯惊恐担心。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "直謙不得父居位當是時太后弟武安侯為\n丞相中一千石来拜調不為禮然見末\n奈何欲效唐震之治乎上默默怒舍色而罷朝\n公皆為黯懼上退謂左右曰其矣汲黯之戇\n---\n索隱曰戇愚\n君域數黯曰天子置公輔\n地\n也音陟降反\n其位縱愛身奈辱朝廷何黯多病病且满三月",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0003-split-05",
+        "simplified": "公卿皆为黯惧。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "公卿皆為黯懼。",
+        "translation": "皇上退朝后，对身边的近臣说：“太过分了，汲黯太愚直！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-120:entity:0001",
+            "mention_id": "shiji-juan-120:sentence:0003-split-06-person-link-0008",
+            "start": 12,
+            "status": "candidate",
+            "surface": "汲黯"
+          }
+        ],
+        "raw_ocr": "直謙不得父居位當是時太后弟武安侯為\n丞相中一千石来拜調不為禮然見末\n奈何欲效唐震之治乎上默默怒舍色而罷朝\n公皆為黯懼上退謂左右曰其矣汲黯之戇\n---\n索隱曰戇愚\n君域數黯曰天子置公輔\n地\n也音陟降反\n其位縱愛身奈辱朝廷何黯多病病且满三月",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0003-split-06",
+        "simplified": "上退，谓左右曰：「甚矣，汲黯之戆也！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "上退，謂左右曰：「甚矣，汲黯之戇也！",
+        "translation": "”群臣中有人责怪汲黯，汲黯说：“天子设置公卿百官这些辅佐之臣，难道是让他们一味屈从取容，阿谀奉迎，将君主陷于违背正道的窘境吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "直謙不得父居位當是時太后弟武安侯為\n丞相中一千石来拜調不為禮然見末\n奈何欲效唐震之治乎上默默怒舍色而罷朝\n公皆為黯懼上退謂左右曰其矣汲黯之戇\n---\n索隱曰戇愚\n君域數黯曰天子置公輔\n地\n也音陟降反\n其位縱愛身奈辱朝廷何黯多病病且满三月",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0003-split-07",
+        "simplified": "群臣或数黯，黯曰：「天子置公卿辅弼之臣，宁令从谀承意，陷主于不义乎？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "群臣或數黯，黯曰：「天子置公卿輔弼之臣，寧令從諛承意，陷主於不義乎？",
+        "translation": "何况我已身居九卿之位，纵然爱惜自己的生命，但要是损害了朝廷大事，那可怎么办！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "直謙不得父居位當是時太后弟武安侯為\n丞相中一千石来拜調不為禮然見末\n奈何欲效唐震之治乎上默默怒舍色而罷朝\n公皆為黯懼上退謂左右曰其矣汲黯之戇\n---\n索隱曰戇愚\n君域數黯曰天子置公輔\n地\n也音陟降反\n其位縱愛身奈辱朝廷何黯多病病且满三月",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0003-split-08",
+        "simplified": "且已在其位，纵爱身，柰辱朝廷何！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0152",
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "且已在其位，縱愛身，柰辱朝廷何！",
+        "translation": "”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 37,
+            "entity_id": "shiji-juan-120:entity:0001",
+            "mention_id": "shiji-juan-120:sentence:0004:mention:001",
+            "start": 35,
+            "status": "candidate",
+            "surface": "汲黯"
+          }
+        ],
+        "raw_ocr": "满三月\n如淳曰杜数所謂病满賜告詔恩也數\n上常賜告者數\n者非一也或曰賜告得去官歸家與告\n-\n日最一\n上曰汲黯何如人哉助曰使黯任職居官\n你其也\n無以喻人\n書作喻桥勝也\n深堅招之不來麻之不去雖自謂貴育亦不能\n奪之矣上曰然古有社稷之臣至如購近之矣",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 159,
+          "start": 40
+        },
+        "section_ids": [
+          "shiji-juan-120:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-120:sentence:0004",
+        "simplified": "黯多病，病且满三月，上常赐告者数，终不愈。最后病，庄助为请告。上曰：「汲黯何如人哉？助曰：「使黯任职居官，无以逾人。然至其辅少主，守城深坚，招之不来，麾之不去，虽自谓贲育亦不能夺之矣。上曰：「然。古有社稷之臣，至如黯，近之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "黯多病，病且滿三月，上常賜告者數，終不愈。最後病，莊助為請告。上曰：「汲黯何如人哉？助曰：「使黯任職居官，無以踰人。然至其輔少主，守城深堅，招之不來，麾之不去，雖自謂賁育亦不能奪之矣。上曰：「然。古有社稷之臣，至如黯，近之。",
+        "translation": "汲黯多病，而且已抱病三月之久，皇上多次恩准他休假养病，他的病体却始终不愈。最后一次病得很厉害，庄助替他请假，皇上问道：“汲黯这个人怎么样？”庄助说：“让汲黯当官执事，没有过人之处。然而他能辅佐年少的君主，坚守已成的事业，以利诱之他不会来，以威驱之他不会去，即使有人自称像孟贲、夏育一样勇武非常，也不能憾夺他的志节。”皇上说：“是的。古代有所谓安邦保国的忠臣，像汲黯就很近似他们了。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-120:entity:0008",
+            "mention_id": "shiji-juan-120:sentence:0005:mention:001",
+            "start": 3,
+            "status": "candidate",
+            "surface": "將軍"
+          },
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-120:entity:0007",
+            "mention_id": "shiji-juan-120:sentence:0005:mention:002",
+            "start": 16,
+            "status": "candidate",
+            "surface": "丞相"
+          },
+          {
+            "end": 20,
+            "entity_id": "shiji-juan-120:entity:0009",
+            "mention_id": "shiji-juan-120:sentence:0005:mention:003",
+            "start": 19,
+            "status": "candidate",
+            "surface": "燕"
+          }
+        ],
+        "raw_ocr": "\n如淳口厕音側謂琳\n邊踞林視之一云\n大将軍青侍中上踞厕而視之",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 189,
+          "start": 159
+        },
+        "section_ids": [
+          "shiji-juan-120:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-120:sentence:0005",
+        "simplified": "矣。大将军青侍中，上踞厕而视之。丞相弘燕见，上或时不冠。至如黯见，上不冠不见也。上尝坐武帐中，黯前奏事，上不冠，望见黯，避帐中，使人可其奏。其见敬礼",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0153"
+        ],
+        "traditional": "矣。大將軍青侍中，上踞廁而視之。丞相弘燕見，上或時不冠。至如黯見，上不冠不見也。上嘗坐武帳中，黯前奏事，上不冠，望見黯，避帳中，使人可其奏。其見敬禮",
+        "translation": "大将军卫青入侍宫中，皇上曾蹲在厕所内接见他。丞相公孙弘平时有事求见，皇上有时连帽子也不戴。至于汲黯进见，皇上不戴好帽子是不会接见他的。皇上曾经坐在威严的武帐中，适逢汲黯前来启奏公事，皇上没戴帽，望见他就连忙躲避到帐内，派近侍代为批准他的奏议。汲黯被皇上尊敬礼遇到了这种程度。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "中使人可其奏其見敬禮如此張湯方以更定\n公以此無種矣時與湯論議湯常在文\n深小苛黯抗厲子高不能屈忿發罵曰天下謂\n---\n刀筆吏不可以為公卿果然必湯也令天下重\n足而立侧目而視矣是時漢方征匈数招镶四",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0006-split-01",
+        "simplified": "如此。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0153",
+          "shiji-juan-120:span:baina-ia-mirror:p0154",
+          "shiji-juan-120:span:baina-ia-mirror:p0155"
+        ],
+        "traditional": "如此。",
+        "translation": "张汤刚以更改制定刑律法令做了廷尉，汲黯就曾多次在皇上面前质问指责张汤，说：“你身为正卿，却对上不能弘扬先帝的功业，对下不能遏止天下人的邪恶欲念。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "中使人可其奏其見敬禮如此張湯方以更定\n公以此無種矣時與湯論議湯常在文\n深小苛黯抗厲子高不能屈忿發罵曰天下謂\n---\n刀筆吏不可以為公卿果然必湯也令天下重\n足而立侧目而視矣是時漢方征匈数招镶四",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0006-split-02",
+        "simplified": "张汤方以更定律令为廷尉，黯数质责汤于上前，曰：「公为正卿，上不能褒先帝之功业，下不能抑天下之邪心，安国富民，使囹圄空虚，二者无一焉。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0153",
+          "shiji-juan-120:span:baina-ia-mirror:p0154",
+          "shiji-juan-120:span:baina-ia-mirror:p0155"
+        ],
+        "traditional": "張湯方以更定律令為廷尉，黯數質責湯於上前，曰：「公為正卿，上不能褒先帝之功業，下不能抑天下之邪心，安國富民，使囹圄空虛，二者無一焉。",
+        "translation": "安国富民，使监狱空无罪犯，这两方面你都一事无成。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "中使人可其奏其見敬禮如此張湯方以更定\n公以此無種矣時與湯論議湯常在文\n深小苛黯抗厲子高不能屈忿發罵曰天下謂\n---\n刀筆吏不可以為公卿果然必湯也令天下重\n足而立侧目而視矣是時漢方征匈数招镶四",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0006-split-03",
+        "simplified": "非苦就行，放析就功，何乃取斑皇帝约束纷更之为？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0153",
+          "shiji-juan-120:span:baina-ia-mirror:p0154",
+          "shiji-juan-120:span:baina-ia-mirror:p0155"
+        ],
+        "traditional": "非苦就行，放析就功，何乃取斑皇帝約束紛更之為？",
+        "translation": "相反，错事你竭力却做，大肆破坏律令，以成就自己的事业，尤为甚者，你怎么竟敢把高祖皇帝定下的规章制度也乱改一气呢？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "中使人可其奏其見敬禮如此張湯方以更定\n公以此無種矣時與湯論議湯常在文\n深小苛黯抗厲子高不能屈忿發罵曰天下謂\n---\n刀筆吏不可以為公卿果然必湯也令天下重\n足而立侧目而視矣是時漢方征匈数招镶四",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0006-split-04",
+        "simplified": "公以此无种矣。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0153",
+          "shiji-juan-120:span:baina-ia-mirror:p0154",
+          "shiji-juan-120:span:baina-ia-mirror:p0155"
+        ],
+        "traditional": "公以此無種矣。",
+        "translation": "你这样做会断子绝孙的。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "中使人可其奏其見敬禮如此張湯方以更定\n公以此無種矣時與湯論議湯常在文\n深小苛黯抗厲子高不能屈忿發罵曰天下謂\n---\n刀筆吏不可以為公卿果然必湯也令天下重\n足而立侧目而視矣是時漢方征匈数招镶四",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0006-split-05",
+        "simplified": "黯时与汤论议，汤辩常在文深小苛，黯伉厉守高不能屈，忿发骂曰：「天下谓刀笔吏不可以为公卿，果然。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0153",
+          "shiji-juan-120:span:baina-ia-mirror:p0154",
+          "shiji-juan-120:span:baina-ia-mirror:p0155"
+        ],
+        "traditional": "黯時與湯論議，湯辯常在文深小苛，黯伉厲守高不能屈，忿發罵曰：「天下謂刀筆吏不可以為公卿，果然。",
+        "translation": "”汲黯时常和张汤争辩，张汤辩论起来，总爱故意深究条文，苛求细节。汲黯则出言刚直严肃，志气昂奋，不肯屈服，他怒不可遏地骂张汤说：“天下人都说绝不能让刀笔之吏身居公卿之位，果真如此。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "中使人可其奏其見敬禮如此張湯方以更定\n公以此無種矣時與湯論議湯常在文\n深小苛黯抗厲子高不能屈忿發罵曰天下謂\n---\n刀筆吏不可以為公卿果然必湯也令天下重\n足而立侧目而視矣是時漢方征匈数招镶四",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0006-split-06",
+        "simplified": "必汤也，令天下重足而立，侧目而",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0153",
+          "shiji-juan-120:span:baina-ia-mirror:p0154",
+          "shiji-juan-120:span:baina-ia-mirror:p0155"
+        ],
+        "traditional": "必湯也，令天下重足而立，側目而",
+        "translation": "如果非依张汤之法行事不可，必令天下人恐惧得双足并拢站立而不敢迈步，眼睛也不敢正视了！”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-01",
+        "simplified": "视矣！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "視矣！",
+        "translation": "这时，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-120:entity:0010",
+            "mention_id": "shiji-juan-120:sentence:0007-split-02-person-link-0002",
+            "start": 3,
+            "status": "candidate",
+            "surface": "漢"
+          },
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-120:entity:0011",
+            "mention_id": "shiji-juan-120:sentence:0007-split-02-person-link-0005",
+            "start": 6,
+            "status": "candidate",
+            "surface": "匈奴"
+          }
+        ],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-02",
+        "simplified": "是时，汉方征匈奴，招怀四夷。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "是時，漢方征匈奴，招懷四夷。",
+        "translation": "汉朝正在征讨匈奴，招抚各地少数民族。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-03",
+        "simplified": "黯务少事，乘上闲，常言与胡和亲，无起兵。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "黯務少事，乘上閒，常言與胡和親，無起兵。",
+        "translation": "汲黯力求国家少事，常借向皇上进言的机会建议与胡人和亲，不要兴兵打仗。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-120:entity:0012",
+            "mention_id": "shiji-juan-120:sentence:0007-split-04-person-link-0006",
+            "start": 7,
+            "status": "candidate",
+            "surface": "公孫弘"
+          }
+        ],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-04",
+        "simplified": "上方向儒术，尊公孙弘。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "上方向儒術，尊公孫弘。",
+        "translation": "皇上正倾心于儒家学说，尊用公孙弘，对此不以为意。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-05",
+        "simplified": "及事益多，吏民巧弄。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "及事益多，吏民巧弄。",
+        "translation": "及至国内事端纷起，下层官吏和不法之民都弄巧逞志以逃避法网，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-06",
+        "simplified": "上分别文法，汤等数奏决谳以幸。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "上分別文法，湯等數奏決讞以幸。",
+        "translation": "皇上这才要分条别律，严明法纪，张汤等人也便不断进奏所审判的要案，以此博取皇上的宠幸。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-07",
+        "simplified": "而黯常毁儒，面触弘等徒怀诈饰智以阿人主取容，而刀笔吏专深文巧诋，陷人于罪，使不得反其真，以胜为功。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "而黯常毀儒，面觸弘等徒懷詐飾智以阿人主取容，而刀筆吏專深文巧詆，陷人於罪，使不得反其真，以勝為功。",
+        "translation": "而汲黯常常诋毁儒学，当面抨击公孙弘之流内怀*诈而外逞智巧，以此阿谀主上取得欢心；刀笔吏专门苛究深抠法律条文，巧言加以诋毁，构陷他人有罪，使事实真相不得昭示，并把胜狱作为邀功的资本，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-08",
+        "simplified": "上愈益贵弘、汤，弘、汤深心疾黯，唯天子亦不说也，欲诛之以事。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "上愈益貴弘、湯，弘、湯深心疾黯，唯天子亦不說也，欲誅之以事。",
+        "translation": "于是皇上越发地倚重公孙弘和张汤，公孙弘、张汤则深恨汲黯，就连皇上也不喜欢他，想借故杀死他。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-120:entity:0007",
+            "mention_id": "shiji-juan-120:sentence:0007-split-09-person-link-0002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "丞相"
+          }
+        ],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-09",
+        "simplified": "弘为丞相，乃言上曰：「右内史界部中多贵人宗室，难治，非素重臣不能任，请徙黯为右内史。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "弘為丞相，乃言上曰：「右內史界部中多貴人宗室，難治，非素重臣不能任，請徙黯為右內史。",
+        "translation": "公孙弘做了丞相，向皇上建议说：“右内史管界内多有达官贵人和皇室宗亲居住，很难管理，不是素来有声望的大臣不能当此重任，请调任汲黯为右内史。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "足而立侧目而視矣是時漢方征匈数招镶四\n夷務少事承上間常言與胡和親無起兵上\n索明\n方向儒術尊公孫及事益务吏民巧弄\n音路洞\n遠隱曰纛\n上分別文法湯等數奏決以幸\n而\n音列反\n黯常毀儒面觸弘等徒懷誅飾智以阿人主取\n音人於罪使\n容而刀筆吏事深文巧\n丁禮反\n不得反其真以勝為功上愈益貴弘湯弘湯深\n心疾黯唯天子亦不說也欲誅之以事弘为丞\n相乃言上曰右内史界部中多貴人宗室難治兆\n汲黯\n---\n素重臣不能任請徙黯為右内史為右内史數\n歲官事不廢大將軍青既益尊姊為皇后然顯",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0007-split-10",
+        "simplified": "为右内史数岁，官",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0155",
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "為右內史數歲，官",
+        "translation": "”汲黯当了几年右内史，任中政事井井有条，从未废弛荒疏过。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-120:entity:0008",
+            "mention_id": "shiji-juan-120:sentence:0008:mention:001",
+            "start": 5,
+            "status": "candidate",
+            "surface": "將軍"
+          },
+          {
+            "end": 40,
+            "entity_id": "shiji-juan-120:entity:0008",
+            "mention_id": "shiji-juan-120:sentence:0008:mention:002",
+            "start": 38,
+            "status": "candidate",
+            "surface": "將軍"
+          },
+          {
+            "end": 44,
+            "entity_id": "shiji-juan-120:entity:0008",
+            "mention_id": "shiji-juan-120:sentence:0008:mention:003",
+            "start": 42,
+            "status": "candidate",
+            "surface": "將軍"
+          },
+          {
+            "end": 65,
+            "entity_id": "shiji-juan-120:entity:0008",
+            "mention_id": "shiji-juan-120:sentence:0008:mention:004",
+            "start": 63,
+            "status": "candidate",
+            "surface": "將軍"
+          },
+          {
+            "end": 77,
+            "entity_id": "shiji-juan-120:entity:0008",
+            "mention_id": "shiji-juan-120:sentence:0008:mention:005",
+            "start": 75,
+            "status": "candidate",
+            "surface": "將軍"
+          }
+        ],
+        "raw_ocr": "顯\n與亢禮人或說黯曰自天子欲羣臣下大將軍\n大將軍尊重益貴君不可以不拜黯曰夫以大\n將軍有揖客反不重邪大將軍聞愈賢戰數請\n問國家朝廷所疑遇黯過於平生淮南王謀反\n憚黯曰好直諫守節死義難惑以非至如說丞\n相弘如發蒙振落耳天子既數征匈",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 147,
+          "start": 36
+        },
+        "section_ids": [
+          "shiji-juan-120:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-120:sentence:0008",
+        "simplified": "事不废。大将军青既益尊，姊为皇后，然黯与亢礼。人或说黯曰：「自天子欲群臣下大将军，大将军尊重益贵，君不可以不拜。黯曰：「夫以大将军有揖客，反不重邪？大将军闻，愈贤黯，数请问国家朝廷所疑，遇黯过",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "事不廢。大將軍青既益尊，姊為皇后，然黯與亢禮。人或說黯曰：「自天子欲群臣下大將軍，大將軍尊重益貴，君不可以不拜。黯曰：「夫以大將軍有揖客，反不重邪？大將軍聞，愈賢黯，數請問國家朝廷所疑，遇黯過",
+        "translation": "大将军卫青已经越发地尊贵了，他的姐姐卫子夫做了皇后，但是汲黯仍与他行平等之礼。有人劝汲黯说：“从天子那里就想让群臣居于大将军之下，大将军如今受到皇帝的尊敬和器重，地位更加显贵，你不可不行跪拜之礼。”汲黯答道：“因为大将军有拱手行礼的客人，就反倒使他不受敬重了吗？”大将军听到他这么说，更加认为汲黯贤良，多次向他请教国家与朝中的疑难之事，看待他胜过平素所结交的人。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 35,
+            "entity_id": "shiji-juan-120:entity:0007",
+            "mention_id": "shiji-juan-120:sentence:0009:mention:001",
+            "start": 33,
+            "status": "candidate",
+            "surface": "丞相"
+          }
+        ],
+        "raw_ocr": "数有功黯\n之言益不用",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 157,
+          "start": 147
+        },
+        "section_ids": [
+          "shiji-juan-120:chapter:001:section:commentary-migrated-001"
+        ],
+        "sentence_id": "shiji-juan-120:sentence:0009",
+        "simplified": "于平生。淮南王谋反，惮黯，曰：「好直谏，守节死义，难惑以非。至如说丞相弘，如发蒙",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "於平生。淮南王謀反，憚黯，曰：「好直諫，守節死義，難惑以非。至如說丞相弘，如發蒙",
+        "translation": "淮南王刘安阴谋反叛，畏惧汲黯，说：“汲黯爱直言相谏，固守志节而宁愿为正义捐躯，很难用不正当的事情诱惑他。至于游说丞相公孙弘，就像揭掉盖东西的蒙布或者把快落的树叶振掉那么容易了。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-120:entity:0011",
+            "mention_id": "shiji-juan-120:sentence:0010:mention:001",
+            "start": 9,
+            "status": "candidate",
+            "surface": "匈奴"
+          }
+        ],
+        "raw_ocr": "始黯列為九",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 162,
+          "start": 157
+        },
+        "section_ids": [
+          "shiji-juan-120:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-120:sentence:0010",
+        "simplified": "振落耳。天子既数征匈奴有功，黯之",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156"
+        ],
+        "traditional": "振落耳。天子既數征匈奴有功，黯之",
+        "translation": "当今天子已经多次征讨匈奴大获战绩，汲黯主张与胡人和亲而不必兴兵征讨的话，他就更加听不进去了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之言益不用始黯列為九而公孫弘張湯為\n小吏及弘湯稍益貴與黯同位黯又非毀弘湯\n---\n等已而弘至丞相封為侯湯至御史大夫故霸\n時丞相史皆與黯同列或尊用過之黯福心不\n能無少望見上前言曰陛下用羣臣如積薪耳\n後來者居上上默然有間黯罷上曰人果不可\n以無學觀黯之言也日益其居無何匈奴運邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0011-split-01",
+        "simplified": "言益不用。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156",
+          "shiji-juan-120:span:baina-ia-mirror:p0157"
+        ],
+        "traditional": "言益不用。",
+        "translation": "当初汲黯享受九卿待遇时，公孙弘、张汤不过还是一般小吏而已。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-120:entity:0012",
+            "mention_id": "shiji-juan-120:sentence:0011-split-02-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "公孫弘"
+          }
+        ],
+        "raw_ocr": "之言益不用始黯列為九而公孫弘張湯為\n小吏及弘湯稍益貴與黯同位黯又非毀弘湯\n---\n等已而弘至丞相封為侯湯至御史大夫故霸\n時丞相史皆與黯同列或尊用過之黯福心不\n能無少望見上前言曰陛下用羣臣如積薪耳\n後來者居上上默然有間黯罷上曰人果不可\n以無學觀黯之言也日益其居無何匈奴運邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0011-split-02",
+        "simplified": "始黯列为九卿，而公孙弘、张汤为小吏。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156",
+          "shiji-juan-120:span:baina-ia-mirror:p0157"
+        ],
+        "traditional": "始黯列為九卿，而公孫弘、張湯為小吏。",
+        "translation": "等到公孙弘、张汤日渐显贵，和汲黯官位相当时，汲黯又责难诋毁他们。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之言益不用始黯列為九而公孫弘張湯為\n小吏及弘湯稍益貴與黯同位黯又非毀弘湯\n---\n等已而弘至丞相封為侯湯至御史大夫故霸\n時丞相史皆與黯同列或尊用過之黯福心不\n能無少望見上前言曰陛下用羣臣如積薪耳\n後來者居上上默然有間黯罷上曰人果不可\n以無學觀黯之言也日益其居無何匈奴運邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0011-split-03",
+        "simplified": "及弘、汤稍益贵，与黯同位，黯又非毁弘、汤等。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156",
+          "shiji-juan-120:span:baina-ia-mirror:p0157"
+        ],
+        "traditional": "及弘、湯稍益貴，與黯同位，黯又非毀弘、湯等。",
+        "translation": "不久，公孙弘升为丞相，封为平津侯；张汤官至御史大夫；昔日汲黯手下的郡丞、书史也都和汲黯同级了，有的被重用，地位甚至还超过了他。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-120:entity:0007",
+            "mention_id": "shiji-juan-120:sentence:0011-split-04-person-link-0004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "丞相"
+          },
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-120:entity:0013",
+            "mention_id": "shiji-juan-120:sentence:0011-split-04-person-link-0011",
+            "start": 13,
+            "status": "candidate",
+            "surface": "御史大夫"
+          },
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-120:entity:0002",
+            "mention_id": "shiji-juan-120:sentence:0011-split-04-person-link-0013",
+            "start": 15,
+            "status": "candidate",
+            "surface": "大夫"
+          },
+          {
+            "end": 23,
+            "entity_id": "shiji-juan-120:entity:0007",
+            "mention_id": "shiji-juan-120:sentence:0011-split-04-person-link-0018",
+            "start": 21,
+            "status": "candidate",
+            "surface": "丞相"
+          }
+        ],
+        "raw_ocr": "之言益不用始黯列為九而公孫弘張湯為\n小吏及弘湯稍益貴與黯同位黯又非毀弘湯\n---\n等已而弘至丞相封為侯湯至御史大夫故霸\n時丞相史皆與黯同列或尊用過之黯福心不\n能無少望見上前言曰陛下用羣臣如積薪耳\n後來者居上上默然有間黯罷上曰人果不可\n以無學觀黯之言也日益其居無何匈奴運邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0011-split-04",
+        "simplified": "已而弘至丞相，封为侯；汤至御史大夫；故黯时丞相史皆与黯同列，或尊用过之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156",
+          "shiji-juan-120:span:baina-ia-mirror:p0157"
+        ],
+        "traditional": "已而弘至丞相，封為侯；湯至御史大夫；故黯時丞相史皆與黯同列，或尊用過之。",
+        "translation": "汲黯心窄性躁，不可能没有一点儿怨言，朝见皇上时，他走上前说道：“陛下使用群臣就像堆柴垛一样，后来的堆在上面。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之言益不用始黯列為九而公孫弘張湯為\n小吏及弘湯稍益貴與黯同位黯又非毀弘湯\n---\n等已而弘至丞相封為侯湯至御史大夫故霸\n時丞相史皆與黯同列或尊用過之黯福心不\n能無少望見上前言曰陛下用羣臣如積薪耳\n後來者居上上默然有間黯罷上曰人果不可\n以無學觀黯之言也日益其居無何匈奴運邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0011-split-05",
+        "simplified": "黯褊心，不能无少望，见上，前言曰：「陛下用群臣如积薪耳，后来者居上。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156",
+          "shiji-juan-120:span:baina-ia-mirror:p0157"
+        ],
+        "traditional": "黯褊心，不能無少望，見上，前言曰：「陛下用群臣如積薪耳，后來者居上。",
+        "translation": "”皇上沉默不语。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之言益不用始黯列為九而公孫弘張湯為\n小吏及弘湯稍益貴與黯同位黯又非毀弘湯\n---\n等已而弘至丞相封為侯湯至御史大夫故霸\n時丞相史皆與黯同列或尊用過之黯福心不\n能無少望見上前言曰陛下用羣臣如積薪耳\n後來者居上上默然有間黯罷上曰人果不可\n以無學觀黯之言也日益其居無何匈奴運邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0011-split-06",
+        "simplified": "上默然。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156",
+          "shiji-juan-120:span:baina-ia-mirror:p0157"
+        ],
+        "traditional": "上默然。",
+        "translation": "一会儿汲黯退了下去，皇上说：“一个人确实不可以没有学识，看汲黯这番话，他的愚直越来越严重了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之言益不用始黯列為九而公孫弘張湯為\n小吏及弘湯稍益貴與黯同位黯又非毀弘湯\n---\n等已而弘至丞相封為侯湯至御史大夫故霸\n時丞相史皆與黯同列或尊用過之黯福心不\n能無少望見上前言曰陛下用羣臣如積薪耳\n後來者居上上默然有間黯罷上曰人果不可\n以無學觀黯之言也日益其居無何匈奴運邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0011-split-07",
+        "simplified": "有闲黯罢，上曰：「人果不可以无学，观黯之言",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0156",
+          "shiji-juan-120:span:baina-ia-mirror:p0157"
+        ],
+        "traditional": "有閒黯罷，上曰：「人果不可以無學，觀黯之言",
+        "translation": "”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-01",
+        "simplified": "也日益甚。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "也日益甚。",
+        "translation": "时隔不久，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-120:entity:0011",
+            "mention_id": "shiji-juan-120:sentence:0012-split-02-person-link-0003",
+            "start": 4,
+            "status": "candidate",
+            "surface": "匈奴"
+          },
+          {
+            "end": 15,
+            "entity_id": "shiji-juan-120:entity:0010",
+            "mention_id": "shiji-juan-120:sentence:0012-split-02-person-link-0012",
+            "start": 14,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-02",
+        "simplified": "居无何，匈奴浑邪王率众来降，汉发车二万乘。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "居無何，匈奴渾邪王率眾來降，漢發車二萬乘。",
+        "translation": "匈奴浑邪王率部众降汉，朝廷征发两万车辆前去接运。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-03",
+        "simplified": "县官无钱，从民贳马。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "縣官無錢，從民貰馬。",
+        "translation": "官府无钱，便向百姓借马。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-04",
+        "simplified": "民或匿马，马不具。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "民或匿馬，馬不具。",
+        "translation": "有的人把马藏起来，马无法凑齐。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-120:entity:0014",
+            "mention_id": "shiji-juan-120:sentence:0012-split-05-person-link-0004",
+            "start": 5,
+            "status": "candidate",
+            "surface": "長安"
+          }
+        ],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-05",
+        "simplified": "上怒，欲斩长安令。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "上怒，欲斬長安令。",
+        "translation": "皇上大怒，要杀长安县令。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-120:entity:0014",
+            "mention_id": "shiji-juan-120:sentence:0012-split-06-person-link-0002",
+            "start": 4,
+            "status": "candidate",
+            "surface": "長安"
+          }
+        ],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-06",
+        "simplified": "黯曰：「长安令无罪，独斩黯，民乃肯出马。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "黯曰：「長安令無罪，獨斬黯，民乃肯出馬。",
+        "translation": "汲黯说：“长安县令没有罪，只要杀了我，百姓就肯献出马匹了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-120:entity:0011",
+            "mention_id": "shiji-juan-120:sentence:0012-split-07-person-link-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "匈奴"
+          },
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-120:entity:0010",
+            "mention_id": "shiji-juan-120:sentence:0012-split-07-person-link-0008",
+            "start": 8,
+            "status": "candidate",
+            "surface": "漢"
+          },
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-120:entity:0010",
+            "mention_id": "shiji-juan-120:sentence:0012-split-07-person-link-0009",
+            "start": 10,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-07",
+        "simplified": "且匈奴畔其主而降汉，汉徐以县次传之，何至令天下骚动，罢獘中国而以事夷狄之人乎！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "且匈奴畔其主而降漢，漢徐以縣次傳之，何至令天下騷動，罷獘中國而以事夷狄之人乎！",
+        "translation": "况且匈奴将领背叛他们的君主来投降汉朝，朝廷可以慢慢地让沿途各县准备车马把他们顺序接运过来，何至于让全国骚扰不安，使我国人疲于奔命地去侍奉那些匈奴的降兵降将呢！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-08",
+        "simplified": "上默然。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "上默然。",
+        "translation": "”皇上沉默无言。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-09",
+        "simplified": "及浑邪至，贾人与市者，坐当死者五百余人。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "及渾邪至，賈人與市者，坐當死者五百餘人。",
+        "translation": "及待浑邪王率部到来，商人因与匈奴人做买卖，被判处死罪的有五百多人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-120:entity:0011",
+            "mention_id": "shiji-juan-120:sentence:0012-split-10-person-link-0008",
+            "start": 12,
+            "status": "candidate",
+            "surface": "匈奴"
+          }
+        ],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-10",
+        "simplified": "黯请闲，见高门，曰：「夫匈奴攻当路塞，绝和亲，中国兴兵诛之，死伤者不可胜计，而费以巨万百数。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "黯請閒，見高門，曰：「夫匈奴攻當路塞，絕和親，中國興兵誅之，死傷者不可勝計，而費以巨萬百數。",
+        "translation": "汲黯请得被接见的机会，在未央宫的高门殿见到了皇上，他说：“匈奴攻打我们设在往来要路上的关塞，断绝和亲的友好关系，我国发兵征讨他们，战死疆场与负伤的人数不胜数，而且耗费了数以百亿计的巨资。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-11",
+        "simplified": "臣愚以为陛下得胡人，皆以为奴婢以赐从军死事者家；所卤获，因予之，以谢天下之苦，塞百姓之心。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "臣愚以為陛下得胡人，皆以為奴婢以賜從軍死事者家；所鹵獲，因予之，以謝天下之苦，塞百姓之心。",
+        "translation": "臣我愚蠢，以为陛下抓获匈奴人，会把他们都作为奴婢赏给从军而死的家属，并将掳获的财物也就便送给他们，以此告谢天下人付出的辛劳，满足百姓的心愿。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-12",
+        "simplified": "今纵不能，浑邪率数万之众来降，虚府库赏赐，发良民侍养，譬若奉骄子。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "今縱不能，渾邪率數萬之眾來降，虛府庫賞賜，發良民侍養，譬若奉驕子。",
+        "translation": "这一点现在即使做不到，浑邪王率领几万部众前来归降，也不该倾尽官家府库的财物赏赐他们，征调老实本分的百姓去伺候他们，把他们捧得如同宠儿一般。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-120:entity:0014",
+            "mention_id": "shiji-juan-120:sentence:0012-split-13-person-link-0006",
+            "start": 6,
+            "status": "candidate",
+            "surface": "長安"
+          }
+        ],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-13",
+        "simplified": "愚民安知市买长安中物而文吏绳以为阑出财物于边关乎？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "愚民安知市買長安中物而文吏繩以為闌出財物于邊關乎？",
+        "translation": "无知的百姓哪里懂得让匈奴人购买长安城中的货物，就会被死抠法律条文的执法官视为将财物非法走私出关而判罪呢？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-120:entity:0011",
+            "mention_id": "shiji-juan-120:sentence:0012-split-14-person-link-0006",
+            "start": 6,
+            "status": "candidate",
+            "surface": "匈奴"
+          }
+        ],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-14",
+        "simplified": "陛下纵不能得匈奴之资以谢天下，又以微文杀无知者五百余人，是所谓『庇其叶而伤其枝』者也，臣窃为陛下不取也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "陛下縱不能得匈奴之資以謝天下，又以微文殺無知者五百餘人，是所謂『庇其葉而傷其枝』者也，臣竊為陛下不取也。",
+        "translation": "陛下纵然不能缴获匈奴的物资来慰劳天下人，又要用苛严的法令杀戳五百多无知的老百姓，这就是所谓‘保护树叶而损害树枝’的做法，我私下认为陛下此举是不可取的。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 16,
+            "entity_id": "shiji-juan-120:entity:0001",
+            "mention_id": "shiji-juan-120:sentence:0012-split-15-person-link-0010",
+            "start": 14,
+            "status": "candidate",
+            "surface": "汲黯"
+          }
+        ],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-15",
+        "simplified": "上默然，不许，曰：「吾久不闻汲黯之言，今又复妄发矣。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "上默然，不許，曰：「吾久不聞汲黯之言，今又復妄發矣。",
+        "translation": "”皇上沉默，不予赞同，而后说：“我很久没听到汲黯的话了，今日他又一次信口胡说了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-16",
+        "simplified": "后数月，黯坐小法，会赦免官。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "後數月，黯坐小法，會赦免官。",
+        "translation": "”事后数月，汲黯因犯小法被判罪，适逢皇上大赦，他仅遭免官。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "以無學觀黯之言也日益其居無何匈奴運邪\n王率衆來降漢發車二萬乗縣官無錢從民貫\n長安令黯曰長安令無罪獨斬霸民乃肯出馬\n且匈奴畔其主而降漢漢徐以縣次傳之何至\n今天下騷動罷徽中國而以事夷狄之人乎上\n汲黯\n---\n默然及渾邪至賈人與市者坐當富死者五百餘\n圖曰夫匈攻\n人黯請間見高門\n宮中有高門殿\n當路塞絕和親中國興兵誅之死傷者不可勝\n計而費以巨萬百數臣愚以爲陛下得胡人皆\n以為数以賜從軍死事者家所歯獲因子之\n奉驕子愚民安知市買長安中物而文吏繩以\n應劭曰瀾妄也律蝴市吏眠\n爲蘭出財物干邊關乎\n不兵器出師\n墳口\n陛下縱不能得匈数之資以謝\n3\n古\n---\n家\n天下又以微文殺無知者五百餘人是所謂庇\n其葉而傷其枝者也臣竊為陛下不取也上默\n後數月黯坐小法會赦免官於是覽隱於田園",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0012-split-17",
+        "simplified": "于是",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0157",
+          "shiji-juan-120:span:baina-ia-mirror:p0158",
+          "shiji-juan-120:span:baina-ia-mirror:p0159"
+        ],
+        "traditional": "於是",
+        "translation": "于是汲黯归隐于田园。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-01",
+        "simplified": "黯隐于田园。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "黯隱於田園。",
+        "translation": "过了几年，遇上国家改铸五铢钱，老百姓很多人私铸钱币，楚地尤其严重。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-120:entity:0015",
+            "mention_id": "shiji-juan-120:sentence:0013-split-02-person-link-0013",
+            "start": 16,
+            "status": "candidate",
+            "surface": "楚"
+          }
+        ],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-02",
+        "simplified": "居数年，会更五铢钱，民多盗铸钱，楚地尤甚。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "居數年，會更五銖錢，民多盜鑄錢，楚地尤甚。",
+        "translation": "皇上认为淮阳郡是通往楚地的交通要道，就征召汲黯任他为淮阳郡太守。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-120:entity:0015",
+            "mention_id": "shiji-juan-120:sentence:0013-split-03-person-link-0005",
+            "start": 6,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 20,
+            "entity_id": "shiji-juan-120:entity:0005",
+            "mention_id": "shiji-juan-120:sentence:0013-split-03-person-link-0016",
+            "start": 18,
+            "status": "candidate",
+            "surface": "太守"
+          }
+        ],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-03",
+        "simplified": "上以为淮阳，楚地之郊，乃召拜黯为淮阳太守。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "上以為淮陽，楚地之郊，乃召拜黯為淮陽太守。",
+        "translation": "汲黯拜伏于地辞谢圣旨，不肯接印，皇上屡下诏令强迫给他，他才领命。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-04",
+        "simplified": "黯伏谢不受印，诏数彊予，然后奉诏。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "黯伏謝不受印，詔數彊予，然後奉詔。",
+        "translation": "皇上下诏召见汲黯，汲黯哭着对皇上说：“我自以为死后尸骨将被弃置沟壑，再也见不到陛下了，想不到陛下又收纳任用我。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-05",
+        "simplified": "诏召见黯，黯为上泣曰：「臣自以为填沟壑，不复见陛下，不意陛下复收用之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "詔召見黯，黯為上泣曰：「臣自以為填溝壑，不復見陛下，不意陛下復收用之。",
+        "translation": "我常有狗病马病的，体力难以胜任太守之职的烦劳。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-06",
+        "simplified": "臣常有狗马病，力不能任郡事，臣愿为中郎，出入禁闼，补过拾遗，臣之愿也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "臣常有狗馬病，力不能任郡事，臣願為中郎，出入禁闥，補過拾遺，臣之願也。",
+        "translation": "我希望当中郎，出入宫禁之门，为您纠正过失，补救缺漏。这就是我的愿望。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-07",
+        "simplified": "上曰：「君薄淮阳邪？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "上曰：「君薄淮陽邪？",
+        "translation": "”皇上说：“你看不上淮阳郡太守这个职位吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-08",
+        "simplified": "吾今召君矣。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "吾今召君矣。",
+        "translation": "过些时候我会召你回来的。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-09",
+        "simplified": "顾淮阳吏民不相得，吾徒得君之重，卧而治之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "顧淮陽吏民不相得，吾徒得君之重，臥而治之。",
+        "translation": "只因淮阳地方官民关系紧张，我只好借助你的威望，请你躺在家中去治理吧。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-10",
+        "simplified": "黯既辞行，过大行李息，曰：「黯弃居郡，不得与朝廷议也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "黯既辭行，過大行李息，曰：「黯棄居郡，不得與朝廷議也。",
+        "translation": "”汲黯向皇上告别后，又去探望大行令李息，他说：“我被弃置于外郡，不能参与朝廷的议政了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-120:entity:0013",
+            "mention_id": "shiji-juan-120:sentence:0013-split-11-person-link-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "御史大夫"
+          },
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-120:entity:0002",
+            "mention_id": "shiji-juan-120:sentence:0013-split-11-person-link-0003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-11",
+        "simplified": "然御史大夫张汤智足以拒谏，诈足以饰非，务巧佞之语，辩数之辞，非肯正为天下言，专阿主意。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "然御史大夫張湯智足以拒諫，詐足以飾非，務巧佞之語，辯數之辭，非肯正為天下言，專阿主意。",
+        "translation": "可是，御史大夫张汤他的智巧足以阻挠他人的批评，*诈足以文饰自己的过失，他专用机巧谄媚之语，强辩挑剔之词，不肯常常正正地替天下人说话，而一心去迎合主上的心思。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-12",
+        "simplified": "主意所不欲，因而毁之；主意所欲，因而誉之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "主意所不欲，因而毀之；主意所欲，因而譽之。",
+        "translation": "皇上不想要的，他就顺其心意诋毁；皇上想要的，他就跟着夸赞。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-13",
+        "simplified": "好兴事，舞文法，内怀诈以御主心，外挟贼吏以为威重。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "好興事，舞文法，內懷詐以御主心，外挾賊吏以為威重。",
+        "translation": "他喜欢无事生非，搬弄法令条文，在朝中他深怀*诈以逢迎皇上的旨意，在朝外挟制为害社会的官吏来加强自己的威势。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-14",
+        "simplified": "公列九卿，不早言之，公与之俱受其僇矣。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "公列九卿，不早言之，公與之俱受其僇矣。",
+        "translation": "您位居九卿，若不及早向皇上进言，您和他都会被诛杀的。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-15",
+        "simplified": "息畏汤，终不敢言。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "息畏湯，終不敢言。",
+        "translation": "”李息害怕张汤，始终不敢向皇上进谏。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-16",
+        "simplified": "黯居郡如故治，淮阳政清。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "黯居郡如故治，淮陽政清。",
+        "translation": "汲黯治理郡务，一如往昔作风，淮阳郡政治清明起来。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-17",
+        "simplified": "后张汤果败，上闻黯与息言，抵息罪。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "後張湯果敗，上聞黯與息言，抵息罪。",
+        "translation": "后来，张汤果然身败名裂。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-120:entity:0016",
+            "mention_id": "shiji-juan-120:sentence:0013-split-18-person-link-0003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "諸侯"
+          }
+        ],
+        "raw_ocr": "後數月黯坐小法會赦免官於是覽隱於田園\n年行五铁錢\n淮陽太守黯伏謝不受印詔數彊子然後奉詔\n詔召見黯黯爲上泣曰臣自以為填溝壑不復\n見陛下不意陛下復收用之臣常有狗馬病力\n不能任郡事臣願為中郎出入禁闥補過拾遺\n及黯\n---\n臣之願也上曰君薄淮陽邪吾今召君矣\n人索德阳\n今也謂今日\n顧淮陽吏民不相得吾徒得君之重\n後即召君\n卧而治之黯既辭行過大行李息曰黯棄居郡\n不得與朝廷議也然御史大夫張湯智足以拒\n諫詐足以飾非務巧使之語辯數之辭非肯正\n爲天下言主意主意所不欲因而毁之主\n意所欲因而之好典事舞文法\n早言之公與之俱受其修矣息畏湯終不敢后\n黯居郡如故治淮陽政清後張湯果敗上聞囂\n---\n與息言抵息罪令黯以諸侯相秩居准陽",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-120:sentence:0013-split-18",
+        "simplified": "令黯以诸侯相秩居淮。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0159",
+          "shiji-juan-120:span:baina-ia-mirror:p0160",
+          "shiji-juan-120:span:baina-ia-mirror:p0161"
+        ],
+        "traditional": "令黯以諸侯相秩居淮。",
+        "translation": "皇上得知汲黯当初对李息说的那番话后，判李息有罪，诏令汲黯享受诸侯国相的俸禄待遇，依旧掌管淮阳郡。七年后汲黯逝世。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 30,
+            "entity_id": "shiji-juan-120:entity:0016",
+            "mention_id": "shiji-juan-120:sentence:0014:mention:001",
+            "start": 28,
+            "status": "candidate",
+            "surface": "諸侯"
+          },
+          {
+            "end": 67,
+            "entity_id": "shiji-juan-120:entity:0005",
+            "mention_id": "shiji-juan-120:sentence:0014:mention:002",
+            "start": 65,
+            "status": "candidate",
+            "surface": "太守"
+          }
+        ],
+        "raw_ocr": "陽\n曰此\n徐廣曰元\n使王相在郡守上秩具二千石律眞\n七歲而卒\n二千石奉月二萬二千石月萬六千\n卒後上以黯故官其第汲仁至九卿子汲偃至\n諸侯相黯姑姊子司馬安亦少與黯為太子洗\n馬安文深巧善官官四至九郷以河南太守卒\n昆弟以安故同時至二千石者十人濮陽殿宏\n素漢始事蓋侯信\n書作殿宏\n至九御然衞人仕者皆嚴憚",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 160,
+          "start": 15
+        },
+        "section_ids": [
+          "shiji-juan-120:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-120:sentence:0014",
+        "simplified": "阳。七岁而卒。卒后，上以黯故，官其弟汲仁至九卿，子汲偃至诸侯相。黯姑姊子司马安亦少与黯为太子洗马。安文深巧善宦，官四至九卿，以河南太守卒。昆弟以安故，同时至二千石者十人。濮阳段宏始事盖侯信，信任宏，宏亦再至九卿。然卫人仕者皆严惮",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0161",
+          "shiji-juan-120:span:baina-ia-mirror:p0162"
+        ],
+        "traditional": "陽。七歲而卒。卒後，上以黯故，官其弟汲仁至九卿，子汲偃至諸侯相。黯姑姊子司馬安亦少與黯為太子洗馬。安文深巧善宦，官四至九卿，以河南太守卒。昆弟以安故，同時至二千石者十人。濮陽段宏始事蓋侯信，信任宏，宏亦再至九卿。然衛人仕者皆嚴憚",
+        "translation": "汲黯死后，皇上因为汲黯的关系，让他的弟弟汲仁官至九卿，儿子汲偃官至诸侯国相。汲黯姑母的儿子司马安年轻时也与汲黯同为太子洗马，他擅长玩弄法律条文，巧于为官，其官位四次做到九卿，在河南郡太守任上去世。他的弟兄们由于他的缘故，同时官至二千石职位的计十人。濮阳人段宏起初侍奉盖侯王信，王信保举段宏，段宏也两次官至九卿。但是濮阳同乡做官的人都很敬畏汲黯，甘居其下。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0150/page.webp",
+        "image_sha256": "747e194d48b601d1ba81d06d97cb53b5d409ecad1c6dfeb87e07732c25c9203e",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0150",
+        "raw_text_sha256": "d1d8b2d436577fa263938ae927d2b47aa41e7897f576fe90b522b1a5acc3593d",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0150/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0150",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0151/page.webp",
+        "image_sha256": "d65608bae4492753f2eac6e9e79270d04d50250cb10b65a3e021a6e493318f73",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0151",
+        "raw_text_sha256": "4735d3909f930eb463b90ff653e0f4263977143d38e686a90fd06e77aa9ca089",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0151/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0151",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0152/page.webp",
+        "image_sha256": "bf1069f4afba6c7ba912a73f9b0aa9b8e04f0c66fa8283a92e7a0abdaf017517",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0152",
+        "raw_text_sha256": "e7d1def3dd32e55940afa88cd0fd53cdbb774e117ab6c3c9949fc1f2bdf8a67b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0152/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0152",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0153/page.webp",
+        "image_sha256": "1979e4df3b5f6507b2c736e0e26f9ae1e2fd405db06e8bbd299ad823d62dd830",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0153",
+        "raw_text_sha256": "4e7bae5ca99a5212cd03975b33091e184f59aeb6989999a1e16cea046e9c21db",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0153/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0153",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0154/page.webp",
+        "image_sha256": "2a1260e34b23f5af2cccf5705c491d49895bf1f3f04ca6ec5da81aeacce0198b",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0154",
+        "raw_text_sha256": "22fa224fba05346422c763ada1711d54f8a94dfa6be83faecc492e5dea71ab0c",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0154/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0154",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0155/page.webp",
+        "image_sha256": "bd62ad4b735f218824db34e4bfba9cc8a31b28023bbe0a7b24bbbe8a5ca35ed8",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0155",
+        "raw_text_sha256": "1732e19ff18bcd6434c6d09a46d2fbba99cf032e67bfd428b5fdda1936ec3f73",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0155/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0155",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0156/page.webp",
+        "image_sha256": "a2ffbf193f343bf7413f2028c0b688456202c343f5837702167edd716fba82d9",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0156",
+        "raw_text_sha256": "1cef621d9dd8e3df00b7283556a7d523cdcbbc0278175d52da48c7458b15d0d6",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0156/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0156",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0157/page.webp",
+        "image_sha256": "0508a8276c672a6ec45bd4da04949f869df9f2db0881b2a59a57118a5c60a6f4",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0157",
+        "raw_text_sha256": "283646026cd1473f6f4ccedf1efeefe3591a873ec7f913d1fb67ba595538c7d1",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0157/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0157",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0158/page.webp",
+        "image_sha256": "674e8c0558c61248749422bb5ab65c0b0b3cf24743fd8b61bae0f3214402d792",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0158",
+        "raw_text_sha256": "1474ff4aad93b611cd47dae36f01a3298bd60ace753aa2a05438ad42d9571a59",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0158/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0158",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0159/page.webp",
+        "image_sha256": "ccfb9ac82cf3abe1f14a98faf50dca5ae8b850bf8f75a24c6f5912b230a898cd",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0159",
+        "raw_text_sha256": "360b95222faba4bd83a20a3a3e59d079f357f0870fd538c18ec30fa11ab21e7c",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0159/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0159",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0160/page.webp",
+        "image_sha256": "2c094377368f3cccb811dfbb5adb6dcdb0146cddd9f58c56422d2a6c9fe20a58",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0160",
+        "raw_text_sha256": "686f7e0b4312ff412a88c726dcc414ece46d7d7f7d0f8b47097f7cab001d9a1a",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0160/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0160",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0161/page.webp",
+        "image_sha256": "1e36985025ad16b11a5e33b983424b83a60036ef80c714e2f31bc7590719243f",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0161",
+        "raw_text_sha256": "18c78116fcd68ba422eba75055fba2f569bea4a6bee3edc2e62a8c5c806c09d8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0161/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0161",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0162/page.webp",
+        "image_sha256": "15c1047bae8cd178729c50b8394c6d5376cf5cb39deffe95f2664d10128c748e",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0162",
+        "raw_text_sha256": "5ec5c7d395609c71a46c4ea4b9870c5f6e1eacddf8573b3c235bc0beeda16526",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0162/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0162",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0071/page.webp",
+        "image_sha256": "fc7603e2db5f39b7318202c004315ec104d1d21bef7bb6cbbb8c1b8013c8408b",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0071",
+        "raw_text_sha256": "a04b3ddf71fb60dcd53d14f64eab197245ec5153cd0300a19740dea469e4e9e5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0071/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0071",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0072/page.webp",
+        "image_sha256": "e8c8093ff1e520dca5b74720552bc592a79a9d4eaa1d14d7e61b3b1f11d7b354",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0072",
+        "raw_text_sha256": "0c8d1d2c5e990fa3e23dd1d45893399f3f6fe1f5452cdb8ef1c2c12e22c86acf",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0072/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0072",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0073/page.webp",
+        "image_sha256": "312a490a6a8d2aab95bb4ecc6a49258099c2e1aedc94630950736c0b658466b6",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0073",
+        "raw_text_sha256": "78360c4e681e4cbdb0ff527b94d2f2be6628f098ddbe4466c080b7fdd920cdf7",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0073/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0073",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0074/page.webp",
+        "image_sha256": "468882417907d2494e4e2945b36bdfc1b0912a55c29ac22c3fd93a98a819fbdb",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0074",
+        "raw_text_sha256": "5ca6aeb18c0126ce47d610610425425109b69caa8fc27f27485be8e45a115387",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0074/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0074",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0075/page.webp",
+        "image_sha256": "e33f372262977c734c6be8dd4021933a26e9718cbf3a7c0758ab7af7be345933",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0075",
+        "raw_text_sha256": "eb7f91628c57b0d5e33d43d9f8b9446e8314230001530d3757072e7e250a47b5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0075/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0075",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0076/page.webp",
+        "image_sha256": "5bfac03a11ee465b840b604a91148bd461cc4db2af9b274db481f19f45240625",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0076",
+        "raw_text_sha256": "832b7d2a688a0d0c4cd6bc37fc61741069c0aed831158faaf623453c16623f94",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0076/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0076",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0077/page.webp",
+        "image_sha256": "77f3dfdb851ad8dbf6dd5ecc126bee297a403ffeff0873b478e8a58b3aa84a19",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0077",
+        "raw_text_sha256": "d4b9c8487b3de7922df23bd7f75e6adbbee4d5863ed5224c7793e34baa9531b6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0077/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0077",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0078/page.webp",
+        "image_sha256": "b4e9c6d7c259235212015612527ceb143d1af0c730bd00ffa2bb89927c5b298d",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0078",
+        "raw_text_sha256": "a8b51cd76349c122c5124a54c3eeb827b6bf771bb2b38deee5f9511111fb965b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0078/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0078",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《汲鄭列傳》汲黯：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "汲黯",
+    "title_traditional": "汲黯"
+  },
+  "chapter_id": "shiji-juan-120:chapter:001",
+  "chapter_sha256": "7d708e63f4d4fa3df529c88ca8698841436f80ccbda479111a2ceee51474191b",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-23c31d165c840299b44a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "御史大夫",
+      "source_ref_count": 207,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0030",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0055",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-314cf98dd492122fd373",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "將軍",
+      "source_ref_count": 456,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0019"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-4ed217b6ada835126820",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太守",
+      "source_ref_count": 209,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0079",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0080",
+        "shiji--baina-ia-mirror--3719efec2d54--p0005",
+        "shiji--baina-ia-mirror--3719efec2d54--p0014",
+        "shiji--baina-ia-mirror--3719efec2d54--p0015",
+        "shiji--baina-ia-mirror--3719efec2d54--p0027",
+        "shiji--baina-ia-mirror--3719efec2d54--p0028",
+        "shiji--baina-ia-mirror--3719efec2d54--p0029"
+      ],
+      "summary": "依据冻结《史记》卷95实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-847a21676a70c9891ae9",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "丞相",
+      "source_ref_count": 314,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0014",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0015",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0057"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-1aee893da400581542dd",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "公孫弘",
+      "source_ref_count": 74,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0044",
+        "shiji--baina-ia-mirror--3719efec2d54--p0045",
+        "shiji--baina-ia-mirror--3719efec2d54--p0068",
+        "shiji--baina-ia-mirror--3719efec2d54--p0069",
+        "shiji--baina-ia-mirror--3719efec2d54--p0070",
+        "shiji--baina-ia-mirror--3719efec2d54--p0071",
+        "shiji--baina-ia-mirror--3719efec2d54--p0072",
+        "shiji--baina-ia-mirror--3719efec2d54--p0073"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-209c4cc077a742f711f0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "鄭當時",
+      "source_ref_count": 26,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0073",
+        "shiji--baina-ia-mirror--3719efec2d54--p0074",
+        "shiji--baina-ia-mirror--3719efec2d54--p0075",
+        "shiji--baina-ia-mirror--3719efec2d54--p0076",
+        "shiji--baina-ia-mirror--676ec47041f1--p0151",
+        "shiji--baina-ia-mirror--676ec47041f1--p0152",
+        "shiji--baina-ia-mirror--676ec47041f1--p0162",
+        "shiji--baina-ia-mirror--676ec47041f1--p0163"
+      ],
+      "summary": "依据冻结《史记》卷95实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-6555defbc21c0d6a41d8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孝景",
+      "source_ref_count": 163,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0051",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0052",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0058",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0059",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0060",
+        "shiji--baina-ia-mirror--3719efec2d54--p0082"
+      ],
+      "summary": "依据冻结《史记》卷19实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a63f5fb6a2644c9c04b7",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "汲黯",
+      "source_ref_count": 54,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0045",
+        "shiji--baina-ia-mirror--3719efec2d54--p0046",
+        "shiji--baina-ia-mirror--3719efec2d54--p0047",
+        "shiji--baina-ia-mirror--3719efec2d54--p0048",
+        "shiji--baina-ia-mirror--3719efec2d54--p0071",
+        "shiji--baina-ia-mirror--3719efec2d54--p0072",
+        "shiji--baina-ia-mirror--3719efec2d54--p0073",
+        "shiji--baina-ia-mirror--3719efec2d54--p0074"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-03404982ccb8b241e3e7",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "長安",
+      "source_ref_count": 242,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0050",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0068",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0069",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0075"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-63541c7905f44c143111",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "匈奴",
+      "source_ref_count": 459,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-835b9b3388f630336f7e",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "東越",
+      "source_ref_count": 47,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0039",
+        "shiji--baina-ia-mirror--3719efec2d54--p0102",
+        "shiji--baina-ia-mirror--3719efec2d54--p0103",
+        "shiji--baina-ia-mirror--3719efec2d54--p0104",
+        "shiji--baina-ia-mirror--3719efec2d54--p0105",
+        "shiji--baina-ia-mirror--3719efec2d54--p0106",
+        "shiji--baina-ia-mirror--3719efec2d54--p0121",
+        "shiji--baina-ia-mirror--3719efec2d54--p0122"
+      ],
+      "summary": "依据冻结《史记》卷95实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-dafu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "大夫",
+      "source_ref_count": 489,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-64809253ca9ab62b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "諸侯",
+      "source_ref_count": 523,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0015",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0016",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0030",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0031",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0032"
+      ],
+      "summary": "依据冻结《史记》卷32实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-f3e2433ef9ca89de",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "燕",
+      "source_ref_count": 286,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0051",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0052",
+        "shiji--baina-ia-mirror--3719efec2d54--p0052",
+        "shiji--baina-ia-mirror--3719efec2d54--p0059",
+        "shiji--baina-ia-mirror--3719efec2d54--p0060"
+      ],
+      "summary": "依据冻结《史记》卷34实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-120:entity:0001",
+      "mention_count": 5,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0001:mention:001",
+        "shiji-juan-120:sentence:0003:mention:002",
+        "shiji-juan-120:sentence:0004:mention:001",
+        "shiji-juan-120:sentence:0012:mention:011",
+        "shiji-juan-120:sentence:0018:mention:001"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0150",
+        "shiji--baina-ia-mirror--676ec47041f1--p0151",
+        "shiji--baina-ia-mirror--676ec47041f1--p0152",
+        "shiji--baina-ia-mirror--676ec47041f1--p0153",
+        "shiji--baina-ia-mirror--676ec47041f1--p0157",
+        "shiji--baina-ia-mirror--676ec47041f1--p0158",
+        "shiji--baina-ia-mirror--676ec47041f1--p0159",
+        "shiji--baina-ia-mirror--676ec47041f1--p0164",
+        "shiji--baina-ia-mirror--676ec47041f1--p0165"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0150",
+        "shiji-juan-120:span:baina-ia-mirror:p0151",
+        "shiji-juan-120:span:baina-ia-mirror:p0152",
+        "shiji-juan-120:span:baina-ia-mirror:p0153",
+        "shiji-juan-120:span:baina-ia-mirror:p0157",
+        "shiji-juan-120:span:baina-ia-mirror:p0158",
+        "shiji-juan-120:span:baina-ia-mirror:p0159",
+        "shiji-juan-120:span:baina-ia-mirror:p0164",
+        "shiji-juan-120:span:baina-ia-mirror:p0165"
+      ],
+      "status": "candidate",
+      "surface": "汲黯",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0002",
+      "mention_count": 5,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0001:mention:002",
+        "shiji-juan-120:sentence:0001:mention:006",
+        "shiji-juan-120:sentence:0011:mention:004",
+        "shiji-juan-120:sentence:0013:mention:005",
+        "shiji-juan-120:sentence:0015:mention:004"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0150",
+        "shiji--baina-ia-mirror--676ec47041f1--p0151",
+        "shiji--baina-ia-mirror--676ec47041f1--p0156",
+        "shiji--baina-ia-mirror--676ec47041f1--p0157",
+        "shiji--baina-ia-mirror--676ec47041f1--p0159",
+        "shiji--baina-ia-mirror--676ec47041f1--p0160",
+        "shiji--baina-ia-mirror--676ec47041f1--p0161",
+        "shiji--baina-ia-mirror--676ec47041f1--p0162",
+        "shiji--baina-ia-mirror--676ec47041f1--p0163"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0150",
+        "shiji-juan-120:span:baina-ia-mirror:p0151",
+        "shiji-juan-120:span:baina-ia-mirror:p0156",
+        "shiji-juan-120:span:baina-ia-mirror:p0157",
+        "shiji-juan-120:span:baina-ia-mirror:p0159",
+        "shiji-juan-120:span:baina-ia-mirror:p0160",
+        "shiji-juan-120:span:baina-ia-mirror:p0161",
+        "shiji-juan-120:span:baina-ia-mirror:p0162",
+        "shiji-juan-120:span:baina-ia-mirror:p0163"
+      ],
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0003",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0001:mention:003",
+        "shiji-juan-120:sentence:0001:mention:004",
+        "shiji-juan-120:sentence:0015:mention:006"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0150",
+        "shiji--baina-ia-mirror--676ec47041f1--p0151",
+        "shiji--baina-ia-mirror--676ec47041f1--p0162",
+        "shiji--baina-ia-mirror--676ec47041f1--p0163"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0150",
+        "shiji-juan-120:span:baina-ia-mirror:p0151",
+        "shiji-juan-120:span:baina-ia-mirror:p0162",
+        "shiji-juan-120:span:baina-ia-mirror:p0163"
+      ],
+      "status": "candidate",
+      "surface": "孝景",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0004",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0001:mention:005"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0150",
+        "shiji--baina-ia-mirror--676ec47041f1--p0151"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0150",
+        "shiji-juan-120:span:baina-ia-mirror:p0151"
+      ],
+      "status": "candidate",
+      "surface": "東越",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0005",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0001:mention:007",
+        "shiji-juan-120:sentence:0013:mention:003",
+        "shiji-juan-120:sentence:0014:mention:002",
+        "shiji-juan-120:sentence:0015:mention:008",
+        "shiji-juan-120:sentence:0017:mention:003",
+        "shiji-juan-120:sentence:0017:mention:004"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0150",
+        "shiji--baina-ia-mirror--676ec47041f1--p0151",
+        "shiji--baina-ia-mirror--676ec47041f1--p0159",
+        "shiji--baina-ia-mirror--676ec47041f1--p0160",
+        "shiji--baina-ia-mirror--676ec47041f1--p0161",
+        "shiji--baina-ia-mirror--676ec47041f1--p0162",
+        "shiji--baina-ia-mirror--676ec47041f1--p0163",
+        "shiji--baina-ia-mirror--676ec47041f1--p0164"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0150",
+        "shiji-juan-120:span:baina-ia-mirror:p0151",
+        "shiji-juan-120:span:baina-ia-mirror:p0159",
+        "shiji-juan-120:span:baina-ia-mirror:p0160",
+        "shiji-juan-120:span:baina-ia-mirror:p0161",
+        "shiji-juan-120:span:baina-ia-mirror:p0162",
+        "shiji-juan-120:span:baina-ia-mirror:p0163",
+        "shiji-juan-120:span:baina-ia-mirror:p0164"
+      ],
+      "status": "candidate",
+      "surface": "太守",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0006",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0002:mention:001",
+        "shiji-juan-120:sentence:0015:mention:001"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0151",
+        "shiji--baina-ia-mirror--676ec47041f1--p0152",
+        "shiji--baina-ia-mirror--676ec47041f1--p0162",
+        "shiji--baina-ia-mirror--676ec47041f1--p0163"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0151",
+        "shiji-juan-120:span:baina-ia-mirror:p0152",
+        "shiji-juan-120:span:baina-ia-mirror:p0162",
+        "shiji-juan-120:span:baina-ia-mirror:p0163"
+      ],
+      "status": "candidate",
+      "surface": "鄭當時",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0007",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0003:mention:001",
+        "shiji-juan-120:sentence:0005:mention:002",
+        "shiji-juan-120:sentence:0007:mention:004",
+        "shiji-juan-120:sentence:0009:mention:001",
+        "shiji-juan-120:sentence:0011:mention:002",
+        "shiji-juan-120:sentence:0011:mention:005"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0152",
+        "shiji--baina-ia-mirror--676ec47041f1--p0153",
+        "shiji--baina-ia-mirror--676ec47041f1--p0155",
+        "shiji--baina-ia-mirror--676ec47041f1--p0156",
+        "shiji--baina-ia-mirror--676ec47041f1--p0157"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0152",
+        "shiji-juan-120:span:baina-ia-mirror:p0153",
+        "shiji-juan-120:span:baina-ia-mirror:p0155",
+        "shiji-juan-120:span:baina-ia-mirror:p0156",
+        "shiji-juan-120:span:baina-ia-mirror:p0157"
+      ],
+      "status": "candidate",
+      "surface": "丞相",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0008",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0005:mention:001",
+        "shiji-juan-120:sentence:0008:mention:001",
+        "shiji-juan-120:sentence:0008:mention:002",
+        "shiji-juan-120:sentence:0008:mention:003",
+        "shiji-juan-120:sentence:0008:mention:004",
+        "shiji-juan-120:sentence:0008:mention:005"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0005",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0153",
+        "shiji--baina-ia-mirror--676ec47041f1--p0156"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0153",
+        "shiji-juan-120:span:baina-ia-mirror:p0156"
+      ],
+      "status": "candidate",
+      "surface": "將軍",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0009",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0005:mention:003"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0005",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0153"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0153"
+      ],
+      "status": "candidate",
+      "surface": "燕",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0010",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0007:mention:001",
+        "shiji-juan-120:sentence:0012:mention:002",
+        "shiji-juan-120:sentence:0012:mention:006",
+        "shiji-juan-120:sentence:0012:mention:007",
+        "shiji-juan-120:sentence:0015:mention:002",
+        "shiji-juan-120:sentence:0017:mention:001"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0007",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0155",
+        "shiji--baina-ia-mirror--676ec47041f1--p0156",
+        "shiji--baina-ia-mirror--676ec47041f1--p0157",
+        "shiji--baina-ia-mirror--676ec47041f1--p0158",
+        "shiji--baina-ia-mirror--676ec47041f1--p0159",
+        "shiji--baina-ia-mirror--676ec47041f1--p0162",
+        "shiji--baina-ia-mirror--676ec47041f1--p0163",
+        "shiji--baina-ia-mirror--676ec47041f1--p0164"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0155",
+        "shiji-juan-120:span:baina-ia-mirror:p0156",
+        "shiji-juan-120:span:baina-ia-mirror:p0157",
+        "shiji-juan-120:span:baina-ia-mirror:p0158",
+        "shiji-juan-120:span:baina-ia-mirror:p0159",
+        "shiji-juan-120:span:baina-ia-mirror:p0162",
+        "shiji-juan-120:span:baina-ia-mirror:p0163",
+        "shiji-juan-120:span:baina-ia-mirror:p0164"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0011",
+      "mention_count": 7,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0007:mention:002",
+        "shiji-juan-120:sentence:0010:mention:001",
+        "shiji-juan-120:sentence:0012:mention:001",
+        "shiji-juan-120:sentence:0012:mention:005",
+        "shiji-juan-120:sentence:0012:mention:008",
+        "shiji-juan-120:sentence:0012:mention:010",
+        "shiji-juan-120:sentence:0017:mention:002"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0007",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0155",
+        "shiji--baina-ia-mirror--676ec47041f1--p0156",
+        "shiji--baina-ia-mirror--676ec47041f1--p0157",
+        "shiji--baina-ia-mirror--676ec47041f1--p0158",
+        "shiji--baina-ia-mirror--676ec47041f1--p0159",
+        "shiji--baina-ia-mirror--676ec47041f1--p0164"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0155",
+        "shiji-juan-120:span:baina-ia-mirror:p0156",
+        "shiji-juan-120:span:baina-ia-mirror:p0157",
+        "shiji-juan-120:span:baina-ia-mirror:p0158",
+        "shiji-juan-120:span:baina-ia-mirror:p0159",
+        "shiji-juan-120:span:baina-ia-mirror:p0164"
+      ],
+      "status": "candidate",
+      "surface": "匈奴",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0012",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0007:mention:003",
+        "shiji-juan-120:sentence:0011:mention:001"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0007",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0155",
+        "shiji--baina-ia-mirror--676ec47041f1--p0156",
+        "shiji--baina-ia-mirror--676ec47041f1--p0157"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0155",
+        "shiji-juan-120:span:baina-ia-mirror:p0156",
+        "shiji-juan-120:span:baina-ia-mirror:p0157"
+      ],
+      "status": "candidate",
+      "surface": "公孫弘",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0013",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0011:mention:003",
+        "shiji-juan-120:sentence:0013:mention:004"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0011",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0156",
+        "shiji--baina-ia-mirror--676ec47041f1--p0157",
+        "shiji--baina-ia-mirror--676ec47041f1--p0159",
+        "shiji--baina-ia-mirror--676ec47041f1--p0160",
+        "shiji--baina-ia-mirror--676ec47041f1--p0161"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0156",
+        "shiji-juan-120:span:baina-ia-mirror:p0157",
+        "shiji-juan-120:span:baina-ia-mirror:p0159",
+        "shiji-juan-120:span:baina-ia-mirror:p0160",
+        "shiji-juan-120:span:baina-ia-mirror:p0161"
+      ],
+      "status": "candidate",
+      "surface": "御史大夫",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0014",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0012:mention:003",
+        "shiji-juan-120:sentence:0012:mention:004",
+        "shiji-juan-120:sentence:0012:mention:009"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0012",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0157",
+        "shiji--baina-ia-mirror--676ec47041f1--p0158",
+        "shiji--baina-ia-mirror--676ec47041f1--p0159"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0157",
+        "shiji-juan-120:span:baina-ia-mirror:p0158",
+        "shiji-juan-120:span:baina-ia-mirror:p0159"
+      ],
+      "status": "candidate",
+      "surface": "長安",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0015",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0013:mention:001",
+        "shiji-juan-120:sentence:0013:mention:002",
+        "shiji-juan-120:sentence:0015:mention:005"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0013",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0159",
+        "shiji--baina-ia-mirror--676ec47041f1--p0160",
+        "shiji--baina-ia-mirror--676ec47041f1--p0161",
+        "shiji--baina-ia-mirror--676ec47041f1--p0162",
+        "shiji--baina-ia-mirror--676ec47041f1--p0163"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0159",
+        "shiji-juan-120:span:baina-ia-mirror:p0160",
+        "shiji-juan-120:span:baina-ia-mirror:p0161",
+        "shiji-juan-120:span:baina-ia-mirror:p0162",
+        "shiji-juan-120:span:baina-ia-mirror:p0163"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-120:entity:0016",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0013:mention:006",
+        "shiji-juan-120:sentence:0014:mention:001"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0013",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0159",
+        "shiji--baina-ia-mirror--676ec47041f1--p0160",
+        "shiji--baina-ia-mirror--676ec47041f1--p0161"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0159",
+        "shiji-juan-120:span:baina-ia-mirror:p0160",
+        "shiji-juan-120:span:baina-ia-mirror:p0161",
+        "shiji-juan-120:span:baina-ia-mirror:p0162"
+      ],
+      "status": "candidate",
+      "surface": "諸侯",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "21fc2b557145dae3f293113cf9a4a8d4e2514e0102cd90a0dcd2b1cb4621bbb2",
+    "volume_runtime_sha256": "b465aa357f89721a78f303d8ca5e50a9b23af8ea799b381b265d2fb3f2cdd920"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-120:chapter:001",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "于平生。淮南王谋反，惮黯，曰：「好直谏，守节死义…",
+            "preview_traditional": "於平生。淮南王謀反，憚黯，曰：「好直諫，守節死義…",
+            "sentence_ids": [
+              "shiji-juan-120:sentence:0009"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "汲黯字长孺，濮阳人也。",
+          "preview_traditional": "汲黯字長孺，濮陽人也。",
+          "title_simplified": "汲黯",
+          "title_traditional": "汲黯"
+        },
+        {
+          "chapter_id": "shiji-juan-120:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "郑当时者，字庄，陈人也。",
+          "preview_traditional": "鄭當時者，字莊，陳人也。",
+          "title_simplified": "郑当时",
+          "title_traditional": "鄭當時"
+        },
+        {
+          "chapter_id": "shiji-juan-120:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "夫！索隐述赞】河南矫制，自古称贤。淮南卧理，天子…",
+            "preview_traditional": "夫！索隱述贊】河南矯制，自古稱賢。淮南臥理，天子…",
+            "sentence_ids": [
+              "shiji-juan-120:sentence:0020"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：夫以汲、郑之贤，有势则宾客十倍，无势则…",
+          "preview_traditional": "太史公曰：夫以汲、鄭之賢，有勢則賓客十倍，無勢則…",
+          "title_simplified": "赞",
+          "title_traditional": "贊"
+        }
+      ],
+      "preview_simplified": "汲黯字长孺，濮阳人也。",
+      "preview_traditional": "汲黯字長孺，濮陽人也。",
+      "volume_title_simplified": "汲郑列传",
+      "volume_title_traditional": "汲鄭列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 120,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "汲郑列传",
+    "title_traditional": "汲鄭列傳",
+    "volume_id": "shiji-juan-120",
+    "work_type": "biography"
+  }
+}

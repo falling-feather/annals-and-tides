@@ -1,0 +1,866 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-099:chapter:003",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-099:sentence:0020"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 44,
+              "entity_id": "shiji-juan-099:entity:0010",
+              "mention_id": "shiji-juan-099:sentence:0020:mention:001",
+              "start": 42,
+              "status": "candidate",
+              "surface": "匈奴"
+            }
+          ],
+          "raw_ocr": "替曰\n厦籍眾乾表非一孤委獻\n縣范陳書皇帝始貴車駕西都\n安太子又和匈奉春稷嗣",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 48,
+            "start": 11
+          },
+          "section_ids": [
+            "shiji-juan-099:chapter:003:section:commentary-migrated-001"
+          ],
+          "sentence_id": "shiji-juan-099:sentence:0020",
+          "simplified": "索隐述赞】厦藉众干，裘非一狐。委辂献说，釂𫈵陈书。皇帝始贵，车驾西都。既安太子，又和匈奴。奉春、稷嗣，",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-099:span:baina-ia-mirror:p0154"
+          ],
+          "traditional": "索隱述贊】廈藉眾幹，裘非一狐。委輅獻說，釂蕝陳書。皇帝始貴，車駕西都。既安太子，又和匈奴。奉春、稷嗣，",
+          "translation": "太史公说：有道是“价值千金的皮裘衣，不是一只狐狸的腋皮；楼台亭榭的椽子，不是一棵树上的枝条；夏、商、周三代的当时业绩，也不是一个贤士的才智”。确实如此呀！高祖从低微的平民起事，平定了天下，谋划大计，用兵作战，可以说极尽能事了。然而刘敬摘下拉车的横木去见皇帝一次进言，便建立了万代相传的稳固大业，才能智慧怎么能会少数人专有呀！叔孙通善于看风使舵，度量事务，制定礼仪法规或取或舍，能够随着时世来变化，最终成了汉代儒家的宗师。“最正直的好似弯曲，事理本来就是曲折向前的”，大概说的就是这类事情吧？"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "索隐述赞】厦藉众干，裘非一狐。委辂献说，釂𫈵陈书…",
+        "preview_traditional": "索隱述贊】廈藉眾幹，裘非一狐。委輅獻說，釂蕝陳書…",
+        "sentence_ids": [
+          "shiji-juan-099:sentence:0020"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-099:chapter:003:section:commentary-migrated-001",
+          "preview_simplified": "索隐述赞】厦藉众干，裘非一狐。委辂献说，釂𫈵陈书…",
+          "preview_traditional": "索隱述贊】廈藉眾幹，裘非一狐。委輅獻說，釂蕝陳書…",
+          "sentence_ids": [
+            "shiji-juan-099:sentence:0020"
+          ],
+          "source_span_ids": [
+            "shiji-juan-099:span:baina-ia-mirror:p0154"
+          ],
+          "title_simplified": "注文（迁移）",
+          "title_traditional": "注文（遷移）"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-099:chapter:003:section:body-overview",
+          "preview_simplified": "太史公曰：语曰「千金之裘，非一狐之腋也；台榭之榱…",
+          "preview_traditional": "太史公曰：語曰「千金之裘，非一狐之腋也；臺榭之榱…",
+          "sentence_ids": [
+            "shiji-juan-099:sentence:0019-split-01",
+            "shiji-juan-099:sentence:0019-split-02",
+            "shiji-juan-099:sentence:0019-split-03",
+            "shiji-juan-099:sentence:0019-split-04",
+            "shiji-juan-099:sentence:0019-split-05",
+            "shiji-juan-099:sentence:0019-split-06"
+          ],
+          "source_span_ids": [
+            "shiji-juan-099:span:baina-ia-mirror:p0153",
+            "shiji-juan-099:span:baina-ia-mirror:p0154"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "太史公曰：语曰「千金之裘，非一狐之腋也；台榭之榱…",
+      "preview_traditional": "太史公曰：語曰「千金之裘，非一狐之腋也；臺榭之榱…",
+      "title_simplified": "评论",
+      "title_traditional": "評論"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-099.json",
+        "sha256": "722d0d33a78685d999f47ced55d11720823cf1c0f91770062d098d71bee430ff"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-3b60a58d693225e81359",
+        "keyword-person-a925592dbb102390808f",
+        "keyword-place-63541c7905f44c143111",
+        "keyword-place-eff15aafb0644ea400af"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-05389233bf231e17dbf6b058",
+        "mention-61c2657a869747b31a2656d6",
+        "mention-925fffe3e3524031814f2278",
+        "mention-ccc208700f4814104b7fefc6"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-099:sentence:0020"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-099:chapter:003:section:commentary-migrated-001",
+        "section_type": "注文",
+        "sentence_ids": [
+          "shiji-juan-099:sentence:0020"
+        ],
+        "source_span_ids": [
+          "shiji-juan-099:span:baina-ia-mirror:p0154"
+        ],
+        "title_simplified": "注文（迁移）",
+        "title_traditional": "注文（遷移）"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：语曰「千金之裘，非一狐之腋也；台榭之榱…",
+        "preview_traditional": "太史公曰：語曰「千金之裘，非一狐之腋也；臺榭之榱…",
+        "section_id": "shiji-juan-099:chapter:003:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-099:sentence:0019-split-01",
+          "shiji-juan-099:sentence:0019-split-02",
+          "shiji-juan-099:sentence:0019-split-03",
+          "shiji-juan-099:sentence:0019-split-04",
+          "shiji-juan-099:sentence:0019-split-05",
+          "shiji-juan-099:sentence:0019-split-06"
+        ],
+        "source_span_ids": [
+          "shiji-juan-099:span:baina-ia-mirror:p0153",
+          "shiji-juan-099:span:baina-ia-mirror:p0154"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-099:entity:0022",
+            "mention_id": "shiji-juan-099:sentence:0019-split-01-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "太史公曰語曰千金之裘非一孤之腋也臺榭\n之攘非一木之枝三代之際米一士之智也信\n哉夫高祖起微細定海內謀計用兵可謂盡之\n矣然而劉敬脫晚乾一說建萬世之安智豈可\n專邪叔孫通希世度務制禮進退與時化卒\n劉敬叔孫通傳\n---\n音移\n盖謂是乎\n索隱述替曰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-099:sentence:0019-split-01",
+        "simplified": "太史公曰：语曰「千金之裘，非一狐之腋也；台榭之榱，非一木之枝也；三代之际，非一士之智也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-099:span:baina-ia-mirror:p0153",
+          "shiji-juan-099:span:baina-ia-mirror:p0154"
+        ],
+        "traditional": "太史公曰：語曰「千金之裘，非一狐之腋也；臺榭之榱，非一木之枝也；三代之際，非一士之智也。",
+        "translation": "孝惠帝曾在春天到离宫出游，叔孙先生说：“古的时候有春天给宗庙进献樱桃果的仪礼，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰語曰千金之裘非一孤之腋也臺榭\n之攘非一木之枝三代之際米一士之智也信\n哉夫高祖起微細定海內謀計用兵可謂盡之\n矣然而劉敬脫晚乾一說建萬世之安智豈可\n專邪叔孫通希世度務制禮進退與時化卒\n劉敬叔孫通傳\n---\n音移\n盖謂是乎\n索隱述替曰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-099:sentence:0019-split-02",
+        "simplified": "信哉！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-099:span:baina-ia-mirror:p0153",
+          "shiji-juan-099:span:baina-ia-mirror:p0154"
+        ],
+        "traditional": "信哉！",
+        "translation": "现在正当樱桃成熟的季节，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-099:entity:0021",
+            "mention_id": "shiji-juan-099:sentence:0019-split-03-person-link-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "高祖"
+          }
+        ],
+        "raw_ocr": "太史公曰語曰千金之裘非一孤之腋也臺榭\n之攘非一木之枝三代之際米一士之智也信\n哉夫高祖起微細定海內謀計用兵可謂盡之\n矣然而劉敬脫晚乾一說建萬世之安智豈可\n專邪叔孫通希世度務制禮進退與時化卒\n劉敬叔孫通傳\n---\n音移\n盖謂是乎\n索隱述替曰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-099:sentence:0019-split-03",
+        "simplified": "夫高祖起微细，定海内，谋计用兵，可谓尽之矣。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-099:span:baina-ia-mirror:p0153",
+          "shiji-juan-099:span:baina-ia-mirror:p0154"
+        ],
+        "traditional": "夫高祖起微細，定海內，謀計用兵，可謂盡之矣。",
+        "translation": "可以进献，希望陛下出游时，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰語曰千金之裘非一孤之腋也臺榭\n之攘非一木之枝三代之際米一士之智也信\n哉夫高祖起微細定海內謀計用兵可謂盡之\n矣然而劉敬脫晚乾一說建萬世之安智豈可\n專邪叔孫通希世度務制禮進退與時化卒\n劉敬叔孫通傳\n---\n音移\n盖謂是乎\n索隱述替曰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-099:sentence:0019-split-04",
+        "simplified": "然而刘敬脱挽辂一说，建万世之安，智岂可专邪！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-099:span:baina-ia-mirror:p0153",
+          "shiji-juan-099:span:baina-ia-mirror:p0154"
+        ],
+        "traditional": "然而劉敬脫輓輅一說，建萬世之安，智豈可專邪！",
+        "translation": "顺便采些樱桃来献给宗庙。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 21,
+            "entity_id": "shiji-juan-099:entity:0002",
+            "mention_id": "shiji-juan-099:sentence:0019-split-05-person-link-0017",
+            "start": 20,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "太史公曰語曰千金之裘非一孤之腋也臺榭\n之攘非一木之枝三代之際米一士之智也信\n哉夫高祖起微細定海內謀計用兵可謂盡之\n矣然而劉敬脫晚乾一說建萬世之安智豈可\n專邪叔孫通希世度務制禮進退與時化卒\n劉敬叔孫通傳\n---\n音移\n盖謂是乎\n索隱述替曰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-099:sentence:0019-split-05",
+        "simplified": "叔孙通希世度务，制礼进退，与时变化，卒为汉家儒宗。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-099:span:baina-ia-mirror:p0153",
+          "shiji-juan-099:span:baina-ia-mirror:p0154"
+        ],
+        "traditional": "叔孫通希世度務，制禮進退，與時變化，卒為漢家儒宗。",
+        "translation": "”皇帝答应办这件事。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰語曰千金之裘非一孤之腋也臺榭\n之攘非一木之枝三代之際米一士之智也信\n哉夫高祖起微細定海內謀計用兵可謂盡之\n矣然而劉敬脫晚乾一說建萬世之安智豈可\n專邪叔孫通希世度務制禮進退與時化卒\n劉敬叔孫通傳\n---\n音移\n盖謂是乎\n索隱述替曰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-099:sentence:0019-split-06",
+        "simplified": "大直若诎，道固委蛇」，盖谓是乎？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-099:span:baina-ia-mirror:p0153",
+          "shiji-juan-099:span:baina-ia-mirror:p0154"
+        ],
+        "traditional": "大直若詘，道固委蛇」，蓋謂是乎？",
+        "translation": "以后进献各种果品的仪礼就是由此兴盛起来的。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 44,
+            "entity_id": "shiji-juan-099:entity:0010",
+            "mention_id": "shiji-juan-099:sentence:0020:mention:001",
+            "start": 42,
+            "status": "candidate",
+            "surface": "匈奴"
+          }
+        ],
+        "raw_ocr": "替曰\n厦籍眾乾表非一孤委獻\n縣范陳書皇帝始貴車駕西都\n安太子又和匈奉春稷嗣",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 48,
+          "start": 11
+        },
+        "section_ids": [
+          "shiji-juan-099:chapter:003:section:commentary-migrated-001"
+        ],
+        "sentence_id": "shiji-juan-099:sentence:0020",
+        "simplified": "索隐述赞】厦藉众干，裘非一狐。委辂献说，釂𫈵陈书。皇帝始贵，车驾西都。既安太子，又和匈奴。奉春、稷嗣，",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-099:span:baina-ia-mirror:p0154"
+        ],
+        "traditional": "索隱述贊】廈藉眾幹，裘非一狐。委輅獻說，釂蕝陳書。皇帝始貴，車駕西都。既安太子，又和匈奴。奉春、稷嗣，",
+        "translation": "太史公说：有道是“价值千金的皮裘衣，不是一只狐狸的腋皮；楼台亭榭的椽子，不是一棵树上的枝条；夏、商、周三代的当时业绩，也不是一个贤士的才智”。确实如此呀！高祖从低微的平民起事，平定了天下，谋划大计，用兵作战，可以说极尽能事了。然而刘敬摘下拉车的横木去见皇帝一次进言，便建立了万代相传的稳固大业，才能智慧怎么能会少数人专有呀！叔孙通善于看风使舵，度量事务，制定礼仪法规或取或舍，能够随着时世来变化，最终成了汉代儒家的宗师。“最正直的好似弯曲，事理本来就是曲折向前的”，大概说的就是这类事情吧？"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0153/page.webp",
+        "image_sha256": "f1b839dbf2ad6e2c33021523712d9048509281acc5c70198680e8577581f8cd7",
+        "page_id": "shiji--baina-ia-mirror--d3f46972b02d--p0153",
+        "raw_text_sha256": "6853ec1072131ea0968dd700699cb4edb1e936f944443d699e717dc82641e381",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0153/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:baina-ia-mirror:p0153",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0154/page.webp",
+        "image_sha256": "adc8f8ba116922b53be9c29cfc646fd275e959e55d9f408bd56b899c1938c8d6",
+        "page_id": "shiji--baina-ia-mirror--d3f46972b02d--p0154",
+        "raw_text_sha256": "ae41998a752bd6af4555198916503736a8099ad0db5147f37cb7821f293a340c",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0154/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:baina-ia-mirror:p0154",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0155/page.webp",
+        "image_sha256": "d7493123ab57bfbd668f24f561172a9452f53c00fa16c54cec3c2f63cd531dde",
+        "page_id": "shiji--baina-ia-mirror--d3f46972b02d--p0155",
+        "raw_text_sha256": "e95623606ae918cb33b36e1f53a1a4f7110121b703849fcbf48baa8812f5f845",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/d3f46972b02d/page-0155/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:baina-ia-mirror:p0155",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0018/page.webp",
+        "image_sha256": "50378aafd8beb132ba5c196c3f276b934f1df33fc728350a70df5e6b4057533a",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0018",
+        "raw_text_sha256": "b95d8d20732530803d41c6c2e006459710468c04f3f617cd3c2d8f3e5d44ddb6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0018/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:siku-quanshu-ia-zju:p0018",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0019/page.webp",
+        "image_sha256": "e8938fd577c34da24129f3d8c874adc5eab393c3feb60d5ac6eeb96559903d6d",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0019",
+        "raw_text_sha256": "3000b1f70628e57a1956d801ed00673ad754d3b387ab4fc75678c442d8580fcf",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0019/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:siku-quanshu-ia-zju:p0019",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0020/page.webp",
+        "image_sha256": "bc2c91327103e1f51c6399c278d3997a7b67c14b8f59289990ea6b9d572e7fdf",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0020",
+        "raw_text_sha256": "bd1b4d2c32c12ed637ff43f0992e97edcd1d541ba05aa051f2a31edb0978e087",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0020/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:siku-quanshu-ia-zju:p0020",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0021/page.webp",
+        "image_sha256": "c95478e82cbd964084e2c981ad033b924cd12e64ddbc3878d78b9a500a4403f7",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0021",
+        "raw_text_sha256": "01545507556190f3cad0a4c5b8a59cc3c5d4b56f2d8bfb819f81346ae6b6880e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0021/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:siku-quanshu-ia-zju:p0021",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0022/page.webp",
+        "image_sha256": "d9120783e6abef8f98b2f9396070053140a21c450b112456253836ee2a198192",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0022",
+        "raw_text_sha256": "281d0a7b017da3b75e4bfc2ae173e7b36b6ee80426148b35fe58356b0e92f6d7",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0022/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:siku-quanshu-ia-zju:p0022",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0023/page.webp",
+        "image_sha256": "d758e0a0feb324691838b5fb9247b14106e68340a1308dab706e18a8dcd908e6",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0023",
+        "raw_text_sha256": "0ea9e5217bb41b1d4268ca910efa0708ddad4d3d142d5a187fe12eade744359d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0023/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:siku-quanshu-ia-zju:p0023",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0024/page.webp",
+        "image_sha256": "ab4ec6881bdd57eabb69bf10603c202c4c7506720351d891259da1ea5a3bcff3",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0024",
+        "raw_text_sha256": "95ae42b208833bb1cb54de239cc7e2197f20eba914f7cb196f8bdf2e09a4ebba",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0024/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:siku-quanshu-ia-zju:p0024",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0025/page.webp",
+        "image_sha256": "98e59a90bb3fea16af8dd7d163144ad05678ab96449f9d5da0df741e5b3268f3",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0025",
+        "raw_text_sha256": "b9264e6b7f9fb4477cb691d2a42c125f0479b68ad2a5ba631a20d403db3d7a91",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0025/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-099:span:siku-quanshu-ia-zju:p0025",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《劉敬叔孫通列傳》評論：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "评论",
+    "title_traditional": "評論"
+  },
+  "chapter_id": "shiji-juan-099:chapter:003",
+  "chapter_sha256": "31fc9d9e5901f96816a742fe6efccb7b10ad8f8f53acafba273ab8eae7daad93",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-3b60a58d693225e81359",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0153",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0154",
+        "shiji-juan-099:span:baina-ia-mirror:p0153",
+        "shiji-juan-099:span:baina-ia-mirror:p0154",
+        "volume-input-099-eb3fcadc908538f6"
+      ],
+      "summary": "依据冻结《史记》卷99实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a925592dbb102390808f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "高祖",
+      "source_ref_count": 195,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0068",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0069",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0002",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0007",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0010",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0074"
+      ],
+      "summary": "依据冻结《史记》卷9实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-63541c7905f44c143111",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "匈奴",
+      "source_ref_count": 459,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-099:entity:0002",
+      "mention_count": 19,
+      "mention_ids": [
+        "shiji-juan-099:sentence:0001:mention:002",
+        "shiji-juan-099:sentence:0002:mention:006",
+        "shiji-juan-099:sentence:0005:mention:001",
+        "shiji-juan-099:sentence:0005:mention:003",
+        "shiji-juan-099:sentence:0005:mention:009",
+        "shiji-juan-099:sentence:0006:mention:004",
+        "shiji-juan-099:sentence:0006:mention:006",
+        "shiji-juan-099:sentence:0006:mention:007",
+        "shiji-juan-099:sentence:0008:mention:008",
+        "shiji-juan-099:sentence:0009:mention:001",
+        "shiji-juan-099:sentence:0010:mention:001",
+        "shiji-juan-099:sentence:0010:mention:002",
+        "shiji-juan-099:sentence:0011:mention:001",
+        "shiji-juan-099:sentence:0014:mention:001",
+        "shiji-juan-099:sentence:0016:mention:001",
+        "shiji-juan-099:sentence:0016:mention:002",
+        "shiji-juan-099:sentence:0017:mention:001",
+        "shiji-juan-099:sentence:0017:mention:002",
+        "shiji-juan-099:sentence:0019:mention:003"
+      ],
+      "sentence_id": "shiji-juan-099:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0134",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0135",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0136",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0137",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0138",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0139",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0140",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0141",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0143",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0144",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0145",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0146",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0147",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0148",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0149",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0150",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0151",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0152",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0153",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0154"
+      ],
+      "source_span_ids": [
+        "shiji-juan-099:span:baina-ia-mirror:p0134",
+        "shiji-juan-099:span:baina-ia-mirror:p0135",
+        "shiji-juan-099:span:baina-ia-mirror:p0136",
+        "shiji-juan-099:span:baina-ia-mirror:p0137",
+        "shiji-juan-099:span:baina-ia-mirror:p0138",
+        "shiji-juan-099:span:baina-ia-mirror:p0139",
+        "shiji-juan-099:span:baina-ia-mirror:p0140",
+        "shiji-juan-099:span:baina-ia-mirror:p0141",
+        "shiji-juan-099:span:baina-ia-mirror:p0143",
+        "shiji-juan-099:span:baina-ia-mirror:p0144",
+        "shiji-juan-099:span:baina-ia-mirror:p0145",
+        "shiji-juan-099:span:baina-ia-mirror:p0146",
+        "shiji-juan-099:span:baina-ia-mirror:p0147",
+        "shiji-juan-099:span:baina-ia-mirror:p0148",
+        "shiji-juan-099:span:baina-ia-mirror:p0149",
+        "shiji-juan-099:span:baina-ia-mirror:p0150",
+        "shiji-juan-099:span:baina-ia-mirror:p0151",
+        "shiji-juan-099:span:baina-ia-mirror:p0152",
+        "shiji-juan-099:span:baina-ia-mirror:p0153",
+        "shiji-juan-099:span:baina-ia-mirror:p0154"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-099:entity:0010",
+      "mention_count": 11,
+      "mention_ids": [
+        "shiji-juan-099:sentence:0005:mention:002",
+        "shiji-juan-099:sentence:0005:mention:004",
+        "shiji-juan-099:sentence:0005:mention:005",
+        "shiji-juan-099:sentence:0005:mention:006",
+        "shiji-juan-099:sentence:0005:mention:007",
+        "shiji-juan-099:sentence:0005:mention:008",
+        "shiji-juan-099:sentence:0005:mention:011",
+        "shiji-juan-099:sentence:0006:mention:011",
+        "shiji-juan-099:sentence:0007:mention:001",
+        "shiji-juan-099:sentence:0007:mention:002",
+        "shiji-juan-099:sentence:0020:mention:001"
+      ],
+      "sentence_id": "shiji-juan-099:sentence:0005",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0138",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0139",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0140",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0141",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0142",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0154"
+      ],
+      "source_span_ids": [
+        "shiji-juan-099:span:baina-ia-mirror:p0137",
+        "shiji-juan-099:span:baina-ia-mirror:p0138",
+        "shiji-juan-099:span:baina-ia-mirror:p0139",
+        "shiji-juan-099:span:baina-ia-mirror:p0140",
+        "shiji-juan-099:span:baina-ia-mirror:p0141",
+        "shiji-juan-099:span:baina-ia-mirror:p0142",
+        "shiji-juan-099:span:baina-ia-mirror:p0143",
+        "shiji-juan-099:span:baina-ia-mirror:p0154"
+      ],
+      "status": "candidate",
+      "surface": "匈奴",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-099:entity:0021",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-099:sentence:0016:mention:003",
+        "shiji-juan-099:sentence:0019:mention:002"
+      ],
+      "sentence_id": "shiji-juan-099:sentence:0016",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0150",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0151",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0153",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0154"
+      ],
+      "source_span_ids": [
+        "shiji-juan-099:span:baina-ia-mirror:p0150",
+        "shiji-juan-099:span:baina-ia-mirror:p0151",
+        "shiji-juan-099:span:baina-ia-mirror:p0153",
+        "shiji-juan-099:span:baina-ia-mirror:p0154"
+      ],
+      "status": "candidate",
+      "surface": "高祖",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-099:entity:0022",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-099:sentence:0019:mention:001"
+      ],
+      "sentence_id": "shiji-juan-099:sentence:0019",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--d3f46972b02d--p0153",
+        "shiji--baina-ia-mirror--d3f46972b02d--p0154"
+      ],
+      "source_span_ids": [
+        "shiji-juan-099:span:baina-ia-mirror:p0153",
+        "shiji-juan-099:span:baina-ia-mirror:p0154"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "43b08051f244b19aeb7da33b3ad121c25d0ee49bf54a3f6b63b204380288da1f",
+    "volume_runtime_sha256": "7b926d31d875c532246c8308f0648768442ea979797dee43a87c207b21c4fd12"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-099:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "刘敬者，齐人也。汉五年，戍陇西，过洛阳，高帝在焉…",
+          "preview_traditional": "劉敬者，齊人也。漢五年，戍隴西，過洛陽，高帝在焉…",
+          "title_simplified": "刘敬",
+          "title_traditional": "劉敬"
+        },
+        {
+          "chapter_id": "shiji-juan-099:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "叔孙通者，薛人也。",
+          "preview_traditional": "叔孫通者，薛人也。",
+          "title_simplified": "叔孙通",
+          "title_traditional": "叔孫通"
+        },
+        {
+          "chapter_id": "shiji-juan-099:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐述赞】厦藉众干，裘非一狐。委辂献说，釂𫈵陈书…",
+            "preview_traditional": "索隱述贊】廈藉眾幹，裘非一狐。委輅獻說，釂蕝陳書…",
+            "sentence_ids": [
+              "shiji-juan-099:sentence:0020"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：语曰「千金之裘，非一狐之腋也；台榭之榱…",
+          "preview_traditional": "太史公曰：語曰「千金之裘，非一狐之腋也；臺榭之榱…",
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "preview_simplified": "刘敬者，齐人也。汉五年，戍陇西，过洛阳，高帝在焉…",
+      "preview_traditional": "劉敬者，齊人也。漢五年，戍隴西，過洛陽，高帝在焉…",
+      "volume_title_simplified": "刘敬叔孙通列传",
+      "volume_title_traditional": "劉敬叔孫通列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 99,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "刘敬叔孙通列传",
+    "title_traditional": "劉敬叔孫通列傳",
+    "volume_id": "shiji-juan-099",
+    "work_type": "biography"
+  }
+}

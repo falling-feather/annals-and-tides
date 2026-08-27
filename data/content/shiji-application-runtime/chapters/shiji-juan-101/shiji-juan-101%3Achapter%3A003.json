@@ -1,0 +1,670 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-101:chapter:003",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-101:sentence:0022"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 3,
+              "entity_id": "shiji-juan-101:entity:0019",
+              "mention_id": "shiji-juan-101:sentence:0022:mention:001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "太史公"
+            },
+            {
+              "end": 45,
+              "entity_id": "shiji-juan-101:entity:0001",
+              "mention_id": "shiji-juan-101:sentence:0022:mention:002",
+              "start": 44,
+              "status": "candidate",
+              "surface": "楚"
+            },
+            {
+              "end": 92,
+              "entity_id": "shiji-juan-101:entity:0005",
+              "mention_id": "shiji-juan-101:sentence:0022:mention:003",
+              "start": 90,
+              "status": "candidate",
+              "surface": "諸侯"
+            }
+          ],
+          "raw_ocr": "太史公曰表盎難不好學亦善傅會仁心為質\n張晏曰墳材地\n引義杭遭孝文初立資適達世\n及吴樊一說說维行哉\n景帝立\n1\n---\n然復不遂好聲科賢竞見以名敗晶錯為家令時\n數言事不用後檀權多所變更諸侯發難不急\n匡救欲報私健反以云軀語曰古亂常不死\n則云当錯等謂邪\n索隱述贊曰",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-101:chapter:003:section:commentary-migrated-001"
+          ],
+          "sentence_id": "shiji-juan-101:sentence:0022",
+          "simplified": "太史公曰：袁盎虽不好学，亦善傅会，仁心为质，引义慨。遭孝文初立，资适逢世。时以变易，及吴楚一说，说虽行哉，然复不遂。好声矜贤，竟以名败。鼌错为家令时，数言事不用；后擅权，多所变更。诸侯发难，不急匡救，欲报私雠，反以亡躯。语曰「变古乱常，不死则亡」，岂错等谓邪！索隐述赞】",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-101:span:baina-ia-mirror:p0032",
+            "shiji-juan-101:span:baina-ia-mirror:p0033"
+          ],
+          "traditional": "太史公曰：袁盎雖不好學，亦善傅會，仁心為質，引義慨。遭孝文初立，資適逢世。時以變易，及吳楚一說，說雖行哉，然復不遂。好聲矜賢，竟以名敗。鼂錯為家令時，數言事不用；後擅權，多所變更。諸侯發難，不急匡救，欲報私讎，反以亡軀。語曰「變古亂常，不死則亡」，豈錯等謂邪！索隱述贊】",
+          "translation": "太史公说：袁盎虽然不好学，可是他善于领会贯通，他以仁爱之心为本体，常常称引大义，慷慨激昂。赶上汉文帝刚刚继位，他的才智恰好碰上了适宜的时代，因此能得以施展。时局不断地在变动，等到吴楚反叛时，建议诛杀晁错。虽然他的建议被采纳实行，然而他以后不再被朝廷所用。爱好名声夸耀才能，终于因为追求名声而招致祸患。晁错做太子家令的时候，多次进言而不被采用。后来擅权，修改了国家的许多法令。诸侯发动叛乱，晁错不急于匡正挽救这个危机，却想报个人的私仇，反而因此招来杀身之祸。俗话说：“改变古法，搞乱常规，不是身死，就是逃亡”，难道说的就是晁错这类人吗？"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "太史公曰：袁盎虽不好学，亦善傅会，仁心为质，引义…",
+        "preview_traditional": "太史公曰：袁盎雖不好學，亦善傅會，仁心為質，引義…",
+        "sentence_ids": [
+          "shiji-juan-101:sentence:0022"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-101:chapter:003:section:002",
+          "preview_simplified": "袁丝公直，亦多附会。揽辔见重，却席翳赖。朝错建策…",
+          "preview_traditional": "袁絲公直，亦多附會。攬轡見重，卻席翳賴。朝錯建策…",
+          "sentence_ids": [
+            "shiji-juan-101:sentence:0023"
+          ],
+          "source_span_ids": [
+            "shiji-juan-101:span:baina-ia-mirror:p0033"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-101:chapter:003:section:commentary-migrated-001",
+          "preview_simplified": "太史公曰：袁盎虽不好学，亦善傅会，仁心为质，引义…",
+          "preview_traditional": "太史公曰：袁盎雖不好學，亦善傅會，仁心為質，引義…",
+          "sentence_ids": [
+            "shiji-juan-101:sentence:0022"
+          ],
+          "source_span_ids": [
+            "shiji-juan-101:span:baina-ia-mirror:p0032",
+            "shiji-juan-101:span:baina-ia-mirror:p0033"
+          ],
+          "title_simplified": "注文（迁移）",
+          "title_traditional": "注文（遷移）"
+        }
+      ],
+      "preview_simplified": "袁丝公直，亦多附会。揽辔见重，却席翳赖。朝错建策…",
+      "preview_traditional": "袁絲公直，亦多附會。攬轡見重，卻席翳賴。朝錯建策…",
+      "title_simplified": "评论",
+      "title_traditional": "評論"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-101.json",
+        "sha256": "9376bc5e294f63f24504e06fd06ec3cb5882c5f72a781bf7731fc28237a472f5"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-e7405699698d0488028e",
+        "keyword-place-71c02a1d00e6578a2cec",
+        "shiji-person-64809253ca9ab62b"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-194f2bf975bfb2f9bdd2f9f0",
+        "mention-b89ddceff77a8eb2a16b4138",
+        "mention-f52408923679958baf541d34"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "袁丝公直，亦多附会。揽辔见重，却席翳赖。朝错建策…",
+        "preview_traditional": "袁絲公直，亦多附會。攬轡見重，卻席翳賴。朝錯建策…",
+        "section_id": "shiji-juan-101:chapter:003:section:002",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-101:sentence:0023"
+        ],
+        "source_span_ids": [
+          "shiji-juan-101:span:baina-ia-mirror:p0033"
+        ],
+        "title_simplified": "评论",
+        "title_traditional": "評論"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-101:sentence:0022"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-101:chapter:003:section:commentary-migrated-001",
+        "section_type": "注文",
+        "sentence_ids": [
+          "shiji-juan-101:sentence:0022"
+        ],
+        "source_span_ids": [
+          "shiji-juan-101:span:baina-ia-mirror:p0032",
+          "shiji-juan-101:span:baina-ia-mirror:p0033"
+        ],
+        "title_simplified": "注文（迁移）",
+        "title_traditional": "注文（遷移）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-101:entity:0019",
+            "mention_id": "shiji-juan-101:sentence:0022:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 45,
+            "entity_id": "shiji-juan-101:entity:0001",
+            "mention_id": "shiji-juan-101:sentence:0022:mention:002",
+            "start": 44,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 92,
+            "entity_id": "shiji-juan-101:entity:0005",
+            "mention_id": "shiji-juan-101:sentence:0022:mention:003",
+            "start": 90,
+            "status": "candidate",
+            "surface": "諸侯"
+          }
+        ],
+        "raw_ocr": "太史公曰表盎難不好學亦善傅會仁心為質\n張晏曰墳材地\n引義杭遭孝文初立資適達世\n及吴樊一說說维行哉\n景帝立\n1\n---\n然復不遂好聲科賢竞見以名敗晶錯為家令時\n數言事不用後檀權多所變更諸侯發難不急\n匡救欲報私健反以云軀語曰古亂常不死\n則云当錯等謂邪\n索隱述贊曰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-101:chapter:003:section:commentary-migrated-001"
+        ],
+        "sentence_id": "shiji-juan-101:sentence:0022",
+        "simplified": "太史公曰：袁盎虽不好学，亦善傅会，仁心为质，引义慨。遭孝文初立，资适逢世。时以变易，及吴楚一说，说虽行哉，然复不遂。好声矜贤，竟以名败。鼌错为家令时，数言事不用；后擅权，多所变更。诸侯发难，不急匡救，欲报私雠，反以亡躯。语曰「变古乱常，不死则亡」，岂错等谓邪！索隐述赞】",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-101:span:baina-ia-mirror:p0032",
+          "shiji-juan-101:span:baina-ia-mirror:p0033"
+        ],
+        "traditional": "太史公曰：袁盎雖不好學，亦善傅會，仁心為質，引義慨。遭孝文初立，資適逢世。時以變易，及吳楚一說，說雖行哉，然復不遂。好聲矜賢，竟以名敗。鼂錯為家令時，數言事不用；後擅權，多所變更。諸侯發難，不急匡救，欲報私讎，反以亡軀。語曰「變古亂常，不死則亡」，豈錯等謂邪！索隱述贊】",
+        "translation": "太史公说：袁盎虽然不好学，可是他善于领会贯通，他以仁爱之心为本体，常常称引大义，慷慨激昂。赶上汉文帝刚刚继位，他的才智恰好碰上了适宜的时代，因此能得以施展。时局不断地在变动，等到吴楚反叛时，建议诛杀晁错。虽然他的建议被采纳实行，然而他以后不再被朝廷所用。爱好名声夸耀才能，终于因为追求名声而招致祸患。晁错做太子家令的时候，多次进言而不被采用。后来擅权，修改了国家的许多法令。诸侯发动叛乱，晁错不急于匡正挽救这个危机，却想报个人的私仇，反而因此招来杀身之祸。俗话说：“改变古法，搞乱常规，不是身死，就是逃亡”，难道说的就是晁错这类人吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "亦多附會揽見重\n袁盎公直\n却席醫頼最錯建策屢陳利害\n尊主甲臣家危國泰悲彼二子\n名立身敗",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 114,
+          "start": 71
+        },
+        "section_ids": [
+          "shiji-juan-101:chapter:003:section:002"
+        ],
+        "sentence_id": "shiji-juan-101:sentence:0023",
+        "simplified": "袁丝公直，亦多附会。揽辔见重，却席翳赖。朝错建策，屡陈利害。尊主卑臣，家危国泰。悲彼二子，名立身败！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-101:span:baina-ia-mirror:p0033"
+        ],
+        "traditional": "袁絲公直，亦多附會。攬轡見重，卻席翳賴。朝錯建策，屢陳利害。尊主卑臣，家危國泰。悲彼二子，名立身敗！",
+        "translation": "袁丝为人公正刚直，却也多有附会。手挽缰绳而受重视，退席而蒙赖。晁错提出谋策，多次陈说利害。尊崇君主、卑抑臣下，使家族危亡而国家安泰。可悲那两个人，名声建立了，自身却败亡了！"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0032/page.webp",
+        "image_sha256": "aa07e17dfbd5c420e418229021c445e473fb03f6d40f1333787fbb19b0edbe55",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0032",
+        "raw_text_sha256": "60dc17674ac33c2d5a04c16ded0506e3a087a2a7f11a2875c8608c06a55fd673",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0032/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:baina-ia-mirror:p0032",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0033/page.webp",
+        "image_sha256": "95af29c115d19917ec3e647b8e4018c385ae0a89f7734ce056ee3f51be94b1d7",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0033",
+        "raw_text_sha256": "4c6f2d34ef6e35917141f1701258ea157cb73f96f821643ec8ffda50a38c8266",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0033/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:baina-ia-mirror:p0033",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0061/page.webp",
+        "image_sha256": "dec9d54fd826fa65c90ba3ae4c62024f2b33b1560a522111c0dad26ddf874e79",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0061",
+        "raw_text_sha256": "ed62a28ee8580c4181d406a6c7a44ae3f687d2922c7eb27980ac4f88453356d8",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0061/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:siku-quanshu-ia-zju:p0061",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0062/page.webp",
+        "image_sha256": "8a5cd5af9a1af62e417e40c63d04aa5b5af11862587bc9e11557bb3b6abc0f1b",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0062",
+        "raw_text_sha256": "187a350dd7175836d6f575e672bd0a025880dc884a7a1f7614e54dcc57e142ac",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0062/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:siku-quanshu-ia-zju:p0062",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0063/page.webp",
+        "image_sha256": "8445029c091c5f59640f8569d0af0111bbd01bfe7d3fd686c1712c5c90359378",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0063",
+        "raw_text_sha256": "cc1928a07575c6ff3fc64acc43a3b6e3c195d019f40de88592f55e72e060c346",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0063/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:siku-quanshu-ia-zju:p0063",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0064/page.webp",
+        "image_sha256": "ca98258b7d902d38fedd5f75aa82a2cb80e048d285f535c994ea7883115d1db0",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0064",
+        "raw_text_sha256": "07a5daa9203ee4308be195c6080ea8bf073e7f8fdec633320de5d0c2df1bc3de",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0064/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:siku-quanshu-ia-zju:p0064",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0065/page.webp",
+        "image_sha256": "f0bb0dd4feba284e240f43bb30adac1b36cbd20fbc1d8c39d5e8af37c4a172a4",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0065",
+        "raw_text_sha256": "3bba92c101fdda95a3e531fb6de0619262c180f81388251bc1c79030e0f503df",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0065/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:siku-quanshu-ia-zju:p0065",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0066/page.webp",
+        "image_sha256": "2760eb8396027e5d6da90cceb1e37456eff3e395a667bbb5ce6625ebff144892",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0066",
+        "raw_text_sha256": "50c130167a47b2ba6fafadc8a95306db1c4bd13296cb18b81c62c68ba10a03b3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0066/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:siku-quanshu-ia-zju:p0066",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0067/page.webp",
+        "image_sha256": "df3e24328e04a37effe5b02b6761f9402ee52f968b8eeb31712cb1701fd06e82",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0067",
+        "raw_text_sha256": "a4197878b4a7c0250dcc86e7795053588699bda7b33e76d951c7a67d798e62b5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0067/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:siku-quanshu-ia-zju:p0067",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0068/page.webp",
+        "image_sha256": "3cb3e7c7f3e9ba507e7c3b9d7b87146eb3edd86ddd2bd59b41cf036e6aa8d1ac",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0068",
+        "raw_text_sha256": "0115c48e991c8de44d81220736c88b1eab802549b1c8a8ba1aba2b9c434b2221",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0068/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-101:span:siku-quanshu-ia-zju:p0068",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《袁盎晁錯列傳》評論：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "评论",
+    "title_traditional": "評論"
+  },
+  "chapter_id": "shiji-juan-101:chapter:003",
+  "chapter_sha256": "7e9b9b7f4c006c2c591200a1c1f7dd6236458047d7e9a9b80512659100899552",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-e7405699698d0488028e",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0032",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0033",
+        "shiji-juan-101:span:baina-ia-mirror:p0032",
+        "shiji-juan-101:span:baina-ia-mirror:p0033",
+        "volume-input-101-fb459f5d592b251a"
+      ],
+      "summary": "依据冻结《史记》卷101实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-person-64809253ca9ab62b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "諸侯",
+      "source_ref_count": 523,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0015",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0016",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0030",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0031",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0032"
+      ],
+      "summary": "依据冻结《史记》卷32实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-101:entity:0001",
+      "mention_count": 9,
+      "mention_ids": [
+        "shiji-juan-101:sentence:0001:mention:001",
+        "shiji-juan-101:sentence:0011:mention:007",
+        "shiji-juan-101:sentence:0014:mention:001",
+        "shiji-juan-101:sentence:0014:mention:002",
+        "shiji-juan-101:sentence:0014:mention:003",
+        "shiji-juan-101:sentence:0020:mention:004",
+        "shiji-juan-101:sentence:0020:mention:005",
+        "shiji-juan-101:sentence:0020:mention:006",
+        "shiji-juan-101:sentence:0022:mention:002"
+      ],
+      "sentence_id": "shiji-juan-101:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0014",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0026",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0030",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0031",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0032",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0033"
+      ],
+      "source_span_ids": [
+        "shiji-juan-101:span:baina-ia-mirror:p0014",
+        "shiji-juan-101:span:baina-ia-mirror:p0022",
+        "shiji-juan-101:span:baina-ia-mirror:p0023",
+        "shiji-juan-101:span:baina-ia-mirror:p0025",
+        "shiji-juan-101:span:baina-ia-mirror:p0026",
+        "shiji-juan-101:span:baina-ia-mirror:p0029",
+        "shiji-juan-101:span:baina-ia-mirror:p0030",
+        "shiji-juan-101:span:baina-ia-mirror:p0031",
+        "shiji-juan-101:span:baina-ia-mirror:p0032",
+        "shiji-juan-101:span:baina-ia-mirror:p0033"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-101:entity:0005",
+      "mention_count": 8,
+      "mention_ids": [
+        "shiji-juan-101:sentence:0004:mention:001",
+        "shiji-juan-101:sentence:0017:mention:005",
+        "shiji-juan-101:sentence:0019:mention:003",
+        "shiji-juan-101:sentence:0020:mention:002",
+        "shiji-juan-101:sentence:0020:mention:003",
+        "shiji-juan-101:sentence:0020:mention:007",
+        "shiji-juan-101:sentence:0020:mention:008",
+        "shiji-juan-101:sentence:0022:mention:003"
+      ],
+      "sentence_id": "shiji-juan-101:sentence:0004",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0015",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0016",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0029",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0030",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0031",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0032",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0033"
+      ],
+      "source_span_ids": [
+        "shiji-juan-101:span:baina-ia-mirror:p0015",
+        "shiji-juan-101:span:baina-ia-mirror:p0016",
+        "shiji-juan-101:span:baina-ia-mirror:p0027",
+        "shiji-juan-101:span:baina-ia-mirror:p0028",
+        "shiji-juan-101:span:baina-ia-mirror:p0029",
+        "shiji-juan-101:span:baina-ia-mirror:p0030",
+        "shiji-juan-101:span:baina-ia-mirror:p0031",
+        "shiji-juan-101:span:baina-ia-mirror:p0032",
+        "shiji-juan-101:span:baina-ia-mirror:p0033"
+      ],
+      "status": "candidate",
+      "surface": "諸侯",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-101:entity:0019",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-101:sentence:0022:mention:001"
+      ],
+      "sentence_id": "shiji-juan-101:sentence:0022",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0032",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0033"
+      ],
+      "source_span_ids": [
+        "shiji-juan-101:span:baina-ia-mirror:p0032",
+        "shiji-juan-101:span:baina-ia-mirror:p0033"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "2e68885998aea668cdf07af3284162f856899b681cbdf1e03fdd532ffd814cff",
+    "volume_runtime_sha256": "c2489c71afb748f90652e59e1d4a0d6028bfcd878f36890ef5d56cc818f1b9f8"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-101:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "袁盎者，楚人也，字丝。父故为群盗，徙处安陵。高后…",
+          "preview_traditional": "袁盎者，楚人也，字絲。父故為群盜，徙處安陵。高后…",
+          "title_simplified": "袁盎",
+          "title_traditional": "袁盎"
+        },
+        {
+          "chapter_id": "shiji-juan-101:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "鼌错者，颍川人也。",
+          "preview_traditional": "鼂錯者，潁川人也。",
+          "title_simplified": "鼌错",
+          "title_traditional": "鼂錯"
+        },
+        {
+          "chapter_id": "shiji-juan-101:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "太史公曰：袁盎虽不好学，亦善傅会，仁心为质，引义…",
+            "preview_traditional": "太史公曰：袁盎雖不好學，亦善傅會，仁心為質，引義…",
+            "sentence_ids": [
+              "shiji-juan-101:sentence:0022"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "袁丝公直，亦多附会。揽辔见重，却席翳赖。朝错建策…",
+          "preview_traditional": "袁絲公直，亦多附會。攬轡見重，卻席翳賴。朝錯建策…",
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "preview_simplified": "袁盎者，楚人也，字丝。父故为群盗，徙处安陵。高后…",
+      "preview_traditional": "袁盎者，楚人也，字絲。父故為群盜，徙處安陵。高后…",
+      "volume_title_simplified": "袁盎晁错列传",
+      "volume_title_traditional": "袁盎晁錯列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 101,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "袁盎晁错列传",
+    "title_traditional": "袁盎晁錯列傳",
+    "volume_id": "shiji-juan-101",
+    "work_type": "biography"
+  }
+}

@@ -1,0 +1,1086 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-020-c005",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-020-c005:section:paratext-overview",
+          "preview_simplified": "孝武之代，天下多虞。",
+          "preview_traditional": "孝武之代，天下多虞。",
+          "sentence_ids": [
+            "shiji-juan-020-c005-s001",
+            "shiji-juan-020-c005-s002",
+            "shiji-juan-020-c005-s003",
+            "shiji-juan-020-c005-s004",
+            "shiji-juan-020-c005-s005",
+            "shiji-juan-020-c005-s006",
+            "shiji-juan-020-c005-s007",
+            "shiji-juan-020-c005-s008"
+          ],
+          "source_span_ids": [
+            "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095",
+            "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+          ],
+          "synthetic": true,
+          "title_simplified": "页封及篇题（未细分）",
+          "title_traditional": "页封及篇题（未细分）"
+        }
+      ],
+      "preview_simplified": "孝武之代，天下多虞。",
+      "preview_traditional": "孝武之代，天下多虞。",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-020.json",
+        "sha256": "171bbb53f258f01711e57d9266cfa9f951fc707011a03dfaa72359fcd30d3810"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-07dc138962cb11fafd29",
+        "keyword-person-32beb9b8fcc11164a16c",
+        "keyword-person-4f181c46fc6ab83ab11c",
+        "keyword-person-a5abd86e6d93fafb67b6",
+        "keyword-person-b7ad6da4cd46e3707041",
+        "keyword-person-d1b038024994479227fa",
+        "keyword-person-ef4b56bfef26b2f07b7a",
+        "keyword-person-faa3059882e583177e51",
+        "keyword-place-b282ccfa8c7cc897a04f"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-043b920a6d4afef5d77746ff",
+        "mention-3329188680149fc13af46683",
+        "mention-537bdfeb379a931e220cb282",
+        "mention-807ec222a05e0b99e086835c",
+        "mention-8601dbb78b209ef26364440c",
+        "mention-8e3c3d3d43da89c3c02964e5",
+        "mention-9a0aa1e6aa506b9644ef95be",
+        "mention-c58392c1dc7e6bd5a73694fc",
+        "mention-fa3eb17178a93fc06b68e260"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [
+        "shiji-juan-020-c005-s001",
+        "shiji-juan-020-c005-s002",
+        "shiji-juan-020-c005-s003",
+        "shiji-juan-020-c005-s004",
+        "shiji-juan-020-c005-s005",
+        "shiji-juan-020-c005-s006",
+        "shiji-juan-020-c005-s007",
+        "shiji-juan-020-c005-s008"
+      ],
+      "sentences": [
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-020-person-0471936e2c85",
+              "mention_id": "shiji-juan-020-c005-s001-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "孝武"
+            }
+          ],
+          "raw_ocr": "相史為太子妃太子立為帝為皇后\n故侯千二百户初元以來方盛貴用事游\n官求官於京師者多得其力未聞其有知\n略廣宣於國家也\n隱述具曰\n孝武之代天下多虞南討閩越北擊單子\n長平瀚旋冠軍前術陽街壁臨蔡破禺\n博陸上平津巨儒金章且佩紫綬行\n昭帝已後勳寵不殊惜哉絕筆褚氏補諸\n建元以來侯者年表第入\n史記二十\n侯者年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-020-c005-s001",
+          "simplified": "孝武之代，天下多虞。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+          ],
+          "traditional": "孝武之代，天下多虞。",
+          "translation": "孝武帝时代，天下多有忧患。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 4,
+              "entity_id": "shiji-juan-020-place-e2cf87eef24f",
+              "mention_id": "shiji-juan-020-c005-s002-m001",
+              "start": 2,
+              "status": "candidate",
+              "surface": "閩越"
+            },
+            {
+              "end": 9,
+              "entity_id": "shiji-juan-020-person-8008ef226e23",
+              "mention_id": "shiji-juan-020-c005-s002-m002",
+              "start": 7,
+              "status": "candidate",
+              "surface": "單于"
+            }
+          ],
+          "raw_ocr": "相史為太子妃太子立為帝為皇后\n故侯千二百户初元以來方盛貴用事游\n官求官於京師者多得其力未聞其有知\n略廣宣於國家也\n隱述具曰\n孝武之代天下多虞南討閩越北擊單子\n長平瀚旋冠軍前術陽街壁臨蔡破禺\n博陸上平津巨儒金章且佩紫綬行\n昭帝已後勳寵不殊惜哉絕筆褚氏補諸\n建元以來侯者年表第入\n史記二十\n侯者年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-020-c005-s002",
+          "simplified": "南讨闽越，北击单于。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+          ],
+          "traditional": "南討閩越，北擊單于。",
+          "translation": "朝廷向南征讨闽越，向北攻击匈奴单于。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-020-person-d9dd164665a9",
+              "mention_id": "shiji-juan-020-c005-s003-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "長平"
+            },
+            {
+              "end": 7,
+              "entity_id": "shiji-juan-020-person-9cc1cc1e7844",
+              "mention_id": "shiji-juan-020-c005-s003-m002",
+              "start": 5,
+              "status": "candidate",
+              "surface": "冠軍"
+            }
+          ],
+          "raw_ocr": "相史為太子妃太子立為帝為皇后\n故侯千二百户初元以來方盛貴用事游\n官求官於京師者多得其力未聞其有知\n略廣宣於國家也\n隱述具曰\n孝武之代天下多虞南討閩越北擊單子\n長平瀚旋冠軍前術陽街壁臨蔡破禺\n博陸上平津巨儒金章且佩紫綬行\n昭帝已後勳寵不殊惜哉絕筆褚氏補諸\n建元以來侯者年表第入\n史記二十\n侯者年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-020-c005-s003",
+          "simplified": "长平鞠旅，冠军前驱。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+          ],
+          "traditional": "長平鞠旅，冠軍前驅。",
+          "translation": "长平侯统率军队，冠军侯担当前锋。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-020-person-ba78c8726aac",
+              "mention_id": "shiji-juan-020-c005-s004-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "術陽"
+            },
+            {
+              "end": 7,
+              "entity_id": "shiji-juan-020-person-e268cb30e6bc",
+              "mention_id": "shiji-juan-020-c005-s004-m002",
+              "start": 5,
+              "status": "candidate",
+              "surface": "臨蔡"
+            }
+          ],
+          "raw_ocr": "相史為太子妃太子立為帝為皇后\n故侯千二百户初元以來方盛貴用事游\n官求官於京師者多得其力未聞其有知\n略廣宣於國家也\n隱述具曰\n孝武之代天下多虞南討閩越北擊單子\n長平瀚旋冠軍前術陽街壁臨蔡破禺\n博陸上平津巨儒金章且佩紫綬行\n昭帝已後勳寵不殊惜哉絕筆褚氏補諸\n建元以來侯者年表第入\n史記二十\n侯者年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-020-c005-s004",
+          "simplified": "术阳衔璧，临蔡破禺。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+          ],
+          "traditional": "術陽銜璧，臨蔡破禺。",
+          "translation": "术阳侯使敌方奉璧请降，临蔡侯攻破番禺。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-020-person-8163149fa0c9",
+              "mention_id": "shiji-juan-020-c005-s005-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "博陸"
+            },
+            {
+              "end": 7,
+              "entity_id": "shiji-juan-020-person-9624a1afd37a",
+              "mention_id": "shiji-juan-020-c005-s005-m002",
+              "start": 5,
+              "status": "candidate",
+              "surface": "平津"
+            }
+          ],
+          "raw_ocr": "為太子妃太子立為帝女為皇后故侯千二百戸\n初元以来方盛貴用事游官求官於京師者多得\n其力未聞其有知累廣宣於國家也\n索隱述贊曰孝武之代天下多虞南討潤越北擊單\n于長平鞠旅冠軍前術陽銜璧臨蔡破博陸上\n已後勳寵不殊惜我絕筆氏補諸\n强\n30\n四\n史記\n三六\n次起四事全",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-020-c005-s005",
+          "simplified": "博陆上宰，平津巨儒。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+          ],
+          "traditional": "博陸上宰，平津巨儒。",
+          "translation": "博陆侯位居上宰，平津侯是大儒。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "為太子妃太子立為帝女為皇后故侯千二百戸\n初元以来方盛貴用事游官求官於京師者多得\n其力未聞其有知累廣宣於國家也\n索隱述贊曰孝武之代天下多虞南討潤越北擊單\n于長平鞠旅冠軍前術陽銜璧臨蔡破博陸上\n已後勳寵不殊惜我絕筆氏補諸\n强\n30\n四\n史記\n三六\n次起四事全",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-020-c005-s006",
+          "simplified": "金章且佩，紫绶行纡。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+          ],
+          "traditional": "金章且佩，紫綬行紆。",
+          "translation": "他们佩带金印，身系紫色印绶。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "為太子妃太子立為帝女為皇后故侯千二百戸\n初元以来方盛貴用事游官求官於京師者多得\n其力未聞其有知累廣宣於國家也\n索隱述贊曰孝武之代天下多虞南討潤越北擊單\n于長平鞠旅冠軍前術陽銜璧臨蔡破博陸上\n已後勳寵不殊惜我絕筆氏補諸\n强\n30\n四\n史記\n三六\n次起四事全",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-020-c005-s007",
+          "simplified": "昭帝已后，勋宠不殊。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+          ],
+          "traditional": "昭帝已後，勳寵不殊。",
+          "translation": "昭帝以后，功勋与恩宠仍无不同。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "為太子妃太子立為帝女為皇后故侯千二百戸\n初元以来方盛貴用事游官求官於京師者多得\n其力未聞其有知累廣宣於國家也\n索隱述贊曰孝武之代天下多虞南討潤越北擊單\n于長平鞠旅冠軍前術陽銜璧臨蔡破博陸上\n已後勳寵不殊惜我絕筆氏補諸\n强\n30\n四\n史記\n三六\n次起四事全",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-020-c005-s008",
+          "simplified": "惜哉绝笔，褚氏补诸。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+          ],
+          "traditional": "惜哉絕筆，褚氏補諸。",
+          "translation": "可惜太史公在此绝笔，后来由褚先生补写这些内容。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "孝武之代，天下多虞。",
+        "preview_traditional": "孝武之代，天下多虞。",
+        "section_id": "shiji-juan-020-c005:section:paratext-overview",
+        "section_type": "页封及篇题（未细分）",
+        "sentence_ids": [
+          "shiji-juan-020-c005-s001",
+          "shiji-juan-020-c005-s002",
+          "shiji-juan-020-c005-s003",
+          "shiji-juan-020-c005-s004",
+          "shiji-juan-020-c005-s005",
+          "shiji-juan-020-c005-s006",
+          "shiji-juan-020-c005-s007",
+          "shiji-juan-020-c005-s008"
+        ],
+        "source_span_ids": [
+          "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095",
+          "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+        ],
+        "synthetic": true,
+        "title_simplified": "页封及篇题（未细分）",
+        "title_traditional": "页封及篇题（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-020-person-0471936e2c85",
+            "mention_id": "shiji-juan-020-c005-s001-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "孝武"
+          }
+        ],
+        "raw_ocr": "相史為太子妃太子立為帝為皇后\n故侯千二百户初元以來方盛貴用事游\n官求官於京師者多得其力未聞其有知\n略廣宣於國家也\n隱述具曰\n孝武之代天下多虞南討閩越北擊單子\n長平瀚旋冠軍前術陽街壁臨蔡破禺\n博陸上平津巨儒金章且佩紫綬行\n昭帝已後勳寵不殊惜哉絕筆褚氏補諸\n建元以來侯者年表第入\n史記二十\n侯者年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-020-c005-s001",
+        "simplified": "孝武之代，天下多虞。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+        ],
+        "traditional": "孝武之代，天下多虞。",
+        "translation": "孝武帝时代，天下多有忧患。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-020-place-e2cf87eef24f",
+            "mention_id": "shiji-juan-020-c005-s002-m001",
+            "start": 2,
+            "status": "candidate",
+            "surface": "閩越"
+          },
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-020-person-8008ef226e23",
+            "mention_id": "shiji-juan-020-c005-s002-m002",
+            "start": 7,
+            "status": "candidate",
+            "surface": "單于"
+          }
+        ],
+        "raw_ocr": "相史為太子妃太子立為帝為皇后\n故侯千二百户初元以來方盛貴用事游\n官求官於京師者多得其力未聞其有知\n略廣宣於國家也\n隱述具曰\n孝武之代天下多虞南討閩越北擊單子\n長平瀚旋冠軍前術陽街壁臨蔡破禺\n博陸上平津巨儒金章且佩紫綬行\n昭帝已後勳寵不殊惜哉絕筆褚氏補諸\n建元以來侯者年表第入\n史記二十\n侯者年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-020-c005-s002",
+        "simplified": "南讨闽越，北击单于。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+        ],
+        "traditional": "南討閩越，北擊單于。",
+        "translation": "朝廷向南征讨闽越，向北攻击匈奴单于。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-020-person-d9dd164665a9",
+            "mention_id": "shiji-juan-020-c005-s003-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "長平"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-020-person-9cc1cc1e7844",
+            "mention_id": "shiji-juan-020-c005-s003-m002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "冠軍"
+          }
+        ],
+        "raw_ocr": "相史為太子妃太子立為帝為皇后\n故侯千二百户初元以來方盛貴用事游\n官求官於京師者多得其力未聞其有知\n略廣宣於國家也\n隱述具曰\n孝武之代天下多虞南討閩越北擊單子\n長平瀚旋冠軍前術陽街壁臨蔡破禺\n博陸上平津巨儒金章且佩紫綬行\n昭帝已後勳寵不殊惜哉絕筆褚氏補諸\n建元以來侯者年表第入\n史記二十\n侯者年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-020-c005-s003",
+        "simplified": "长平鞠旅，冠军前驱。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+        ],
+        "traditional": "長平鞠旅，冠軍前驅。",
+        "translation": "长平侯统率军队，冠军侯担当前锋。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-020-person-ba78c8726aac",
+            "mention_id": "shiji-juan-020-c005-s004-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "術陽"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-020-person-e268cb30e6bc",
+            "mention_id": "shiji-juan-020-c005-s004-m002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "臨蔡"
+          }
+        ],
+        "raw_ocr": "相史為太子妃太子立為帝為皇后\n故侯千二百户初元以來方盛貴用事游\n官求官於京師者多得其力未聞其有知\n略廣宣於國家也\n隱述具曰\n孝武之代天下多虞南討閩越北擊單子\n長平瀚旋冠軍前術陽街壁臨蔡破禺\n博陸上平津巨儒金章且佩紫綬行\n昭帝已後勳寵不殊惜哉絕筆褚氏補諸\n建元以來侯者年表第入\n史記二十\n侯者年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-020-c005-s004",
+        "simplified": "术阳衔璧，临蔡破禺。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+        ],
+        "traditional": "術陽銜璧，臨蔡破禺。",
+        "translation": "术阳侯使敌方奉璧请降，临蔡侯攻破番禺。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-020-person-8163149fa0c9",
+            "mention_id": "shiji-juan-020-c005-s005-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "博陸"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-020-person-9624a1afd37a",
+            "mention_id": "shiji-juan-020-c005-s005-m002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "平津"
+          }
+        ],
+        "raw_ocr": "為太子妃太子立為帝女為皇后故侯千二百戸\n初元以来方盛貴用事游官求官於京師者多得\n其力未聞其有知累廣宣於國家也\n索隱述贊曰孝武之代天下多虞南討潤越北擊單\n于長平鞠旅冠軍前術陽銜璧臨蔡破博陸上\n已後勳寵不殊惜我絕筆氏補諸\n强\n30\n四\n史記\n三六\n次起四事全",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-020-c005-s005",
+        "simplified": "博陆上宰，平津巨儒。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+        ],
+        "traditional": "博陸上宰，平津巨儒。",
+        "translation": "博陆侯位居上宰，平津侯是大儒。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "為太子妃太子立為帝女為皇后故侯千二百戸\n初元以来方盛貴用事游官求官於京師者多得\n其力未聞其有知累廣宣於國家也\n索隱述贊曰孝武之代天下多虞南討潤越北擊單\n于長平鞠旅冠軍前術陽銜璧臨蔡破博陸上\n已後勳寵不殊惜我絕筆氏補諸\n强\n30\n四\n史記\n三六\n次起四事全",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-020-c005-s006",
+        "simplified": "金章且佩，紫绶行纡。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+        ],
+        "traditional": "金章且佩，紫綬行紆。",
+        "translation": "他们佩带金印，身系紫色印绶。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "為太子妃太子立為帝女為皇后故侯千二百戸\n初元以来方盛貴用事游官求官於京師者多得\n其力未聞其有知累廣宣於國家也\n索隱述贊曰孝武之代天下多虞南討潤越北擊單\n于長平鞠旅冠軍前術陽銜璧臨蔡破博陸上\n已後勳寵不殊惜我絕筆氏補諸\n强\n30\n四\n史記\n三六\n次起四事全",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-020-c005-s007",
+        "simplified": "昭帝已后，勋宠不殊。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+        ],
+        "traditional": "昭帝已後，勳寵不殊。",
+        "translation": "昭帝以后，功勋与恩宠仍无不同。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "為太子妃太子立為帝女為皇后故侯千二百戸\n初元以来方盛貴用事游官求官於京師者多得\n其力未聞其有知累廣宣於國家也\n索隱述贊曰孝武之代天下多虞南討潤越北擊單\n于長平鞠旅冠軍前術陽銜璧臨蔡破博陸上\n已後勳寵不殊惜我絕筆氏補諸\n强\n30\n四\n史記\n三六\n次起四事全",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-020-c005-s008",
+        "simplified": "惜哉绝笔，褚氏补诸。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+        ],
+        "traditional": "惜哉絕筆，褚氏補諸。",
+        "translation": "可惜太史公在此绝笔，后来由褚先生补写这些内容。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0095/page.webp",
+        "image_sha256": "fda8f4370f5d482238b8dc0d348a71602781746f01585c709dc7ff3ce3acfd77",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0095",
+        "raw_text_sha256": "763a12f116969ea3df7aa74f7b322deeb87f3c5e0e0e8bd110b4e2705564f652",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0095/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/53c38dfe0f52/page-0133/page.webp",
+        "image_sha256": "dc567056bda50accd2c22f721144e8bddf0193e4e66cbf93f3346a34a8b7670b",
+        "page_id": "shiji--siku-quanshu-ia-zju--53c38dfe0f52--p0133",
+        "raw_text_sha256": "185e266e6a2c03874fb73d4955d1735e5f04a582edf6421602a6c1ebceda5920",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/53c38dfe0f52/page-0133/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "韵语概括武帝南北征伐、卫霍功勋及褚先生续补。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-020-c005",
+  "chapter_sha256": "e6d943706288595845cb8a611fd042e9f14303ac256647ecb2e23d02223961f8",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-07dc138962cb11fafd29",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "平津",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133",
+        "shiji-juan-022-baina-ia-mirror-f1d4685f19a3--p0185",
+        "volume-input-020-7f080036db93e70a",
+        "volume-input-022-15735010d9b20274"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-32beb9b8fcc11164a16c",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "術陽",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095",
+        "volume-input-020-7f080036db93e70a"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-4f181c46fc6ab83ab11c",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "博陸",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133",
+        "volume-input-020-7f080036db93e70a"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a5abd86e6d93fafb67b6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "臨蔡",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095",
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0139",
+        "volume-input-020-7f080036db93e70a"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-b7ad6da4cd46e3707041",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孝武",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0072",
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095",
+        "volume-input-020-7f080036db93e70a",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-d1b038024994479227fa",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "長平",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095",
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0135",
+        "volume-input-020-7f080036db93e70a"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-ef4b56bfef26b2f07b7a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "冠軍",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095",
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0135",
+        "volume-input-020-7f080036db93e70a"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-faa3059882e583177e51",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "單于",
+      "source_ref_count": 221,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--3719efec2d54--p0011",
+        "shiji--baina-ia-mirror--3719efec2d54--p0012",
+        "shiji--baina-ia-mirror--3719efec2d54--p0013"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-b282ccfa8c7cc897a04f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "閩越",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0042",
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095",
+        "volume-input-020-7f080036db93e70a",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-020-person-0471936e2c85",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-020-c005-s001",
+      "source_refs": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+      ],
+      "status": "candidate",
+      "surface": "孝武",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-020-place-e2cf87eef24f",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-020-c005-s002",
+      "source_refs": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+      ],
+      "status": "candidate",
+      "surface": "閩越",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-020-person-8008ef226e23",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-020-c005-s002",
+      "source_refs": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+      ],
+      "status": "candidate",
+      "surface": "單于",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-020-person-d9dd164665a9",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-020-c005-s003",
+      "source_refs": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+      ],
+      "status": "candidate",
+      "surface": "長平",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-020-person-9cc1cc1e7844",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-020-c005-s003",
+      "source_refs": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+      ],
+      "status": "candidate",
+      "surface": "冠軍",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-020-person-ba78c8726aac",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-020-c005-s004",
+      "source_refs": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+      ],
+      "status": "candidate",
+      "surface": "術陽",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-020-person-e268cb30e6bc",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-020-c005-s004",
+      "source_refs": [
+        "shiji-juan-020-baina-ia-mirror-f1d4685f19a3--p0095"
+      ],
+      "status": "candidate",
+      "surface": "臨蔡",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-020-person-8163149fa0c9",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-020-c005-s005",
+      "source_refs": [
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+      ],
+      "status": "candidate",
+      "surface": "博陸",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-020-person-9624a1afd37a",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-020-c005-s005",
+      "source_refs": [
+        "shiji-juan-020-siku-quanshu-ia-zju-53c38dfe0f52--p0133"
+      ],
+      "status": "candidate",
+      "surface": "平津",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "ea4a69a8a5d1707a52d4e26616f26d7639063d5846c66b9b92c83b29a7430b6b",
+    "volume_runtime_sha256": "b4c0710488f3559c4f2a3d5feecb8e54d85ea750bbfa58fd314126de8f85adc8"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-020-c001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：匈奴绝和亲，攻当路塞；闽越擅伐，东瓯请…",
+          "preview_traditional": "太史公曰：匈奴絕和親，攻當路塞；閩越擅伐，東甌請…",
+          "title_simplified": "建元以来侯者年表序",
+          "title_traditional": "建元以來侯者年表序"
+        },
+        {
+          "chapter_id": "shiji-juan-020-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "国名：翕。；侯功：匈奴相降，侯。元朔二年，属车骑…",
+          "preview_traditional": "國名：翕。；侯功：匈奴相降，侯。元朔二年，屬車騎…",
+          "title_simplified": "太史公本表与孝武封国名",
+          "title_traditional": "太史公本表與孝武封國名"
+        },
+        {
+          "chapter_id": "shiji-juan-020-c003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "后进好事儒者褚先生曰：太史公记事尽于孝武之事，故…",
+            "preview_traditional": "後進好事儒者褚先生曰：太史公記事盡於孝武之事，故…",
+            "sentence_ids": [
+              "shiji-juan-020-c003-s001",
+              "shiji-juan-020-c003-s002",
+              "shiji-juan-020-c003-s003",
+              "shiji-juan-020-c003-s004",
+              "shiji-juan-020-c003-s005",
+              "shiji-juan-020-c003-s006",
+              "shiji-juan-020-c003-s007",
+              "shiji-juan-020-c003-s008"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "后进好事儒者褚先生曰：太史公记事尽于孝武之事，故…",
+          "preview_traditional": "後進好事儒者褚先生曰：太史公記事盡於孝武之事，故…",
+          "title_simplified": "褚先生补述",
+          "title_traditional": "褚先生補述"
+        },
+        {
+          "chapter_id": "shiji-juan-020-c004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "封国名：博陆；侯功及世次：霍光，家在平阳。以兄骠…",
+          "preview_traditional": "封國名：博陸；侯功及世次：霍光，家在平陽。以兄驃…",
+          "title_simplified": "孝昭孝宣补表",
+          "title_traditional": "孝昭孝宣補表"
+        },
+        {
+          "chapter_id": "shiji-juan-020-c005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孝武之代，天下多虞。",
+          "preview_traditional": "孝武之代，天下多虞。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-020-c006",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "建元以来侯者年表长平。臣召南按：《汉表》列长平、…",
+            "preview_traditional": "建元以來侯者年表長平。臣召南按：《漢表》列長平、…",
+            "sentence_ids": [
+              "shiji-juan-020-c006-n001",
+              "shiji-juan-020-c006-n002",
+              "shiji-juan-020-c006-n003",
+              "shiji-juan-020-c006-n004",
+              "shiji-juan-020-c006-n005",
+              "shiji-juan-020-c006-n006",
+              "shiji-juan-020-c006-n007",
+              "shiji-juan-020-c006-n008",
+              "shiji-juan-020-c006-n009",
+              "shiji-juan-020-c006-n010",
+              "shiji-juan-020-c006-n011",
+              "shiji-juan-020-c006-n012",
+              "shiji-juan-020-c006-n013",
+              "shiji-juan-020-c006-n014",
+              "shiji-juan-020-c006-n015",
+              "shiji-juan-020-c006-n016",
+              "shiji-juan-020-c006-n017",
+              "shiji-juan-020-c006-n018",
+              "shiji-juan-020-c006-n019",
+              "shiji-juan-020-c006-n020",
+              "shiji-juan-020-c006-n021",
+              "shiji-juan-020-c006-n022",
+              "shiji-juan-020-c006-n023"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "建元以来侯者年表长平。臣召南按：《汉表》列长平、…",
+          "preview_traditional": "建元以來侯者年表長平。臣召南按：《漢表》列長平、…",
+          "title_simplified": "四库本卷二十考证",
+          "title_traditional": "四庫本卷二十考證"
+        }
+      ],
+      "preview_simplified": "太史公曰：匈奴绝和亲，攻当路塞；闽越擅伐，东瓯请…",
+      "preview_traditional": "太史公曰：匈奴絕和親，攻當路塞；閩越擅伐，東甌請…",
+      "volume_title_simplified": "建元以来侯者年表第八",
+      "volume_title_traditional": "建元以來侯者年表第八"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 20,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "建元以来侯者年表第八",
+    "title_traditional": "建元以來侯者年表第八",
+    "volume_id": "shiji-juan-020",
+    "work_type": "table"
+  }
+}

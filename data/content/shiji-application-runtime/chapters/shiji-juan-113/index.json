@@ -1,0 +1,39 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-113:chapter:001",
+      "chapter_sha256": "d96c9b780a70e5425e9077270bf05eb5ecf6c1a732c9ee5209664ed23513138f",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "焉。太史公曰：尉佗之王，本由任嚣。遭汉初定，列为…",
+        "preview_traditional": "焉。太史公曰：尉佗之王，本由任囂。遭漢初定，列為…",
+        "sentence_ids": [
+          "shiji-juan-113:sentence:0014"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "南越王尉佗者，真定人也，姓赵氏。",
+      "preview_traditional": "南越王尉佗者，真定人也，姓趙氏。",
+      "runtime_path": "chapters/shiji-juan-113/shiji-juan-113%3Achapter%3A001.json",
+      "title_simplified": "南越列传",
+      "title_traditional": "南越列傳"
+    }
+  ],
+  "index_sha256": "6994de63f4357bc16819e3f6d19f4b872d9b8143a01503f7732c76c4fc912aa9",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "fd77a4acc1d278ee4e4f0f7a6c1fa7529782cc4ee2aca131b469bd38523a5fab"
+  },
+  "volume_id": "shiji-juan-113"
+}

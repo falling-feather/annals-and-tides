@@ -1,0 +1,43 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-090:chapter:001",
+      "chapter_sha256": "f0c776ef5b04d771f7075c0845b3f1ec4a36889e72993e3295273e74f692a58c",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "正义旧。",
+        "preview_traditional": "正義旧。",
+        "sentence_ids": [
+          "shiji-juan-090:sentence:0017",
+          "shiji-juan-090:sentence:0035",
+          "shiji-juan-090:sentence:0048",
+          "shiji-juan-090:sentence:0064",
+          "shiji-juan-090:sentence:0097"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "魏豹者，故魏诸公子也。",
+      "preview_traditional": "魏豹者，故魏諸公子也。",
+      "runtime_path": "chapters/shiji-juan-090/shiji-juan-090%3Achapter%3A001.json",
+      "title_simplified": "魏豹彭越列传第三十",
+      "title_traditional": "魏豹彭越列傳第三十"
+    }
+  ],
+  "index_sha256": "c97ce27599306091af86cf2170898ce9d1951f8e65d231dbfb9476e25e42e573",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "9cc70a3cde6f909bd65fae93aada2b5289f604ab5be086515f14b1f339a90c83"
+  },
+  "volume_id": "shiji-juan-090"
+}

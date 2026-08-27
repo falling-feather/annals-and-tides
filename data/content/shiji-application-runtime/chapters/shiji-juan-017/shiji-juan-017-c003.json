@@ -1,0 +1,937 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-017-c003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-017-c003:section:paratext-overview",
+          "preview_simplified": "汉有天下，爰鉴兴亡。",
+          "preview_traditional": "漢有天下，爰鑒興亡。",
+          "sentence_ids": [
+            "shiji-juan-017-c003-s001",
+            "shiji-juan-017-c003-s002",
+            "shiji-juan-017-c003-s003",
+            "shiji-juan-017-c003-s004",
+            "shiji-juan-017-c003-s005",
+            "shiji-juan-017-c003-s006",
+            "shiji-juan-017-c003-s007",
+            "shiji-juan-017-c003-s008"
+          ],
+          "source_span_ids": [
+            "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211",
+            "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+          ],
+          "synthetic": true,
+          "title_simplified": "页封及篇题（未细分）",
+          "title_traditional": "页封及篇题（未细分）"
+        }
+      ],
+      "preview_simplified": "汉有天下，爰鉴兴亡。",
+      "preview_traditional": "漢有天下，爰鑒興亡。",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-017.json",
+        "sha256": "f4232f95d3d15884fd019fbbe4c2190e137d574552ca6aa996d0a7d351c0a952"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-224ee13ab3789073f8c2",
+        "keyword-person-4bcd22b33210a6f7f569",
+        "keyword-place-d6ae9f72cfcccf22aed7",
+        "person-pengyue"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-3200c98f6c2101bf0cc3b0db",
+        "mention-4ed11a8595243535d5ef8ade",
+        "mention-5df8fbf9f6d61fa92608ee07",
+        "mention-9dee40da80572b459eb28ff0"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [
+        "shiji-juan-017-c003-s001",
+        "shiji-juan-017-c003-s002",
+        "shiji-juan-017-c003-s003",
+        "shiji-juan-017-c003-s004",
+        "shiji-juan-017-c003-s005",
+        "shiji-juan-017-c003-s006",
+        "shiji-juan-017-c003-s007",
+        "shiji-juan-017-c003-s008"
+      ],
+      "sentences": [
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "爰金興云\n漢有天下\n始言河岳\n准陰就楚\n言峻寵章\n彭越封梁\n荆燕懿戚\n齊趙棣棠\n犬牙相制\n降及文景\n代有英王\n麟趾有光\n魯恭梁孝\n濟此城陽\n仁賢足紀\n忠烈斯彰\n漢典以來諸侯年表第五\n史記十七\n漢侠年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-017-c003-s001",
+          "simplified": "汉有天下，爰鉴兴亡。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+          ],
+          "traditional": "漢有天下，爰鑒興亡。",
+          "translation": "汉朝取得天下，于是考察历代兴亡。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "爰金興云\n漢有天下\n始言河岳\n准陰就楚\n言峻寵章\n彭越封梁\n荆燕懿戚\n齊趙棣棠\n犬牙相制\n降及文景\n代有英王\n麟趾有光\n魯恭梁孝\n濟此城陽\n仁賢足紀\n忠烈斯彰\n漢典以來諸侯年表第五\n史記十七\n漢侠年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-017-c003-s002",
+          "simplified": "始誓河岳，言峻宠章。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+          ],
+          "traditional": "始誓河岳，言峻寵章。",
+          "translation": "开国时向河岳盟誓，封爵恩宠和名号都十分隆重。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-017-place-197cac459cb9",
+              "mention_id": "shiji-juan-017-c003-s003-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "淮陰"
+            },
+            {
+              "end": 7,
+              "entity_id": "shiji-juan-017-person-a12cb9710145",
+              "mention_id": "shiji-juan-017-c003-s003-m002",
+              "start": 5,
+              "status": "candidate",
+              "surface": "彭越"
+            }
+          ],
+          "raw_ocr": "爰金興云\n漢有天下\n始言河岳\n准陰就楚\n言峻寵章\n彭越封梁\n荆燕懿戚\n齊趙棣棠\n犬牙相制\n降及文景\n代有英王\n麟趾有光\n魯恭梁孝\n濟此城陽\n仁賢足紀\n忠烈斯彰\n漢典以來諸侯年表第五\n史記十七\n漢侠年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-017-c003-s003",
+          "simplified": "淮阴就楚，彭越封梁。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+          ],
+          "traditional": "淮陰就楚，彭越封梁。",
+          "translation": "淮阴侯韩信后来受封楚王，彭越受封梁王。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "爰金興云\n漢有天下\n始言河岳\n准陰就楚\n言峻寵章\n彭越封梁\n荆燕懿戚\n齊趙棣棠\n犬牙相制\n降及文景\n代有英王\n麟趾有光\n魯恭梁孝\n濟此城陽\n仁賢足紀\n忠烈斯彰\n漢典以來諸侯年表第五\n史記十七\n漢侠年表",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-017-c003-s004",
+          "simplified": "荆燕懿戚，齐赵棣棠。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+          ],
+          "traditional": "荊燕懿戚，齊趙棣棠。",
+          "translation": "荆王、燕王属于皇室亲族，齐王、赵王也如同宗族枝干。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "卷+七\n索隱述贊曰漢有天下爰鑒興亡始誓河岳言峻寵\n章淮陰就楚彭越封梁荆燕懿戚齊趙棣棠犬牙相\n制麟趾有光降及文景代有英王魯恭\n梁孝濟北城陽仁賢足紀忠烈斯常\n常\n-\n史記卷十七",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-017-c003-s005",
+          "simplified": "犬牙相制，麟趾有光。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+          ],
+          "traditional": "犬牙相制，麟趾有光。",
+          "translation": "封国疆界犬牙交错、互相牵制，宗室子弟由此得到荣光。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "卷+七\n索隱述贊曰漢有天下爰鑒興亡始誓河岳言峻寵\n章淮陰就楚彭越封梁荆燕懿戚齊趙棣棠犬牙相\n制麟趾有光降及文景代有英王魯恭\n梁孝濟北城陽仁賢足紀忠烈斯常\n常\n-\n史記卷十七",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-017-c003-s006",
+          "simplified": "降及文景，代有英王。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+          ],
+          "traditional": "降及文景，代有英王。",
+          "translation": "延续到文帝、景帝时期，各代仍有杰出的诸侯王。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 5,
+              "entity_id": "shiji-juan-017-person-f1178b0bdd47",
+              "mention_id": "shiji-juan-017-c003-s007-m001",
+              "start": 3,
+              "status": "candidate",
+              "surface": "梁孝"
+            },
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-017-person-f070ba9ddee5",
+              "mention_id": "shiji-juan-017-c003-s007-m002",
+              "start": 0,
+              "status": "candidate",
+              "surface": "魯恭"
+            }
+          ],
+          "raw_ocr": "卷+七\n索隱述贊曰漢有天下爰鑒興亡始誓河岳言峻寵\n章淮陰就楚彭越封梁荆燕懿戚齊趙棣棠犬牙相\n制麟趾有光降及文景代有英王魯恭\n梁孝濟北城陽仁賢足紀忠烈斯常\n常\n-\n史記卷十七",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-017-c003-s007",
+          "simplified": "鲁恭、梁孝，济北、城阳。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+          ],
+          "traditional": "魯恭、梁孝，濟北、城陽。",
+          "translation": "鲁恭王、梁孝王，以及济北王、城阳王，都值得记述。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "卷+七\n索隱述贊曰漢有天下爰鑒興亡始誓河岳言峻寵\n章淮陰就楚彭越封梁荆燕懿戚齊趙棣棠犬牙相\n制麟趾有光降及文景代有英王魯恭\n梁孝濟北城陽仁賢足紀忠烈斯常\n常\n-\n史記卷十七",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-017-c003-s008",
+          "simplified": "仁贤足纪，忠烈斯彰。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+          ],
+          "traditional": "仁賢足紀，忠烈斯彰。",
+          "translation": "仁厚贤能者足以记录，忠贞显著者也在表中彰明。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "汉有天下，爰鉴兴亡。",
+        "preview_traditional": "漢有天下，爰鑒興亡。",
+        "section_id": "shiji-juan-017-c003:section:paratext-overview",
+        "section_type": "页封及篇题（未细分）",
+        "sentence_ids": [
+          "shiji-juan-017-c003-s001",
+          "shiji-juan-017-c003-s002",
+          "shiji-juan-017-c003-s003",
+          "shiji-juan-017-c003-s004",
+          "shiji-juan-017-c003-s005",
+          "shiji-juan-017-c003-s006",
+          "shiji-juan-017-c003-s007",
+          "shiji-juan-017-c003-s008"
+        ],
+        "source_span_ids": [
+          "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211",
+          "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+        ],
+        "synthetic": true,
+        "title_simplified": "页封及篇题（未细分）",
+        "title_traditional": "页封及篇题（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "爰金興云\n漢有天下\n始言河岳\n准陰就楚\n言峻寵章\n彭越封梁\n荆燕懿戚\n齊趙棣棠\n犬牙相制\n降及文景\n代有英王\n麟趾有光\n魯恭梁孝\n濟此城陽\n仁賢足紀\n忠烈斯彰\n漢典以來諸侯年表第五\n史記十七\n漢侠年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-017-c003-s001",
+        "simplified": "汉有天下，爰鉴兴亡。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+        ],
+        "traditional": "漢有天下，爰鑒興亡。",
+        "translation": "汉朝取得天下，于是考察历代兴亡。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "爰金興云\n漢有天下\n始言河岳\n准陰就楚\n言峻寵章\n彭越封梁\n荆燕懿戚\n齊趙棣棠\n犬牙相制\n降及文景\n代有英王\n麟趾有光\n魯恭梁孝\n濟此城陽\n仁賢足紀\n忠烈斯彰\n漢典以來諸侯年表第五\n史記十七\n漢侠年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-017-c003-s002",
+        "simplified": "始誓河岳，言峻宠章。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+        ],
+        "traditional": "始誓河岳，言峻寵章。",
+        "translation": "开国时向河岳盟誓，封爵恩宠和名号都十分隆重。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-017-place-197cac459cb9",
+            "mention_id": "shiji-juan-017-c003-s003-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "淮陰"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-017-person-a12cb9710145",
+            "mention_id": "shiji-juan-017-c003-s003-m002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "彭越"
+          }
+        ],
+        "raw_ocr": "爰金興云\n漢有天下\n始言河岳\n准陰就楚\n言峻寵章\n彭越封梁\n荆燕懿戚\n齊趙棣棠\n犬牙相制\n降及文景\n代有英王\n麟趾有光\n魯恭梁孝\n濟此城陽\n仁賢足紀\n忠烈斯彰\n漢典以來諸侯年表第五\n史記十七\n漢侠年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-017-c003-s003",
+        "simplified": "淮阴就楚，彭越封梁。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+        ],
+        "traditional": "淮陰就楚，彭越封梁。",
+        "translation": "淮阴侯韩信后来受封楚王，彭越受封梁王。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "爰金興云\n漢有天下\n始言河岳\n准陰就楚\n言峻寵章\n彭越封梁\n荆燕懿戚\n齊趙棣棠\n犬牙相制\n降及文景\n代有英王\n麟趾有光\n魯恭梁孝\n濟此城陽\n仁賢足紀\n忠烈斯彰\n漢典以來諸侯年表第五\n史記十七\n漢侠年表",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-017-c003-s004",
+        "simplified": "荆燕懿戚，齐赵棣棠。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+        ],
+        "traditional": "荊燕懿戚，齊趙棣棠。",
+        "translation": "荆王、燕王属于皇室亲族，齐王、赵王也如同宗族枝干。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "卷+七\n索隱述贊曰漢有天下爰鑒興亡始誓河岳言峻寵\n章淮陰就楚彭越封梁荆燕懿戚齊趙棣棠犬牙相\n制麟趾有光降及文景代有英王魯恭\n梁孝濟北城陽仁賢足紀忠烈斯常\n常\n-\n史記卷十七",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-017-c003-s005",
+        "simplified": "犬牙相制，麟趾有光。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+        ],
+        "traditional": "犬牙相制，麟趾有光。",
+        "translation": "封国疆界犬牙交错、互相牵制，宗室子弟由此得到荣光。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "卷+七\n索隱述贊曰漢有天下爰鑒興亡始誓河岳言峻寵\n章淮陰就楚彭越封梁荆燕懿戚齊趙棣棠犬牙相\n制麟趾有光降及文景代有英王魯恭\n梁孝濟北城陽仁賢足紀忠烈斯常\n常\n-\n史記卷十七",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-017-c003-s006",
+        "simplified": "降及文景，代有英王。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+        ],
+        "traditional": "降及文景，代有英王。",
+        "translation": "延续到文帝、景帝时期，各代仍有杰出的诸侯王。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-017-person-f1178b0bdd47",
+            "mention_id": "shiji-juan-017-c003-s007-m001",
+            "start": 3,
+            "status": "candidate",
+            "surface": "梁孝"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-017-person-f070ba9ddee5",
+            "mention_id": "shiji-juan-017-c003-s007-m002",
+            "start": 0,
+            "status": "candidate",
+            "surface": "魯恭"
+          }
+        ],
+        "raw_ocr": "卷+七\n索隱述贊曰漢有天下爰鑒興亡始誓河岳言峻寵\n章淮陰就楚彭越封梁荆燕懿戚齊趙棣棠犬牙相\n制麟趾有光降及文景代有英王魯恭\n梁孝濟北城陽仁賢足紀忠烈斯常\n常\n-\n史記卷十七",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-017-c003-s007",
+        "simplified": "鲁恭、梁孝，济北、城阳。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+        ],
+        "traditional": "魯恭、梁孝，濟北、城陽。",
+        "translation": "鲁恭王、梁孝王，以及济北王、城阳王，都值得记述。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "卷+七\n索隱述贊曰漢有天下爰鑒興亡始誓河岳言峻寵\n章淮陰就楚彭越封梁荆燕懿戚齊趙棣棠犬牙相\n制麟趾有光降及文景代有英王魯恭\n梁孝濟北城陽仁賢足紀忠烈斯常\n常\n-\n史記卷十七",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-017-c003-s008",
+        "simplified": "仁贤足纪，忠烈斯彰。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+        ],
+        "traditional": "仁賢足紀，忠烈斯彰。",
+        "translation": "仁厚贤能者足以记录，忠贞显著者也在表中彰明。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a36e67f85ea4/page-0211/page.webp",
+        "image_sha256": "d1e84647ea093efa8656f1889ad2664059b4f819c79edc98bcf74b736759ce9d",
+        "page_id": "shiji--baina-ia-mirror--a36e67f85ea4--p0211",
+        "raw_text_sha256": "2d1e6937f969b2cd45d51bfa6977b865fae0a20a88f93ebf2ea2df0d381796cf",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a36e67f85ea4/page-0211/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/5f8e9c35407f/page-0166/page.webp",
+        "image_sha256": "e839cf306d9bdac0e48cfac7489b53b573e786c6991f7483e0020f4ed80009b7",
+        "page_id": "shiji--siku-quanshu-ia-zju--5f8e9c35407f--p0166",
+        "raw_text_sha256": "5bb5fd39441a64a2c33b539ee1234c812736648ada6135f091216124e855e903",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/5f8e9c35407f/page-0166/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "韵语概括汉初封国及文景贤王。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-017-c003",
+  "chapter_sha256": "69f44dbf90429cd1f56da3b52457df6d8f2e5b5598dc6470962e6ef90543b117",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-224ee13ab3789073f8c2",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "魯恭",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166",
+        "volume-input-017-4cfe0e086f00f51d"
+      ],
+      "summary": "依据冻结《史记》卷17实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-4bcd22b33210a6f7f569",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "梁孝",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166",
+        "volume-input-017-4cfe0e086f00f51d"
+      ],
+      "summary": "依据冻结《史记》卷17实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-d6ae9f72cfcccf22aed7",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "淮陰",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211",
+        "volume-input-017-4cfe0e086f00f51d",
+        "volume-input-092-9c3ba2e46b977183",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷17实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-pengyue",
+      "fact_count": 8,
+      "facts": [
+        {
+          "confidence": 0.91,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-969fed11a66f526ff70f"
+          ],
+          "status": "confirmed",
+          "value": "彭越"
+        },
+        {
+          "confidence": 0.9,
+          "field": "canonical_name",
+          "note": "规范页标题与本包人物候选相互对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-6430f14364d3da77",
+            "source-wiki-969fed11a66f526ff70f"
+          ],
+          "status": "confirmed",
+          "value": "彭越"
+        },
+        {
+          "confidence": 0.9,
+          "field": "canonical_name",
+          "note": "仅记录本批规范页标题对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-2ff1dd42c2d15fee",
+            "source-wiki-969fed11a66f526ff70f"
+          ],
+          "status": "confirmed_candidate",
+          "value": "彭越"
+        },
+        {
+          "confidence": 0.9,
+          "field": "canonical_name",
+          "note": "仅记录本批规范页标题对应；未补录未由本批明确核实的生卒年、年龄或关系。",
+          "source_ref_ids": [
+            "input-5c6cc15b604cea8a",
+            "source-wiki-969fed11a66f526ff70f"
+          ],
+          "status": "confirmed_candidate",
+          "value": "彭越"
+        },
+        {
+          "confidence": 0.9,
+          "field": "passage_aliases",
+          "note": "仅记录冻结输入正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-5c6cc15b604cea8a",
+            "source-wiki-969fed11a66f526ff70f"
+          ],
+          "status": "confirmed_candidate",
+          "value": [
+            "彭越",
+            "彭相國"
+          ]
+        },
+        {
+          "confidence": 0.91,
+          "field": "passage_aliases",
+          "note": "仅记录本包正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-6c5e1fb7558eb102",
+            "source-wiki-969fed11a66f526ff70f"
+          ],
+          "status": "confirmed",
+          "value": [
+            "彭越"
+          ]
+        },
+        {
+          "confidence": 0.9,
+          "field": "passage_aliases",
+          "note": "仅记录本包正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-6430f14364d3da77",
+            "source-wiki-969fed11a66f526ff70f"
+          ],
+          "status": "confirmed",
+          "value": [
+            "彭越"
+          ]
+        },
+        {
+          "confidence": 0.9,
+          "field": "passage_aliases",
+          "note": "仅记录冻结输入正文中的称谓/别名，不将其扩写为未经核验的身份关系。",
+          "source_ref_ids": [
+            "input-2ff1dd42c2d15fee",
+            "source-wiki-969fed11a66f526ff70f"
+          ],
+          "status": "confirmed_candidate",
+          "value": [
+            "彭越"
+          ]
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "彭越",
+      "source_ref_count": 11,
+      "source_ref_ids": [
+        "input-2ff1dd42c2d15fee",
+        "input-5c6cc15b604cea8a",
+        "input-6430f14364d3da77",
+        "input-6c5e1fb7558eb102",
+        "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211",
+        "source-wiki-969fed11a66f526ff70f",
+        "volume-input-017-4cfe0e086f00f51d",
+        "volume-input-090-fe0472153a149d7d"
+      ],
+      "summary": "秦末汉初军事人物，后封梁王。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-017-place-197cac459cb9",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-017-c003-s003",
+      "source_refs": [
+        "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+      ],
+      "status": "candidate",
+      "surface": "淮陰",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-017-person-a12cb9710145",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-017-c003-s003",
+      "source_refs": [
+        "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0211"
+      ],
+      "status": "candidate",
+      "surface": "彭越",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-017-person-f1178b0bdd47",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-017-c003-s007",
+      "source_refs": [
+        "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+      ],
+      "status": "candidate",
+      "surface": "梁孝",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-017-person-f070ba9ddee5",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-017-c003-s007",
+      "source_refs": [
+        "shiji-juan-017-siku-quanshu-ia-zju-5f8e9c35407f--p0166"
+      ],
+      "status": "candidate",
+      "surface": "魯恭",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "661241f755907d74decfb8d1d71300ba3def91fe3ae49be942d207c7cc317f1d",
+    "volume_runtime_sha256": "bf9dd1403582b38bd91e6824ce009e037072455cd70c3cd615e885c908336df5"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-017-c001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：殷以前尚矣。",
+          "preview_traditional": "太史公曰：殷以前尚矣。",
+          "title_simplified": "汉兴以来诸侯王年表序",
+          "title_traditional": "漢興以來諸侯王年表序"
+        },
+        {
+          "chapter_id": "shiji-juan-017-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "公元前：206；汉：高祖元年；楚：都彭城。；齐：…",
+          "preview_traditional": "公元前：206；漢：高祖元年；楚：都彭城。；齊：…",
+          "title_simplified": "汉兴以来诸侯王年表第五",
+          "title_traditional": "漢興以來諸侯王年表第五"
+        },
+        {
+          "chapter_id": "shiji-juan-017-c003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "汉有天下，爰鉴兴亡。",
+          "preview_traditional": "漢有天下，爰鑒興亡。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-017-c004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷十七考证 远邦国分并又屡更且集解索隐正义参…",
+            "preview_traditional": "史記卷十七考證 遠邦國分併又屢更且集解索隱正義參…",
+            "sentence_ids": [
+              "shiji-juan-017-c004-p0167",
+              "shiji-juan-017-c004-p0168",
+              "shiji-juan-017-c004-p0169",
+              "shiji-juan-017-c004-p0170",
+              "shiji-juan-017-c004-p0171",
+              "shiji-juan-017-c004-p0172",
+              "shiji-juan-017-c004-p0173",
+              "shiji-juan-017-c004-p0174",
+              "shiji-juan-017-c004-p0175",
+              "shiji-juan-017-c004-p0176",
+              "shiji-juan-017-c004-p0177",
+              "shiji-juan-017-c004-p0178",
+              "shiji-juan-017-c004-p0179",
+              "shiji-juan-017-c004-p0180",
+              "shiji-juan-017-c004-p0181",
+              "shiji-juan-017-c004-p0182",
+              "shiji-juan-017-c004-p0183",
+              "shiji-juan-017-c004-p0184",
+              "shiji-juan-017-c004-p0185",
+              "shiji-juan-017-c004-p0186",
+              "shiji-juan-017-c004-p0187",
+              "shiji-juan-017-c004-p0188",
+              "shiji-juan-017-c004-p0189",
+              "shiji-juan-017-c004-p0190",
+              "shiji-juan-017-c004-p0191",
+              "shiji-juan-017-c004-p0192",
+              "shiji-juan-017-c004-p0193",
+              "shiji-juan-017-c004-p0194"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷十七考证 远邦国分并又屡更且集解索隐正义参…",
+          "preview_traditional": "史記卷十七考證 遠邦國分併又屢更且集解索隱正義參…",
+          "title_simplified": "四库本卷十七考证",
+          "title_traditional": "四庫本卷十七考證"
+        }
+      ],
+      "preview_simplified": "太史公曰：殷以前尚矣。",
+      "preview_traditional": "太史公曰：殷以前尚矣。",
+      "volume_title_simplified": "汉兴以来诸侯王年表第五",
+      "volume_title_traditional": "漢興以來諸侯王年表第五"
+    },
+    "entity_alias_groups": [
+      {
+        "alias_group_id": "shiji-juan-017-person-kangshu",
+        "aliases": [
+          "卫康叔",
+          "康叔",
+          "衛康叔"
+        ],
+        "canonical_candidate_id": "shiji-juan-017-person-0ca09fc6c626",
+        "canonical_name_simplified": "卫康叔",
+        "canonical_name_traditional": "衛康叔",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-017-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "shiji-juan-017-person-0ca09fc6c626",
+          "shiji-juan-017-person-231ce2245d14"
+        ],
+        "status": "explicit-merge-recorded"
+      },
+      {
+        "alias_group_id": "shiji-juan-017-person-han-gaozu",
+        "aliases": [
+          "刘邦",
+          "劉邦",
+          "汉高祖",
+          "漢高祖",
+          "高祖"
+        ],
+        "canonical_candidate_id": "shiji-juan-017-person-ca002b88dbca",
+        "canonical_name_simplified": "汉高祖刘邦",
+        "canonical_name_traditional": "漢高祖劉邦",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-017-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "shiji-juan-017-person-ca002b88dbca",
+          "shiji-juan-017-person-034551dc9430",
+          "shiji-juan-017-person-deab61b3cb89"
+        ],
+        "status": "explicit-merge-recorded"
+      }
+    ],
+    "juan_no": 17,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "汉兴以来诸侯王年表第五",
+    "title_traditional": "漢興以來諸侯王年表第五",
+    "volume_id": "shiji-juan-017",
+    "work_type": "table"
+  }
+}

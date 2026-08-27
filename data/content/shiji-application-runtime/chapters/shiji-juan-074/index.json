@@ -1,0 +1,51 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-074:chapter:001",
+      "chapter_sha256": "9dbe765d091fdb18ead72ebced4222d8259a1f47fcaed273f55583fe0196a514",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "索隐曰孟子有万章公。",
+        "preview_traditional": "索隱曰孟子有万章公。",
+        "sentence_ids": [
+          "shiji-juan-074:sentence:0019",
+          "shiji-juan-074:sentence:0042",
+          "shiji-juan-074:sentence:0049",
+          "shiji-juan-074:sentence:0066",
+          "shiji-juan-074:sentence:0090",
+          "shiji-juan-074:sentence:0097",
+          "shiji-juan-074:sentence:0104",
+          "shiji-juan-074:sentence:0109",
+          "shiji-juan-074:sentence:0115",
+          "shiji-juan-074:sentence:0125",
+          "shiji-juan-074:sentence:0146",
+          "shiji-juan-074:sentence:0147",
+          "shiji-juan-074:sentence:0159"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "太史公曰：余读孟子书，至梁惠王问「何以利吾国」，…",
+      "preview_traditional": "太史公曰：余讀孟子書，至梁惠王問「何以利吾國」，…",
+      "runtime_path": "chapters/shiji-juan-074/shiji-juan-074%3Achapter%3A001.json",
+      "title_simplified": "孟子荀卿列传第十四",
+      "title_traditional": "孟子荀卿列傳第十四"
+    }
+  ],
+  "index_sha256": "72f4b2d38c71009affd9b1eaf5d40fb898b33acabd5ec25eeed3b5981710c9f5",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "f2bdb17d421110f094ceb55242361aaaa9f67e8f6fc1b5e5dd6dd9684f97cacb"
+  },
+  "volume_id": "shiji-juan-074"
+}

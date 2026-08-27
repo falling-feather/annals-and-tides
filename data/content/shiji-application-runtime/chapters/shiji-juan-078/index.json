@@ -1,0 +1,50 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-078:chapter:001",
+      "chapter_sha256": "8ba60a0d3d76755d09d70bd9f698175b09e583ebd60f2027037efcd99a001ba7",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "徐广曰秦始皇五年取酸惠藏。",
+        "preview_traditional": "徐廣曰秦始皇五年取酸惠藏。",
+        "sentence_ids": [
+          "shiji-juan-078:sentence:0026",
+          "shiji-juan-078:sentence:0029",
+          "shiji-juan-078:sentence:0035",
+          "shiji-juan-078:sentence:0042",
+          "shiji-juan-078:sentence:0047",
+          "shiji-juan-078:sentence:0050",
+          "shiji-juan-078:sentence:0073",
+          "shiji-juan-078:sentence:0123",
+          "shiji-juan-078:sentence:0164",
+          "shiji-juan-078:sentence:0177",
+          "shiji-juan-078:sentence:0212",
+          "shiji-juan-078:sentence:0229"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "春申君者，楚人也，名歇，姓黄氏。",
+      "preview_traditional": "春申君者，楚人也，名歇，姓黃氏。",
+      "runtime_path": "chapters/shiji-juan-078/shiji-juan-078%3Achapter%3A001.json",
+      "title_simplified": "春申君列传第十八",
+      "title_traditional": "春申君列傳第十八"
+    }
+  ],
+  "index_sha256": "999928323642b80527438a581f77fbeb8d8c9c4c0710b885f79b4ed1d9eb422e",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "ffe6f77125195b3c67ceaac50d98c8eeb10926c2adf4af45064cd0ca3a474d31"
+  },
+  "volume_id": "shiji-juan-078"
+}

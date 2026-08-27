@@ -1,0 +1,651 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-013-c001",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-013-c001:section:body-overview",
+          "preview_simplified": "太史公曰：五帝三代之记尚矣。",
+          "preview_traditional": "太史公曰：五帝三代之記尚矣。",
+          "sentence_ids": [
+            "shiji-juan-013-c001-s001",
+            "shiji-juan-013-c001-s002",
+            "shiji-juan-013-c001-s003",
+            "shiji-juan-013-c001-s004",
+            "shiji-juan-013-c001-s005"
+          ],
+          "source_span_ids": [
+            "shiji-juan-013-baina-pdf-0001-main-text",
+            "shiji-juan-013-baina-pdf-0002-main-text"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "太史公曰：五帝三代之记尚矣。",
+      "preview_traditional": "太史公曰：五帝三代之記尚矣。",
+      "title_simplified": "太史公序三代世表",
+      "title_traditional": "太史公序三代世表"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-013.json",
+        "sha256": "b8b4c4147f85e250fb528f2e8376f70a0733df7693bbb7a72c77260d3983e651"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-427a4707d50978727ca0",
+        "keyword-concept-474b46d686f819937dd5",
+        "keyword-person-19a5437699870e3bf0f5",
+        "keyword-time-ea53156faea81c3e6540",
+        "person-huangdi-v2"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0307a1f31dfb130ab5ae72cf",
+        "mention-0a19b75c525badc8a6065d74",
+        "mention-1c4da5a1898b5b393bbec37b",
+        "mention-30608d2445a862d7cb60bbc1",
+        "mention-36cbbbc8eb9f2de6174b231e",
+        "mention-39e0d06062697c15da2b1644",
+        "mention-8a00c216284651e30f84ab87"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：五帝三代之记尚矣。",
+        "preview_traditional": "太史公曰：五帝三代之記尚矣。",
+        "section_id": "shiji-juan-013-c001:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-013-c001-s001",
+          "shiji-juan-013-c001-s002",
+          "shiji-juan-013-c001-s003",
+          "shiji-juan-013-c001-s004",
+          "shiji-juan-013-c001-s005"
+        ],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0001-main-text",
+          "shiji-juan-013-baina-pdf-0002-main-text"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰五帝三代之記尚矣\n帝及系本其實\n名篇且三代皆出自五帝故叔三代要從五帝而起首也\n氏云尚猫以古也尚矣之文",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-013-c001-s001",
+        "simplified": "太史公曰：五帝三代之记尚矣。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0001-main-text"
+        ],
+        "traditional": "太史公曰：五帝三代之記尚矣。",
+        "translation": "太史公说：五帝、三代的记载，年代已经非常久远了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-013-person-huangdi",
+            "mention_id": "shiji-juan-013-c001-s002-m-person-huangdi-01",
+            "start": 1,
+            "status": "candidate",
+            "surface": "黃帝"
+          },
+          {
+            "end": 24,
+            "entity_id": "shiji-juan-013-person-kongzi",
+            "mention_id": "shiji-juan-013-c001-s002-m-person-kongzi-01",
+            "start": 22,
+            "status": "candidate",
+            "surface": "孔子"
+          }
+        ],
+        "raw_ocr": "自以前諸侯不可得\n元出大戴禮彼云黄帝尚矣\n正義曰譜布\n周以來乃頗可著孔子因史\n而譜\n也列其事也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-013-c001-s002",
+        "simplified": "自黄帝以前，诸侯不可得而谱；周以来乃颇可著。孔子因史文次《春秋》。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0001-main-text"
+        ],
+        "traditional": "自黃帝以前，諸侯不可得而譜；周以來乃頗可著。孔子因史文次《春秋》。",
+        "translation": "黄帝以前，诸侯的谱系已经无法考定；周代以来，才大体可以著录。孔子依据史籍编次《春秋》，记载元年，校正时序和日月，何其详备啊！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "丈次春秋紀元年正時日月盖其詳哉至於序\n尚書則略無年月或頗有然多關不可録故疑",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-013-c001-s003",
+        "simplified": "纪元年，正时日月，盖其详哉！至于序《尚书》，则略无年月；或颇有，然多阙，不可录，故疑则传疑，盖其慎也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0001-main-text"
+        ],
+        "traditional": "紀元年，正時日月，蓋其詳哉！至於序《尚書》，則略無年月；或頗有，然多闕，不可錄，故疑則傳疑，蓋其慎也。",
+        "translation": "至于编次《尚书》，大多略去年月；偶尔有年月，也多有残缺，不能记录。因此有疑问就传述疑问，这正是谨慎的态度。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-013-person-huangdi",
+            "mention_id": "shiji-juan-013-c001-s004-m-person-huangdi-01",
+            "start": 5,
+            "status": "candidate",
+            "surface": "黃帝"
+          },
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-013-concept-pudie",
+            "mention_id": "shiji-juan-013-c001-s004-m-concept-pudie-01",
+            "start": 17,
+            "status": "candidate",
+            "surface": "譜諜"
+          }
+        ],
+        "raw_ocr": "索隱曰諜音牒牒者記\n黃帝以來皆有年數其歷諸諜終\n之普課也\n李隱曰音轉謂帝王更王以金林冰以社之\n始五德之傳\n五德傳次相承终而復始故云终始五德之",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-013-c001-s004",
+        "simplified": "余读谍记，黄帝以来皆有年数。稽其历谱谍终始五德之传，古文咸不同、乖异。夫子之弗论、次其年月，岂虚哉！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0002-main-text"
+        ],
+        "traditional": "余讀諜記，黃帝以來皆有年數。稽其曆譜諜終始五德之傳，古文咸不同、乖異。夫子之弗論、次其年月，豈虛哉！",
+        "translation": "我读谱牒记录，知道黄帝以来都有年代数目。考察历谱、谱牒以及五德终始相传的说法，古文全都不同，彼此乖异。孔子不讨论并编排这些年月，难道会没有原因吗！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-013-person-huangdi",
+            "mention_id": "shiji-juan-013-c001-s005-m-person-huangdi-01",
+            "start": 17,
+            "status": "candidate",
+            "surface": "黃帝"
+          },
+          {
+            "end": 29,
+            "entity_id": "shiji-juan-013-concept-shibiao",
+            "mention_id": "shiji-juan-013-c001-s005-m-concept-shibiao-01",
+            "start": 27,
+            "status": "candidate",
+            "surface": "世表"
+          },
+          {
+            "end": 25,
+            "entity_id": "shiji-juan-013-time-gonghe",
+            "mention_id": "shiji-juan-013-c001-s005-m-time-gonghe-01",
+            "start": 23,
+            "status": "candidate",
+            "surface": "共和"
+          }
+        ],
+        "raw_ocr": "虚哉於是以五帝繫諜尚書集世紀黄帝以來\n索隱日按大戴禮有五帝德及帝擊篇\n說共和為世表\n蓋太史公取此二篇之諜及尚書年而\n黄帝以來為系表也属王$周召二公共相王室故曰\n共和皇南益云共伯和干王位则以共國伯爵和其名也干\n之說不同蓋說耳",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-013-c001-s005",
+        "simplified": "于是以《五帝系谍》、《尚书》集世纪黄帝以来，讫共和，为世表。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-013-baina-pdf-0002-main-text"
+        ],
+        "traditional": "於是以《五帝繫諜》、《尚書》集世紀黃帝以來，訖共和，為世表。",
+        "translation": "于是我依据《五帝系牒》和《尚书》，汇集黄帝以来直到共和时期的世系，编成《三代世表》。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0001/page.webp",
+        "image_sha256": "da915ff7f2c75df8450778f64d0b56c547a44dc9c5dce338f3d311ed86acc5b1",
+        "page_id": "shiji--baina-ia-mirror--074e9c079c40--p0001",
+        "raw_text_sha256": "c82b8dff4dc7a86dc40be6acbbd1265427a6873ffd06ebc680b2db631e5ff845",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0001/page.json",
+        "region": "main-text",
+        "source_span_id": "shiji-juan-013-baina-pdf-0001-main-text",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0002/page.webp",
+        "image_sha256": "82fcaf63c946303e26fce18e33afd0701c2d404d75373280b5d8e9fb2fa80353",
+        "page_id": "shiji--baina-ia-mirror--074e9c079c40--p0002",
+        "raw_text_sha256": "ee4b33913ea6a026b034efbb41db3ff2d2d37e1a80241dae8b3f837a137b89e8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/074e9c079c40/page-0002/page.json",
+        "region": "main-text",
+        "source_span_id": "shiji-juan-013-baina-pdf-0002-main-text",
+        "version_id": "baina-ia-mirror"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "说明五帝、三代年代难考及编成世表的依据。",
+    "title_simplified": "太史公序三代世表",
+    "title_traditional": "太史公序三代世表"
+  },
+  "chapter_id": "shiji-juan-013-c001",
+  "chapter_sha256": "7ee261df1e4b532a10c56791b667741fe656ffa8e4f4cd141a40e5cb2220838f",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-427a4707d50978727ca0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "世表",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0002-main-text",
+        "volume-input-013-0be5d5413e4b92bc"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-474b46d686f819937dd5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "譜諜",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0002-main-text",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-014-edf9d05b8b901b64"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-19a5437699870e3bf0f5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孔子",
+      "source_ref_count": 144,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0013",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0014",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "shiji--baina-ia-mirror--ddb01f191323--p0002"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-time-ea53156faea81c3e6540",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "共和",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0002-main-text",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-014-edf9d05b8b901b64"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-huangdi-v2",
+      "fact_count": 2,
+      "facts": [
+        {
+          "confidence": 0.98,
+          "field": "identity_or_candidate_mapping",
+          "note": "中文维基固定 revision 已通过 API 与规范页直接核验；记录为 AI 初筛候选，不代表人工确认。",
+          "source_ref_ids": [
+            "source-wiki-551250560bbe923de5cc"
+          ],
+          "status": "confirmed_candidate",
+          "value": "具体人物表面与直接核验页一致。"
+        },
+        {
+          "confidence": 0.84,
+          "field": "identity_or_candidate_mapping",
+          "note": "Directly opened canonical page and verified fixed revision metadata; this is a candidate or direct surface mapping, not human confirmation.",
+          "source_ref_ids": [
+            "source-wiki-551250560bbe923de5cc"
+          ],
+          "status": "confirmed_candidate",
+          "value": "黄帝人物页与两条候选表面对应；不增加年代或关系事实。"
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "黄帝",
+      "source_ref_count": 7,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0001-main-text",
+        "source-wiki-551250560bbe923de5cc",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "黄帝人物页与两条候选表面对应；不增加年代或关系事实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-013-person-huangdi",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c001-s002",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0001-main-text"
+      ],
+      "status": "candidate",
+      "surface": "黃帝",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-013-person-kongzi",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c001-s002",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0001-main-text"
+      ],
+      "status": "candidate",
+      "surface": "孔子",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-013-concept-pudie",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c001-s004",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0002-main-text"
+      ],
+      "status": "candidate",
+      "surface": "譜諜",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-013-concept-shibiao",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c001-s005",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0002-main-text"
+      ],
+      "status": "candidate",
+      "surface": "世表",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-013-time-gonghe",
+      "confidence": 0.88,
+      "publication_status": "AI初筛完成 / 人类待检查",
+      "sentence_id": "shiji-juan-013-c001-s005",
+      "source_span_ids": [
+        "shiji-juan-013-baina-pdf-0002-main-text"
+      ],
+      "status": "candidate",
+      "surface": "共和",
+      "type": "time"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "d02da8285d68aef780488e14845430f79f70a6b6bc77391987c529e0dd4c1d13",
+    "volume_runtime_sha256": "a2f135ca11a9c91c83ed0019089c0dab6f6277a4208966f90d61e1f95313a94b"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-013-c001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：五帝三代之记尚矣。",
+          "preview_traditional": "太史公曰：五帝三代之記尚矣。",
+          "title_simplified": "太史公序三代世表",
+          "title_traditional": "太史公序三代世表"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "黄帝，号有熊。黄帝生昌意，昌意生颛顼，号高阳氏。…",
+          "preview_traditional": "黃帝，號有熊。黃帝生昌意，昌意生顓頊，號高陽氏。…",
+          "title_simplified": "五帝至三代世系",
+          "title_traditional": "五帝至三代世系"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "周，成王诵。鲁，周公旦、鲁公伯禽。齐，太公望。晋…",
+          "preview_traditional": "周，成王誦。魯，周公旦、魯公伯禽。齊，太公望。晉…",
+          "title_simplified": "周初诸侯世系",
+          "title_traditional": "周初諸侯世系"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《诗》言契生于卵、后稷人迹者，欲见其有天命精诚之…",
+            "preview_traditional": "《詩》言契生於卵、后稷人跡者，欲見其有天命精誠之…",
+            "sentence_ids": [
+              "shiji-juan-013-c004-s002",
+              "shiji-juan-013-c004-s005",
+              "shiji-juan-013-c004-s019"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "张夫子问褚先生曰：「成王之时，周公吐哺而天下归之…",
+          "preview_traditional": "張夫子問褚先生曰：「成王之時，周公吐哺而天下歸之…",
+          "title_simplified": "褚少孙释契稷世系",
+          "title_traditional": "褚少孫釋契稷世系"
+        },
+        {
+          "chapter_id": "shiji-juan-013-c005",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽…",
+            "preview_traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐…",
+            "sentence_ids": [
+              "shiji-juan-013-c005-s001"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "索隐述赞曰：「高辛之胤，大启祯祥。修己吞薏，石纽…",
+          "preview_traditional": "索隱述贊曰：「高辛之胤，大啟禎祥。脩己吞薏，石紐…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "太史公曰：五帝三代之记尚矣。",
+      "preview_traditional": "太史公曰：五帝三代之記尚矣。",
+      "volume_title_simplified": "三代世表第一",
+      "volume_title_traditional": "三代世表第一"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 13,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "三代世表第一",
+    "title_traditional": "三代世表第一",
+    "volume_id": "shiji-juan-013",
+    "work_type": "table"
+  }
+}

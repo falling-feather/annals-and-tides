@@ -1,0 +1,49 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-075:chapter:001",
+      "chapter_sha256": "06762d4565b1281273b85f3545689de896652b830284bd98fdd33a4a66da4ece",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "正义曰东阿。",
+        "preview_traditional": "正義曰東阿。",
+        "sentence_ids": [
+          "shiji-juan-075:sentence:0015",
+          "shiji-juan-075:sentence:0025",
+          "shiji-juan-075:sentence:0032",
+          "shiji-juan-075:sentence:0035",
+          "shiji-juan-075:sentence:0053",
+          "shiji-juan-075:sentence:0060",
+          "shiji-juan-075:sentence:0078",
+          "shiji-juan-075:sentence:0113",
+          "shiji-juan-075:sentence:0146",
+          "shiji-juan-075:sentence:0155",
+          "shiji-juan-075:sentence:0171"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "孟尝君名文，姓田氏。",
+      "preview_traditional": "孟嘗君名文，姓田氏。",
+      "runtime_path": "chapters/shiji-juan-075/shiji-juan-075%3Achapter%3A001.json",
+      "title_simplified": "孟尝君列传第十五",
+      "title_traditional": "孟嘗君列傳第十五"
+    }
+  ],
+  "index_sha256": "a6855284097d68875d67737d44d31ce7bc241e1c9b08c1a0d94ef4633900f800",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "faf1c902694e79d789f6c184383f98a8110a4b7c45f6f3889f63bc5e4b89d21b"
+  },
+  "volume_id": "shiji-juan-075"
+}

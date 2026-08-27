@@ -1,0 +1,2546 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-025-chapter-001",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-025-chapter-001-body",
+          "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+          "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+          "sentence_ids": [
+            "shiji-juan-025-sentence-0001",
+            "shiji-juan-025-sentence-0002",
+            "shiji-juan-025-sentence-0003",
+            "shiji-juan-025-sentence-0004",
+            "shiji-juan-025-sentence-0005",
+            "shiji-juan-025-sentence-0006",
+            "shiji-juan-025-sentence-0007",
+            "shiji-juan-025-sentence-0008",
+            "shiji-juan-025-sentence-0009",
+            "shiji-juan-025-sentence-0010",
+            "shiji-juan-025-sentence-0011",
+            "shiji-juan-025-sentence-0012",
+            "shiji-juan-025-sentence-0013",
+            "shiji-juan-025-sentence-0014",
+            "shiji-juan-025-sentence-0015"
+          ],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0110",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003",
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0004",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005",
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006",
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+          ],
+          "title_simplified": "editorial-text-layer",
+          "title_traditional": "editorial-text-layer"
+        }
+      ],
+      "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+      "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+      "title_simplified": "律法与兵政",
+      "title_traditional": "律法與兵政"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-025.json",
+        "sha256": "f1572cac92c1d555b681dadba925ceb82d71624bf9112003e44eb2ce7b15f2d8"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-9c2fb8f25a06dd71fe74",
+        "keyword-concept-a4b86c64b681cf41aad3",
+        "keyword-concept-ab46647bea49d17446b5",
+        "keyword-office-7ab9128bd5ae1dc8b965",
+        "keyword-office-89d26ce7e4fb09cb402e",
+        "keyword-office-d7bdf0eecc59ad79df95",
+        "keyword-person-09874fa95d0d74b2d489",
+        "keyword-person-19721bd248d4e5392a55",
+        "keyword-person-4fad8cce571cf318a2a7",
+        "keyword-person-5e91fe2e3f94439e763d",
+        "keyword-person-699ae0d1088a216a7a81",
+        "keyword-person-6bd0ae6df78bc7549d95",
+        "keyword-person-7a001fa8daffa956e618",
+        "keyword-person-8929e7df1c402ea3d5c8",
+        "keyword-person-e7cbe4859af1dd33a93a",
+        "keyword-place-1ef7309a44f2d8e5c6c6",
+        "keyword-place-437446934901a652bc85",
+        "keyword-place-63541c7905f44c143111",
+        "keyword-place-9aec2faeb75cd3ccfc40",
+        "keyword-place-e6bcf1ed76251aa047dc",
+        "keyword-place-fe951b7023fa064a276a",
+        "person-huangdi-v2",
+        "person-qinershi"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-02ac6630a0988cb981605d1e",
+        "mention-17c9ed9bd7c219926e442975",
+        "mention-217367fda24288cb1a764c94",
+        "mention-2e04ab77a832ffcaf96c42bf",
+        "mention-3f7f89784187cb4831c8fa14",
+        "mention-45ef208d55874f7eea6b7355",
+        "mention-4bb876aded5fab95f43205a5",
+        "mention-4dcb9750880eeae27140232b",
+        "mention-55685918db5200aa165239a0",
+        "mention-5c435f366295426498831938",
+        "mention-65a6a06073b9ff7c0e64b35d",
+        "mention-85b40427279304b4519db8dc",
+        "mention-88e628cc3ed220f233688580",
+        "mention-8ea652ec5b06d59d0b9b193e",
+        "mention-9483bfce9109c3d3bcfa3959",
+        "mention-a0fc25046ae952b7f068a00d",
+        "mention-a625a62e089263e88d3d8455",
+        "mention-aa839b7be180a9f7c498e555",
+        "mention-b1391ecbfb6566ed35f1668e",
+        "mention-c9ef2b0441f589a68d6859d5",
+        "mention-cb1531a42b1454ac6964d441",
+        "mention-d1a130690ec29832ab32a3eb",
+        "mention-d39117bb3ffa22696e673da6",
+        "mention-d6a3271172b1b7b8dd45bf54",
+        "mention-e2cecd81a58e184f9627d309",
+        "mention-e32b7072be2b9ac1c55a2e35"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+        "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+        "section_id": "shiji-juan-025-chapter-001-body",
+        "section_type": "editorial-text-layer",
+        "sentence_ids": [
+          "shiji-juan-025-sentence-0001",
+          "shiji-juan-025-sentence-0002",
+          "shiji-juan-025-sentence-0003",
+          "shiji-juan-025-sentence-0004",
+          "shiji-juan-025-sentence-0005",
+          "shiji-juan-025-sentence-0006",
+          "shiji-juan-025-sentence-0007",
+          "shiji-juan-025-sentence-0008",
+          "shiji-juan-025-sentence-0009",
+          "shiji-juan-025-sentence-0010",
+          "shiji-juan-025-sentence-0011",
+          "shiji-juan-025-sentence-0012",
+          "shiji-juan-025-sentence-0013",
+          "shiji-juan-025-sentence-0014",
+          "shiji-juan-025-sentence-0015"
+        ],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0110",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003",
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0004",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005",
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006",
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+        ],
+        "title_simplified": "editorial-text-layer",
+        "title_traditional": "editorial-text-layer"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-025-entity-6331f79a1411",
+            "mention_id": "shiji-juan-025-sentence-0001-mention-001",
+            "start": 15,
+            "status": "candidate",
+            "surface": "六律"
+          },
+          {
+            "end": 20,
+            "entity_id": "shiji-juan-025-entity-6331f79a1411",
+            "mention_id": "shiji-juan-025-sentence-0001-mention-002",
+            "start": 18,
+            "status": "candidate",
+            "surface": "六律"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-025-entity-c6e80395af89",
+            "mention_id": "shiji-juan-025-sentence-0001-mention-003",
+            "start": 0,
+            "status": "candidate",
+            "surface": "王者"
+          }
+        ],
+        "raw_ocr": "王者制事立法物度軌則壹於六律\n律有十\n陽六為律董鐘太族姓洗鍵肩夷測無谢六為口大口\n索\n日律\n於南吕而六十律用\n量探情索隐鉤深致遠莫不用焉是萬事之根本",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 85,
+          "start": 11
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0001",
+        "simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根本焉。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0110",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003"
+        ],
+        "traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根本焉。",
+        "translation": "君王制定制度和法令，事物的尺度与规范都统一取法于六律；六律因此成为各种事务的根本。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "敵知吉凶\n官云量等力的厚長大有勝薄海小無勝\n正義日周禮云太\n故望雲承知勝俱疆\n聞聲効勝資\n師執同律以聽軍\n聲詔其吉凶左啤云師\n百王不易之道也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 87,
+          "start": 17
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0002",
+        "simplified": "其于兵械尤所重，故云「望敌知吉凶，闻声效胜负」，百王不易之道也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003"
+        ],
+        "traditional": "其於兵械尤所重，故云「望敵知吉凶，聞聲效勝負」，百王不易之道也。",
+        "translation": "六律在军事器械方面尤其受到重视，所以古语说，观察敌情可以判断吉凶，听辨军声可以验证胜负；这是历代君王不改的原则。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-025-entity-7e34066f06f2",
+            "mention_id": "shiji-juan-025-sentence-0003-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "武王"
+          },
+          {
+            "end": 28,
+            "entity_id": "shiji-juan-025-entity-412409283d54",
+            "mention_id": "shiji-juan-025-sentence-0003-mention-002",
+            "start": 27,
+            "status": "candidate",
+            "surface": "宮"
+          },
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-025-entity-1591e69d5789",
+            "mention_id": "shiji-juan-025-sentence-0003-mention-003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "紂"
+          }
+        ],
+        "raw_ocr": "武王伐\n曠知南風之不競則其類\n索隱曰其事福有\n推孟春以至于季\n政律聽實\n所出今則未詳\n正義曰人君暴酷急即常寒應寒生此\n冬殺氣相并\n方乃数氣也武王伐吹律從春至冬\n证義曰立書云夫\n氣相并律亦應之故洪範\n而音尚",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 189,
+          "start": 87
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0003",
+        "simplified": "武王伐纣，吹律听声，推孟春以至于季冬，杀气相并，而音尚宫。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003"
+        ],
+        "traditional": "武王伐紂，吹律聽聲，推孟春以至于季冬，殺氣相并，而音尚宮。",
+        "translation": "周武王讨伐商纣时，吹律听声，从孟春依次推验到季冬；各月肃杀之气并见，而所得声音仍以宫音为主。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "同聲\n相從物之自然何足怪哉",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 221,
+          "start": 208
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0004",
+        "simplified": "同声相从，物之自然，何足怪哉？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0004"
+        ],
+        "traditional": "同聲相從，物之自然，何足怪哉？",
+        "translation": "相同的声音会彼此响应，这是事物的自然规律，没有什么值得奇怪。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "兵者聖人\n兵弱少威焉\n所以討彊暴平亂世夷險阻救危殆",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 160,
+          "start": 135
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0005",
+        "simplified": "兵者，圣人所以讨彊暴，平乱世，夷险阻，救危殆。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0004"
+        ],
+        "traditional": "兵者，聖人所以討彊暴，平亂世，夷險阻，救危殆。",
+        "translation": "战争是圣人用来讨伐强暴、平定乱世、扫平险阻和挽救危亡的手段。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-025-entity-17636857efbf",
+            "mention_id": "shiji-juan-025-sentence-0006-mention-001",
+            "start": 4,
+            "status": "candidate",
+            "surface": "角"
+          }
+        ],
+        "raw_ocr": "自含血戴角之歡見\n犯則校而況於人懷好惡喜之氣",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 262,
+          "start": 240
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0006",
+        "simplified": "自含齿戴角之兽见犯则校，而况于人怀好恶喜怒之气？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+        ],
+        "traditional": "自含齒戴角之獸見犯則校，而況於人懷好惡喜怒之氣？",
+        "translation": "有牙齿、有角的禽兽受到侵犯尚且会抵抗，何况人本来就有好恶喜怒之气呢？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "喜則愛心生怒\n情性之理也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 36,
+          "start": 24
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0007",
+        "simplified": "喜则爱心生，怒则毒螫加，情性之理也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+        ],
+        "traditional": "喜則愛心生，怒則毒螫加，情性之理也。",
+        "translation": "喜悦时会生出爱心，愤怒时会施加毒害，这是人之情性的常理。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-025-entity-5bf0c79ccc1f",
+            "mention_id": "shiji-juan-025-sentence-0008-mention-001",
+            "start": 17,
+            "status": "candidate",
+            "surface": "共工"
+          },
+          {
+            "end": 32,
+            "entity_id": "shiji-juan-025-entity-0b024c4eae0e",
+            "mention_id": "shiji-juan-025-sentence-0008-mention-002",
+            "start": 30,
+            "status": "candidate",
+            "surface": "南巢"
+          },
+          {
+            "end": 29,
+            "entity_id": "shiji-juan-025-entity-b7c55f2f0d7d",
+            "mention_id": "shiji-juan-025-sentence-0008-mention-003",
+            "start": 27,
+            "status": "candidate",
+            "surface": "成湯"
+          },
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-025-entity-f43b18ae5f60",
+            "mention_id": "shiji-juan-025-sentence-0008-mention-004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "涿鹿"
+          },
+          {
+            "end": 16,
+            "entity_id": "shiji-juan-025-entity-085e675471d0",
+            "mention_id": "shiji-juan-025-sentence-0008-mention-005",
+            "start": 14,
+            "status": "candidate",
+            "surface": "顓頊"
+          },
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-025-entity-c34eb5fc6b35",
+            "mention_id": "shiji-juan-025-sentence-0008-mention-006",
+            "start": 1,
+            "status": "candidate",
+            "surface": "黃帝"
+          }
+        ],
+        "raw_ocr": "帝有\n生热則毒蛋加\n教音释\n文潮口神遗子孫果唐\n频頭\n文潁曰共工主水馆地少昊\n有共工之陳以平水害\n氏衰秉政作故顓代之\n正義日\n館因成湯有南巢之伐以殄夏亂",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 86,
+          "start": 10
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0008",
+        "simplified": "昔黄帝有涿鹿之战，以定火灾；颛顼有共工之陈，以平水害；成汤有南巢之伐，以殄夏乱。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+        ],
+        "traditional": "昔黃帝有涿鹿之戰，以定火災；顓頊有共工之陳，以平水害；成湯有南巢之伐，以殄夏亂。",
+        "translation": "从前黄帝在涿鹿作战以平定火德之乱，颛顼与共工交战以平息水害，成汤征伐南巢以消灭夏桀之乱。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "遞廢勝者用所受於天也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 147,
+          "start": 137
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0009",
+        "simplified": "递兴递废，胜者用事，所受于天也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+        ],
+        "traditional": "遞興遞廢，勝者用事，所受於天也。",
+        "translation": "政权依次兴起又依次衰亡，胜利者执掌政事，被视为承受了天命。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-025-entity-cc93670d95dd",
+            "mention_id": "shiji-juan-025-sentence-0010-mention-001",
+            "start": 12,
+            "status": "candidate",
+            "surface": "咎犯"
+          },
+          {
+            "end": 25,
+            "entity_id": "shiji-juan-025-entity-f32edf0fba30",
+            "mention_id": "shiji-juan-025-sentence-0010-mention-002",
+            "start": 23,
+            "status": "candidate",
+            "surface": "孫武"
+          },
+          {
+            "end": 40,
+            "entity_id": "shiji-juan-025-entity-0aa8cb24c8fe",
+            "mention_id": "shiji-juan-025-sentence-0010-mention-003",
+            "start": 38,
+            "status": "candidate",
+            "surface": "諸侯"
+          },
+          {
+            "end": 59,
+            "entity_id": "shiji-juan-025-entity-3b0caa70cc11",
+            "mention_id": "shiji-juan-025-sentence-0010-mention-004",
+            "start": 58,
+            "status": "candidate",
+            "surface": "君"
+          },
+          {
+            "end": 22,
+            "entity_id": "shiji-juan-025-entity-c65ed2b05702",
+            "mention_id": "shiji-juan-025-sentence-0010-mention-005",
+            "start": 21,
+            "status": "candidate",
+            "surface": "吳"
+          },
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-025-entity-c68eba43ffdc",
+            "mention_id": "shiji-juan-025-sentence-0010-mention-006",
+            "start": 10,
+            "status": "candidate",
+            "surface": "晉"
+          },
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-025-entity-64cab76902b8",
+            "mention_id": "shiji-juan-025-sentence-0010-mention-007",
+            "start": 16,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "吳用孫武申明軍賞\n齊用王子\n云子成父\n罰必信卒伯諸侯兼列那土雖不及三代之誥\n然身寵君尊當世顯可不調榮焉",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 205,
+          "start": 154
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0010",
+        "simplified": "自是之后，名士迭兴，晋用咎犯，而齐用王子，吴用孙武，申明军约，赏罚必信，卒伯诸侯，兼列邦土，虽不及三代之诰誓，然身宠君尊，当世显扬，可不谓荣焉？",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+        ],
+        "traditional": "自是之後，名士迭興，晉用咎犯，而齊用王子，吳用孫武，申明軍約，賞罰必信，卒伯諸侯，兼列邦土，雖不及三代之誥誓，然身寵君尊，當世顯揚，可不謂榮焉？",
+        "translation": "此后名将相继出现：晋国任用咎犯，齐国任用王子成父，吴国任用孙武。他们申明军令，赏罚守信，最终使本国称霸诸侯、扩大疆土。虽不及三代誓师诰命的盛大，他们自身受宠、君主受尊，当世显扬，难道不能说荣耀吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 27,
+            "entity_id": "shiji-juan-025-entity-3b0caa70cc11",
+            "mention_id": "shiji-juan-025-sentence-0011-mention-001",
+            "start": 26,
+            "status": "candidate",
+            "surface": "君"
+          }
+        ],
+        "raw_ocr": "豈與世儒間\n不權輕重猥云\n不較則不勝其任是也較音角\n宋襄公是也\n犯削弱遂執不移等哉",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 79,
+          "start": 38
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0011",
+        "simplified": "岂与世儒暗于大较，不权轻重，猥云德化，不当用兵，大至君辱失守，小乃侵犯削弱，遂执不移等哉！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+        ],
+        "traditional": "豈與世儒闇於大較，不權輕重，猥云德化，不當用兵，大至君辱失守，小乃侵犯削弱，遂執不移等哉！",
+        "translation": "这岂能同那些不懂根本原则、不衡量轻重，只空谈德化而主张绝不用兵的世俗儒者相提并论？那样做，大则使君主受辱、国土失守，小则遭受侵犯、国势削弱，却仍固执不改。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "故教笞不可廢於家刑罰不可\n捐於國詠伐不可偃於天下用之有巧拙行之有逆順\n耳",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 115,
+          "start": 79
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0012",
+        "simplified": "故教笞不可废于家，刑罚不可捐于国，诛伐不可偃于天下，用之有巧拙，行之有逆顺耳。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+        ],
+        "traditional": "故教笞不可廢於家，刑罰不可捐於國，誅伐不可偃於天下，用之有巧拙，行之有逆順耳。",
+        "translation": "所以家庭不能废除教诫和责罚，国家不能舍弃刑罚，天下也不能停止对罪恶的讨伐；区别只在运用是否得当、施行是否顺理。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-025-entity-b4eec22f1d40",
+            "mention_id": "shiji-juan-025-sentence-0013-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "夏桀"
+          },
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-025-entity-5bceef0c240e",
+            "mention_id": "shiji-juan-025-sentence-0013-mention-002",
+            "start": 3,
+            "status": "candidate",
+            "surface": "殷紂"
+          },
+          {
+            "end": 27,
+            "entity_id": "shiji-juan-025-entity-0aa8cb24c8fe",
+            "mention_id": "shiji-juan-025-sentence-0013-mention-003",
+            "start": 25,
+            "status": "candidate",
+            "surface": "諸侯"
+          }
+        ],
+        "raw_ocr": "夏桀殷紂手搏射狼足追四馬勇非微也百戰克勝\n索隱謂常\n諸侯懾服權非輕也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 149,
+          "start": 115
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0013",
+        "simplified": "夏桀、殷纣手搏豺狼，足追四马，勇非微也；百战克胜，诸侯慑服，权非轻也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+        ],
+        "traditional": "夏桀、殷紂手搏豺狼，足追四馬，勇非微也；百戰克勝，諸侯懾服，權非輕也。",
+        "translation": "夏桀、商纣徒手能搏豺狼，徒步能追四马，勇力并不微弱；他们屡战获胜、震慑诸侯，权势也不轻。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-025-entity-e6bbda36015f",
+            "mention_id": "shiji-juan-025-sentence-0014-mention-001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "秦二世"
+          },
+          {
+            "end": 25,
+            "entity_id": "shiji-juan-025-entity-a9f5ba8de0a5",
+            "mention_id": "shiji-juan-025-sentence-0014-mention-002",
+            "start": 23,
+            "status": "candidate",
+            "surface": "匈奴"
+          }
+        ],
+        "raw_ocr": "秦二世宿軍無用之地\n擁兵於郊野\n連兵於\n五道地云連兵於邊垂即是宿兵無用之地也\n正義日鞋朝\n邊睡力非弱也結怨匈奴禍於越\n封反顧野王\n者勢非寡也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 178,
+          "start": 108
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0014",
+        "simplified": "秦二世宿军无用之地，连兵于边陲，力非弱也；结怨匈奴，絓祸于越，势非寡也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+        ],
+        "traditional": "秦二世宿軍無用之地，連兵於邊陲，力非弱也；結怨匈奴，絓禍於越，勢非寡也。",
+        "translation": "秦二世把军队长期驻扎在无用之地，又在边境连年作战，国力并不弱；他同匈奴结怨，又把祸患牵连到南越，声势也不小。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "及其威盡勢極閭卷之人為敵國咎生窮武之\n不知足甘得之心不息也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 85,
+          "start": 56
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-001-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0015",
+        "simplified": "及其威尽势极，闾巷之人为敌国，咎生穷武之不知足，甘得之心不息也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007"
+        ],
+        "traditional": "及其威盡勢極，閭巷之人爲敵國，咎生窮武之不知足，甘得之心不息也。",
+        "translation": "等到威势耗尽、强权达到极点，街巷百姓都成了他的敌国；祸患源于穷兵黩武而不知满足，贪求占有的欲望始终不止。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0110/page.webp",
+        "image_sha256": "9ced57dfaf8b8b69dd9d13d72737ee3120063916100cec5f64f03b0ef53adc4c",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0110",
+        "raw_text_sha256": "0a44ffbf791d684f83ae595056e96a15a0d6e5aa2075ca34be1308bfb1b39fcf",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0110/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0110",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0003/page.webp",
+        "image_sha256": "9d74ee6701cfe9895262938f38ccfda68d7b0e142eb11482b766ccac61d9263c",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0003",
+        "raw_text_sha256": "56c056cda8546f8480a35e89ee6704d709d6876da5921b2767fd2a7771a57ac3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0003/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0111/page.webp",
+        "image_sha256": "3a1a8fb65c1517ce930855c054c3067c65015e8f2d0996fb7a9529a8bbed04e7",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0111",
+        "raw_text_sha256": "bf8460bf7f14c1d5563949e113e202725b44ffbd560e85ecbf112eaf2de69e2a",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0111/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0004/page.webp",
+        "image_sha256": "a83ec46a3e013bcec6b6c732dfe35a5bb4f033c29c19a7bfd7d034318fd70787",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0004",
+        "raw_text_sha256": "f3ab4b1fd8b74345c2680aef6b6e1cad60a8dcbe3142d5f444a419c328ff4d03",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0004/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0004",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0005/page.webp",
+        "image_sha256": "e284e7bd494f8b9fb18f9d0a021198a4a9a8525f71e31e6db5ca5d940a7c09f3",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0005",
+        "raw_text_sha256": "d37cc116d4285d2bf080b8110209dc64a4a8cc0fd3d2888ee26875fe64ad6b9b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0005/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0112/page.webp",
+        "image_sha256": "58f05db5023f429e4cc68eba278c0f6798287f62761b1da72d95b1db720fe329",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0112",
+        "raw_text_sha256": "d710f782530006756cc19d2e77f9d31b03f8b57bda1a2cdf17199a9212c85b2b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0112/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0006/page.webp",
+        "image_sha256": "0d8868bae7d32a5a82a0cf62681d9dbcd9978ad57e73d0237df7e97633cbe768",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0006",
+        "raw_text_sha256": "de812e3b045703937eb038eb1ef35fffe26753f186dbd4fdf0b48d1c4a3aeac3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0006/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0113/page.webp",
+        "image_sha256": "63e0aa66792655ccc69dda59795b1951aacaf165d70a9c861b705baab901837d",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0113",
+        "raw_text_sha256": "b501e6636634044c91af0e9b95abdec64132dec583802337ece759a27ca18768",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0113/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0114/page.webp",
+        "image_sha256": "e4fe5f6c1935b364bb1d5ad656356bf38b0b2e44c3a4a0c99c07720c430faaa6",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0114",
+        "raw_text_sha256": "56f7bad3d6246b39aa913094b00bb7b3a94c88227d5ae7fab56fa5791d7b3187",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0114/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0114",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0007/page.webp",
+        "image_sha256": "4f5036971f330406150192b91571d7185ec88827ae600b371e3bc89ca4577020",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0007",
+        "raw_text_sha256": "a79428aa29840b576ed5f1911fd29edd463861715834a61939fe564d9ee3ba15",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0007/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0007",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0115/page.webp",
+        "image_sha256": "3856640d7c74a9f54a79d89b5aa86cb962caf3f69e15e116c53a4a436cb81aca",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0115",
+        "raw_text_sha256": "2a5b9b3e2ba44be02ca060dea403f07fee1188d458ab6088da9064606fc39be1",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0115/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0115",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0116/page.webp",
+        "image_sha256": "e2b4d3dfb6fea29fc8ff3c710c99c3f117bfd641e09ee687be7966e57e934398",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0116",
+        "raw_text_sha256": "67ae3691967a4740eb0547084458cdaf40c02ffb890d3b706db1a2829a222597",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0116/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0117/page.webp",
+        "image_sha256": "e174609df2fa4462787a0db91ada9103e489457983cd94c984819179ef65888d",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0117",
+        "raw_text_sha256": "2d268eaf8018ee7a5791d0b54e4302ca8ef4cc701586b4bdd961d4fac396adf4",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0117/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0117",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0118/page.webp",
+        "image_sha256": "1854e653fd886e4d2e779b546900582c0c4647fe22700ab2ae3fca9e0848cc0d",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0118",
+        "raw_text_sha256": "364840f045f3c456fddc8e481c79776ebf37d44e2eb8f5406dcd45913b819ac9",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0118/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0118",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0119/page.webp",
+        "image_sha256": "6831c5e5029b4ac35b5845a8d08936d3d77f3e21f1bd3dbbd846c45d508db169",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0119",
+        "raw_text_sha256": "d36fda4d376bc6df94351587241bca0eb208b4a14c36038c9e7a9bfb1ed7bfaf",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0119/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0119",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0120/page.webp",
+        "image_sha256": "0e84c68f4d133af04b657faecbd9515ce2be655169f4b9b9b779871c43b93033",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0120",
+        "raw_text_sha256": "ea1bf5f2170170cfdab17fad8e9e4aead3fa6a4e03a9d78f37019ec511a176a7",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0120/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0120",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0121/page.webp",
+        "image_sha256": "33f9c25201f537d859295360c609cbf9a47ec4730d9cfa10ba0e65eea95eeca8",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0121",
+        "raw_text_sha256": "1daf1ea6eb22a885d089a89822a9dd6bd6b46aff3eb7443169396988e87813f8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0121/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0121",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0122/page.webp",
+        "image_sha256": "e28a3f7f32a72cc76f5efe7674ffedb1f73c1abd2208ad76bdcc86e3ae6ce179",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0122",
+        "raw_text_sha256": "1e4eeca3534cc80d61a6ad64b28f0ee7c88b78b70824c1ffd6ee915798e93591",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0122/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0122",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0123/page.webp",
+        "image_sha256": "d1957b5dd9460bc6b9b42a1ebb5665bcedcc0f2551a70249d13dcd03b00e4b10",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0123",
+        "raw_text_sha256": "65b1242188493719a810ac87d61c508bc6b4f03692abd4b08b1fd6e9e6e1405b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0123/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0123",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0124/page.webp",
+        "image_sha256": "f25339b268cd0a9bb382f928aaca5191b80236256a6449056d7a2bdb5dd20498",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0124",
+        "raw_text_sha256": "53a3c15e3e88df77ddd771629509b0da995c97a9cda02cdb1bfb2dde94f60042",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0124/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0124",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0125/page.webp",
+        "image_sha256": "b98a14ead0608d5a93790a94d76b289a493a691ea18dbf942b4ac32966475f61",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0125",
+        "raw_text_sha256": "116e0aa74c92d0dd162f709e753a318b4b842b9395bb44acf9c188b81aaf0eaa",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0125/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0125",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0126/page.webp",
+        "image_sha256": "4de33bcac8e8914a67825167d8826ece9bca4949ca939dcdc1fa8001d26550a0",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0126",
+        "raw_text_sha256": "0c1bc8653989f83612bc39cabc00279b6818f2f8487de4b87e8266e3ee39b45a",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0126/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0126",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0127/page.webp",
+        "image_sha256": "098febdf7a05854263f083d69d3e94d4b7fc3a4b3afbebadae8854e372d7dedd",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0127",
+        "raw_text_sha256": "883c63778279d4c53a5c23aea7ac3c04a8c9ca5e8db5c91da1db2914541fdf67",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0127/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0127",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0128/page.webp",
+        "image_sha256": "9978871312bc7aa1e8973a206968c6b19244394d23012f159002bd6d70f3771b",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0128",
+        "raw_text_sha256": "01c7a7f7e4d24a65a4f5c6a099bc30c25a806d3b63436b3b9e60992613f17b89",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0128/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0128",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0129/page.webp",
+        "image_sha256": "b0435b02bbd8167a1f6c7a1c6add543e1a65f43b07a33a2aa14c9d58370d2e3f",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0129",
+        "raw_text_sha256": "4bfc879886a19e88b713713fe6be0b70aaadb48926fec787853091395dd79443",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0129/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0129",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0130/page.webp",
+        "image_sha256": "a200f5f41807e827fd90296cd15dca6f6e53e3f3efdbc02af14204c170b474ed",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0130",
+        "raw_text_sha256": "d3e8225070b9241e2924750354bdba25d5f1c4cd2b35918e7235f6f7e42abef6",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0130/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0130",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0131/page.webp",
+        "image_sha256": "5c4bcbe236187efe61d7eed12c6765d1f47fee65cdbf78afcb5a26b9649a835d",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0131",
+        "raw_text_sha256": "4a5373c7e729b5adb393420daf6955396339321c6eef9e304566fbae12e00746",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0131/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0131",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0132/page.webp",
+        "image_sha256": "3bf94b396cb7cd4d68b631ba4d8e2d221c7994db12c03dfe2a87ff5ebe441062",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0132",
+        "raw_text_sha256": "c39a73f739be2fd646a092d06eff9236d61ad3f232887d9415a12864ec0b8ad9",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0132/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0133/page.webp",
+        "image_sha256": "a18e35e6de7d64c695880fce2a7e97786ebbaecae4e4b0e7affed77ff188fd08",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0133",
+        "raw_text_sha256": "0c617b5b6616fa6010fe6e585f0eb36b047e69287411f3625cf84941d96654fa",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0133/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0002/page.webp",
+        "image_sha256": "e320e15237cddab5ab60439e5d7368e00e30b8f85fa0b096965aa570b0ef69b6",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0002",
+        "raw_text_sha256": "cf5e6c87e5b06707ea7299239b93b420d17b0c5340519b77155769564bc10c84",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0002/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0002",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0008/page.webp",
+        "image_sha256": "708a2e70a7a0fcb2913cf5e0829a943274d43f9aedb81b14e86a4c64365509c8",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0008",
+        "raw_text_sha256": "4e473663c59bdd09740c76241212b1f2ff827883927e5c75bfb4e021fbf07021",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0008/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0008",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0009/page.webp",
+        "image_sha256": "5a47bbdd84887a09f7bd372d36bbc5c77fe0dc8f9bb65b7abf84fbb1699a7038",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0009",
+        "raw_text_sha256": "dd226b59b9c83a163552e3a860721ad16ffad3ca795cb23907adc48cdd89e2fb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0009/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0010/page.webp",
+        "image_sha256": "d407c164403eaa9fc9b2dcdf6e3622ddc49f78e5cd498da7af92ea2856dadc28",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0010",
+        "raw_text_sha256": "56f3a0073dd46996e4ceba95baaef632da0e925098ab6f16c938a4e05f3170af",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0010/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0010",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0011/page.webp",
+        "image_sha256": "951fd276fc19a85c4947c0334977d4fcca5ef4971bf77b77d7f561420ee2a95c",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0011",
+        "raw_text_sha256": "edeffe9076dfebd41461cde9268383dc9fb5da5445901d9c11ef299c789c0b71",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0011/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0011",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0012/page.webp",
+        "image_sha256": "66207bf098074be08ae42bbdf43ad39e4e5fd1374b2b2ff25c3d9edd310ffe9b",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0012",
+        "raw_text_sha256": "d2b787a846bb9e7bfc8f3208272707c47a0cae8f850078bb57588931e9bf6fc2",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0012/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0012",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0013/page.webp",
+        "image_sha256": "e9019a1965d6f26b1f207ccd400a9246910831724a16dd1e14c7a63198c3322d",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0013",
+        "raw_text_sha256": "ae91322f7367ce96a203d1062d2166b88e6a89aae0414deeb327dc4c16c1d85c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0013/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0013",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0014/page.webp",
+        "image_sha256": "4344766666a199709e010ed3668504b04477aaf8ea3d916f2769cbf2051a81df",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0014",
+        "raw_text_sha256": "d5700e57ec83050f732ee036f7f32dc126fc22a4b3f8c44fdf21bd12cfc81d84",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0014/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0014",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0015/page.webp",
+        "image_sha256": "9b5a6ab1ab896c5dfb1240899c7b181710d44d46e0f59094f650448980692102",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0015",
+        "raw_text_sha256": "fb08fcc7b326df034961b4a30561c7fb8252f6ef5a64ed8f09fbf80c49b2a826",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0015/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0015",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0016/page.webp",
+        "image_sha256": "51e1efe75e70004e7c6d675a43fa0578ff7d2e66a820c23e472fe6f0e9f45064",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0016",
+        "raw_text_sha256": "ed8abd3afd438e52fd3289d0f37a570bc225a694b0c57272a17a51eff9f74554",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0016/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0016",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0017/page.webp",
+        "image_sha256": "ae914c05e3373bbdfce31e4ae312762d24fbec2c007f02519d5e616b92e75b16",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0017",
+        "raw_text_sha256": "1a303bb60c08cc3f2600e3e57537c65fb6c5e51196b27ec13324361d8a1cb0c0",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0017/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0017",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0018/page.webp",
+        "image_sha256": "5fcd4d18560e289876ded5fc8003d77840922b4036c8f864e0d1c7e175c4a580",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0018",
+        "raw_text_sha256": "94951d2218efa99a76169df893377c60426ed1eb8354710bb973cace131ef100",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0018/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0018",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0019/page.webp",
+        "image_sha256": "590b37649b58a72d1b68233bf2271edead5159419776c0522d50609c75bfe3bb",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0019",
+        "raw_text_sha256": "6d25e1fb12dd0b0820582afd976fc24f284572ecade0de6a7e42c44dd228912c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0019/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0019",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0020/page.webp",
+        "image_sha256": "64755d80c69d3554ec76b674ba5bb34eb3d42335fd603e4a0157ce24c59cd0a7",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0020",
+        "raw_text_sha256": "53b1e465cdb370c59491efac33f597a1a8fa637b53d086136fd41870fc5f5c94",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0020/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0020",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0021/page.webp",
+        "image_sha256": "e4dd7ab4434677557772afcc4c5dd67529cb14c744043cb3f57a6b9bc717ca3d",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0021",
+        "raw_text_sha256": "936f908187d77e480234b7335f86410919f30f7e99a4bdb6e5f941a06810b34a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0021/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0021",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0022/page.webp",
+        "image_sha256": "db3168a37fe233b08bc166816b60e928aace5963aeda0e9e22d53daa61f95edb",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0022",
+        "raw_text_sha256": "d21ad5e7394b6940c0f04b056f3524ed65339deff743399d4eb371e80dccbc59",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0022/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0022",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0023/page.webp",
+        "image_sha256": "7b246ee2d0ac66515c1b11e5d0ccff97acbece505c3805bd6d14fa3fe4394a85",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0023",
+        "raw_text_sha256": "76ace3d5bd8c9a25f4815f5542299b5d91b2013296099ac03f51c2e3f75cb673",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0023/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0023",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0024/page.webp",
+        "image_sha256": "62984af4a71c46df3b0524ee97ace02ec09aa3cbdd605e3f8a6231711288eaa4",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0024",
+        "raw_text_sha256": "6b5ab8ec5ba138ae2bd479ff66db7ab46d971e5a77c6d7b90f338fbb8f604d4a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0024/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0024",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0025/page.webp",
+        "image_sha256": "218d03fec4c17010f2e134ed551968fd365f7e89d56c7557dcf99e63d1db8567",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0025",
+        "raw_text_sha256": "07ec583e1548a8eb7363df1aeb31c18019cfb77f73dab6943781238c0a6b3a36",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0025/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0025",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0026/page.webp",
+        "image_sha256": "edb35e69f907c12e292c2a4708ff206241071b19bef28c7123de9e736f6422d9",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0026",
+        "raw_text_sha256": "c1ff03789ee1c25a91309e2c30021d6e9fcc3c8a44de7d69ba0a59d1b1bc9873",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0026/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0026",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0027/page.webp",
+        "image_sha256": "796e721bdc135941d8c25d6c376bd4def5494efefc0d080258cd047f34e40cda",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0027",
+        "raw_text_sha256": "7f6f4cb903270bc972e796a2e081e8c95c9e8c6bc865edb0f10f1db787bc1da3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0027/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0028/page.webp",
+        "image_sha256": "5466c2ff6573993eaed365cf00699af4c9c2004701d85486e80b1941f5347923",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0028",
+        "raw_text_sha256": "5b01dec1d89e1d2789547013afb1aff7d3bd57c96e208e722f0c9115b8ba4f82",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0028/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0029/page.webp",
+        "image_sha256": "ffdf2588ea35aeb98da32a04b3a485ab7e7b5d6ab1f46b2a93ffb775f5ecaa1d",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0029",
+        "raw_text_sha256": "b2d50b1ec74f6c78f29111d1461c2e0f67b1892039c49814161b0374f4f4bbd9",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0029/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0030/page.webp",
+        "image_sha256": "4a99ccd822bb1af631d6bf253affd3cc7d806ea0cd2287fee0ec527342d2fd83",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0030",
+        "raw_text_sha256": "d37f326b110971832c041bfddc86fb1b9f891feb493d342750b64ffb617223ae",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0030/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0030",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0031/page.webp",
+        "image_sha256": "4b7eefe4164c73da0da4125c62f3e6fa748a3b523a95ae4b4cd67b34c87586d0",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0031",
+        "raw_text_sha256": "e1a3bf4505c71aa444bd842c19737b817b8a48c33d4629f310e720398f58c044",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0031/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0031",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0032/page.webp",
+        "image_sha256": "57454f063890149c7118976a033673ed251446666fdd77236e646b0185aa8470",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0032",
+        "raw_text_sha256": "87c5c6e58d821a354d82276c39695882bf46f656b333f1759d57535c161b3789",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0032/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0032",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0033/page.webp",
+        "image_sha256": "2ce7250db8b0070242a8f11790c417e74cc7a3eab0aa73139764b0fba56da1db",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0033",
+        "raw_text_sha256": "50f31541ef202ab94a5d60f5bd23296273f1924f90ad680216f22bd4b2fcb650",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0033/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0033",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0034/page.webp",
+        "image_sha256": "0571fbf894aea3b5c48ca83bfd93f01d4999cb527f6e4906a549b556c9666401",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0034",
+        "raw_text_sha256": "aa75655a6ac5ff1c04e1b5aec478f16ac8571d378fa82e0dc02afe066fb71ef7",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0034/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0034",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0035/page.webp",
+        "image_sha256": "b1cdeed649889f5df56c07223a04e4261565454f9b8684c81bc6a3595082ea5a",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0035",
+        "raw_text_sha256": "b48958860bb7743a01fa4eff0103b2d1d540a4dba102fe8b72818325ffce2876",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0035/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0035",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0036/page.webp",
+        "image_sha256": "2c5bd0dd9b227d6e52c643333c08bec6b3db5916d9eba57f85832f0b64490579",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0036",
+        "raw_text_sha256": "d8e648e6d8846fbe14371c909ea86b069223a9f9100db9e17a2493fddf60ec5f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0036/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0036",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0037/page.webp",
+        "image_sha256": "3a7fdc399ecefa3532c0dfffbb2756887ab31ed8af37b968b73d7f22621041b9",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0037",
+        "raw_text_sha256": "03f295b70f5f332198a829e827dccd6c1c07499f2bccee097d302019ebe94221",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0037/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0037",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0038/page.webp",
+        "image_sha256": "d0db2d536c9e4a718e8c32625f0a7bb17825f14e140f22c9eb3961cdda43c776",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0038",
+        "raw_text_sha256": "d523188a572b68c89d842548bc79f146fb06ed2f423a4d8a18b6719f32f4c1f4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0038/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0038",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0039/page.webp",
+        "image_sha256": "db4f2e8b831fee536118eec4f08ed1b6bac8cd8858d5e27356fa9b6fd08aecf6",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0039",
+        "raw_text_sha256": "e267112c7105867ebebb7633b46ffa942faea8d883009bfef5ebb12b15ceebee",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0039/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0039",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0040/page.webp",
+        "image_sha256": "406abbdc84281535cd9fd421e93e011f393f60bd49de907f337d7f1f0bf0b5b0",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0040",
+        "raw_text_sha256": "4e173b338c972f1f5eceb69f6726288794367ac704dc23d5047911c8ee7464aa",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0040/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0040",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0041/page.webp",
+        "image_sha256": "047ecf1538b5080d935f3fb3c4d0658f77779f26a9eaf76ddcc8cd53a4b26e8a",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0041",
+        "raw_text_sha256": "0feb519f1fae25ea80f52541e41311a15b795671bd9dcaf285e3740ecc2c43ac",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0041/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0041",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "以六律为万事根本，讨论兵戒、征伐与德刑并用。",
+    "title_simplified": "律法与兵政",
+    "title_traditional": "律法與兵政"
+  },
+  "chapter_id": "shiji-juan-025-chapter-001",
+  "chapter_sha256": "4363e75e9c6b8a9d5aa0de9bf0d2167890b3cc8a2135b80e8306a1c65a5b8c48",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-9c2fb8f25a06dd71fe74",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "宮",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-a4b86c64b681cf41aad3",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "六律",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-ab46647bea49d17446b5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "角",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-7ab9128bd5ae1dc8b965",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "諸侯",
+      "source_ref_count": 50,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--9ba293f70a47--p0158",
+        "shiji--baina-ia-mirror--9ba293f70a47--p0162",
+        "shiji--baina-ia-mirror--9ba293f70a47--p0163",
+        "shiji--baina-ia-mirror--9ba293f70a47--p0166",
+        "shiji--baina-ia-mirror--9ba293f70a47--p0168",
+        "shiji--baina-ia-mirror--9ba293f70a47--p0169",
+        "shiji--baina-ia-mirror--9ba293f70a47--p0174",
+        "shiji--baina-ia-mirror--9ba293f70a47--p0179"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-89d26ce7e4fb09cb402e",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "君",
+      "source_ref_count": 12,
+      "source_ref_ids": [
+        "shiji-span-38-baina-ia-mirror-3fdf606e4a94c79d",
+        "shiji-span-38-siku-quanshu-ia-zju-aaa75a99c2e6da00",
+        "shiji-span-39-baina-ia-mirror-143fe77d16de0dbd",
+        "shiji-span-39-siku-quanshu-ia-zju-195f0a38b4b6779b",
+        "shiji-span-43-baina-ia-mirror-edd26ecbb32b0fa2",
+        "shiji-span-43-siku-quanshu-ia-zju-64445dfb31378665",
+        "shiji-span-44-baina-ia-mirror-2efadd2ebb043c59",
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-d7bdf0eecc59ad79df95",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "王者",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji-span-032-siku-quanshu-ia-zju-94c19804642aa55c",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-032-e1b8d1be5104bff7",
+        "volume-input-079-76829bbd6918a006",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-09874fa95d0d74b2d489",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "咎犯",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-span-39-baina-ia-mirror-e347320c6c7a4ac6",
+        "shiji-span-39-siku-quanshu-ia-zju-63ca9b65c40aa64d",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-039-97c8612f72c07582"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-19721bd248d4e5392a55",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "成湯",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-003-950d92cd82790c57",
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "依据冻结《史记》卷3实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-4fad8cce571cf318a2a7",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孫武",
+      "source_ref_count": 6,
+      "source_ref_ids": [
+        "shiji-span-031-baina-ia-mirror-862faac2c9f2178e",
+        "shiji-span-031-siku-quanshu-ia-zju-daa617cb7e142775",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-065-e0fcf245b61c98fa",
+        "volume-input-066-56e401c56432b0e4"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-5e91fe2e3f94439e763d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "武王",
+      "source_ref_count": 32,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0015",
+        "shiji-juan-013-baina-pdf-0006-table-body",
+        "shiji-juan-017-baina-ia-mirror-a36e67f85ea4--p0139",
+        "shiji-span-33-baina-ia-mirror-bb6c8de548ad6a9c",
+        "shiji-span-33-siku-quanshu-ia-zju-b1ba2b7caec6cd2a",
+        "shiji-span-35-baina-ia-mirror-c6cea124402472b2",
+        "shiji-span-35-siku-quanshu-ia-zju-168687f2734e59e1",
+        "shiji-span-38-baina-ia-mirror-535859d7a97a79ce"
+      ],
+      "summary": "依据冻结《史记》卷4实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-699ae0d1088a216a7a81",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "顓頊",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0003-table-body",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-026-763dc6cf8c73ce1b"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-6bd0ae6df78bc7549d95",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "夏桀",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "volume-input-003-950d92cd82790c57",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-065-e0fcf245b61c98fa"
+      ],
+      "summary": "依据冻结《史记》卷3实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-7a001fa8daffa956e618",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "殷紂",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-070-464edaeba1904a3d"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-8929e7df1c402ea3d5c8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "共工",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-e7cbe4859af1dd33a93a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "紂",
+      "source_ref_count": 14,
+      "source_ref_ids": [
+        "shiji-span-38-baina-ia-mirror-ae6a5156011576e3",
+        "shiji-span-38-siku-quanshu-ia-zju-20f84b73d9d86909",
+        "shiji-span-40-baina-ia-mirror-274933e48677ceaa",
+        "shiji-span-40-siku-quanshu-ia-zju-fbe0d5686e0937b7",
+        "shiji-span-44-baina-ia-mirror-c46e2fa925de67dc",
+        "volume-input-014-edf9d05b8b901b64",
+        "volume-input-023-dc31b2e6c888ed8b",
+        "volume-input-024-7ae1b325a1045e1c"
+      ],
+      "summary": "依据冻结《史记》卷14实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-437446934901a652bc85",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "涿鹿",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-63541c7905f44c143111",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "匈奴",
+      "source_ref_count": 459,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-9aec2faeb75cd3ccfc40",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "南巢",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-e6bcf1ed76251aa047dc",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "吳",
+      "source_ref_count": 12,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-065-e0fcf245b61c98fa",
+        "volume-input-066-56e401c56432b0e4",
+        "volume-input-067-65d9b17744017517",
+        "volume-input-079-76829bbd6918a006",
+        "volume-input-083-b0087a53585f18b9",
+        "volume-input-084-ddfaf66bc2a7b079",
+        "volume-input-086-d3b50d975568c0cd"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-fe951b7023fa064a276a",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "晉",
+      "source_ref_count": 33,
+      "source_ref_ids": [
+        "shiji-span-032-baina-ia-mirror-9c2241512b07e9d3",
+        "shiji-span-032-siku-quanshu-ia-zju-df30d10fb9d04517",
+        "shiji-span-33-baina-ia-mirror-06dcf73748829c22",
+        "shiji-span-35-baina-ia-mirror-045b835c712ae36e",
+        "shiji-span-35-siku-quanshu-ia-zju-eb67eca77b5aa2bd",
+        "shiji-span-38-baina-ia-mirror-54d6f2a6a04e66f0",
+        "shiji-span-38-siku-quanshu-ia-zju-9882aa835a4f8a63",
+        "shiji-span-39-baina-ia-mirror-f16b7670b9f85d5d"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-huangdi-v2",
+      "fact_count": 2,
+      "facts": [
+        {
+          "confidence": 0.98,
+          "field": "identity_or_candidate_mapping",
+          "note": "中文维基固定 revision 已通过 API 与规范页直接核验；记录为 AI 初筛候选，不代表人工确认。",
+          "source_ref_ids": [
+            "source-wiki-551250560bbe923de5cc"
+          ],
+          "status": "confirmed_candidate",
+          "value": "具体人物表面与直接核验页一致。"
+        },
+        {
+          "confidence": 0.84,
+          "field": "identity_or_candidate_mapping",
+          "note": "Directly opened canonical page and verified fixed revision metadata; this is a candidate or direct surface mapping, not human confirmation.",
+          "source_ref_ids": [
+            "source-wiki-551250560bbe923de5cc"
+          ],
+          "status": "confirmed_candidate",
+          "value": "黄帝人物页与两条候选表面对应；不增加年代或关系事实。"
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "黄帝",
+      "source_ref_count": 7,
+      "source_ref_ids": [
+        "shiji-juan-013-baina-pdf-0001-main-text",
+        "source-wiki-551250560bbe923de5cc",
+        "volume-input-013-0be5d5413e4b92bc",
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "黄帝人物页与两条候选表面对应；不增加年代或关系事实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-qinershi",
+      "fact_count": 1,
+      "facts": [
+        {
+          "confidence": 0.9,
+          "field": "本文表面词",
+          "note": "仅标注正文出现表面词；不补写未证年龄、生卒或亲属。",
+          "source_ref_ids": [
+            "input-3b0d28873fa886da",
+            "source-wiki-87de1877a8113818c33b"
+          ],
+          "status": "confirmed",
+          "value": "二世"
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "秦二世",
+      "source_ref_count": 10,
+      "source_ref_ids": [
+        "input-3b0d28873fa886da",
+        "shiji-span-37-baina-ia-mirror-7ba57ff978449086",
+        "shiji-span-37-siku-quanshu-ia-zju-c73286bfbbd597de",
+        "source-wiki-87de1877a8113818c33b",
+        "volume-input-024-7ae1b325a1045e1c",
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-037-b8506939b411adc3",
+        "volume-input-087-040bcbd9d08e30a3"
+      ],
+      "summary": "正文表面词“二世”的标注项。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-6331f79a1411",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0110",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0001",
+      "status": "candidate",
+      "surface": "六律",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-c6e80395af89",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0110",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0001",
+      "status": "candidate",
+      "surface": "王者",
+      "type": "office"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-7e34066f06f2",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0003",
+      "status": "candidate",
+      "surface": "武王",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-412409283d54",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0003",
+      "status": "candidate",
+      "surface": "宮",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-1591e69d5789",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0003"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0003",
+      "status": "candidate",
+      "surface": "紂",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-17636857efbf",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0111",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0006",
+      "status": "candidate",
+      "surface": "角",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-5bf0c79ccc1f",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0008",
+      "status": "candidate",
+      "surface": "共工",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-0b024c4eae0e",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0008",
+      "status": "candidate",
+      "surface": "南巢",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-b7c55f2f0d7d",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0008",
+      "status": "candidate",
+      "surface": "成湯",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-f43b18ae5f60",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0008",
+      "status": "candidate",
+      "surface": "涿鹿",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-085e675471d0",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0008",
+      "status": "candidate",
+      "surface": "顓頊",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-c34eb5fc6b35",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0005"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0008",
+      "status": "candidate",
+      "surface": "黃帝",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-cc93670d95dd",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0010",
+      "status": "candidate",
+      "surface": "咎犯",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-f32edf0fba30",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0010",
+      "status": "candidate",
+      "surface": "孫武",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-0aa8cb24c8fe",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0010",
+      "status": "candidate",
+      "surface": "諸侯",
+      "type": "office"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-3b0caa70cc11",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0010",
+      "status": "candidate",
+      "surface": "君",
+      "type": "office"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-c65ed2b05702",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0010",
+      "status": "candidate",
+      "surface": "吳",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-c68eba43ffdc",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0010",
+      "status": "candidate",
+      "surface": "晉",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-64cab76902b8",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0010",
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-b4eec22f1d40",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0013",
+      "status": "candidate",
+      "surface": "夏桀",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-5bceef0c240e",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0013",
+      "status": "candidate",
+      "surface": "殷紂",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-e6bbda36015f",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0014",
+      "status": "candidate",
+      "surface": "秦二世",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-a9f5ba8de0a5",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0113",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0014",
+      "status": "candidate",
+      "surface": "匈奴",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "53b36dbef616238ab2e883cf4b3c674faccd6624ed5ad1ca435c2621927e9514",
+    "volume_runtime_sha256": "0883edb839d1ecda4a8432bc7031aadb1b2c5a889384792c8fda361761e34f3b"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "treatise",
+      "category_sort_order": 3,
+      "category_title_simplified": "书",
+      "category_title_traditional": "書",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-025-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+          "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+          "title_simplified": "律法与兵政",
+          "title_traditional": "律法與兵政"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "高祖有天下，三边外畔；大国之王虽称蕃辅，臣节未尽…",
+          "preview_traditional": "高祖有天下，三邊外畔；大國之王雖稱蕃輔，臣節未盡…",
+          "title_simplified": "文帝偃武休息",
+          "title_traditional": "文帝偃武休息"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《书》曰「七正」，二十八舍。",
+            "preview_traditional": "《書》曰「七正」，二十八舍。",
+            "sentence_ids": [
+              "shiji-juan-025-sentence-0033"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律历，天所以通五行八正之气，天所以成孰万物也。",
+          "preview_traditional": "律曆，天所以通五行八正之氣，天所以成孰萬物也。",
+          "title_simplified": "八风、星次与律吕",
+          "title_traditional": "八風、星次與律呂"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律数。",
+          "preview_traditional": "律數。",
+          "title_simplified": "律数与生钟术",
+          "title_traditional": "律數與生鍾術"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "故曰音始于宫，穷于角；数始于一，终于十，成于三；…",
+          "preview_traditional": "故曰音始於宮，窮於角；數始於一，終於十，成於三；…",
+          "title_simplified": "气形神理",
+          "title_traditional": "氣形神理"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：在旋玑玉衡以齐七政，即天地二十八宿。",
+          "preview_traditional": "太史公曰：在旋璣玉衡以齊七政，即天地二十八宿。",
+          "title_simplified": "太史公论与索隐述赞",
+          "title_traditional": "太史公論與索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-007",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "按：律有十二。阳六为律，黄钟、太蔟、姑洗、蕤宾、…",
+            "preview_traditional": "按：律有十二。陽六爲律，黃鍾、太蔟、姑洗、蕤賓、…",
+            "sentence_ids": [
+              "shiji-juan-025-annotation-0001",
+              "shiji-juan-025-annotation-0002",
+              "shiji-juan-025-annotation-0003",
+              "shiji-juan-025-annotation-0004",
+              "shiji-juan-025-annotation-0005",
+              "shiji-juan-025-annotation-0006",
+              "shiji-juan-025-annotation-0007",
+              "shiji-juan-025-annotation-0008",
+              "shiji-juan-025-annotation-0009",
+              "shiji-juan-025-annotation-0010",
+              "shiji-juan-025-annotation-0011",
+              "shiji-juan-025-annotation-0012",
+              "shiji-juan-025-annotation-0013",
+              "shiji-juan-025-annotation-0014",
+              "shiji-juan-025-annotation-0015",
+              "shiji-juan-025-annotation-0016",
+              "shiji-juan-025-annotation-0017",
+              "shiji-juan-025-annotation-0018",
+              "shiji-juan-025-annotation-0019",
+              "shiji-juan-025-annotation-0020",
+              "shiji-juan-025-annotation-0021",
+              "shiji-juan-025-annotation-0022",
+              "shiji-juan-025-annotation-0023",
+              "shiji-juan-025-annotation-0024",
+              "shiji-juan-025-annotation-0025",
+              "shiji-juan-025-annotation-0026",
+              "shiji-juan-025-annotation-0027",
+              "shiji-juan-025-annotation-0028",
+              "shiji-juan-025-annotation-0029",
+              "shiji-juan-025-annotation-0030",
+              "shiji-juan-025-annotation-0031",
+              "shiji-juan-025-annotation-0032",
+              "shiji-juan-025-annotation-0033",
+              "shiji-juan-025-annotation-0034",
+              "shiji-juan-025-annotation-0035",
+              "shiji-juan-025-annotation-0036",
+              "shiji-juan-025-annotation-0037",
+              "shiji-juan-025-annotation-0038",
+              "shiji-juan-025-annotation-0039",
+              "shiji-juan-025-annotation-0040",
+              "shiji-juan-025-annotation-0041",
+              "shiji-juan-025-annotation-0042",
+              "shiji-juan-025-annotation-0043",
+              "shiji-juan-025-annotation-0044",
+              "shiji-juan-025-annotation-0045",
+              "shiji-juan-025-annotation-0046",
+              "shiji-juan-025-annotation-0047",
+              "shiji-juan-025-annotation-0048",
+              "shiji-juan-025-annotation-0049",
+              "shiji-juan-025-annotation-0050",
+              "shiji-juan-025-annotation-0051",
+              "shiji-juan-025-annotation-0052",
+              "shiji-juan-025-annotation-0053",
+              "shiji-juan-025-annotation-0054",
+              "shiji-juan-025-annotation-0055",
+              "shiji-juan-025-annotation-0056",
+              "shiji-juan-025-annotation-0057",
+              "shiji-juan-025-annotation-0058",
+              "shiji-juan-025-annotation-0059",
+              "shiji-juan-025-annotation-0060",
+              "shiji-juan-025-annotation-0061",
+              "shiji-juan-025-annotation-0062",
+              "shiji-juan-025-annotation-0063",
+              "shiji-juan-025-annotation-0064",
+              "shiji-juan-025-annotation-0065",
+              "shiji-juan-025-annotation-0066",
+              "shiji-juan-025-annotation-0067",
+              "shiji-juan-025-annotation-0068",
+              "shiji-juan-025-annotation-0069",
+              "shiji-juan-025-annotation-0070",
+              "shiji-juan-025-annotation-0071",
+              "shiji-juan-025-annotation-0072",
+              "shiji-juan-025-annotation-0073",
+              "shiji-juan-025-annotation-0074",
+              "shiji-juan-025-annotation-0075",
+              "shiji-juan-025-annotation-0076",
+              "shiji-juan-025-annotation-0077",
+              "shiji-juan-025-annotation-0078",
+              "shiji-juan-025-annotation-0079",
+              "shiji-juan-025-annotation-0080",
+              "shiji-juan-025-annotation-0081",
+              "shiji-juan-025-annotation-0082",
+              "shiji-juan-025-annotation-0083",
+              "shiji-juan-025-annotation-0084",
+              "shiji-juan-025-annotation-0085",
+              "shiji-juan-025-annotation-0086",
+              "shiji-juan-025-annotation-0087",
+              "shiji-juan-025-annotation-0088",
+              "shiji-juan-025-annotation-0089",
+              "shiji-juan-025-annotation-0090",
+              "shiji-juan-025-annotation-0091",
+              "shiji-juan-025-annotation-0092",
+              "shiji-juan-025-annotation-0093",
+              "shiji-juan-025-annotation-0094",
+              "shiji-juan-025-annotation-0095",
+              "shiji-juan-025-annotation-0096",
+              "shiji-juan-025-annotation-0097",
+              "shiji-juan-025-annotation-0098",
+              "shiji-juan-025-annotation-0099",
+              "shiji-juan-025-annotation-0100",
+              "shiji-juan-025-annotation-0101",
+              "shiji-juan-025-annotation-0102",
+              "shiji-juan-025-annotation-0103",
+              "shiji-juan-025-annotation-0104",
+              "shiji-juan-025-annotation-0105",
+              "shiji-juan-025-annotation-0106",
+              "shiji-juan-025-annotation-0107",
+              "shiji-juan-025-annotation-0108",
+              "shiji-juan-025-annotation-0109",
+              "shiji-juan-025-annotation-0110"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "按：律有十二。阳六为律，黄钟、太蔟、姑洗、蕤宾、…",
+          "preview_traditional": "按：律有十二。陽六爲律，黃鍾、太蔟、姑洗、蕤賓、…",
+          "title_simplified": "三家注",
+          "title_traditional": "三家注"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-008",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "律书壹禀于六律。索隐以京房六十律解五音六律。臣照…",
+            "preview_traditional": "律書壹稟於六律。索隱以京房六十律解五音六律。臣照…",
+            "sentence_ids": [
+              "shiji-juan-025-collation-001",
+              "shiji-juan-025-collation-002",
+              "shiji-juan-025-collation-003",
+              "shiji-juan-025-collation-004",
+              "shiji-juan-025-collation-005",
+              "shiji-juan-025-collation-006",
+              "shiji-juan-025-collation-007",
+              "shiji-juan-025-collation-008"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律书壹禀于六律。索隐以京房六十律解五音六律。臣照…",
+          "preview_traditional": "律書壹稟於六律。索隱以京房六十律解五音六律。臣照…",
+          "title_simplified": "四库卷二十五考证",
+          "title_traditional": "四庫卷二十五考證"
+        }
+      ],
+      "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+      "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+      "volume_title_simplified": "律书第三",
+      "volume_title_traditional": "律書第三"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 25,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "律书第三",
+    "title_traditional": "律書第三",
+    "volume_id": "shiji-juan-025",
+    "work_type": "treatise"
+  }
+}

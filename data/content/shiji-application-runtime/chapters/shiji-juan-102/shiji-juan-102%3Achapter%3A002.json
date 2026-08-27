@@ -1,0 +1,2496 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-102:chapter:002",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-102:sentence:0015"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 6,
+              "entity_id": "shiji-juan-102:entity:0013",
+              "mention_id": "shiji-juan-102:sentence:0015:mention:001",
+              "start": 3,
+              "status": "candidate",
+              "surface": "太史公"
+            }
+          ],
+          "raw_ocr": "奇士通余善\n1\n---\nス\n太史公曰張季之言長者守法不阿意馮公之\n論将率有味哉有味哉語曰不知其人視其友\n二君之所稱誦可著廊廟書曰不偏不黨王道\n張季馮公近\n之矣\n索隠述替曰",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-102:chapter:002:section:commentary-migrated-001"
+          ],
+          "sentence_id": "shiji-juan-102:sentence:0015",
+          "simplified": "余善。太史公曰：张季之言长者，守法不阿意；冯公之论将率，有味哉！有味哉！语曰「不知其人，视其友」。二君之所称诵，可著廊庙。书曰「不偏不党，王道荡荡；不党不偏，王道便便」。张季、冯公近之矣。索隐",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-102:span:baina-ia-mirror:p0048",
+            "shiji-juan-102:span:baina-ia-mirror:p0049"
+          ],
+          "traditional": "余善。太史公曰：張季之言長者，守法不阿意；馮公之論將率，有味哉！有味哉！語曰「不知其人，視其友」。二君之所稱誦，可著廊廟。書曰「不偏不黨，王道蕩蕩；不黨不偏，王道便便」。張季、馮公近之矣。索隱",
+          "translation": "太史公说：张释之谈论长者的一番话，和他严守法度不迎合皇帝心意的事；以及冯公的谈论任用将帅，有味啊！有味啊！俗话说：“不了解那个人，看看他结交的朋友就可知道。”他们两位所赞许长者将帅的话，应该标著于朝廷。《尚书》说：“不偏私不结党，王道才会平坦宽广；不结党不偏私，王道才能明辩。”张季与冯公近似于这种说法呀！"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "余善。太史公曰：张季之言长者，守法不阿意；冯公之…",
+        "preview_traditional": "余善。太史公曰：張季之言長者，守法不阿意；馮公之…",
+        "sentence_ids": [
+          "shiji-juan-102:sentence:0015"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-102:chapter:002:section:001",
+          "preview_simplified": "冯唐者，其大父赵人。父徙代。汉",
+          "preview_traditional": "馮唐者，其大父趙人。父徙代。漢",
+          "sentence_ids": [
+            "shiji-juan-102:sentence:0010",
+            "shiji-juan-102:sentence:0014"
+          ],
+          "source_span_ids": [
+            "shiji-juan-102:span:baina-ia-mirror:p0043",
+            "shiji-juan-102:span:baina-ia-mirror:p0044",
+            "shiji-juan-102:span:baina-ia-mirror:p0045",
+            "shiji-juan-102:span:baina-ia-mirror:p0046",
+            "shiji-juan-102:span:baina-ia-mirror:p0047",
+            "shiji-juan-102:span:baina-ia-mirror:p0048"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-102:chapter:002:section:003",
+          "preview_simplified": "述赞】张季未偶，见识袁盎。太子惧法，啬夫无状。惊…",
+          "preview_traditional": "述贊】張季未偶，見識袁盎。太子懼法，嗇夫無狀。驚…",
+          "sentence_ids": [
+            "shiji-juan-102:sentence:0016"
+          ],
+          "source_span_ids": [
+            "shiji-juan-102:span:baina-ia-mirror:p0049"
+          ],
+          "title_simplified": "述赞",
+          "title_traditional": "述贊"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-102:chapter:002:section:commentary-migrated-001",
+          "preview_simplified": "余善。太史公曰：张季之言长者，守法不阿意；冯公之…",
+          "preview_traditional": "余善。太史公曰：張季之言長者，守法不阿意；馮公之…",
+          "sentence_ids": [
+            "shiji-juan-102:sentence:0015"
+          ],
+          "source_span_ids": [
+            "shiji-juan-102:span:baina-ia-mirror:p0048",
+            "shiji-juan-102:span:baina-ia-mirror:p0049"
+          ],
+          "title_simplified": "注文（迁移）",
+          "title_traditional": "注文（遷移）"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-102:chapter:002:section:body-overview",
+          "preview_simplified": "兴徙安陵。",
+          "preview_traditional": "興徙安陵。",
+          "sentence_ids": [
+            "shiji-juan-102:sentence:0011-split-01",
+            "shiji-juan-102:sentence:0011-split-02",
+            "shiji-juan-102:sentence:0011-split-03",
+            "shiji-juan-102:sentence:0011-split-04",
+            "shiji-juan-102:sentence:0011-split-05",
+            "shiji-juan-102:sentence:0011-split-06",
+            "shiji-juan-102:sentence:0011-split-07",
+            "shiji-juan-102:sentence:0011-split-08",
+            "shiji-juan-102:sentence:0011-split-09",
+            "shiji-juan-102:sentence:0011-split-10",
+            "shiji-juan-102:sentence:0011-split-11",
+            "shiji-juan-102:sentence:0011-split-12",
+            "shiji-juan-102:sentence:0011-split-13",
+            "shiji-juan-102:sentence:0012-split-01",
+            "shiji-juan-102:sentence:0012-split-02",
+            "shiji-juan-102:sentence:0012-split-03",
+            "shiji-juan-102:sentence:0012-split-04",
+            "shiji-juan-102:sentence:0012-split-05",
+            "shiji-juan-102:sentence:0012-split-06",
+            "shiji-juan-102:sentence:0012-split-07",
+            "shiji-juan-102:sentence:0012-split-08",
+            "shiji-juan-102:sentence:0012-split-09",
+            "shiji-juan-102:sentence:0012-split-10",
+            "shiji-juan-102:sentence:0013-split-01",
+            "shiji-juan-102:sentence:0013-split-02",
+            "shiji-juan-102:sentence:0013-split-03",
+            "shiji-juan-102:sentence:0013-split-04",
+            "shiji-juan-102:sentence:0013-split-05",
+            "shiji-juan-102:sentence:0013-split-06",
+            "shiji-juan-102:sentence:0013-split-07",
+            "shiji-juan-102:sentence:0013-split-08",
+            "shiji-juan-102:sentence:0013-split-09",
+            "shiji-juan-102:sentence:0013-split-10",
+            "shiji-juan-102:sentence:0013-split-11",
+            "shiji-juan-102:sentence:0013-split-12",
+            "shiji-juan-102:sentence:0013-split-13",
+            "shiji-juan-102:sentence:0013-split-14",
+            "shiji-juan-102:sentence:0013-split-15",
+            "shiji-juan-102:sentence:0013-split-16",
+            "shiji-juan-102:sentence:0013-split-17",
+            "shiji-juan-102:sentence:0013-split-18",
+            "shiji-juan-102:sentence:0013-split-19",
+            "shiji-juan-102:sentence:0013-split-20"
+          ],
+          "source_span_ids": [
+            "shiji-juan-102:span:baina-ia-mirror:p0043",
+            "shiji-juan-102:span:baina-ia-mirror:p0044",
+            "shiji-juan-102:span:baina-ia-mirror:p0045",
+            "shiji-juan-102:span:baina-ia-mirror:p0046",
+            "shiji-juan-102:span:baina-ia-mirror:p0047",
+            "shiji-juan-102:span:baina-ia-mirror:p0048"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "冯唐者，其大父赵人。父徙代。汉",
+      "preview_traditional": "馮唐者，其大父趙人。父徙代。漢",
+      "title_simplified": "冯唐",
+      "title_traditional": "馮唐"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-102.json",
+        "sha256": "45d58e90a24d9bcc65a01bc8c11f2723992a65042109049c111a2ac27110e37a"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-314cf98dd492122fd373",
+        "keyword-person-03f0ffaa4ad43cd4bdc3",
+        "keyword-person-15458d5665d67ca8dc90",
+        "keyword-person-89ff7925011200de21bc",
+        "keyword-person-faa3059882e583177e51",
+        "keyword-place-015380448ea877187541",
+        "keyword-place-02a8abaac7e8dad382a8",
+        "keyword-place-1ef7309a44f2d8e5c6c6",
+        "keyword-place-63541c7905f44c143111",
+        "keyword-place-71c02a1d00e6578a2cec",
+        "keyword-place-eff15aafb0644ea400af",
+        "shiji-place-b9e2deead0643716"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-08c4d91fc95f6603d6480794",
+        "mention-2002aa9e9d5a9c860957e3b4",
+        "mention-21edebdc698f77bbe67e982b",
+        "mention-3cc57c182d2e58f5060643c7",
+        "mention-42c39e6fa205a4d0d38ca158",
+        "mention-432c14f2048a68a668d1feed",
+        "mention-4a8cab0a004c67b4bf08d703",
+        "mention-4c5b1fcbdb955ca34b420c22",
+        "mention-6fe296cb7a39f8d0a9dc3dc6",
+        "mention-71cb2d7d01d56dcd1423679b",
+        "mention-726b7c9a9de9f452faea305f",
+        "mention-777ec225df9740155af29d83",
+        "mention-8152200990a4208b60c4040c",
+        "mention-881e9371165746e6ad29c465",
+        "mention-8e20dbc3bda190337df10478",
+        "mention-8ef5fb1a72da5064dc4ea81d",
+        "mention-9548fcc9db934ffc0f547abc",
+        "mention-95d6b080c9ce1a1a0fab461e",
+        "mention-9f0b0abe16b5c3b949f705aa",
+        "mention-9f0e318706937a80f0365a06",
+        "mention-a22b13ef179cbbe4ee7a7d48",
+        "mention-ac4380df3ed327621985e20f",
+        "mention-d7dc68f4a78938da607488ac",
+        "mention-dd17ccb19687b3a229052f62",
+        "mention-ebe0505835e98950cd3274fa",
+        "mention-efc58045bb11346bf44f57f9",
+        "mention-f300719c1e0e506a13f14457",
+        "mention-f75d0aa053c9a29ad6e04781"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "冯唐者，其大父赵人。父徙代。汉",
+        "preview_traditional": "馮唐者，其大父趙人。父徙代。漢",
+        "section_id": "shiji-juan-102:chapter:002:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-102:sentence:0010",
+          "shiji-juan-102:sentence:0014"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "title_simplified": "正文",
+        "title_traditional": "正文"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "述赞】张季未偶，见识袁盎。太子惧法，啬夫无状。惊…",
+        "preview_traditional": "述贊】張季未偶，見識袁盎。太子懼法，嗇夫無狀。驚…",
+        "section_id": "shiji-juan-102:chapter:002:section:003",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-102:sentence:0016"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0049"
+        ],
+        "title_simplified": "述赞",
+        "title_traditional": "述贊"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-102:sentence:0015"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-102:chapter:002:section:commentary-migrated-001",
+        "section_type": "注文",
+        "sentence_ids": [
+          "shiji-juan-102:sentence:0015"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0048",
+          "shiji-juan-102:span:baina-ia-mirror:p0049"
+        ],
+        "title_simplified": "注文（迁移）",
+        "title_traditional": "注文（遷移）"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "兴徙安陵。",
+        "preview_traditional": "興徙安陵。",
+        "section_id": "shiji-juan-102:chapter:002:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-102:sentence:0011-split-01",
+          "shiji-juan-102:sentence:0011-split-02",
+          "shiji-juan-102:sentence:0011-split-03",
+          "shiji-juan-102:sentence:0011-split-04",
+          "shiji-juan-102:sentence:0011-split-05",
+          "shiji-juan-102:sentence:0011-split-06",
+          "shiji-juan-102:sentence:0011-split-07",
+          "shiji-juan-102:sentence:0011-split-08",
+          "shiji-juan-102:sentence:0011-split-09",
+          "shiji-juan-102:sentence:0011-split-10",
+          "shiji-juan-102:sentence:0011-split-11",
+          "shiji-juan-102:sentence:0011-split-12",
+          "shiji-juan-102:sentence:0011-split-13",
+          "shiji-juan-102:sentence:0012-split-01",
+          "shiji-juan-102:sentence:0012-split-02",
+          "shiji-juan-102:sentence:0012-split-03",
+          "shiji-juan-102:sentence:0012-split-04",
+          "shiji-juan-102:sentence:0012-split-05",
+          "shiji-juan-102:sentence:0012-split-06",
+          "shiji-juan-102:sentence:0012-split-07",
+          "shiji-juan-102:sentence:0012-split-08",
+          "shiji-juan-102:sentence:0012-split-09",
+          "shiji-juan-102:sentence:0012-split-10",
+          "shiji-juan-102:sentence:0013-split-01",
+          "shiji-juan-102:sentence:0013-split-02",
+          "shiji-juan-102:sentence:0013-split-03",
+          "shiji-juan-102:sentence:0013-split-04",
+          "shiji-juan-102:sentence:0013-split-05",
+          "shiji-juan-102:sentence:0013-split-06",
+          "shiji-juan-102:sentence:0013-split-07",
+          "shiji-juan-102:sentence:0013-split-08",
+          "shiji-juan-102:sentence:0013-split-09",
+          "shiji-juan-102:sentence:0013-split-10",
+          "shiji-juan-102:sentence:0013-split-11",
+          "shiji-juan-102:sentence:0013-split-12",
+          "shiji-juan-102:sentence:0013-split-13",
+          "shiji-juan-102:sentence:0013-split-14",
+          "shiji-juan-102:sentence:0013-split-15",
+          "shiji-juan-102:sentence:0013-split-16",
+          "shiji-juan-102:sentence:0013-split-17",
+          "shiji-juan-102:sentence:0013-split-18",
+          "shiji-juan-102:sentence:0013-split-19",
+          "shiji-juan-102:sentence:0013-split-20"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-102:entity:0005",
+            "mention_id": "shiji-juan-102:sentence:0010:mention:001",
+            "start": 7,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 15,
+            "entity_id": "shiji-juan-102:entity:0003",
+            "mention_id": "shiji-juan-102:sentence:0010:mention:002",
+            "start": 14,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "地\n馮唐者其大父趙人父徙代漢典",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 26,
+          "start": 11
+        },
+        "section_ids": [
+          "shiji-juan-102:chapter:002:section:001"
+        ],
+        "sentence_id": "shiji-juan-102:sentence:0010",
+        "simplified": "冯唐者，其大父赵人。父徙代。汉",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043"
+        ],
+        "traditional": "馮唐者，其大父趙人。父徙代。漢",
+        "translation": "冯唐的祖父是赵国人，父亲迁居代地。到了汉朝，……"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-01",
+        "simplified": "兴徙安陵。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "興徙安陵。",
+        "translation": "张廷尉侍奉景帝一年多，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-102:entity:0001",
+            "mention_id": "shiji-juan-102:sentence:0011-split-02-person-link-0010",
+            "start": 12,
+            "status": "candidate",
+            "surface": "文帝"
+          }
+        ],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-02",
+        "simplified": "唐以孝著，为中郎署长，事文帝。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "唐以孝著，爲中郎署長，事文帝。",
+        "translation": "被贬谪为淮南王相，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-102:entity:0001",
+            "mention_id": "shiji-juan-102:sentence:0011-split-03-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "文帝"
+          }
+        ],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-03",
+        "simplified": "文帝辇过，问唐曰：「父老何自为郎？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "文帝輦過，問唐曰：「父老何自爲郎？",
+        "translation": "这还是由于以前得罪景帝的缘故。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-04",
+        "simplified": "家安在？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "家安在？",
+        "translation": "过了一些时候，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-05",
+        "simplified": "唐具以实对。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "唐具以實對。",
+        "translation": "张释之死了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-102:entity:0001",
+            "mention_id": "shiji-juan-102:sentence:0011-split-06-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "文帝"
+          },
+          {
+            "end": 21,
+            "entity_id": "shiji-juan-102:entity:0005",
+            "mention_id": "shiji-juan-102:sentence:0011-split-06-person-link-0017",
+            "start": 20,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 24,
+            "entity_id": "shiji-juan-102:entity:0006",
+            "mention_id": "shiji-juan-102:sentence:0011-split-06-person-link-0020",
+            "start": 23,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-06",
+        "simplified": "文帝曰：「吾居代时，吾尚食监高袪数为我言赵将李齐之贤，战于巨鹿下。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "文帝曰：「吾居代時，吾尚食監高袪數爲我言趙將李齊之賢，戰於鉅鹿下。",
+        "translation": "他的儿子叫张挚，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-07",
+        "simplified": "今吾每饭，意未尝不在巨鹿也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "今吾每飯，意未嘗不在鉅鹿也。",
+        "translation": "字长公，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-08",
+        "simplified": "父知之乎？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "父知之乎？",
+        "translation": "官职一直做到大夫，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-09",
+        "simplified": "唐对曰：「尚不如廉颇、李牧之为将也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "唐對曰：「尚不如廉頗、李牧之爲將也。",
+        "translation": "后被免职。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-10",
+        "simplified": "上曰：「何以？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "上曰：「何以？",
+        "translation": "因为他不能迎合当时的权贵显要，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-102:entity:0005",
+            "mention_id": "shiji-juan-102:sentence:0011-split-11-person-link-0006",
+            "start": 8,
+            "status": "candidate",
+            "surface": "趙"
+          }
+        ],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-11",
+        "simplified": "唐曰：「臣大父在赵时，为官（卒）［率］将，善李牧。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "唐曰：「臣大父在趙時，爲官（卒）［率］將，善李牧。",
+        "translation": "所"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-102:entity:0005",
+            "mention_id": "shiji-juan-102:sentence:0011-split-12-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "趙"
+          },
+          {
+            "end": 12,
+            "entity_id": "shiji-juan-102:entity:0006",
+            "mention_id": "shiji-juan-102:sentence:0011-split-12-person-link-0010",
+            "start": 11,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-12",
+        "simplified": "臣父故为代相，善赵将李齐，知其为人也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "臣父故爲代相，善趙將李齊，知其爲人也。",
+        "translation": "以直到"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "馮唐者其大父趙人父徙代漢典徙安陵唐以\n應劭曰此云孝子郎也或曰以至孝\n聞索隱曰案謂為郎署之長也\n索隱曰過音戈謂文\n問唐曰父\n事文帝文帝董過\n帝垂董過郎署地\n索隱曰案崔浩云自從也帝詢唐何從為\n老何自為郎\n家安在唐具以實對文帝曰五居代時五尚食\n監高祛數為我言趙将李齊之賢戰於鉅鹿下\n張晏曰每食会監所\n今吾每飯意未掌不在鉅鹿也\n説李齊在鉅鹿時\n父知之乎唐對曰尚不如廉顺李收之為將也\n張釋之馮唐傳\n---\n云官士将驅案鲁灼曰百人為徽行亦階師將也索隱曰\n-\n案國語闔間卒百人為徹行行頭皆官師賈達云百人為一\n隊也官師\n隊大夫也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0011-split-13",
+        "simplified": "上既闻",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0043",
+          "shiji-juan-102:span:baina-ia-mirror:p0044"
+        ],
+        "traditional": "上既聞",
+        "translation": "死也没有再做官。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-01",
+        "simplified": "廉颇、李牧为人，良说，而搏髀曰：「嗟乎！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "廉頗、李牧爲人，良説，而搏髀曰：「嗟乎！",
+        "translation": "冯唐，他的祖父是战国时赵国人。他的父亲移居到了代地。汉朝建立后，又迁到安陵。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-102:entity:0007",
+            "mention_id": "shiji-juan-102:sentence:0012-split-02-person-link-0015",
+            "start": 17,
+            "status": "candidate",
+            "surface": "匈奴"
+          }
+        ],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-02",
+        "simplified": "吾独不得廉颇、李牧时为吾将，吾岂忧匈奴哉！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "吾獨不得廉頗、李牧時爲吾將，吾豈憂匈奴哉！",
+        "translation": "冯唐以孝行著称于时，被举荐做了中郎署长，侍奉汉文帝。一次文帝乘车经过冯唐任职的官署，问冯唐说：“老人家怎么还在做郎官？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-03",
+        "simplified": "唐曰：「主臣！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "唐曰：「主臣！",
+        "translation": "家在哪里？”冯唐都如实作答。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-04",
+        "simplified": "陛下虽得廉颇、李牧，弗能用也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "陛下雖得廉頗、李牧，弗能用也。",
+        "translation": "汉文帝说：“我在代郡时，我的尚食监高祛多次和我谈到赵将李齐的才能，讲述了他在钜鹿城下作战的情形。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-05",
+        "simplified": "上怒，起入禁中。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "上怒，起入禁中。",
+        "translation": "现在我每次吃饭时，心里总会想起钜鹿之战时的李齐。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-06",
+        "simplified": "良久，召唐让曰：「公柰何众辱我，独无闲处乎？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "良久，召唐讓曰：「公柰何眾辱我，獨無閒處乎？",
+        "translation": "老人家知道这个人吗？”冯唐回答说：“他尚且比不上廉颇、李牧的指挥才能。”汉文帝说：“凭什么这样说呢？”冯唐说：“我的祖父在赵国时，担任过统率士兵的职务，和李牧有很好的交情。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-07",
+        "simplified": "唐谢曰：「鄙人不知忌讳。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "唐謝曰：「鄙人不知忌諱。",
+        "translation": "我父亲从前做过代相，和赵将李齐也过从甚密，所以能知道他们的为人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-102:entity:0007",
+            "mention_id": "shiji-juan-102:sentence:0012-split-08-person-link-0004",
+            "start": 5,
+            "status": "candidate",
+            "surface": "匈奴"
+          }
+        ],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-08",
+        "simplified": "当是之时，匈奴新大入朝那，杀北地都尉卬。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "當是之時，匈奴新大入朝那，殺北地都尉卬。",
+        "translation": "”汉文帝听完冯唐的述说，很高兴，拍着大腿说：“我偏偏得不到廉颇、李牧这样的人做将领，如果有这样的将领，我难道还忧虑匈奴吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-09",
+        "simplified": "上以胡寇为意，乃卒复问唐曰：「公何以知吾不能用廉颇、李牧也？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "上以胡寇爲意，乃卒復問唐曰：「公何以知吾不能用廉頗、李牧也？",
+        "translation": "”冯唐说：“臣诚惶诚恐，我想陛下即使得到廉颇、李牧，也不会任用他们。”汉文帝大怒，起身回宫。过了好长一会儿，才又召见冯唐责备他说：“你为什么当众侮辱我？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "搏解曰星平吾獨不得廉順李牧時為吾將吾\n憂数哉唐曰主臣麟彦人進\n稱主白猫上書前云昧死案志\n林云馮唐面拼万乗何信不懼主臣為怖其言益著地汉\n明主臣是营师\n陛下雖得廉順李收弗能用也上\n也解已見前编\n怒起入禁中良义召唐讓曰公奈何衆展我獨\n無間氮平唐謝曰鄙人不知忌譯當是之時匈\n索驪曰上音嘲遥下暗乃阿反縣名属\n奴新大入\n---\n-\n索隱曰案\n正義曰北地\n都尉昂\n秋叶\n教北地\n3\n都尉姓孫\n郡今寧州也\n以胡冠為意乃卒復問唐曰公何以知吾不能\n用廉顺季教也唐對日臣聞上古王者之遣縣\n章曰此門之她\n也跪而推囊曰間以内者",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0012-split-10",
+        "simplified": "唐对曰：「臣闻上古王者之遣将也，",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0044",
+          "shiji-juan-102:span:baina-ia-mirror:p0045"
+        ],
+        "traditional": "唐對曰：「臣聞上古王者之遣將也，",
+        "translation": "难道就不能私下告诉我吗？”冯唐谢罪说：“我这个鄙陋之人不懂得忌讳回避。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 23,
+            "entity_id": "shiji-juan-102:entity:0008",
+            "mention_id": "shiji-juan-102:sentence:0013-split-01-person-link-0017",
+            "start": 21,
+            "status": "candidate",
+            "surface": "將軍"
+          }
+        ],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-01",
+        "simplified": "跪而推毂，曰阃以内者，寡人制之；阃以外者，将军制之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "跪而推轂，曰閫以內者，寡人制之；閫以外者，將軍制之。",
+        "translation": "在这时，匈奴人新近大举侵犯朝，杀死北地都尉孙卬。汉文帝正为此忧虑，就终于又一次询问冯唐：“您怎么知道我不能任用廉颇、李牧呢？”冯唐回答说：“我听说古时候君王派遣将军时，跪下来推着车毂说，国门以内的事我决断，国门以外的事，由将军裁定。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-02",
+        "simplified": "军功爵赏皆决于外，归而奏之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "軍功爵賞皆決於外，歸而奏之。",
+        "translation": "所有军队中因功封爵奖赏的事，都由将军在外决定，归来再奏报朝廷。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-03",
+        "simplified": "此非虚言也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "此非虛言也。",
+        "translation": "这不是虚夸之言呀。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-102:entity:0005",
+            "mention_id": "shiji-juan-102:sentence:0013-split-04-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "趙"
+          }
+        ],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-04",
+        "simplified": "臣大父言，李牧为赵将居边，军市之租皆自用飨士，赏赐决于外，不从中扰也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "臣大父言，李牧爲趙將居邊，軍市之租皆自用饗士，賞賜決於外，不從中擾也。",
+        "translation": "我的祖父说，李牧在赵国边境统率军队时，把征收的税金自行用来犒赏部下。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 44,
+            "entity_id": "shiji-juan-102:entity:0009",
+            "mention_id": "shiji-juan-102:sentence:0013-split-05-person-link-0037",
+            "start": 42,
+            "status": "candidate",
+            "surface": "單于"
+          },
+          {
+            "end": 57,
+            "entity_id": "shiji-juan-102:entity:0002",
+            "mention_id": "shiji-juan-102:sentence:0013-split-05-person-link-0048",
+            "start": 56,
+            "status": "candidate",
+            "surface": "秦"
+          },
+          {
+            "end": 63,
+            "entity_id": "shiji-juan-102:entity:0010",
+            "mention_id": "shiji-juan-102:sentence:0013-split-05-person-link-0052",
+            "start": 62,
+            "status": "candidate",
+            "surface": "魏"
+          }
+        ],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-05",
+        "simplified": "委任而责成功，故李牧乃得尽其智能，遣选车千三百乘，彀骑万三千，百金之士十万，是以北逐单于，破东胡，灭澹林，西抑彊秦，南支韩、魏。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "委任而責成功，故李牧乃得盡其智能，遣選車千三百乘，彀騎萬三千，百金之士十萬，是以北逐單于，破東胡，滅澹林，西抑彊秦，南支韓、魏。",
+        "translation": "赏赐由将军在外决定，朝廷不从中干预。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-102:entity:0005",
+            "mention_id": "shiji-juan-102:sentence:0013-split-06-person-link-0004",
+            "start": 5,
+            "status": "candidate",
+            "surface": "趙"
+          }
+        ],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-06",
+        "simplified": "当是之时，赵几霸。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "當是之時，趙幾霸。",
+        "translation": "君王交给他重任，而要求他成功，所以李牧才能够充分发挥才智。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-102:entity:0005",
+            "mention_id": "shiji-juan-102:sentence:0013-split-07-person-link-0003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "趙"
+          }
+        ],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-07",
+        "simplified": "其后会赵王迁立，其母倡也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "其後會趙王遷立，其母倡也。",
+        "translation": "派遣精选的兵车一千三百辆，善于骑射的士兵一万三千人，能够建树功勋的士兵十万人，因此能够在北面驱逐单于，大破东胡，消灭澹林，在西面抑制强秦，在南面支援韩魏。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-08",
+        "simplified": "王迁立，乃用郭开谗，卒诛李牧，令颜聚代之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "王遷立，乃用郭開讒，卒誅李牧，令顏聚代之。",
+        "translation": "在这时，赵国几乎成为霸主。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-102:entity:0002",
+            "mention_id": "shiji-juan-102:sentence:0013-split-09-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "秦"
+          }
+        ],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-09",
+        "simplified": "是以兵破士北，为秦所禽灭。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "是以兵破士北，爲秦所禽滅。",
+        "translation": "后来恰逢赵王迁即位，他的母亲是卖唱的女子。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-102:entity:0010",
+            "mention_id": "shiji-juan-102:sentence:0013-split-10-person-link-0004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "魏"
+          },
+          {
+            "end": 46,
+            "entity_id": "shiji-juan-102:entity:0007",
+            "mention_id": "shiji-juan-102:sentence:0013-split-10-person-link-0039",
+            "start": 44,
+            "status": "candidate",
+            "surface": "匈奴"
+          }
+        ],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-10",
+        "simplified": "今臣窃闻魏尚为云中守，其军市租尽以飨士卒，［出］私养钱，五日一椎牛，飨宾客军吏舍人，是以匈奴远避，不近云中之塞。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "今臣竊聞魏尚爲雲中守，其軍市租盡以饗士卒，［出］私養錢，五日一椎牛，饗賓客軍吏舍人，是以匈奴遠避，不近雲中之塞。",
+        "translation": "他一即位，就听信郭开的谗言，最终杀了李牧，让颜聚取代他。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-11",
+        "simplified": "虏曾一入，尚率车骑击之，所杀其众。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "虜曾一入，尚率車騎擊之，所殺其眾。",
+        "translation": "因此军溃兵败，被秦人俘虏消灭。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-12",
+        "simplified": "夫士卒尽家人子，起田中从军，安知尺籍伍符。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "夫士卒盡家人子，起田中從軍，安知尺籍伍符。",
+        "translation": "如今我听说魏尚做云中郡郡守，他把军市上的税金全部用来犒赏士兵，还拿出个人的钱财，五天杀一次牛，宴请宾客、军吏、亲近左右，因此匈奴人远远躲开，不敢*近云中郡的边关要塞。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-13",
+        "simplified": "终日力战，斩首捕虏，上功莫府，一言不相应，文吏以法绳之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "終日力戰，斬首捕虜，上功莫府，一言不相應，文吏以法繩之。",
+        "translation": "匈奴曾经入侵一次，魏尚率领军队出击，杀死很多敌军。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-14",
+        "simplified": "其赏不行而吏奉法必用。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "其賞不行而吏奉法必用。",
+        "translation": "那些士兵都是一般人家的子弟，从村野来参军，哪里知道“尺籍”、“伍符”这些法令律例呢？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-15",
+        "simplified": "臣愚，以为陛下法太明，赏太轻，罚太重。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "臣愚，以爲陛下法太明，賞太輕，罰太重。",
+        "translation": "他们只知道整天拼力作战，杀敌捕俘，到幕府报功，只要有一句话不合实际情况，法官就用法律制裁他们。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-102:entity:0010",
+            "mention_id": "shiji-juan-102:sentence:0013-split-16-person-link-0004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "魏"
+          }
+        ],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-16",
+        "simplified": "且云中守魏尚坐上功首虏差六级，陛下下之吏，削其爵，罚作之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "且雲中守魏尚坐上功首虜差六級，陛下下之吏，削其爵，罰作之。",
+        "translation": "应得的奖赏不能兑现，而法官却依法必究。我愚蠢地认为陛下的法令太严明，奖赏太轻，惩罚太重。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-17",
+        "simplified": "由此言之，陛下虽得廉颇、李牧，弗能用也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "由此言之，陛下雖得廉頗、李牧，弗能用也。",
+        "translation": "况且云中郡郡守魏尚只犯了错报多杀敌六人的罪，陛下就把他交给法官，削夺他的爵位，判处一年的刑期。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-18",
+        "simplified": "臣诚愚，触忌讳，死罪死罪！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "臣誠愚，觸忌諱，死罪死罪！",
+        "translation": "由此说来，陛下即使得到廉颇、李牧，也是不能重用的。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-102:entity:0001",
+            "mention_id": "shiji-juan-102:sentence:0013-split-19-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "文帝"
+          }
+        ],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-19",
+        "simplified": "文帝说。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "文帝説。",
+        "translation": "我确实愚蠢，触犯了禁忌，该当死罪，该当死罪！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "也跪而推囊曰間以内者\n中概曰索隱曰音\n之軍功爵冒皆決於外歸而奏之此非虚言也\n臣大父言李牧為趙将居邊軍市之租皆自用\n也委任而責成功故李牧乃得盡其智能遣選\n索隱曰案六韜書\n穀騎萬三千妹\n車千三百乗\n如亭云\n云有選車之法十\n張舞之馮唐傳\n---\n服凌曰良士直百金也域\n穀音構彀騎\n百金之士十萬\n日直百金言重索隱日\n張弓之騎也\n晋灼云百金喻其貴重也注云或者服听之說也\n是以北\n劉氏云其功可当百金者事見管子及小国雅\n逐单于破東胡减湾林\n雄浩云東胡鳥九之先也國在\n匈奴之東故云東胡瞻\n西柳彊秦南友韓魏當是之\n培丁甘反一本作槛\n索隱曰\n其後會趙王遷立其母倡也\n時趙幾霸\n幾音祈\n0義曰趙幽王母樂家之女地\n卒誅李牧\n策云秦多與開金使為反間\n索隱曰聚音以喻反漢書作最\n是以兵破士北為秦\n最本齊將工義曰绝瘦反\n漢書曰尚槐里\n所禽滅今臣稿聞魏尚為零中守\n人也0正義曰\n中郡故城在勝州\n其軍市租盡以\n饗士卒私養\n榆林縣東北三十里\n---\n1\n索隱曰音\n日一推牛食賓客軍吏金人\n匈奴速避不近季中之塞庸曾一入尚率車騎\n索隱曰案謂廉\n人之嫁子也\n如淳曰漢軍法曰吏卒\n起田中從軍安知尺籍五符\n−\n索隱曰案莫訓大\n经日力戰斬首捕膚上功莫府\n也又崖浩云古者\n索隱曰\n應音乙\n故云莫府莫當為幕古字少耳\n陵反謂數\n文吏以法繩之其賞不行而吏奉法必\n不同地\n張釋之馮唐博\n---\n用臣愚以為陛下法太明賞太輕罰太重且雲\n中守魏尚坐上功首属差六級陛下下之吏渝\n其爵罰作之由此言之陛下雖得廉類李牧弗\n能用也\n觸忌諱死粟死罪文帝說是日令馮唐持御赦\n魏尚復以為雲中守而拜唐為車騎都尉主中",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-102:sentence:0013-split-20",
+        "simplified": "是日令冯唐持节赦魏尚，复以为云中守，而拜唐为车骑都尉，主中尉及郡国",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0045",
+          "shiji-juan-102:span:baina-ia-mirror:p0046",
+          "shiji-juan-102:span:baina-ia-mirror:p0047",
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "是日令馮唐持節赦魏尚，復以爲雲中守，而拜唐爲車騎都尉，主中尉及郡國",
+        "translation": "”文帝很高兴，当天就让冯唐拿着汉节出使前去赦免魏尚，重新让他担任云中郡郡守，而任命冯唐作车骑都尉，掌管中尉和各郡国的车战之士。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-102:entity:0011",
+            "mention_id": "shiji-juan-102:sentence:0014:mention:001",
+            "start": 13,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 20,
+            "entity_id": "shiji-juan-102:entity:0012",
+            "mention_id": "shiji-juan-102:sentence:0014:mention:002",
+            "start": 18,
+            "status": "candidate",
+            "surface": "武帝"
+          }
+        ],
+        "raw_ocr": "楚相免武帝立求賢良皋馮唐唐時年九十餘\n不能復為官乃以唐子馮遂為郎遂字王孫亦\n奇士",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 139,
+          "start": 99
+        },
+        "section_ids": [
+          "shiji-juan-102:chapter:002:section:001"
+        ],
+        "sentence_id": "shiji-juan-102:sentence:0014",
+        "simplified": "车士。七年，景帝立，以唐为楚相，免。武帝立，求贤良，举冯唐。唐时年九十余，不能复为官，乃以唐子冯遂为郎。遂字王孙，亦奇士，与",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0048"
+        ],
+        "traditional": "車士。七年，景帝立，以唐爲楚相，免。武帝立，求賢良，舉馮唐。唐時年九十餘，不能復爲官，乃以唐子馮遂爲郎。遂字王孫，亦奇士，與",
+        "translation": "汉文帝后元七年（前163），汉景帝即位，让冯唐去做楚国的丞相，不久被免职。汉武帝即位时，征求贤良之士，大家举荐冯唐。冯唐这年已九十多岁，不能再做官了，于是任用他的儿子冯遂做了郎官。冯遂字王孙，也是杰出的人才，和我友好。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-102:entity:0013",
+            "mention_id": "shiji-juan-102:sentence:0015:mention:001",
+            "start": 3,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "奇士通余善\n1\n---\nス\n太史公曰張季之言長者守法不阿意馮公之\n論将率有味哉有味哉語曰不知其人視其友\n二君之所稱誦可著廊廟書曰不偏不黨王道\n張季馮公近\n之矣\n索隠述替曰",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-102:chapter:002:section:commentary-migrated-001"
+        ],
+        "sentence_id": "shiji-juan-102:sentence:0015",
+        "simplified": "余善。太史公曰：张季之言长者，守法不阿意；冯公之论将率，有味哉！有味哉！语曰「不知其人，视其友」。二君之所称诵，可著廊庙。书曰「不偏不党，王道荡荡；不党不偏，王道便便」。张季、冯公近之矣。索隐",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0048",
+          "shiji-juan-102:span:baina-ia-mirror:p0049"
+        ],
+        "traditional": "余善。太史公曰：張季之言長者，守法不阿意；馮公之論將率，有味哉！有味哉！語曰「不知其人，視其友」。二君之所稱誦，可著廊廟。書曰「不偏不黨，王道蕩蕩；不黨不偏，王道便便」。張季、馮公近之矣。索隱",
+        "translation": "太史公说：张释之谈论长者的一番话，和他严守法度不迎合皇帝心意的事；以及冯公的谈论任用将帅，有味啊！有味啊！俗话说：“不了解那个人，看看他结交的朋友就可知道。”他们两位所赞许长者将帅的话，应该标著于朝廷。《尚书》说：“不偏私不结党，王道才会平坦宽广；不结党不偏私，王道才能明辩。”张季与冯公近似于这种说法呀！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 47,
+            "entity_id": "shiji-juan-102:entity:0006",
+            "mention_id": "shiji-juan-102:sentence:0016:mention:001",
+            "start": 46,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "述替曰\n太子懼法\n見識衣盎\n張季未偶\n嗇夫無狀驚馬罰金盜環语上\n味哉論將因對李齊\n馮公白首\n收功",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 118,
+          "start": 70
+        },
+        "section_ids": [
+          "shiji-juan-102:chapter:002:section:003"
+        ],
+        "sentence_id": "shiji-juan-102:sentence:0016",
+        "simplified": "述赞】张季未偶，见识袁盎。太子惧法，啬夫无状。惊马罚金，盗环悟上。冯公白首，味哉论将。因对李齐，收功",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-102:span:baina-ia-mirror:p0049"
+        ],
+        "traditional": "述贊】張季未偶，見識袁盎。太子懼法，嗇夫無狀。驚馬罰金，盜環悟上。馮公白首，味哉論將。因對李齊，收功",
+        "translation": "《述赞》：张季时运未遇，却见识袁盎。太子畏惧法令，啬夫胡作非为。惊马受罚金，盗环使皇上醒悟。冯公白首才遇，论将之言意味深长。因应对李齐，终于建立功业。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0043/page.webp",
+        "image_sha256": "81b4191e851220b851db165fc6671158f104a2f2e5619ecd22414b8b4771ef64",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "raw_text_sha256": "9fb42bf27690f86901366e622a9be1702d51b7fc74bd08c88c57523e5cb5ae13",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0043/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:baina-ia-mirror:p0043",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0044/page.webp",
+        "image_sha256": "ecace24ae6961dc4a893e4c693afbdcae0111a7b79226f366a8dc05766ef530e",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "raw_text_sha256": "e3fc39c8e51b41ceb70f2e3abf71df5aea5b047cb07daceb649ebfed9659a60f",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0044/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:baina-ia-mirror:p0044",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0045/page.webp",
+        "image_sha256": "ab1cf98c9f7eed407fe6c66793ed5b8b155795906024f525631888ea00a5a302",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "raw_text_sha256": "f73e2df847a21907ecae39c0b1faf024d6776e8cb79186e4bcdc43ea5e9accb7",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0045/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:baina-ia-mirror:p0045",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0046/page.webp",
+        "image_sha256": "054e6f59b1fd0eea5965c3b606028401e6b9356c457b925e6d13f0c657bc3d19",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "raw_text_sha256": "b970b905b0ef51d0ca5a1d4d8bca290e6cb2215eeab38551c7cef0b567779cb8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0046/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:baina-ia-mirror:p0046",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0047/page.webp",
+        "image_sha256": "3e98fbb60a81e1ef85b2fa317852b3a629d22ab3616a76178456db0c2483c22d",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "raw_text_sha256": "e0c439c6f61eeb89e85b0bc60548163822714a53b0c768c62962c367013b2c29",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0047/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:baina-ia-mirror:p0047",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0048/page.webp",
+        "image_sha256": "3babfd1e4b832bf0980295f4f610b5ec43f96fccfbef9ffd732a2031fe99b29a",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "raw_text_sha256": "0a1ebc4b45498f5916d91d33880bfd63aa569abf08ea18be7d1285d986ca0985",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0048/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:baina-ia-mirror:p0048",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0049/page.webp",
+        "image_sha256": "af8085398266725df64216dfa4fbd162f1ab8e9bed69af5a1d846a412afbf7b8",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0049",
+        "raw_text_sha256": "22e26ade4bdc74a26c38bb52a75e8076e6e31fea174f59cb82254bac75289ef1",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0049/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:baina-ia-mirror:p0049",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0081/page.webp",
+        "image_sha256": "fafdf4de1ebbde02809956e45b1aebfcc29e5938c30e564b8d4fa96eb8a4f75e",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0081",
+        "raw_text_sha256": "527e1a4758e91be34cc28c3ae3cb188ca75d65acf199b8bd1bccea47555861d3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0081/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0081",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0082/page.webp",
+        "image_sha256": "a1dc3a3f2c07f3c5874c74f8a4d477d526581751184c0444d8352a939742a26c",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0082",
+        "raw_text_sha256": "4d9470dd00714fde985f014cd04a17f074772c540cb32b91a94badf867a3c2e0",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0082/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0082",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0083/page.webp",
+        "image_sha256": "3bf3f0acc61800c143fd335be0581877642f86ad2e7827129b21cf7ad23cb18a",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0083",
+        "raw_text_sha256": "89cfba5eaca33ecd9e8d452134a6f0d621124a482241004d460876243e002c2e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0083/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0083",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0084/page.webp",
+        "image_sha256": "20021787c090ee3e0314015e7ee5d5a60836509c8b69f401a91d6192d66991de",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0084",
+        "raw_text_sha256": "3e5db8559fd51d79bfce81bf27902651540351148b1e8b1101d868c5fec37c61",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0084/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0084",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0085/page.webp",
+        "image_sha256": "36f10f606f1955d986bf1594ad362e3339fe13e08e4712d84727e08de97ab613",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0085",
+        "raw_text_sha256": "c29add6f6ff356754a5f274e8a77838e7c8f7395a0db04448b3ba7df5e7cfbd7",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0085/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0085",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0086/page.webp",
+        "image_sha256": "fda587b6f07f12ab3e0c7c3ced695211c821da5a5519e02d8f0e03d39549d7de",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0086",
+        "raw_text_sha256": "aec6f98d5b25259c84c60c44ad707d21b29e8176aeb078d3df0d6d4fb8695ce7",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0086/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0086",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0087/page.webp",
+        "image_sha256": "c317f3b660618b90e753c3419d04ab23ad327dbb00ae6aedc755e7b12f2781fc",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0087",
+        "raw_text_sha256": "710f4e0fa8ad505690f498d868b02bbd3321400bb32fd4d2088916ac0207a037",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0087/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0087",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0088/page.webp",
+        "image_sha256": "b154aa9b88e0e579862ec5229cc79a8f1d52535a75a581c7dbc10ad862667f1b",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0088",
+        "raw_text_sha256": "cc399b32388b2309f33c1a41ecc734f29123f588a6b3b982fc9859fa3230df96",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0088/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0088",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0089/page.webp",
+        "image_sha256": "50365c3c378ac1a100b0843518b10bc318477f984588926964aa8c3b60d0a121",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0089",
+        "raw_text_sha256": "2d21cce4007ffd3130601ecdeb8f0dba8e8d157b73da64bc5ce7e891a49fa21d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0089/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0089",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0090/page.webp",
+        "image_sha256": "5b975569f004e649cb323d34d270e9644da7c55c7821a64dc229127597bc03c5",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0090",
+        "raw_text_sha256": "8b4dc6bc514f839b36693ee5b9248dbce5fcff5994bafcd5fccab481d8704501",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0090/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-102:span:siku-quanshu-ia-zju:p0090",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《張釋之馮唐列傳》馮唐：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "冯唐",
+    "title_traditional": "馮唐"
+  },
+  "chapter_id": "shiji-juan-102:chapter:002",
+  "chapter_sha256": "3f7ab671fd721a2165fcff24df60cb10b6c0a25cf8bba0585129e888582f0590",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-314cf98dd492122fd373",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "將軍",
+      "source_ref_count": 456,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0019"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-03f0ffaa4ad43cd4bdc3",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049",
+        "shiji-juan-102:span:baina-ia-mirror:p0048",
+        "shiji-juan-102:span:baina-ia-mirror:p0049",
+        "volume-input-102-256d1b09914e01f1"
+      ],
+      "summary": "依据冻结《史记》卷102实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-15458d5665d67ca8dc90",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "文帝",
+      "source_ref_count": 228,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0014",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0016",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0017",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0019",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷10实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-89ff7925011200de21bc",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "武帝",
+      "source_ref_count": 103,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0060",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0061",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0062",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0064",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0065",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0077",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0078"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-faa3059882e583177e51",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "單于",
+      "source_ref_count": 221,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--3719efec2d54--p0011",
+        "shiji--baina-ia-mirror--3719efec2d54--p0012",
+        "shiji--baina-ia-mirror--3719efec2d54--p0013"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-015380448ea877187541",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "秦",
+      "source_ref_count": 552,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0034",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0035",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0036",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-02a8abaac7e8dad382a8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "趙",
+      "source_ref_count": 441,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-63541c7905f44c143111",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "匈奴",
+      "source_ref_count": 459,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0056",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070"
+      ],
+      "summary": "依据冻结《史记》卷20实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-b9e2deead0643716",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "魏",
+      "source_ref_count": 281,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--3719efec2d54--p0042",
+        "shiji--baina-ia-mirror--3719efec2d54--p0043",
+        "shiji--baina-ia-mirror--3719efec2d54--p0086",
+        "shiji--baina-ia-mirror--3719efec2d54--p0087"
+      ],
+      "summary": "依据冻结《史记》卷34实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-102:entity:0001",
+      "mention_count": 16,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0001:mention:001",
+        "shiji-juan-102:sentence:0001:mention:002",
+        "shiji-juan-102:sentence:0001:mention:007",
+        "shiji-juan-102:sentence:0002:mention:001",
+        "shiji-juan-102:sentence:0002:mention:003",
+        "shiji-juan-102:sentence:0004:mention:001",
+        "shiji-juan-102:sentence:0004:mention:002",
+        "shiji-juan-102:sentence:0005:mention:001",
+        "shiji-juan-102:sentence:0006:mention:001",
+        "shiji-juan-102:sentence:0007:mention:001",
+        "shiji-juan-102:sentence:0007:mention:002",
+        "shiji-juan-102:sentence:0008:mention:001",
+        "shiji-juan-102:sentence:0011:mention:001",
+        "shiji-juan-102:sentence:0011:mention:002",
+        "shiji-juan-102:sentence:0011:mention:003",
+        "shiji-juan-102:sentence:0013:mention:012"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0034",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0035",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0036",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0037",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0038",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0039",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0040",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0041",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0033",
+        "shiji-juan-102:span:baina-ia-mirror:p0034",
+        "shiji-juan-102:span:baina-ia-mirror:p0035",
+        "shiji-juan-102:span:baina-ia-mirror:p0036",
+        "shiji-juan-102:span:baina-ia-mirror:p0037",
+        "shiji-juan-102:span:baina-ia-mirror:p0038",
+        "shiji-juan-102:span:baina-ia-mirror:p0039",
+        "shiji-juan-102:span:baina-ia-mirror:p0040",
+        "shiji-juan-102:span:baina-ia-mirror:p0041",
+        "shiji-juan-102:span:baina-ia-mirror:p0043",
+        "shiji-juan-102:span:baina-ia-mirror:p0044",
+        "shiji-juan-102:span:baina-ia-mirror:p0045",
+        "shiji-juan-102:span:baina-ia-mirror:p0046",
+        "shiji-juan-102:span:baina-ia-mirror:p0047",
+        "shiji-juan-102:span:baina-ia-mirror:p0048"
+      ],
+      "status": "candidate",
+      "surface": "文帝",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0002",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0001:mention:003",
+        "shiji-juan-102:sentence:0001:mention:005",
+        "shiji-juan-102:sentence:0002:mention:002",
+        "shiji-juan-102:sentence:0003:mention:001",
+        "shiji-juan-102:sentence:0013:mention:004",
+        "shiji-juan-102:sentence:0013:mention:008"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0034",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0035",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0036",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0033",
+        "shiji-juan-102:span:baina-ia-mirror:p0034",
+        "shiji-juan-102:span:baina-ia-mirror:p0035",
+        "shiji-juan-102:span:baina-ia-mirror:p0036",
+        "shiji-juan-102:span:baina-ia-mirror:p0045",
+        "shiji-juan-102:span:baina-ia-mirror:p0046",
+        "shiji-juan-102:span:baina-ia-mirror:p0047",
+        "shiji-juan-102:span:baina-ia-mirror:p0048"
+      ],
+      "status": "candidate",
+      "surface": "秦",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0003",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0001:mention:004",
+        "shiji-juan-102:sentence:0001:mention:006",
+        "shiji-juan-102:sentence:0010:mention:002"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0034",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0033",
+        "shiji-juan-102:span:baina-ia-mirror:p0034",
+        "shiji-juan-102:span:baina-ia-mirror:p0043"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0005",
+      "mention_count": 7,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0010:mention:001",
+        "shiji-juan-102:sentence:0011:mention:004",
+        "shiji-juan-102:sentence:0011:mention:006",
+        "shiji-juan-102:sentence:0011:mention:007",
+        "shiji-juan-102:sentence:0013:mention:002",
+        "shiji-juan-102:sentence:0013:mention:006",
+        "shiji-juan-102:sentence:0013:mention:007"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0010",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0043",
+        "shiji-juan-102:span:baina-ia-mirror:p0044",
+        "shiji-juan-102:span:baina-ia-mirror:p0045",
+        "shiji-juan-102:span:baina-ia-mirror:p0046",
+        "shiji-juan-102:span:baina-ia-mirror:p0047",
+        "shiji-juan-102:span:baina-ia-mirror:p0048"
+      ],
+      "status": "candidate",
+      "surface": "趙",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0006",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0011:mention:005",
+        "shiji-juan-102:sentence:0011:mention:008",
+        "shiji-juan-102:sentence:0016:mention:001"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0011",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0043",
+        "shiji-juan-102:span:baina-ia-mirror:p0044",
+        "shiji-juan-102:span:baina-ia-mirror:p0049"
+      ],
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0007",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0012:mention:001",
+        "shiji-juan-102:sentence:0012:mention:002",
+        "shiji-juan-102:sentence:0013:mention:010"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0012",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0044",
+        "shiji-juan-102:span:baina-ia-mirror:p0045",
+        "shiji-juan-102:span:baina-ia-mirror:p0046",
+        "shiji-juan-102:span:baina-ia-mirror:p0047",
+        "shiji-juan-102:span:baina-ia-mirror:p0048"
+      ],
+      "status": "candidate",
+      "surface": "匈奴",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0008",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0013:mention:001"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0013",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0045",
+        "shiji-juan-102:span:baina-ia-mirror:p0046",
+        "shiji-juan-102:span:baina-ia-mirror:p0047",
+        "shiji-juan-102:span:baina-ia-mirror:p0048"
+      ],
+      "status": "candidate",
+      "surface": "將軍",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0009",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0013:mention:003"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0013",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0045",
+        "shiji-juan-102:span:baina-ia-mirror:p0046",
+        "shiji-juan-102:span:baina-ia-mirror:p0047",
+        "shiji-juan-102:span:baina-ia-mirror:p0048"
+      ],
+      "status": "candidate",
+      "surface": "單于",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0010",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0013:mention:005",
+        "shiji-juan-102:sentence:0013:mention:009",
+        "shiji-juan-102:sentence:0013:mention:011"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0013",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0047",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0045",
+        "shiji-juan-102:span:baina-ia-mirror:p0046",
+        "shiji-juan-102:span:baina-ia-mirror:p0047",
+        "shiji-juan-102:span:baina-ia-mirror:p0048"
+      ],
+      "status": "candidate",
+      "surface": "魏",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0011",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0014:mention:001"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0014",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0048"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0012",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0014:mention:002"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0014",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0048"
+      ],
+      "status": "candidate",
+      "surface": "武帝",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-102:entity:0013",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-102:sentence:0015:mention:001"
+      ],
+      "sentence_id": "shiji-juan-102:sentence:0015",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "source_span_ids": [
+        "shiji-juan-102:span:baina-ia-mirror:p0048",
+        "shiji-juan-102:span:baina-ia-mirror:p0049"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "5ffb702669bb999b528380d7d956e776b78ce85ca2d38eee4deef3b2a76157b2",
+    "volume_runtime_sha256": "225bb13765e10ab09c0804348d06750a38c8d981de9a3f77afff4028c1d13921"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-102:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "张廷尉释之者，堵阳人也，字季。",
+          "preview_traditional": "張廷尉釋之者，堵陽人也，字季。",
+          "title_simplified": "张释之",
+          "title_traditional": "張釋之"
+        },
+        {
+          "chapter_id": "shiji-juan-102:chapter:002",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "余善。太史公曰：张季之言长者，守法不阿意；冯公之…",
+            "preview_traditional": "余善。太史公曰：張季之言長者，守法不阿意；馮公之…",
+            "sentence_ids": [
+              "shiji-juan-102:sentence:0015"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "冯唐者，其大父赵人。父徙代。汉",
+          "preview_traditional": "馮唐者，其大父趙人。父徙代。漢",
+          "title_simplified": "冯唐",
+          "title_traditional": "馮唐"
+        }
+      ],
+      "preview_simplified": "张廷尉释之者，堵阳人也，字季。",
+      "preview_traditional": "張廷尉釋之者，堵陽人也，字季。",
+      "volume_title_simplified": "张释之冯唐列传",
+      "volume_title_traditional": "張釋之馮唐列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 102,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "张释之冯唐列传",
+    "title_traditional": "張釋之馮唐列傳",
+    "volume_id": "shiji-juan-102",
+    "work_type": "biography"
+  }
+}

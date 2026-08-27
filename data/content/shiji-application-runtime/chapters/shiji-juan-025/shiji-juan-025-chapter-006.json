@@ -1,0 +1,1181 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-025-chapter-006",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-025-chapter-006-body",
+          "preview_simplified": "太史公曰：在旋玑玉衡以齐七政，即天地二十八宿。",
+          "preview_traditional": "太史公曰：在旋璣玉衡以齊七政，即天地二十八宿。",
+          "sentence_ids": [
+            "shiji-juan-025-sentence-0212",
+            "shiji-juan-025-sentence-0213",
+            "shiji-juan-025-sentence-0214",
+            "shiji-juan-025-sentence-0215",
+            "shiji-juan-025-sentence-0216",
+            "shiji-juan-025-sentence-0217",
+            "shiji-juan-025-sentence-0218",
+            "shiji-juan-025-sentence-0219",
+            "shiji-juan-025-sentence-0220",
+            "shiji-juan-025-sentence-0221"
+          ],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028",
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+          ],
+          "title_simplified": "editorial-text-layer",
+          "title_traditional": "editorial-text-layer"
+        }
+      ],
+      "preview_simplified": "太史公曰：在旋玑玉衡以齐七政，即天地二十八宿。",
+      "preview_traditional": "太史公曰：在旋璣玉衡以齊七政，即天地二十八宿。",
+      "title_simplified": "太史公论与索隐述赞",
+      "title_traditional": "太史公論與索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-025.json",
+        "sha256": "f1572cac92c1d555b681dadba925ceb82d71624bf9112003e44eb2ce7b15f2d8"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-8819733dc6fdcb0916d5",
+        "keyword-concept-ad5cb9ef3d6a8535dc9d",
+        "keyword-concept-e15da04e82616f8a98c4",
+        "keyword-person-464a050a246fe3bdf3cf",
+        "keyword-person-de9cb9ec73f6ba247fe3",
+        "keyword-place-1ef7309a44f2d8e5c6c6"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-00e13b0813447d060e8b5ba2",
+        "mention-70aff8f479352c2d34e043ae",
+        "mention-910ce27aa11ea42b2e9d632b",
+        "mention-abc161fbb489adda71fb3aed",
+        "mention-ad122d8cad9bd84835ebe37d",
+        "mention-cf74d8b324ed20e81c20f9e5"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [
+        "shiji-juan-025-sentence-0216",
+        "shiji-juan-025-sentence-0217",
+        "shiji-juan-025-sentence-0218",
+        "shiji-juan-025-sentence-0219",
+        "shiji-juan-025-sentence-0220",
+        "shiji-juan-025-sentence-0221"
+      ],
+      "sentences": [
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 9,
+              "entity_id": "shiji-juan-025-entity-c193ca48bb2c",
+              "mention_id": "shiji-juan-025-sentence-0216-mention-001",
+              "start": 7,
+              "status": "candidate",
+              "surface": "伶綸"
+            }
+          ],
+          "raw_ocr": "自昔軒后",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 22,
+            "start": 18
+          },
+          "section_ids": [
+            "shiji-juan-025-chapter-006-body"
+          ],
+          "sentence_id": "shiji-juan-025-sentence-0216",
+          "simplified": "自昔轩后，爰命伶纶。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+          ],
+          "traditional": "自昔軒后，爰命伶綸。",
+          "translation": "从前轩辕黄帝开始，便命伶伦制定音律。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "雄雌是廳\n厚薄伊均",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 35,
+            "start": 26
+          },
+          "section_ids": [
+            "shiji-juan-025-chapter-006-body"
+          ],
+          "sentence_id": "shiji-juan-025-sentence-0217",
+          "simplified": "雄雌是听，厚薄伊均。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+          ],
+          "traditional": "雄雌是聽，厚薄伊均。",
+          "translation": "听辨竹管雌雄之声，使声音厚薄达到均衡。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "以調氣候以軌星辰",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 43,
+            "start": 35
+          },
+          "section_ids": [
+            "shiji-juan-025-chapter-006-body"
+          ],
+          "sentence_id": "shiji-juan-025-sentence-0218",
+          "simplified": "以调气候，以轨星辰。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+          ],
+          "traditional": "以調氣候，以軌星辰。",
+          "translation": "用音律调节气候，又用它规范星辰运行。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "軍容取飾樂\n器斯因",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 52,
+            "start": 43
+          },
+          "section_ids": [
+            "shiji-juan-025-chapter-006-body"
+          ],
+          "sentence_id": "shiji-juan-025-sentence-0219",
+          "simplified": "军容取节，乐器斯因。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+          ],
+          "traditional": "軍容取節，樂器斯因。",
+          "translation": "军阵仪容从中取得节度，乐器也由此制作。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "自微知\n均以調氣候以\n著測化窮神",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 57,
+            "start": 41
+          },
+          "section_ids": [
+            "shiji-juan-025-chapter-006-body"
+          ],
+          "sentence_id": "shiji-juan-025-sentence-0220",
+          "simplified": "自微知著，测化穷神。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+          ],
+          "traditional": "自微知著，測化窮神。",
+          "translation": "从细微处知道显著变化，由变化测知神妙规律。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "大哉\n虚受舍養生人",
+          "raw_ocr_available": true,
+          "raw_range": {
+            "end": 66,
+            "start": 57
+          },
+          "section_ids": [
+            "shiji-juan-025-chapter-006-body"
+          ],
+          "sentence_id": "shiji-juan-025-sentence-0221",
+          "simplified": "大哉虚受，含养生人。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+            "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+          ],
+          "traditional": "大哉虛受，含養生人。",
+          "translation": "空虚而能容受的道理多么伟大，它涵养着有生命的人。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：在旋玑玉衡以齐七政，即天地二十八宿。",
+        "preview_traditional": "太史公曰：在旋璣玉衡以齊七政，即天地二十八宿。",
+        "section_id": "shiji-juan-025-chapter-006-body",
+        "section_type": "editorial-text-layer",
+        "sentence_ids": [
+          "shiji-juan-025-sentence-0212",
+          "shiji-juan-025-sentence-0213",
+          "shiji-juan-025-sentence-0214",
+          "shiji-juan-025-sentence-0215",
+          "shiji-juan-025-sentence-0216",
+          "shiji-juan-025-sentence-0217",
+          "shiji-juan-025-sentence-0218",
+          "shiji-juan-025-sentence-0219",
+          "shiji-juan-025-sentence-0220",
+          "shiji-juan-025-sentence-0221"
+        ],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028",
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+        ],
+        "title_simplified": "editorial-text-layer",
+        "title_traditional": "editorial-text-layer"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 22,
+            "entity_id": "shiji-juan-025-entity-73b5ab2b36aa",
+            "mention_id": "shiji-juan-025-sentence-0212-mention-001",
+            "start": 18,
+            "status": "candidate",
+            "surface": "二十八宿"
+          },
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-025-entity-336ce651b51e",
+            "mention_id": "shiji-juan-025-sentence-0212-mention-002",
+            "start": 6,
+            "status": "candidate",
+            "surface": "旋璣玉衡"
+          },
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-025-entity-a2da8919b096",
+            "mention_id": "shiji-juan-025-sentence-0212-mention-003",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-025-entity-82eef8bdb966",
+            "mention_id": "shiji-juan-025-sentence-0212-mention-004",
+            "start": 12,
+            "status": "candidate",
+            "surface": "七政"
+          },
+          {
+            "end": 12,
+            "entity_id": "shiji-juan-025-entity-64cab76902b8",
+            "mention_id": "shiji-juan-025-sentence-0212-mention-005",
+            "start": 11,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "太史公曰在旋璣玉衡以齊七政即天地二十八宿",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 60,
+          "start": 40
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0212",
+        "simplified": "太史公曰：在旋玑玉衡以齐七政，即天地二十八宿。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+        ],
+        "traditional": "太史公曰：在旋璣玉衡以齊七政，即天地二十八宿。",
+        "translation": "太史公说：用旋玑玉衡校齐日月五星七政，也就是配合天地间的二十八宿。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "十二子\n義\n一百二十八宿星\n也\n十二支子丑寅卯辰\n鐘律調自上古",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 140,
+          "start": 109
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0213",
+        "simplified": "十母，十二子，钟律调自上古。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+        ],
+        "traditional": "十母，十二子，鍾律調自上古。",
+        "translation": "十天干、十二地支和钟律的调和，自上古便已建立。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "建律運\n已午未申酉式亥\n合符節通道\n愿造曰度可據而度也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 259,
+          "start": 232
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0214",
+        "simplified": "建律运历造日度，可据而度也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+        ],
+        "traditional": "建律運曆造日度，可據而度也。",
+        "translation": "建立音律、推运行历、制定日行度数，都有依据可以测量。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "德即從斯之謂也",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 12,
+          "start": 5
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0215",
+        "simplified": "合符节，通道德，即从斯之谓也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027"
+        ],
+        "traditional": "合符節，通道德，即從斯之謂也。",
+        "translation": "使符节相合、贯通天道与人德，说的正是这个道理。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 9,
+            "entity_id": "shiji-juan-025-entity-c193ca48bb2c",
+            "mention_id": "shiji-juan-025-sentence-0216-mention-001",
+            "start": 7,
+            "status": "candidate",
+            "surface": "伶綸"
+          }
+        ],
+        "raw_ocr": "自昔軒后",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 22,
+          "start": 18
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0216",
+        "simplified": "自昔轩后，爰命伶纶。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+        ],
+        "traditional": "自昔軒后，爰命伶綸。",
+        "translation": "从前轩辕黄帝开始，便命伶伦制定音律。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "雄雌是廳\n厚薄伊均",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 35,
+          "start": 26
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0217",
+        "simplified": "雄雌是听，厚薄伊均。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+        ],
+        "traditional": "雄雌是聽，厚薄伊均。",
+        "translation": "听辨竹管雌雄之声，使声音厚薄达到均衡。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "以調氣候以軌星辰",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 43,
+          "start": 35
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0218",
+        "simplified": "以调气候，以轨星辰。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+        ],
+        "traditional": "以調氣候，以軌星辰。",
+        "translation": "用音律调节气候，又用它规范星辰运行。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "軍容取飾樂\n器斯因",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 52,
+          "start": 43
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0219",
+        "simplified": "军容取节，乐器斯因。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+        ],
+        "traditional": "軍容取節，樂器斯因。",
+        "translation": "军阵仪容从中取得节度，乐器也由此制作。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "自微知\n均以調氣候以\n著測化窮神",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 57,
+          "start": 41
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0220",
+        "simplified": "自微知著，测化穷神。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+        ],
+        "traditional": "自微知著，測化窮神。",
+        "translation": "从细微处知道显著变化，由变化测知神妙规律。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "大哉\n虚受舍養生人",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 66,
+          "start": 57
+        },
+        "section_ids": [
+          "shiji-juan-025-chapter-006-body"
+        ],
+        "sentence_id": "shiji-juan-025-sentence-0221",
+        "simplified": "大哉虚受，含养生人。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+          "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+        ],
+        "traditional": "大哉虛受，含養生人。",
+        "translation": "空虚而能容受的道理多么伟大，它涵养着有生命的人。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0132/page.webp",
+        "image_sha256": "3bf94b396cb7cd4d68b631ba4d8e2d221c7994db12c03dfe2a87ff5ebe441062",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0132",
+        "raw_text_sha256": "c39a73f739be2fd646a092d06eff9236d61ad3f232887d9415a12864ec0b8ad9",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0132/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0028/page.webp",
+        "image_sha256": "5466c2ff6573993eaed365cf00699af4c9c2004701d85486e80b1941f5347923",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0028",
+        "raw_text_sha256": "5b01dec1d89e1d2789547013afb1aff7d3bd57c96e208e722f0c9115b8ba4f82",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0028/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0133/page.webp",
+        "image_sha256": "a18e35e6de7d64c695880fce2a7e97786ebbaecae4e4b0e7affed77ff188fd08",
+        "page_id": "shiji--baina-ia-mirror--127d4d77c706--p0133",
+        "raw_text_sha256": "0c617b5b6616fa6010fe6e585f0eb36b047e69287411f3625cf84941d96654fa",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/127d4d77c706/page-0133/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0027/page.webp",
+        "image_sha256": "796e721bdc135941d8c25d6c376bd4def5494efefc0d080258cd047f34e40cda",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0027",
+        "raw_text_sha256": "7f6f4cb903270bc972e796a2e081e8c95c9e8c6bc865edb0f10f1db787bc1da3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0027/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0027",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0029/page.webp",
+        "image_sha256": "ffdf2588ea35aeb98da32a04b3a485ab7e7b5d6ab1f46b2a93ffb775f5ecaa1d",
+        "page_id": "shiji--siku-quanshu-ia-zju--2f1f2b5ebf6d--p0029",
+        "raw_text_sha256": "b2d50b1ec74f6c78f29111d1461c2e0f67b1892039c49814161b0374f4f4bbd9",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2f1f2b5ebf6d/page-0029/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "以璇玑玉衡、干支钟律和伶伦制律收束全篇。",
+    "title_simplified": "太史公论与索隐述赞",
+    "title_traditional": "太史公論與索隱述贊"
+  },
+  "chapter_id": "shiji-juan-025-chapter-006",
+  "chapter_sha256": "781ca47b79a055bbfe1d5604045c9c879970838648adb0fbc627777eb72a254f",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-8819733dc6fdcb0916d5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "七政",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-ad5cb9ef3d6a8535dc9d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "旋璣玉衡",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-e15da04e82616f8a98c4",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "二十八宿",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-464a050a246fe3bdf3cf",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "伶綸",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-de9cb9ec73f6ba247fe3",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 1,
+      "source_ref_ids": [
+        "volume-input-025-6e03b59f481e25c5"
+      ],
+      "summary": "仅据本卷冻结正文或注文建立候选;不填无来源的年龄、生卒年或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-64cab76902b8",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0112",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0006"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0010",
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-a2da8919b096",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0116",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0009"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0030",
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-73b5ab2b36aa",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0212",
+      "status": "candidate",
+      "surface": "二十八宿",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-336ce651b51e",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0212",
+      "status": "candidate",
+      "surface": "旋璣玉衡",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-82eef8bdb966",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0132",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0028"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0212",
+      "status": "candidate",
+      "surface": "七政",
+      "type": "concept"
+    },
+    {
+      "aliases": [],
+      "candidate_id": "shiji-juan-025-entity-c193ca48bb2c",
+      "description": "仅据本卷冻结正文或注文建立候选；不填无来源的年龄、生卒年或人工状态。",
+      "fact_sources": [
+        "shiji-juan-025-baina-ia-mirror-127d4d77c706--p0133",
+        "shiji-juan-025-siku-quanshu-ia-zju-2f1f2b5ebf6d--p0029"
+      ],
+      "resolution_status": "needs_human_review",
+      "sentence_id": "shiji-juan-025-sentence-0216",
+      "status": "candidate",
+      "surface": "伶綸",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "53b36dbef616238ab2e883cf4b3c674faccd6624ed5ad1ca435c2621927e9514",
+    "volume_runtime_sha256": "0883edb839d1ecda4a8432bc7031aadb1b2c5a889384792c8fda361761e34f3b"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "treatise",
+      "category_sort_order": 3,
+      "category_title_simplified": "书",
+      "category_title_traditional": "書",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-025-chapter-001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+          "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+          "title_simplified": "律法与兵政",
+          "title_traditional": "律法與兵政"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "高祖有天下，三边外畔；大国之王虽称蕃辅，臣节未尽…",
+          "preview_traditional": "高祖有天下，三邊外畔；大國之王雖稱蕃輔，臣節未盡…",
+          "title_simplified": "文帝偃武休息",
+          "title_traditional": "文帝偃武休息"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《书》曰「七正」，二十八舍。",
+            "preview_traditional": "《書》曰「七正」，二十八舍。",
+            "sentence_ids": [
+              "shiji-juan-025-sentence-0033"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律历，天所以通五行八正之气，天所以成孰万物也。",
+          "preview_traditional": "律曆，天所以通五行八正之氣，天所以成孰萬物也。",
+          "title_simplified": "八风、星次与律吕",
+          "title_traditional": "八風、星次與律呂"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律数。",
+          "preview_traditional": "律數。",
+          "title_simplified": "律数与生钟术",
+          "title_traditional": "律數與生鍾術"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "故曰音始于宫，穷于角；数始于一，终于十，成于三；…",
+          "preview_traditional": "故曰音始於宮，窮於角；數始於一，終於十，成於三；…",
+          "title_simplified": "气形神理",
+          "title_traditional": "氣形神理"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：在旋玑玉衡以齐七政，即天地二十八宿。",
+          "preview_traditional": "太史公曰：在旋璣玉衡以齊七政，即天地二十八宿。",
+          "title_simplified": "太史公论与索隐述赞",
+          "title_traditional": "太史公論與索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-007",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "按：律有十二。阳六为律，黄钟、太蔟、姑洗、蕤宾、…",
+            "preview_traditional": "按：律有十二。陽六爲律，黃鍾、太蔟、姑洗、蕤賓、…",
+            "sentence_ids": [
+              "shiji-juan-025-annotation-0001",
+              "shiji-juan-025-annotation-0002",
+              "shiji-juan-025-annotation-0003",
+              "shiji-juan-025-annotation-0004",
+              "shiji-juan-025-annotation-0005",
+              "shiji-juan-025-annotation-0006",
+              "shiji-juan-025-annotation-0007",
+              "shiji-juan-025-annotation-0008",
+              "shiji-juan-025-annotation-0009",
+              "shiji-juan-025-annotation-0010",
+              "shiji-juan-025-annotation-0011",
+              "shiji-juan-025-annotation-0012",
+              "shiji-juan-025-annotation-0013",
+              "shiji-juan-025-annotation-0014",
+              "shiji-juan-025-annotation-0015",
+              "shiji-juan-025-annotation-0016",
+              "shiji-juan-025-annotation-0017",
+              "shiji-juan-025-annotation-0018",
+              "shiji-juan-025-annotation-0019",
+              "shiji-juan-025-annotation-0020",
+              "shiji-juan-025-annotation-0021",
+              "shiji-juan-025-annotation-0022",
+              "shiji-juan-025-annotation-0023",
+              "shiji-juan-025-annotation-0024",
+              "shiji-juan-025-annotation-0025",
+              "shiji-juan-025-annotation-0026",
+              "shiji-juan-025-annotation-0027",
+              "shiji-juan-025-annotation-0028",
+              "shiji-juan-025-annotation-0029",
+              "shiji-juan-025-annotation-0030",
+              "shiji-juan-025-annotation-0031",
+              "shiji-juan-025-annotation-0032",
+              "shiji-juan-025-annotation-0033",
+              "shiji-juan-025-annotation-0034",
+              "shiji-juan-025-annotation-0035",
+              "shiji-juan-025-annotation-0036",
+              "shiji-juan-025-annotation-0037",
+              "shiji-juan-025-annotation-0038",
+              "shiji-juan-025-annotation-0039",
+              "shiji-juan-025-annotation-0040",
+              "shiji-juan-025-annotation-0041",
+              "shiji-juan-025-annotation-0042",
+              "shiji-juan-025-annotation-0043",
+              "shiji-juan-025-annotation-0044",
+              "shiji-juan-025-annotation-0045",
+              "shiji-juan-025-annotation-0046",
+              "shiji-juan-025-annotation-0047",
+              "shiji-juan-025-annotation-0048",
+              "shiji-juan-025-annotation-0049",
+              "shiji-juan-025-annotation-0050",
+              "shiji-juan-025-annotation-0051",
+              "shiji-juan-025-annotation-0052",
+              "shiji-juan-025-annotation-0053",
+              "shiji-juan-025-annotation-0054",
+              "shiji-juan-025-annotation-0055",
+              "shiji-juan-025-annotation-0056",
+              "shiji-juan-025-annotation-0057",
+              "shiji-juan-025-annotation-0058",
+              "shiji-juan-025-annotation-0059",
+              "shiji-juan-025-annotation-0060",
+              "shiji-juan-025-annotation-0061",
+              "shiji-juan-025-annotation-0062",
+              "shiji-juan-025-annotation-0063",
+              "shiji-juan-025-annotation-0064",
+              "shiji-juan-025-annotation-0065",
+              "shiji-juan-025-annotation-0066",
+              "shiji-juan-025-annotation-0067",
+              "shiji-juan-025-annotation-0068",
+              "shiji-juan-025-annotation-0069",
+              "shiji-juan-025-annotation-0070",
+              "shiji-juan-025-annotation-0071",
+              "shiji-juan-025-annotation-0072",
+              "shiji-juan-025-annotation-0073",
+              "shiji-juan-025-annotation-0074",
+              "shiji-juan-025-annotation-0075",
+              "shiji-juan-025-annotation-0076",
+              "shiji-juan-025-annotation-0077",
+              "shiji-juan-025-annotation-0078",
+              "shiji-juan-025-annotation-0079",
+              "shiji-juan-025-annotation-0080",
+              "shiji-juan-025-annotation-0081",
+              "shiji-juan-025-annotation-0082",
+              "shiji-juan-025-annotation-0083",
+              "shiji-juan-025-annotation-0084",
+              "shiji-juan-025-annotation-0085",
+              "shiji-juan-025-annotation-0086",
+              "shiji-juan-025-annotation-0087",
+              "shiji-juan-025-annotation-0088",
+              "shiji-juan-025-annotation-0089",
+              "shiji-juan-025-annotation-0090",
+              "shiji-juan-025-annotation-0091",
+              "shiji-juan-025-annotation-0092",
+              "shiji-juan-025-annotation-0093",
+              "shiji-juan-025-annotation-0094",
+              "shiji-juan-025-annotation-0095",
+              "shiji-juan-025-annotation-0096",
+              "shiji-juan-025-annotation-0097",
+              "shiji-juan-025-annotation-0098",
+              "shiji-juan-025-annotation-0099",
+              "shiji-juan-025-annotation-0100",
+              "shiji-juan-025-annotation-0101",
+              "shiji-juan-025-annotation-0102",
+              "shiji-juan-025-annotation-0103",
+              "shiji-juan-025-annotation-0104",
+              "shiji-juan-025-annotation-0105",
+              "shiji-juan-025-annotation-0106",
+              "shiji-juan-025-annotation-0107",
+              "shiji-juan-025-annotation-0108",
+              "shiji-juan-025-annotation-0109",
+              "shiji-juan-025-annotation-0110"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "按：律有十二。阳六为律，黄钟、太蔟、姑洗、蕤宾、…",
+          "preview_traditional": "按：律有十二。陽六爲律，黃鍾、太蔟、姑洗、蕤賓、…",
+          "title_simplified": "三家注",
+          "title_traditional": "三家注"
+        },
+        {
+          "chapter_id": "shiji-juan-025-chapter-008",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "律书壹禀于六律。索隐以京房六十律解五音六律。臣照…",
+            "preview_traditional": "律書壹稟於六律。索隱以京房六十律解五音六律。臣照…",
+            "sentence_ids": [
+              "shiji-juan-025-collation-001",
+              "shiji-juan-025-collation-002",
+              "shiji-juan-025-collation-003",
+              "shiji-juan-025-collation-004",
+              "shiji-juan-025-collation-005",
+              "shiji-juan-025-collation-006",
+              "shiji-juan-025-collation-007",
+              "shiji-juan-025-collation-008"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "律书壹禀于六律。索隐以京房六十律解五音六律。臣照…",
+          "preview_traditional": "律書壹稟於六律。索隱以京房六十律解五音六律。臣照…",
+          "title_simplified": "四库卷二十五考证",
+          "title_traditional": "四庫卷二十五考證"
+        }
+      ],
+      "preview_simplified": "王者制事立法，物度轨则，壹禀于六律，六律为万事根…",
+      "preview_traditional": "王者制事立法，物度軌則，壹稟於六律，六律爲萬事根…",
+      "volume_title_simplified": "律书第三",
+      "volume_title_traditional": "律書第三"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 25,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "律书第三",
+    "title_traditional": "律書第三",
+    "volume_id": "shiji-juan-025",
+    "work_type": "treatise"
+  }
+}

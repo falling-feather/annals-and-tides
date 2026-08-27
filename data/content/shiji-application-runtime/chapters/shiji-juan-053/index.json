@@ -1,0 +1,39 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-053-chapter-01",
+      "chapter_sha256": "848dae3d7d820afaed8f971578d8cca7da11732c28ced83061981d7be7bde842",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "【索隐述赞】萧何为吏，文而无害。",
+        "preview_traditional": "【索隱述贊】蕭何為吏，文而無害。",
+        "sentence_ids": [
+          "shiji-juan-053-sentence-0116"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "萧相国何者，沛丰人也。",
+      "preview_traditional": "蕭相國何者，沛豐人也。",
+      "runtime_path": "chapters/shiji-juan-053/shiji-juan-053-chapter-01.json",
+      "title_simplified": "萧相国世家",
+      "title_traditional": "蕭相國世家"
+    }
+  ],
+  "index_sha256": "0c60a65d6793929acfe87e7527aecbea0f7057c671a1bbd954f316cadfbf699d",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "3b5a9d81212f19c219629d8084bda7d7dd418d030e05fc5eace49905f4623211"
+  },
+  "volume_id": "shiji-juan-053"
+}

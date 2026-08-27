@@ -1,0 +1,1918 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-021-c001",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-021-c001:section:body-overview",
+          "preview_simplified": "制诏御史：诸侯王或欲推私恩分子弟邑者，令各条上，…",
+          "preview_traditional": "制詔御史：諸侯王或欲推私恩分子弟邑者，令各條上，…",
+          "sentence_ids": [
+            "shiji-juan-021-c001-s001",
+            "shiji-juan-021-c001-s002"
+          ],
+          "source_span_ids": [
+            "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0096",
+            "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0003"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "制诏御史：诸侯王或欲推私恩分子弟邑者，令各条上，…",
+      "preview_traditional": "制詔御史：諸侯王或欲推私恩分子弟邑者，令各條上，…",
+      "title_simplified": "建元以来王子侯者年表序",
+      "title_traditional": "建元以來王子侯者年表序"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-021.json",
+        "sha256": "30a09e368cb563fcde4ecf4ddc653d182a57249f0a6409f733298ebb284a2889"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-9638681981378123e6aa",
+        "keyword-office-9b76d2dceb601f2b9e10",
+        "keyword-office-cf4d4881df9191a45f6b",
+        "keyword-person-9e1586b89ce57ed47f74"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0bc08d575c5c15c3169cff06",
+        "mention-600bd329923f1177d5e94ab2",
+        "mention-6c5ba511d044852b2a206492",
+        "mention-d412913a60680c20e83c64f1"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "制诏御史：诸侯王或欲推私恩分子弟邑者，令各条上，…",
+        "preview_traditional": "制詔御史：諸侯王或欲推私恩分子弟邑者，令各條上，…",
+        "section_id": "shiji-juan-021-c001:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-021-c001-s001",
+          "shiji-juan-021-c001-s002"
+        ],
+        "source_span_ids": [
+          "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0096",
+          "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0003"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-021-office-ec119666f1ac",
+            "mention_id": "shiji-juan-021-c001-s001-m001",
+            "start": 2,
+            "status": "candidate",
+            "surface": "御史"
+          },
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-021-concept-a6a42dd8b2c6",
+            "mention_id": "shiji-juan-021-c001-s001-m002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "諸侯王"
+          }
+        ],
+        "raw_ocr": "建元已來王子侯者年表第九史記二\n制韶御史諸侯王成欲推私恩分子弟邑者会\n各條上朕且臨定其號名\n太史公曰盛哉天子之德一人有慶天下頼之\n國名號元光元朔元狩元鼎元封太初\n元朔三\n河間獻王\n兹\n五年正\n年疾明\n子\n坐謙反\n二月\n数人弃\n市國除\n侯割明\n徐廣曰\n元年\n一作标\n人弃市",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c001-s001",
+        "simplified": "制诏御史：诸侯王或欲推私恩分子弟邑者，令各条上，朕且临定其号名。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0096"
+        ],
+        "traditional": "制詔御史：諸侯王或欲推私恩分子弟邑者，令各條上，朕且臨定其號名。",
+        "translation": "皇帝下诏御史：诸侯王中有想把自己的恩惠推及子弟、分给他们封邑的，命各自分条奏报，朕将亲自审定他们的封号和名称。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-021-person-d1df6b3634b0",
+            "mention_id": "shiji-juan-021-c001-s002-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-021-office-c9900f2dc48c",
+            "mention_id": "shiji-juan-021-c001-s002-m002",
+            "start": 8,
+            "status": "candidate",
+            "surface": "天子"
+          }
+        ],
+        "raw_ocr": "欲定内庫金\n：\n1\nR\n史\n今司馬遷撰\n2\n5\n:\n您\n1\n1\n中郎兵曹参軍裴集解\n1\n\".\n+\n4\n;\n唐國子博士文館學士司馬貞索隱\n2\n一\nC\n3\n:\n建元以求王子侯者年表第九\n2\n翻語御史請侯王或欲推私恩分子弟邑者今各條上\n史記\n次",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-021-c001-s002",
+        "simplified": "太史公曰：盛哉，天子之德！一人有庆，天下赖之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0003"
+        ],
+        "traditional": "太史公曰：盛哉，天子之德！一人有慶，天下賴之。",
+        "translation": "太史公说：天子的德泽多么盛大！天子一人有福庆，天下都依赖这份福泽。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0096/page.webp",
+        "image_sha256": "e33d2dde8654096140e9740c8ddb4a8b38d4c16440c25f91570c1186be77116c",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0096",
+        "raw_text_sha256": "0c6c5f41c803820b99334bfc3cbd69cc42797c1c663b252889cd051ab97213c8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0096/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0096",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0097/page.webp",
+        "image_sha256": "36eaba8b0c3d59e54a03d54f50e179a8016cf34cbb4dde74aabb64f04fe1fca9",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0097",
+        "raw_text_sha256": "275481dd25cdc2fae1b271b0646954de5b52113ec41d9e31607e4147408f66e5",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0097/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0097",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0098/page.webp",
+        "image_sha256": "5b48eaa73fb3c42605d2db36467656836b1f3ba9ecf8fc6250ea8fd7a61f6356",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0098",
+        "raw_text_sha256": "eff19bc5b7d4ab13c4d7a78602a2b7b0e4592c9b892832b90a69b7763a0b3fe2",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0098/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0098",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0099/page.webp",
+        "image_sha256": "e0f8bbf5dc62e8a56caae69f2dc75f2f059cd9a8f184e5cce894f4cb9810a49f",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0099",
+        "raw_text_sha256": "6962ec99cfb943146e24ca5ba86e0e80038f2c6b4d45720bf80f541cfee6ab9b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0099/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0099",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0100/page.webp",
+        "image_sha256": "1af5e11f5d900453a04d5168c3a927687f4be02d8eec36fbff4d0985c7ff8d94",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0100",
+        "raw_text_sha256": "1cc89bac79c6f2ad6a539e34d2e8fd7ce80bf2d25c2361471b9ac6e0d94f43a9",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0100/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0100",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0101/page.webp",
+        "image_sha256": "bae46937c1ccae2c26902da97315bd2790a6adce083c89033836ed540e520170",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0101",
+        "raw_text_sha256": "3425ae32c79c287afccb4147a340a102a78cc2824f2bc7307eb6b199c2989d17",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0101/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0101",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0102/page.webp",
+        "image_sha256": "173e34505289edac6a66a37cf3d52cec644a82298d12bc5754727d17ea549e7f",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0102",
+        "raw_text_sha256": "f2080bda8d9f5d40e68e03cd409fb36479b60c361cfb8b1ea7106c16bf1d0ad8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0102/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0102",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0103/page.webp",
+        "image_sha256": "488bd621d51d82228765b6b0ceedc69489d92ec962b3a5324b24b187bca6f434",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0103",
+        "raw_text_sha256": "2327f65a0037b50d686948ec6df8ce7bc999f63c37007baa93ff2de6971374a7",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0103/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0103",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0104/page.webp",
+        "image_sha256": "7dcfed6de495d5629af7d72b729a4f4cb3ef38866c6b71c369d06145e764fd55",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0104",
+        "raw_text_sha256": "5ba35daf2de430a4eb7c3ab0171f6ee1a2b42cb1c19df39557fac532782e4e57",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0104/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0104",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0105/page.webp",
+        "image_sha256": "0a14a0830fa9e0a276e0615bf68a27e5d613184f83c1da68ec2cf7e9fd8c0437",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0105",
+        "raw_text_sha256": "2c911bb0e53943e98d9f868d7339e814eadc02c778925830bee5d94f8a85994d",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0105/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0105",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0106/page.webp",
+        "image_sha256": "520e18204294bdbea1e23416ff53cbfba78cc45e7aa6131cae932d63d9ac0cc2",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0106",
+        "raw_text_sha256": "6f570a06deee4e9fac1518c275734340b2f438438fdbaf2904733d4f3f230130",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0106/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0106",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0107/page.webp",
+        "image_sha256": "3a2b374768e4d7f509c8ecf3616aae14f8ac56338c8807e7e5d7f6dd64c27522",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0107",
+        "raw_text_sha256": "f0574f48044526786fc0dc4c8c3896fbec981f0263bfae7f0438a1c8b8a78b56",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0107/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0107",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0108/page.webp",
+        "image_sha256": "239804016137cc8b9189c97454c02eb21fa0b3ed445dbfe56f1d79c764b292a8",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0108",
+        "raw_text_sha256": "3b29d99f1e520e405711dc54007037f7080edcb7718c49d38267fe13d1721afa",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0108/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0108",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0109/page.webp",
+        "image_sha256": "032089f0ff2c01c5f6ea6bcd97421c2c860cb351860f509e9dc810ac7f414602",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0109",
+        "raw_text_sha256": "d477e80ff6c3138fe1bcbbb44b6ffe6a31216cbb76a69568bd6dcbd9861c2e59",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0109/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0109",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0110/page.webp",
+        "image_sha256": "06914d5a566b1f0ecec503de9d8a380de22132159d25be6b0d6834f73fee456a",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0110",
+        "raw_text_sha256": "d8235d1d49e68d127479edf1a25a822996d376fe03374c8080a79cfcb180ebe2",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0110/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0110",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0111/page.webp",
+        "image_sha256": "04b9d6b611bb45753e66c03b8474a537fc6f4dbd7b6033e5a505162d0549327e",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0111",
+        "raw_text_sha256": "9d75f946fe79059c5fefc632dec6e1b1266b21b4a88f45e9a508895e1a74e3ce",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0111/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0111",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0112/page.webp",
+        "image_sha256": "0a48c8b4ac94c3e7ccb19600092f406645f2fb4fd86d0dedfec088ecee7d545e",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0112",
+        "raw_text_sha256": "7faf8f05cd4578d5df6adf5ed4541e1e04f6cc5b5599f57098d10db1bef3d66f",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0112/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0112",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0113/page.webp",
+        "image_sha256": "212f6961bf79789d2eea2c109b924fd941eb6937cdb46df46958a346918144ec",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0113",
+        "raw_text_sha256": "8769b1fc9b3f8ed38ce08dc09b4fda8a7b48de883671904931e523ad77cf0968",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0113/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0113",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0114/page.webp",
+        "image_sha256": "cb77edbec9864d970c1b8635673ca224a27c01fefee3ab997325c20689e97eb3",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0114",
+        "raw_text_sha256": "6e6532ab91c58e3a376bf01d68abe367259ecf3528cbc68c600448819d805ff6",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0114/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0114",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0115/page.webp",
+        "image_sha256": "cf6e690d1199b280b1cbf67159eb1b9d8071014a47dd5b41fddd0b79ce64e01d",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0115",
+        "raw_text_sha256": "616f2be18df9c819a7fb255ae68515b932cc43ef7e672d06222393d84c895bdf",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0115/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0115",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0116/page.webp",
+        "image_sha256": "e0e13f8327352ed88867f04576508c34887c56687e341334317a77bb53b47146",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0116",
+        "raw_text_sha256": "4f73ff432dff2bfc150f168eb3dfe1dcec1f9877c43a411443096f7ceb526011",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0116/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0116",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0117/page.webp",
+        "image_sha256": "e1f7eaba0f2480e9ae8149b699a55d5e7c59c4f97ff1b4f622a6e6054cb15b0c",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0117",
+        "raw_text_sha256": "674790ab10747d54996ab904ec23abf4ce0220f8d27d70c103d23ada20541ce0",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0117/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0117",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0118/page.webp",
+        "image_sha256": "8a1f1b9e635034122083184dab3dfac7bdb6e0ea6cab2810a21db4816c857a91",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0118",
+        "raw_text_sha256": "5a9e795ede167b513284899eb14b29139e5db6fab841f20f8e247ca2cda3a64e",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0118/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0118",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0119/page.webp",
+        "image_sha256": "20fcfadefb1e9dbc4ea7e178116c9929793d66aef2032ec904ffba6f6aa1d4ca",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0119",
+        "raw_text_sha256": "4610aed62e172a6ed6d88a12cd2d7a73da70ef3ab8a6702b8923b2ff111c0f63",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0119/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0119",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0120/page.webp",
+        "image_sha256": "3711ad93b724e0d0034c3cdbb6fb83a6d6de2b45b12d0d43cdf407d334f4f0ba",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0120",
+        "raw_text_sha256": "adfa7f8d0aecad8f3a29d7a498a56712a059a19cfd20d86ff2205c1f295a846a",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0120/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0120",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0121/page.webp",
+        "image_sha256": "14adff76843ddaba05085c942e28c1b6b65ebc86f0aa79a012333600e0b37d8b",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0121",
+        "raw_text_sha256": "1dcced12f8d2e3a6452a50735156208da888d2d3d7bf2200e06bfe0d2451d6c1",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0121/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0121",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0122/page.webp",
+        "image_sha256": "2af50211b97cf49106161865334754216df09f44aeebb872b2adb339f58a4977",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0122",
+        "raw_text_sha256": "80c79ad4487a15f8d75080bc4c9577adea12c6a926240a40a2749b5dcd242d3a",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0122/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0122",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0123/page.webp",
+        "image_sha256": "af78a7613c52994c53df5d9c4dd4ee51281b0841f10446d3c9ea52f3768332a4",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0123",
+        "raw_text_sha256": "4229408173ce3ba7df391d498932a58afc442461480a054e2604da9defb07a79",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0123/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0123",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0124/page.webp",
+        "image_sha256": "a40b627c0a7472c077d2bb63e039dcf04236057ade77d66ebe795da2ec50d49c",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0124",
+        "raw_text_sha256": "f04effe86b737316aaefec8e70863e1baca143fa6432411b51ded6134091ff67",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0124/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0124",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0125/page.webp",
+        "image_sha256": "6186a82abfc2106331554b8518230d6282fa3f475f865b4f46a5e8d45e2266c0",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0125",
+        "raw_text_sha256": "7e6201f5a5d9a5b2ea0baa45907bd9587735340fad721dc65674957782d7b371",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0125/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0125",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0126/page.webp",
+        "image_sha256": "0e265a1c20bbc925fa603276183bce6821baa5f8071c412208e7da1813282c2c",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0126",
+        "raw_text_sha256": "a0b05a1fdefec888a97d6bd74c5932b32ab9c9898b8a944355a2449b9f5c3c88",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0126/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0126",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0127/page.webp",
+        "image_sha256": "1f4fd4698cf72d1c2008bcbd99f895c8baa7a563f826a8772c3cf1bdaeef21ee",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0127",
+        "raw_text_sha256": "b0de32e7f156298805916e6188eeaf604ec540055b9e90d50f676174f5048359",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0127/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0127",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0128/page.webp",
+        "image_sha256": "d7c301a5d8d32c8c5abcb95aa53a79d38cf445435384d5676e0d5d53d40d313a",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0128",
+        "raw_text_sha256": "0edde9f7e0499e023b1ded2c4b4b92f35dd5b17e7f779c499a8ab5bdef04c14c",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0128/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0128",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0129/page.webp",
+        "image_sha256": "d8d02f2375273f92de735fc0f0253610325f616dbb1719c83f24401bb48af770",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0129",
+        "raw_text_sha256": "8601d38a0fe5720bd24d4bc20944fbcb4f6face7136ec8bd1e3e5987de26638e",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0129/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0129",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0130/page.webp",
+        "image_sha256": "b5a1e6ffa3699eaf5bea1a8394abc96c2b722a4824ae47fc66e43076a73cbfbb",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0130",
+        "raw_text_sha256": "f4324b19dc6dbce2c714eeec44b62a838466dc67e551e38aec75bbbfb0a29e42",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0130/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0130",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0131/page.webp",
+        "image_sha256": "106857bfee127564de44dc7e21db8a329ba555494bc89cad2f8e8bbba778b2e8",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0131",
+        "raw_text_sha256": "183fc32492c349f3b784ed7eff979d51bafecb24c8066f1c07d4c0b64ab0df34",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0131/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0131",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0132/page.webp",
+        "image_sha256": "bdcd4222bb504a3c67be6a9714654f35009fb0c8d35a074fa627328889e2a5b4",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0132",
+        "raw_text_sha256": "9a7e1bef2336c6e439212ffc79f2d84104a6d7f3b541094f0a2acbf2d5906777",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0132/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0132",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0133/page.webp",
+        "image_sha256": "c92068fec06ac2c2315c236f413bf3ae754e1a8ab281ed3a242d9d385cb0fe61",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0133",
+        "raw_text_sha256": "bac9283df696f674490099034a4f4c46187876a7e93f252ea4eb328806caeb1b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0133/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0133",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0134/page.webp",
+        "image_sha256": "d8db7257eb30aaa5ce7decb60de3e6e82a9627069062c199ed80b67c74767200",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0134",
+        "raw_text_sha256": "bf932a2aebe9df516de86dda07d24970566af099064bbecfd8ab980ce2667d4e",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0134/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0134",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0135/page.webp",
+        "image_sha256": "326e9c78276c19e08cd9f2316384e2b97b34ae9304d5d478854bb7c84ff826b2",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0135",
+        "raw_text_sha256": "e7c7347b7a3d3dc7ad3d313737d8c3e14539d5353d3071227e0affd2bd442ea6",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0135/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0135",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0136/page.webp",
+        "image_sha256": "ac819d80e55be27c0e7c14bfd1421919075452fceb9c419a27f3bce95b4d357a",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0136",
+        "raw_text_sha256": "bfe1292278bd3f62280e8097a8b120fcf005b1be31fe527aa8eedea783378e11",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0136/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0136",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0137/page.webp",
+        "image_sha256": "101c672e6fe1240a2b4feb1e450bb1824ec73d9fc632fa0aaac7da56385f719e",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0137",
+        "raw_text_sha256": "129cefaef9759385c34161a9fb27ea4f60679139562d6d1fce15c325baeda751",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0137/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0137",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0138/page.webp",
+        "image_sha256": "ce3fcf6c8eb2a0edae6d1c2e8dca8d78caf8fcfb2053a3c4e1d8064183955090",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0138",
+        "raw_text_sha256": "8812cb32acc2d0c5eacea9e2cd6a119cdf5fe930b73708f3c217de977ef8bd2c",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0138/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0138",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0139/page.webp",
+        "image_sha256": "7a3f729194462943796ebbd9fbbb5190ffff8715cd8e12f56c6e547ce07b8481",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0139",
+        "raw_text_sha256": "001b354bceede1f22337c89b6d6a083a0e650340f5277cd6f3bf508f806c0c7b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0139/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0139",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0140/page.webp",
+        "image_sha256": "c525ae1ab5994ee200b41bc175da83cd7fa8c0ded481c6e007829646a4274c5e",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0140",
+        "raw_text_sha256": "2fb0a13666f2318bfb303217ea62058a771632f55493cea9097bae04af98c927",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0140/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0140",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0141/page.webp",
+        "image_sha256": "3e5c7d26836c5e51d00c6ce13372ae308ffe932424a93ef3ff1746adf6944b1a",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0141",
+        "raw_text_sha256": "19a4e870cf216de43f56cda618efd90f4f541ec530e112d05f1e6c5ec2876ecd",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0141/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0141",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0142/page.webp",
+        "image_sha256": "f2dd854ac89be5d7a8d7732018db38554d14a1b9f3a26cfdbb81f44581800826",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0142",
+        "raw_text_sha256": "992c697139ec5d5bd98e69a8c6885d1fa14b610224bee65f8e549ff8c7103a0d",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0142/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0142",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0143/page.webp",
+        "image_sha256": "88c51bc803acd7af11b33bbdc8ed5a1bbfe6a1d6320780aa4c72b404a4ea07d0",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0143",
+        "raw_text_sha256": "8a94e14faf1aafc273854c4cf0058cf5f78eae1b53cf5201038581abb3b624b8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0143/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0143",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0144/page.webp",
+        "image_sha256": "7cd162a1002114c6715c1420fedf5de079c7fc5a60f319e0a74b4cc9b01aff0a",
+        "page_id": "shiji--baina-ia-mirror--f1d4685f19a3--p0144",
+        "raw_text_sha256": "ce347b0313f2f7aeee5f2a93d4a1c70d21deac3e94f97db4929ebcc7169ea9a9",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/f1d4685f19a3/page-0144/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0144",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0003/page.webp",
+        "image_sha256": "d357919cff10a20e195f1c0f1da5ddd2681da7f6e350c3aa7b6f78ab87bf69b6",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0003",
+        "raw_text_sha256": "c4e1fd214ab27e6482c1f416e29f334c0ca944164f624bd4aedd785a8c9bb040",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0003/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0003",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0004/page.webp",
+        "image_sha256": "ed083d1d44b63b13275b6959ba80d28951943d8a04f9ab0d89b5831b8f0bf14c",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0004",
+        "raw_text_sha256": "baeaf38b54bdb6e2f243620647cd9f93aa6ad0cc438a94575b3b33259c9ab53c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0004/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0004",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0005/page.webp",
+        "image_sha256": "431eb233d7d7baba9d65e6a5006e7f1b3a3817ac83744347dae4cc7f114e3034",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0005",
+        "raw_text_sha256": "cd8eb1a307e072b9fb77efda2d2b93213af99ca0414aee80868f2e4052132b99",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0005/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0005",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0006/page.webp",
+        "image_sha256": "145e75fd400672b4eb0510ccdaa041444566ca5e29ac58b35b2a1f4930f7e960",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0006",
+        "raw_text_sha256": "1fcfb1ec4b365fb4fb8c7e19e29728d7db82ef26c7e1a966c8b97e3deeebcb08",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0006/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0006",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0007/page.webp",
+        "image_sha256": "5601bc2dbf6f72ae24c96bfd9fb0fc8d3bbed22363e75e01b1344820077efa1f",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0007",
+        "raw_text_sha256": "ec5a91f4f1869497f2fb8e38ed1e237d8d04bfb0a122028b5e5bff32efcb0999",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0007/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0007",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0008/page.webp",
+        "image_sha256": "801954205d80b2e47db043df398ca1269508e4a2e24221a98107ccac31b26394",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0008",
+        "raw_text_sha256": "13d0b6a1013e55958915fba7a236b1d2a683d4c27f914743ae359aaf15e523b5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0008/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0008",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0009/page.webp",
+        "image_sha256": "810393bc42bc38bf50c176e533b96eec792d73accc119e4eb58ee2219128af18",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0009",
+        "raw_text_sha256": "5f622cea62b45e049732be42a6edabd7e4bb0166fc01233a32f1b895722467b6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0009/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0009",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0010/page.webp",
+        "image_sha256": "66e663d7edb7859761931f66878d27f4782895303ed40c6a89fc6d769bf510ce",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0010",
+        "raw_text_sha256": "f975131d9adb18925fc14bc43d86dd55963bf641c7bf0aecadcd1f4b1f71d5cd",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0010/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0010",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0011/page.webp",
+        "image_sha256": "4ed1b7de7a738152531031a2a038a4144dc135dae76bf909f039f2e1ea036ecc",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0011",
+        "raw_text_sha256": "f2d02b1f7a593d6fa1202ca8d628226bca842bf9a250f9a7bf6b09d8eeaa2461",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0011/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0011",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0012/page.webp",
+        "image_sha256": "5ab427a3c2b1fdae1bd2fc24fa34a844bf111e90a627255b79c6709355d2ee55",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0012",
+        "raw_text_sha256": "ea711fd4f01e8e8ec67fd3ef19ab582fbac7a138b88b0dd5c80d6b300ea85bd5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0012/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0012",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0013/page.webp",
+        "image_sha256": "c4a9e09c151ba313db8a0dab6d5aa963416df52dbf02c4274a7319f139826a54",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0013",
+        "raw_text_sha256": "ce237bedf48137d7af69bb8d7e6842ee6b47d035777efae4111054f0e3728eb7",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0013/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0013",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0014/page.webp",
+        "image_sha256": "4043ae47667d55c7e9feeaa6115c2eedb0a56c4d2cbfe530f9c481bef52b8dfc",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0014",
+        "raw_text_sha256": "a7a8dde2d5bcdd2cfbb7dd3d58e56b400bb848fb9324d2eca9e2ec0394e6fbed",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0014/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0014",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0015/page.webp",
+        "image_sha256": "3de1301512e80c6eab462ae3ec59c786fa769cd8633e827af61e90d0d0929997",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0015",
+        "raw_text_sha256": "569ea32f33d9427a99d49a0fe0a2e500b5dc1f36ec72d2ae13e256e4ab8160be",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0015/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0015",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0016/page.webp",
+        "image_sha256": "b70031ec8e860764ea4f4df095c4c1ed4a37d306e9cc391a54fb0eff79072445",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0016",
+        "raw_text_sha256": "9675a89b65ae9dd65b8dabc7b8be5ce48fbad74c67261d133211158389b63294",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0016/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0016",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0017/page.webp",
+        "image_sha256": "540595ff629421b553c2c3156f1c0ead12560b48750e4a969abf03ad00fa4a49",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0017",
+        "raw_text_sha256": "a89393156887ee85b6b1754e86da7b9751560a72810bdb63f8e90d1aa1794e41",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0017/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0017",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0018/page.webp",
+        "image_sha256": "6090f95844f73906b6753e84f3b31e95d2ec823705ff1d06c571982deb513a43",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0018",
+        "raw_text_sha256": "22ea6e0cd8b74ece9d9679f88bd91a90f0904eba55fb3ed49cc3c2eb2f47f272",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0018/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0018",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0019/page.webp",
+        "image_sha256": "642e6e0f6778f0412c6bb94f14259c4b8c8b13c3d15e71834bc63e0d959d061d",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0019",
+        "raw_text_sha256": "755f7da66826dac0d7a6dce73952ca521ae17588db5cfba8f95fe232e0e19c18",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0019/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0019",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0020/page.webp",
+        "image_sha256": "06b07bcfea870ab5c703c57e82ee35d8a55409f68f09cbdbc31d222e5f13325c",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0020",
+        "raw_text_sha256": "a038110b5e1e45831d4486ad062e5e3e6e98ab3422677fe3e211a77405ba199a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0020/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0020",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0021/page.webp",
+        "image_sha256": "b0060676b1ec3a24519567dbfadbc9ad69859394da73d9289ff7e02c0e457ec6",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0021",
+        "raw_text_sha256": "39d8a65814a0cd9079aee11418ca2d6b0e1665824f6265cd4e3d5062c6a996e3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0021/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0021",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0022/page.webp",
+        "image_sha256": "10bb193a78ab0de2965b23ba31a90ee12904d6a1de2ba18a31ba315bb02e2a7e",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0022",
+        "raw_text_sha256": "590847144e62df3ea96981629e999ff90e1d7862d0cbd70765307bde61358bb3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0022/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0022",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0023/page.webp",
+        "image_sha256": "8c881580da2c0df6665a4c6a78ca7ccb174968419b68eecf3bcee8351846e809",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0023",
+        "raw_text_sha256": "af81bd9ae218df2c313e96967724e817794fea9cc93e86350296819591aa8a4b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0023/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0023",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0024/page.webp",
+        "image_sha256": "c4a9161b5138095c9d4ffe4365a57bd91aaa3c21ff8affe9db125a0e4f2d2aa7",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0024",
+        "raw_text_sha256": "18cd7187a54869ff22aeba1bb6bd4da8243ee1701dde7863933668e8f6fec166",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0024/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0024",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0025/page.webp",
+        "image_sha256": "6e6ca66a340758ab126f1cec199eb58f26c76e8201c2acb24485df681028a86b",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0025",
+        "raw_text_sha256": "c911e60c40ff3f27da51040707dca192972107d35f8f2aec21bf280a1291ffae",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0025/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0025",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0026/page.webp",
+        "image_sha256": "d22ff3a31774d2ddf39b33a891c5799c95002ed6df9de734331b9bf283f23f38",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0026",
+        "raw_text_sha256": "c04903f5a87eb8b9e728eb7c8d22941b3db7bf5b0eed2f4ee867c074385567eb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0026/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0026",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0027/page.webp",
+        "image_sha256": "ec528e4c6757811e9bb6d22d035e7fde68c28f0e82b72cc754bfbb046460da18",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0027",
+        "raw_text_sha256": "7bf6f86965568087b3091bb2e0284afecdaa05a90b4b5d4180d35718df8700fa",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0027/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0027",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0028/page.webp",
+        "image_sha256": "b7f04e0d53551f57c30fd8a18174a64f9a43b42c913e69a320cca75348fb28be",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0028",
+        "raw_text_sha256": "1dc51da5083b310d365ba6b5ea96a2b32c89c1c69d3824d0073bbe9c1d341e1a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0028/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0028",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0029/page.webp",
+        "image_sha256": "f8d11d6edb62809195dcde8a15cf4a7f9a8baf12ea572640f488cf724ed039ab",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0029",
+        "raw_text_sha256": "4fc0dce24b66f58d2ca0cb76d3a2db7e247294b1f8bea44513d0cd274b62f496",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0029/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0029",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0030/page.webp",
+        "image_sha256": "78d5aef30e9d92ff7aab23cda6ab3f0a5a9ac02966755d4be1f3036670b69625",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0030",
+        "raw_text_sha256": "ef9d7cba12e42431de1ab7ce6c139956a3fa1a16c59775baa73b55eaf006a81b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0030/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0030",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0031/page.webp",
+        "image_sha256": "d12a17b2e80553c272aecb1a73e647b197a1772c67a262d71b372c87ad1bd592",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0031",
+        "raw_text_sha256": "9154cc5ab4d6421f0b677c330522bf21fe1afb6ccf539ef1fcc237e2fa2e5e54",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0031/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0031",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0032/page.webp",
+        "image_sha256": "9cbc79507dad05b74ab15b0aae8e02c90a92c78f6af019767c9d751584809790",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0032",
+        "raw_text_sha256": "ed61e01ce8b7616afca7a33eb0a5bd27096baf6a89bbfe3f79e45a8ee0101e15",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0032/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0032",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0033/page.webp",
+        "image_sha256": "2c4ce93673a01c9b758e8682df9eddec2f1a5e93c999a8901a40b7b7f47fa57b",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0033",
+        "raw_text_sha256": "be876e708cf8edc54c78eba21b84e16e7bb61aee9a6f15ae5578e2f5db016996",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0033/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0033",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0034/page.webp",
+        "image_sha256": "81b97374650e3e3910f1ab7cfe45f262b6b105bab0ea627def42faa4d359fd06",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0034",
+        "raw_text_sha256": "275949ee7c00b798c492850bbb805b2412adfb7f16109e59e23dd8497f8a9314",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0034/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0034",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0035/page.webp",
+        "image_sha256": "18e735dfc7f4a4e0825d18998777c98fb8c075ca5cabaaa197764c220f1f8eb9",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0035",
+        "raw_text_sha256": "c82664095edd007f037ba479cb3ffbac534ae57ca500eaff8bc8edc8c9d4d204",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0035/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0035",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0036/page.webp",
+        "image_sha256": "4f66e47ce71ee612a7078b8e36319202eca4c9c9fb73fbd56d01621fc626faf7",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0036",
+        "raw_text_sha256": "8c2df1de5d6fe0f116d30973ce57f376983f5e97d18e098ca3b22cfde553195a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0036/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0036",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0037/page.webp",
+        "image_sha256": "5420005e8a2ffd5b98d0e1db1b651f64a38324a9fcc95587f9d006e3989c38ed",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0037",
+        "raw_text_sha256": "5d76b8c42298fc77c38078551609b161a4b8122952d9f53852ed60b6cc6346d4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0037/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0037",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0038/page.webp",
+        "image_sha256": "16af18e94b265d3cc2dc3a29d5ed6a2df1374ec82efbbde3903f5c30fa05830f",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0038",
+        "raw_text_sha256": "8def691d9d5fa470f6135d6380e42a0304cde65104af84ce4f8bd9405e625da2",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0038/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0038",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0039/page.webp",
+        "image_sha256": "08707cd49ac768058859f16dd6fd84ba1792ccb1c8cce9a23e30c0d7e9e7249b",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0039",
+        "raw_text_sha256": "13a84be61d0cbb3b660d8e1fa8b75d22700e5e06132c2378350c612ec3d5902f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0039/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0039",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0040/page.webp",
+        "image_sha256": "3be07fbad608ccaefd8586008fb4327ce52b6e3b81592b7d4bca2fb8d9e2c388",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0040",
+        "raw_text_sha256": "892c27638189a7fee30af608e30f000be2c17ee2783eabc7166254ffae72ebf3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0040/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0040",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0041/page.webp",
+        "image_sha256": "3656a69f1ff48ecefc88a16ff245cd919a7aba2e17244bedc7a59505ecc1258d",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0041",
+        "raw_text_sha256": "cf7830d1f63c0530b58acd4464cd8769fb81f27a1152fd57f0ee50e91a328382",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0041/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0041",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0042/page.webp",
+        "image_sha256": "8f1bddd968e05e17f2fa2f8ecb2837d30b8c4bbcda4620e4ceca42162c3c0bf0",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0042",
+        "raw_text_sha256": "beb72c8643bdb1ab40c4fd4e23404df0b9220ec270eac753651ed6af5977e0ca",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0042/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0042",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0043/page.webp",
+        "image_sha256": "422b8aa84460fbf076f6cc12ef53417273ab3582270efa0d7d80dacf2fa30b36",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0043",
+        "raw_text_sha256": "4a27dac1069567773f907a35414ba1136ad338017c2b292241fef35c892551ba",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0043/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0043",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0044/page.webp",
+        "image_sha256": "3141b4240aaa0329e35da7262c4921cc81651a913ee1154975e587f434c2ebf2",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0044",
+        "raw_text_sha256": "d4a3b91611c3723ea99dff40b8fac08d729a40140c20155fe2a02199d2d0f1be",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0044/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0044",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0045/page.webp",
+        "image_sha256": "99d28e53d498bd22533d0d6ded6ceaba73d39528d5de7277ec316e0d451483b1",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0045",
+        "raw_text_sha256": "c8fddda06f655772e202bbae570941c4688b0f11f6457ef672c845bf8285500b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0045/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0045",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0046/page.webp",
+        "image_sha256": "7a49a3a415454b0fa481d6fb3435f4894401a6b621c568ceea1ddc23bf878e50",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0046",
+        "raw_text_sha256": "820c16d6e667a33a5db5104df3e8104e9e2301e9b41290e1da0261526a7c786f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0046/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0046",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0047/page.webp",
+        "image_sha256": "f3fc18dc2bd232793f367a9e8d536b6725197d0137b9e3e8d117243705266ae0",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0047",
+        "raw_text_sha256": "e4dddb4d201bb3d304f83b7d4d0a65a2e4204350eeb0e11bb5f78e88384fa03d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0047/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0047",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0048/page.webp",
+        "image_sha256": "062ae479c2a9af101d32b5f3de7fac2766b4c7db1fcc61d785d7826592e39bcb",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0048",
+        "raw_text_sha256": "bd87016688953e9bda03424ddb3cda0ee186b2fc35156d7f454060b63579be83",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0048/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0048",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0049/page.webp",
+        "image_sha256": "1305d0ba26c183b3e62c982b571ac37ddb708e6e01fc97dd9e59f6eb99a86f23",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0049",
+        "raw_text_sha256": "74bedef232c0f438d7035e4c553f2c1a8e29d7d4549ebd79f46b0a5b206d715e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0049/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0049",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0050/page.webp",
+        "image_sha256": "db69d28f5fe466dbc53309ac7ebd9b6e2e97a186127b86e210cb1388984098ad",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0050",
+        "raw_text_sha256": "e04fb94d4c29a825cae995fc1af497b39c042802c05c342fd9fcb3ffe16295be",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0050/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0050",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0051/page.webp",
+        "image_sha256": "58127d93358b4f8591dfea58dcad0c2a9c86ef63de949b0e928f3ebde0237b2c",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0051",
+        "raw_text_sha256": "ffb0e82337710567c62ce18ccc96c3aba478f664282833867be4f182bb226a8a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0051/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0051",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0052/page.webp",
+        "image_sha256": "fc6e16720330551a4a1e55f45b68ff177d5b5004bda72425d3cf9310e8081d24",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0052",
+        "raw_text_sha256": "e78dc1b8a583bea93a24476cae272d0cd57137f55ae4fd3657827308a6d18514",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0052/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0052",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0053/page.webp",
+        "image_sha256": "9883e8050eb89cecf6993fee11b4c757ff7f72d8353e4178c01a70a52d6f1df3",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0053",
+        "raw_text_sha256": "a8a9bba3af20f63b72739a44071cd7aa7d368773328be02030586950b9417881",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0053/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0053",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0054/page.webp",
+        "image_sha256": "e2af539ce05047d1a3b649cdf350c889d8fbb547950e7e01f2bae2c01350c083",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0054",
+        "raw_text_sha256": "7d8f07347134916b017f7e505342b2037c30c09f5ac58cea4686d25f3747b858",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0054/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0054",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0055/page.webp",
+        "image_sha256": "b18111bfaf21b341d2c49acbf1bba26495f7ed09a86cc21a1313983049bb2eb9",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0055",
+        "raw_text_sha256": "278121c06811f71143995ac2c7cf5d2de28bfda4635da81c5d41348e28150cd8",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0055/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0055",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0056/page.webp",
+        "image_sha256": "2f374d8a62f5723ae0b84e71c3a2c3713c39e298e5037b54c8dcc13e099ccf47",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0056",
+        "raw_text_sha256": "a5f61d3a4678cc5b1e1d307bc7c230ff58ada9a6ada20e80573b6b0d63726c24",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0056/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0056",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0057/page.webp",
+        "image_sha256": "cd42071c036ae219a46c5b0fa813fef66980cb2fbd345a95da1339cf2c6b3ade",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0057",
+        "raw_text_sha256": "ef51f9213bacf800e6a4a3a7e774f70f6a9f10415d298eeccc72dd9cbebdd829",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0057/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0057",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0058/page.webp",
+        "image_sha256": "c16aae58ac327c0dc7e2940981d2f95624476f57449d36cca483fa00a91341f6",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0058",
+        "raw_text_sha256": "79d361a6b2e00be78a24d637c329d22b71a7465cbaefcbf9db39a9318ba7af78",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0058/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0058",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0059/page.webp",
+        "image_sha256": "b60c535042a43fe7902c6ed5cf4f256aeaa5108fcb553d433c7fb2e83d25a2f1",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0059",
+        "raw_text_sha256": "358ce84281fb1b28002d84eeb25df17515838e45bcd53832702d2b17dd7ae2bf",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0059/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0059",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0060/page.webp",
+        "image_sha256": "05939cd11761bc71f2fa4cf6a551faa49048d261efa69a80f36de098d22e327e",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0060",
+        "raw_text_sha256": "da11132a84a2b322bbe61e730b72140222e3ccc88eb9b6001bf11073079d7df7",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0060/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0060",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0061/page.webp",
+        "image_sha256": "35090bc3f5cd7f8be703b831f5b3dcd98ec37e5be134387b40ac63135495d910",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0061",
+        "raw_text_sha256": "06bb76191df813b9f8f50cd8bf4378e99cffada98d304c912b9f73e951ef6c5c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0061/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0061",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0062/page.webp",
+        "image_sha256": "685997958101aac6a569be66f4cf01f146c6fe33c979407155d32ce34a6cec37",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0062",
+        "raw_text_sha256": "7a4c7b6cf9fdfe909405ce328a6a27589082796f1faff5ec2a1391df4bdaac5b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0062/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0062",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0063/page.webp",
+        "image_sha256": "31f2c9047da6797f494736c814846038fe8b12483be326a88c31973a0687e13c",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0063",
+        "raw_text_sha256": "67a05ac1494acf220e179bff064b506c2420502845b94f093dc2dad70644cb55",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0063/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0063",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0064/page.webp",
+        "image_sha256": "5494c8345009cd1e75871013a065d226e123eb66b840628ef1f13d0af77bba34",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0064",
+        "raw_text_sha256": "a25311dbfb8e3e8b5eaeea073dc012a324a1310f94713f0343d5bbaf76ada57e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0064/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0064",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0065/page.webp",
+        "image_sha256": "fb9bd24fe5180de6259b59ce1f1385848d45a7caed1d480ee4a601005a7cf371",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0065",
+        "raw_text_sha256": "504fa47cffacfab2a55c769a588ee1605c306c12d532e920bb6cc2dc6a9f5d2b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0065/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0065",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0066/page.webp",
+        "image_sha256": "583dfd92d9c50adc8bb2515f483f8796336eab3ba35a3e8b9d86287dd69d8dbd",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0066",
+        "raw_text_sha256": "156390fda74c4864339030ac17f6df3cab1b7e876736d31dd21a4b3c28206d5e",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0066/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0066",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0067/page.webp",
+        "image_sha256": "e8be2ab41c4aafcc5fa08a3d6f2ef4986f1e42e858372e7221b4f89db10dde6e",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0067",
+        "raw_text_sha256": "f70b89850cb7e6e6a62d14b1dbda684f5562374f595140cee95d772a59be1357",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0067/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0067",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0068/page.webp",
+        "image_sha256": "f0a20bdef1a7e79c00213767be63c447c1333167b8a1371cb0ca50fdc680ef9c",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0068",
+        "raw_text_sha256": "491e074852006fe0433eda28b99ec21c0903b42b81198a8d40f92c9dded885a3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0068/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0068",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0069/page.webp",
+        "image_sha256": "ec9ad2d4b4fc5be1f246dc3be25ba22cc8a0233770e41b59bab4384814bbba92",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0069",
+        "raw_text_sha256": "ee1d45e03b6bc9ce0f0b63cd876855633099cc007ad776557c9635ccd1d8a624",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0069/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0069",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0070/page.webp",
+        "image_sha256": "899c11b4264935584adb1ce9575c9c4f88ecb67661af0ba0f6c1bace30d698e7",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0070",
+        "raw_text_sha256": "8974c0c9cc17b93484d79656372863674b50ef616fbdb36069321a049f5e3794",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0070/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0070",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0071/page.webp",
+        "image_sha256": "f7a5a9693a258ae61394eb225b2747d81633a8aa075fdc4a5f390e1dbfcf7087",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0071",
+        "raw_text_sha256": "b539994113bc2dc260aa6c45817fd77bd0d5a9c486a66c3c284dec9ebb208bf5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0071/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0071",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0072/page.webp",
+        "image_sha256": "cb5a41a93815122d11e6311009049040592a6e87e479c7f3374ec6c918cfbf0d",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0072",
+        "raw_text_sha256": "8460422cd63473f03d764a594a07fc6d640849d2c9ba33982fb55aba45653bc3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0072/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0072",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0073/page.webp",
+        "image_sha256": "a50ba516dbcb6b592979fb5bce675bde517e7b59d3521d87e634e34d13d4c30a",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0073",
+        "raw_text_sha256": "da13a24b4fa808a3e0f09b479a0863e9cc9e79927742d66f19a7da4b592aba7d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0073/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0073",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0074/page.webp",
+        "image_sha256": "2ad7539e6b0bd74fbf7c5b458dd108313d69635c6c1f979c127754ade4a3566f",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0074",
+        "raw_text_sha256": "1211d0e171d3769fc1b457fba21e97fda486124a8c95cfcb69b5670ea0f36076",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0074/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0074",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0075/page.webp",
+        "image_sha256": "309b0f6cb79afe9722ae9277171769b9f4c8f9c04e132308ee0bd29073bc7cac",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0075",
+        "raw_text_sha256": "a6645e4ff3e3bbccee27389f2e8c1709859117d4305387fed29ba13203b4dc7a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0075/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0075",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0076/page.webp",
+        "image_sha256": "1c31cde338191630601af2a3bf2ac91f3b0810b02771d0335eb633d70c7c6a5d",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0076",
+        "raw_text_sha256": "365ea1de16317efddbf7c789ad20819a9e9ca62f885aa8819e8c97c229ebc183",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0076/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0076",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0077/page.webp",
+        "image_sha256": "8470a2312d6606dd20feaacaca542e0254c9b9c80fbd38c0fbfa584f0f15e005",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0077",
+        "raw_text_sha256": "86f4efc9b0b99a526ab9ec9dbabf62b079325a0ceb14b04a8145476ded1ec716",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0077/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0077",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0078/page.webp",
+        "image_sha256": "1c446bf40ca8e1f4a3ba0d83e39950dc60e2034ab1c77cd27c235c65a60c6bbd",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0078",
+        "raw_text_sha256": "858efc743c920a5e290e4b7587b244594b715fa3457200c41a9020d7e74496b5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0078/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0078",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0079/page.webp",
+        "image_sha256": "6b244010545eb84eb206d71ffcd6b394c6f4b9986691a7350498d07f831fd5c5",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0079",
+        "raw_text_sha256": "5b268fda363263242f273893daed485f6611b3cacd83bbb73a2abdff546d0dbe",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0079/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0079",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0080/page.webp",
+        "image_sha256": "054900e0e79559709680fb770c7fe38c64225f9b0d6a2041fcb4124f9d9d2e9c",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0080",
+        "raw_text_sha256": "5ccf74fd13a72b971b26beb7ce1e6a250263581dcc10d199d9c542d2d58fc19a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0080/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0080",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0081/page.webp",
+        "image_sha256": "88bccdb507c3620d15b14d66a4c6a191f76c2f557b6b50277e2012928591a88b",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0081",
+        "raw_text_sha256": "df41a8e58c99be1e4b889abdafe6055ad879cc417bdcb9417741d3e1f4e85185",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0081/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0081",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0082/page.webp",
+        "image_sha256": "6d9a4807a8e0815cb0223756cfd124248bf5417899bf9f1d5319b31a1c2dbf71",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0082",
+        "raw_text_sha256": "e3af35407bcf9469a6505768216f3af5a1662b1d90b65267be17bbbfd8a525d5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0082/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0082",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0083/page.webp",
+        "image_sha256": "d8fc2b5d00a681d74a6b999cf62e192a7d45da6f5fc9ccf9450dc3c6f77964bb",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0083",
+        "raw_text_sha256": "8a9423214ced28e64695af96815e8484f3b5e2673bb76f67715eb41c1e74644c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0083/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0083",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0084/page.webp",
+        "image_sha256": "b1b788043d920db727a0b72a84e52034071a7eab845a9946676fd1a70364b959",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0084",
+        "raw_text_sha256": "34ff6b1e03ad705f48632fd3807e968789c8c67548d5622eaee499eddd80b4f2",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0084/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0084",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0085/page.webp",
+        "image_sha256": "3db565e29bbe5936239522aca9bad3b751f4f5b5949128aa4f118426db20c6f4",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0085",
+        "raw_text_sha256": "e23260c8d1e6599438dd7f378a034429dfc414e8c38e8458b2cc82e3e84253bb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0085/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0085",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0086/page.webp",
+        "image_sha256": "49ac987b7a4aa783340d2be816c32a37b61cd1bc1c134a2cea4b2c98306b6768",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0086",
+        "raw_text_sha256": "2e95ae5060ee710a18e8c45ff19263df61c76a24934f6a5548c1b930b8270b35",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0086/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0086",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0087/page.webp",
+        "image_sha256": "3dc562b3bc14e70984b9f92885a8be7abc63cef82cef25d0fd2bc639b0ec8917",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0087",
+        "raw_text_sha256": "98c4a18bec6dcc5d3df3301f8e9ee726859a546a9d37939a73e2290ad25d1e6d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0087/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0087",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0088/page.webp",
+        "image_sha256": "dc5beef71a005a919ef300ad02199c1361e8a6be9ea4372a8686e54e2e0bfcb6",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0088",
+        "raw_text_sha256": "9b64e0208d61290adcefa12efa21bd6371ac9c1c4fa9bf41ca7cb8187148ecfb",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0088/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0088",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0089/page.webp",
+        "image_sha256": "b94009e9c2ab1bc88122718a3ee3168e2ea53b12e03cebbabbf7ed265f84e8e5",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0089",
+        "raw_text_sha256": "009eee6c5156de178bdd1c2f3637a3a8c99514281e625f347c51b291cabcdbcc",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0089/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0089",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0090/page.webp",
+        "image_sha256": "82c0368ff609ed9a47edda05aed1ddc2b4d568efc6edb64a040ad2c803ce76bd",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0090",
+        "raw_text_sha256": "89c7d729ad3ba719c76b72e7502eef6039e0d266a48e5c7be4519dbcecee2a9c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0090/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0090",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0091/page.webp",
+        "image_sha256": "e454e4e251d9ed4fc22578edaa16d4697de94e05070f7f8632eb1c0dd963667c",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0091",
+        "raw_text_sha256": "a65339d4f8be86120073f4985f63c73f4bcf54419c9f9291a76eb5580f197e21",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0091/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0091",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0092/page.webp",
+        "image_sha256": "c2988b7e8c607aafb40ecf18c491457731d8b6111f8b5005ea62c0b131ed015b",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0092",
+        "raw_text_sha256": "85cb10005236daee563dcbaff204098fb83dec665ea7119211f4ff0622a9b282",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0092/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0092",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0093/page.webp",
+        "image_sha256": "0c00091bcfc4dc678de681de7a8da56c1410d3c8daac8116ac3c032ca924be5b",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0093",
+        "raw_text_sha256": "8a8083b6de49e717d880eaa294f37dd7f393d9e0ab943aa7649d57bd48a21b60",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0093/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0093",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0094/page.webp",
+        "image_sha256": "432cd5d14beef0ad1eae65a10794f0bf31d886c07653e9351253ac2b0bddd148",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0094",
+        "raw_text_sha256": "168a1d4858c713e9571f4323ee72eca2f2a86b34375c7d1cbceeefb34b287621",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0094/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0094",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0095/page.webp",
+        "image_sha256": "aee8a4bc093bcd01995b0449f25139eb8cf0fcdf86c7207dc1b2a34262c90203",
+        "page_id": "shiji--siku-quanshu-ia-zju--f293f04db312--p0095",
+        "raw_text_sha256": "aae2164ef7189959764fbd6168b91541a6f78fdc41beb257ef168dcc39c2c1cf",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/f293f04db312/page-0095/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0095",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "保存武帝推恩分封王子为侯的诏令及太史公论赞。",
+    "title_simplified": "建元以来王子侯者年表序",
+    "title_traditional": "建元以來王子侯者年表序"
+  },
+  "chapter_id": "shiji-juan-021-c001",
+  "chapter_sha256": "29a8093a2980e9849c9985099c1321af44dbe21a5f209716df7a8c58aaf412d8",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-9638681981378123e6aa",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "諸侯王",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0096",
+        "volume-input-021-198cc7dd1a503182"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-9b76d2dceb601f2b9e10",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "御史",
+      "source_ref_count": 8,
+      "source_ref_ids": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0096",
+        "volume-input-021-198cc7dd1a503182",
+        "volume-input-026-763dc6cf8c73ce1b",
+        "volume-input-081-5c14cbf719f70f3d",
+        "volume-input-087-040bcbd9d08e30a3",
+        "volume-input-088-f69ec6c04804c341",
+        "volume-input-093-f44c86ae088da9a0",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-cf4d4881df9191a45f6b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "天子",
+      "source_ref_count": 15,
+      "source_ref_ids": [
+        "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0003",
+        "shiji-span-39-baina-ia-mirror-b9f4d1cb8d2976e0",
+        "shiji-span-40-baina-ia-mirror-f65e45aa623c9a00",
+        "shiji-span-40-siku-quanshu-ia-zju-c4f0bd0fb1d53045",
+        "shiji-span-44-baina-ia-mirror-adf874809ad754c7",
+        "shiji-span-44-siku-quanshu-ia-zju-dfda6a841d3ac236",
+        "volume-input-021-198cc7dd1a503182",
+        "volume-input-023-dc31b2e6c888ed8b"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-9e1586b89ce57ed47f74",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0003",
+        "volume-input-021-198cc7dd1a503182"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-021-office-ec119666f1ac",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-021-c001-s001",
+      "source_refs": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0096"
+      ],
+      "status": "candidate",
+      "surface": "御史",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-021-concept-a6a42dd8b2c6",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-021-c001-s001",
+      "source_refs": [
+        "shiji-juan-021-baina-ia-mirror-f1d4685f19a3--p0096"
+      ],
+      "status": "candidate",
+      "surface": "諸侯王",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-021-person-d1df6b3634b0",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-021-c001-s002",
+      "source_refs": [
+        "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0003"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-021-office-c9900f2dc48c",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-021-c001-s002",
+      "source_refs": [
+        "shiji-juan-021-siku-quanshu-ia-zju-f293f04db312--p0003"
+      ],
+      "status": "candidate",
+      "surface": "天子",
+      "type": "office"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "93b637a9504145727e47ecfd7dad7e6af9bdea84cbcf78f59ab8804994e9b6c5",
+    "volume_runtime_sha256": "a7f6a618b02d8e65e15d9b96a1c5e2baf6fdfc201767b2bdd4fe357eeb718c5e"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-021-c001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "制诏御史：诸侯王或欲推私恩分子弟邑者，令各条上，…",
+          "preview_traditional": "制詔御史：諸侯王或欲推私恩分子弟邑者，令各條上，…",
+          "title_simplified": "建元以来王子侯者年表序",
+          "title_traditional": "建元以來王子侯者年表序"
+        },
+        {
+          "chapter_id": "shiji-juan-021-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "国名：兹。；王子号：河闲献王子。；元光：二。五年…",
+          "preview_traditional": "國名：茲。；王子號：河閒獻王子。；元光：二。五年…",
+          "title_simplified": "建元以来王子侯者年表",
+          "title_traditional": "建元以來王子侯者年表"
+        },
+        {
+          "chapter_id": "shiji-juan-021-c003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "汉氏之初，矫枉过正。",
+          "preview_traditional": "漢氏之初，矯枉過正。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-021-c004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "建元以来王子侯者年表。臣召南按：《汉书》直题曰王…",
+            "preview_traditional": "建元以來王子侯者年表。臣召南按：《漢書》直題曰王…",
+            "sentence_ids": [
+              "shiji-juan-021-c004-n001",
+              "shiji-juan-021-c004-n002",
+              "shiji-juan-021-c004-n003",
+              "shiji-juan-021-c004-n004",
+              "shiji-juan-021-c004-n005",
+              "shiji-juan-021-c004-n006",
+              "shiji-juan-021-c004-n007",
+              "shiji-juan-021-c004-n008",
+              "shiji-juan-021-c004-n009",
+              "shiji-juan-021-c004-n010",
+              "shiji-juan-021-c004-n011",
+              "shiji-juan-021-c004-n012",
+              "shiji-juan-021-c004-n013",
+              "shiji-juan-021-c004-n014",
+              "shiji-juan-021-c004-n015",
+              "shiji-juan-021-c004-n016",
+              "shiji-juan-021-c004-n017",
+              "shiji-juan-021-c004-n018",
+              "shiji-juan-021-c004-n019",
+              "shiji-juan-021-c004-n020",
+              "shiji-juan-021-c004-n021",
+              "shiji-juan-021-c004-n022",
+              "shiji-juan-021-c004-n023",
+              "shiji-juan-021-c004-n024",
+              "shiji-juan-021-c004-n025",
+              "shiji-juan-021-c004-n026",
+              "shiji-juan-021-c004-n027",
+              "shiji-juan-021-c004-n028",
+              "shiji-juan-021-c004-n029",
+              "shiji-juan-021-c004-n030",
+              "shiji-juan-021-c004-n031",
+              "shiji-juan-021-c004-n032",
+              "shiji-juan-021-c004-n033",
+              "shiji-juan-021-c004-n034",
+              "shiji-juan-021-c004-n035"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "建元以来王子侯者年表。臣召南按：《汉书》直题曰王…",
+          "preview_traditional": "建元以來王子侯者年表。臣召南按：《漢書》直題曰王…",
+          "title_simplified": "四库本卷二十一考证",
+          "title_traditional": "四庫本卷二十一考證"
+        }
+      ],
+      "preview_simplified": "制诏御史：诸侯王或欲推私恩分子弟邑者，令各条上，…",
+      "preview_traditional": "制詔御史：諸侯王或欲推私恩分子弟邑者，令各條上，…",
+      "volume_title_simplified": "建元以来王子侯者年表第九",
+      "volume_title_traditional": "建元以來王子侯者年表第九"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 21,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "建元以来王子侯者年表第九",
+    "title_traditional": "建元以來王子侯者年表第九",
+    "volume_id": "shiji-juan-021",
+    "work_type": "table"
+  }
+}

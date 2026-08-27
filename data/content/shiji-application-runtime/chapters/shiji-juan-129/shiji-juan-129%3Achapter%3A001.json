@@ -1,0 +1,915 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-129:chapter:001",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-129:chapter:001:section:001",
+          "preview_simplified": "老子曰：「至治之极，邻国相望，鸡狗之声相闻，民各…",
+          "preview_traditional": "老子曰：「至治之極，鄰國相望，雞狗之聲相聞，民各…",
+          "sentence_ids": [
+            "shiji-juan-129:sentence:0001"
+          ],
+          "source_span_ids": [
+            "shiji-juan-129:span:baina-ia-mirror:p0075"
+          ],
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-129:chapter:001:section:body-overview",
+          "preview_simplified": "太史公曰：夫神农以前，吾不知已。",
+          "preview_traditional": "太史公曰：夫神農以前，吾不知已。",
+          "sentence_ids": [
+            "shiji-juan-129:sentence:0002-split-01",
+            "shiji-juan-129:sentence:0002-split-02",
+            "shiji-juan-129:sentence:0002-split-03",
+            "shiji-juan-129:sentence:0002-split-04",
+            "shiji-juan-129:sentence:0003-split-01",
+            "shiji-juan-129:sentence:0003-split-02",
+            "shiji-juan-129:sentence:0003-split-03",
+            "shiji-juan-129:sentence:0003-split-04",
+            "shiji-juan-129:sentence:0003-split-05",
+            "shiji-juan-129:sentence:0003-split-06",
+            "shiji-juan-129:sentence:0003-split-07"
+          ],
+          "source_span_ids": [
+            "shiji-juan-129:span:baina-ia-mirror:p0075",
+            "shiji-juan-129:span:baina-ia-mirror:p0076",
+            "shiji-juan-129:span:baina-ia-mirror:p0077",
+            "shiji-juan-129:span:baina-ia-mirror:p0078"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "老子曰：「至治之极，邻国相望，鸡狗之声相闻，民各…",
+      "preview_traditional": "老子曰：「至治之極，鄰國相望，雞狗之聲相聞，民各…",
+      "title_simplified": "序言",
+      "title_traditional": "序言"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-129.json",
+        "sha256": "3e513f2bb2e321cfb9e519116b68200d27a243a8f052477233aa91091f3cf9da"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-ba20d6a7f57532b416b8",
+        "keyword-place-1ef7309a44f2d8e5c6c6"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-18e0449629069d3bd21cad1f",
+        "mention-ec2c2aec8a196f56117142e9"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "老子曰：「至治之极，邻国相望，鸡狗之声相闻，民各…",
+        "preview_traditional": "老子曰：「至治之極，鄰國相望，雞狗之聲相聞，民各…",
+        "section_id": "shiji-juan-129:chapter:001:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-129:sentence:0001"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0075"
+        ],
+        "title_simplified": "序",
+        "title_traditional": "序"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：夫神农以前，吾不知已。",
+        "preview_traditional": "太史公曰：夫神農以前，吾不知已。",
+        "section_id": "shiji-juan-129:chapter:001:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-129:sentence:0002-split-01",
+          "shiji-juan-129:sentence:0002-split-02",
+          "shiji-juan-129:sentence:0002-split-03",
+          "shiji-juan-129:sentence:0002-split-04",
+          "shiji-juan-129:sentence:0003-split-01",
+          "shiji-juan-129:sentence:0003-split-02",
+          "shiji-juan-129:sentence:0003-split-03",
+          "shiji-juan-129:sentence:0003-split-04",
+          "shiji-juan-129:sentence:0003-split-05",
+          "shiji-juan-129:sentence:0003-split-06",
+          "shiji-juan-129:sentence:0003-split-07"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0075",
+          "shiji-juan-129:span:baina-ia-mirror:p0076",
+          "shiji-juan-129:span:baina-ia-mirror:p0077",
+          "shiji-juan-129:span:baina-ia-mirror:p0078"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "子曰至治之極鄰國相皇\n雞狗之聲相\n音元\n聞民各甘其食美其服安其俗樂其至老死\n不相往來必用此爲務近世塗民耳目則幾",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 119,
+          "start": 64
+        },
+        "section_ids": [
+          "shiji-juan-129:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-129:sentence:0001",
+        "simplified": "老子曰：「至治之极，邻国相望，鸡狗之声相闻，民各甘其食，美其服，安其俗，乐其业，至老死，不相往来。必用此为务，挽近世涂民耳目，则几无行矣。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0075"
+        ],
+        "traditional": "老子曰：「至治之極，鄰國相望，雞狗之聲相聞，民各甘其食，美其服，安其俗，樂其業，至老死，不相往來。必用此為務，輓近世涂民耳目，則幾無行矣。",
+        "translation": "老子说：“太平盛世到了极盛时期，虽然邻近的国家互相望得见，鸡鸣狗吠之声互相听得到，而各国人民却都以自家的饮食最甘美，自己的服装最漂亮，习惯于本地的习俗，喜爱自己所事行业，以至于老死也不互相往来。”到了近世，如果还要按这一套去办事，那就等于堵塞人民的耳目，几乎是无法行得通。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-129:entity:0001",
+            "mention_id": "shiji-juan-129:sentence:0002-split-01-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "太史公曰夫神農以前吾不知已至若詩書所\n述虞夏以來耳目欲極聲色之好口欲第需象\n民矣雖說以眇論終不能化棘稱\n---\n善者因之其次利道之其次教海之其次整齊\n徐廣曰\n之最下者與之争夫山西饒材竹教",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0002-split-01",
+        "simplified": "太史公曰：夫神农以前，吾不知已。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0075",
+          "shiji-juan-129:span:baina-ia-mirror:p0076"
+        ],
+        "traditional": "太史公曰：夫神農以前，吾不知已。",
+        "translation": "太史公说：神农氏以前的情况，我不了解。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰夫神農以前吾不知已至若詩書所\n述虞夏以來耳目欲極聲色之好口欲第需象\n民矣雖說以眇論終不能化棘稱\n---\n善者因之其次利道之其次教海之其次整齊\n徐廣曰\n之最下者與之争夫山西饒材竹教",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0002-split-02",
+        "simplified": "至若诗书所述虞夏以来，耳目欲极声色之好，口欲穷刍豢之味，身安逸乐，而心夸矜挽能之荣使。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0075",
+          "shiji-juan-129:span:baina-ia-mirror:p0076"
+        ],
+        "traditional": "至若詩書所述虞夏以來，耳目欲極聲色之好，口欲窮芻豢之味，身安逸樂，而心誇矜輓能之榮使。",
+        "translation": "至于像《诗》、《书》所述虞舜、夏朝以来的情况则是人们耳目总要听到最好听，看到最好看的，口胃总想尝遍各种肉类的美味，身体安于舒适快乐的环境，心中又夸耀有权势、有才干的光荣。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "太史公曰夫神農以前吾不知已至若詩書所\n述虞夏以來耳目欲極聲色之好口欲第需象\n民矣雖說以眇論終不能化棘稱\n---\n善者因之其次利道之其次教海之其次整齊\n徐廣曰\n之最下者與之争夫山西饒材竹教",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0002-split-03",
+        "simplified": "俗之渐民久矣，虽户说以眇论，终不能化。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0075",
+          "shiji-juan-129:span:baina-ia-mirror:p0076"
+        ],
+        "traditional": "俗之漸民久矣，雖戶說以眇論，終不能化。",
+        "translation": "统治者让这种风气浸染百姓，已经很久了，即使用老子的这些妙论挨门逐户地去劝说开导，终不能感化谁。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 22,
+            "entity_id": "shiji-juan-129:entity:0002",
+            "mention_id": "shiji-juan-129:sentence:0002-split-04-person-link-0018",
+            "start": 21,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "太史公曰夫神農以前吾不知已至若詩書所\n述虞夏以來耳目欲極聲色之好口欲第需象\n民矣雖說以眇論終不能化棘稱\n---\n善者因之其次利道之其次教海之其次整齊\n徐廣曰\n之最下者與之争夫山西饒材竹教",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0002-split-04",
+        "simplified": "故善者因之，其次利道之，其次教诲之，其次整齐之，最下者与之争。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0075",
+          "shiji-juan-129:span:baina-ia-mirror:p0076"
+        ],
+        "traditional": "故善者因之，其次利道之，其次教誨之，其次整齊之，最下者與之爭。",
+        "translation": "所以，最好的办法是听其自然，其次是随势引导，其次是加以教诲，再次是制定规章制度加以约束，最坏的做法是与民争利。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之最下者與之争夫山西饒材竹教\n可以為\n布口索隱曰穀音谷雄反穀木名皮可為紙繼山\n梶玉石\n中可以為布音虚音今山間野統亦作芹\n李隱曰南\n薑\n山東多魚鹽来絲聲色江南出耕梓\n子二音\n徐廣口晋蓮\n丹沙星珠董龍\n桂金锡連\n然之未鍊者\n素隱曰言地\n装筋角銅鐵則千里往往山出基置\n有之正義日言出翻之山方肝里如圍基之置也管子\n素隱日較音角\n皆中國人民所喜好器俗\n大較也\n大較猫大略也\n貨殖\n---\n被服飲食奉生送死之具也故待畏而食之虞\n而出之工而成之商而通之此寧有政教發徵\n期會哉人各任其能竭其力以得所欲故物賤\n樂其事若水之趣下日夜無休時不召而自來\n不末而民出之豈非道之所符而自然之驗邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0003-split-01",
+        "simplified": "夫山西饶材、竹、谷、纑、旄、玉石；山东多鱼、盐、漆、丝、声色；江南出枏、梓、姜、桂、金、锡、连、丹沙、犀、瑁、珠玑、齿革；龙门、碣石北多马、牛、羊、旃裘、筋角；铜、铁则千里往往山出棋置：此其大较也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0076",
+          "shiji-juan-129:span:baina-ia-mirror:p0077",
+          "shiji-juan-129:span:baina-ia-mirror:p0078"
+        ],
+        "traditional": "夫山西饒材、竹、穀、纑、旄、玉石；山東多魚、鹽、漆、絲、聲色；江南出枏、梓、薑、桂、金、錫、連、丹沙、犀、瑁、珠璣、齒革；龍門、碣石北多馬、牛、羊、旃裘、筋角；銅、鐵則千里往往山出棋置：此其大較也。",
+        "translation": "太行山以西盛产木材、竹子、楮木、野麻、旄牛尾、玉石；太行山以东多有鱼、盐、漆、丝、美女；江南出产楠木、梓树、生姜、桂花、金、锡、铅、朱砂、犀牛、玳瑁、珠子、象牙兽皮；龙门、碣石山以北地区盛产马、牛、羊、毡裘、兽筋兽角；铜和铁则分布在周围千里远近，山中到处都是，有如棋子满布。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之最下者與之争夫山西饒材竹教\n可以為\n布口索隱曰穀音谷雄反穀木名皮可為紙繼山\n梶玉石\n中可以為布音虚音今山間野統亦作芹\n李隱曰南\n薑\n山東多魚鹽来絲聲色江南出耕梓\n子二音\n徐廣口晋蓮\n丹沙星珠董龍\n桂金锡連\n然之未鍊者\n素隱曰言地\n装筋角銅鐵則千里往往山出基置\n有之正義日言出翻之山方肝里如圍基之置也管子\n素隱日較音角\n皆中國人民所喜好器俗\n大較也\n大較猫大略也\n貨殖\n---\n被服飲食奉生送死之具也故待畏而食之虞\n而出之工而成之商而通之此寧有政教發徵\n期會哉人各任其能竭其力以得所欲故物賤\n樂其事若水之趣下日夜無休時不召而自來\n不末而民出之豈非道之所符而自然之驗邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0003-split-02",
+        "simplified": "皆中国人民所喜好，谣俗被服饮食奉生送死之具也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0076",
+          "shiji-juan-129:span:baina-ia-mirror:p0077",
+          "shiji-juan-129:span:baina-ia-mirror:p0078"
+        ],
+        "traditional": "皆中國人民所喜好，謠俗被服飲食奉生送死之具也。",
+        "translation": "这是关于各地物产分布的大致情况。这些都是中国人民所喜好的，习用的穿着、饮食、养生、送死之物。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之最下者與之争夫山西饒材竹教\n可以為\n布口索隱曰穀音谷雄反穀木名皮可為紙繼山\n梶玉石\n中可以為布音虚音今山間野統亦作芹\n李隱曰南\n薑\n山東多魚鹽来絲聲色江南出耕梓\n子二音\n徐廣口晋蓮\n丹沙星珠董龍\n桂金锡連\n然之未鍊者\n素隱曰言地\n装筋角銅鐵則千里往往山出基置\n有之正義日言出翻之山方肝里如圍基之置也管子\n素隱日較音角\n皆中國人民所喜好器俗\n大較也\n大較猫大略也\n貨殖\n---\n被服飲食奉生送死之具也故待畏而食之虞\n而出之工而成之商而通之此寧有政教發徵\n期會哉人各任其能竭其力以得所欲故物賤\n樂其事若水之趣下日夜無休時不召而自來\n不末而民出之豈非道之所符而自然之驗邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0003-split-03",
+        "simplified": "故待农而食之，虞而出之，工而成之，商而通之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0076",
+          "shiji-juan-129:span:baina-ia-mirror:p0077",
+          "shiji-juan-129:span:baina-ia-mirror:p0078"
+        ],
+        "traditional": "故待農而食之，虞而出之，工而成之，商而通之。",
+        "translation": "所以，人们要*农民耕种，取得食物，要*虞人进山开采、渔夫下水捕捉，获得物品，要*工匠制造，取得器具，要*商人贸易，流通货物。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之最下者與之争夫山西饒材竹教\n可以為\n布口索隱曰穀音谷雄反穀木名皮可為紙繼山\n梶玉石\n中可以為布音虚音今山間野統亦作芹\n李隱曰南\n薑\n山東多魚鹽来絲聲色江南出耕梓\n子二音\n徐廣口晋蓮\n丹沙星珠董龍\n桂金锡連\n然之未鍊者\n素隱曰言地\n装筋角銅鐵則千里往往山出基置\n有之正義日言出翻之山方肝里如圍基之置也管子\n素隱日較音角\n皆中國人民所喜好器俗\n大較也\n大較猫大略也\n貨殖\n---\n被服飲食奉生送死之具也故待畏而食之虞\n而出之工而成之商而通之此寧有政教發徵\n期會哉人各任其能竭其力以得所欲故物賤\n樂其事若水之趣下日夜無休時不召而自來\n不末而民出之豈非道之所符而自然之驗邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0003-split-04",
+        "simplified": "此宁有政教发征期会哉？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0076",
+          "shiji-juan-129:span:baina-ia-mirror:p0077",
+          "shiji-juan-129:span:baina-ia-mirror:p0078"
+        ],
+        "traditional": "此寧有政教發徵期會哉？",
+        "translation": "这难道还需要官府发布政令，征发百姓，限期会集吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之最下者與之争夫山西饒材竹教\n可以為\n布口索隱曰穀音谷雄反穀木名皮可為紙繼山\n梶玉石\n中可以為布音虚音今山間野統亦作芹\n李隱曰南\n薑\n山東多魚鹽来絲聲色江南出耕梓\n子二音\n徐廣口晋蓮\n丹沙星珠董龍\n桂金锡連\n然之未鍊者\n素隱曰言地\n装筋角銅鐵則千里往往山出基置\n有之正義日言出翻之山方肝里如圍基之置也管子\n素隱日較音角\n皆中國人民所喜好器俗\n大較也\n大較猫大略也\n貨殖\n---\n被服飲食奉生送死之具也故待畏而食之虞\n而出之工而成之商而通之此寧有政教發徵\n期會哉人各任其能竭其力以得所欲故物賤\n樂其事若水之趣下日夜無休時不召而自來\n不末而民出之豈非道之所符而自然之驗邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0003-split-05",
+        "simplified": "人各任其能，竭其力，以得所欲。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0076",
+          "shiji-juan-129:span:baina-ia-mirror:p0077",
+          "shiji-juan-129:span:baina-ia-mirror:p0078"
+        ],
+        "traditional": "人各任其能，竭其力，以得所欲。",
+        "translation": "人们都凭自己的才能，竭尽自己的力量，来满足自己的欲望。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之最下者與之争夫山西饒材竹教\n可以為\n布口索隱曰穀音谷雄反穀木名皮可為紙繼山\n梶玉石\n中可以為布音虚音今山間野統亦作芹\n李隱曰南\n薑\n山東多魚鹽来絲聲色江南出耕梓\n子二音\n徐廣口晋蓮\n丹沙星珠董龍\n桂金锡連\n然之未鍊者\n素隱曰言地\n装筋角銅鐵則千里往往山出基置\n有之正義日言出翻之山方肝里如圍基之置也管子\n素隱日較音角\n皆中國人民所喜好器俗\n大較也\n大較猫大略也\n貨殖\n---\n被服飲食奉生送死之具也故待畏而食之虞\n而出之工而成之商而通之此寧有政教發徵\n期會哉人各任其能竭其力以得所欲故物賤\n樂其事若水之趣下日夜無休時不召而自來\n不末而民出之豈非道之所符而自然之驗邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0003-split-06",
+        "simplified": "故物贱之征贵，贵之征贱，各劝其业，乐其事，若水之趋下，日夜无休时，不召而自来，不求而民出之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0076",
+          "shiji-juan-129:span:baina-ia-mirror:p0077",
+          "shiji-juan-129:span:baina-ia-mirror:p0078"
+        ],
+        "traditional": "故物賤之徵貴，貴之徵賤，各勸其業，樂其事，若水之趨下，日夜無休時，不召而自來，不求而民出之。",
+        "translation": "所以，低价的货物能够高价出售，高价的货物能够低价购进。人们各自努力经营自己的本业，乐于从事自己的工作，就像水从高处流向低处那样，日日夜夜没有休止的时候，不用招唤便会自动前来，不用请求便会生产出来。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "之最下者與之争夫山西饒材竹教\n可以為\n布口索隱曰穀音谷雄反穀木名皮可為紙繼山\n梶玉石\n中可以為布音虚音今山間野統亦作芹\n李隱曰南\n薑\n山東多魚鹽来絲聲色江南出耕梓\n子二音\n徐廣口晋蓮\n丹沙星珠董龍\n桂金锡連\n然之未鍊者\n素隱曰言地\n装筋角銅鐵則千里往往山出基置\n有之正義日言出翻之山方肝里如圍基之置也管子\n素隱日較音角\n皆中國人民所喜好器俗\n大較也\n大較猫大略也\n貨殖\n---\n被服飲食奉生送死之具也故待畏而食之虞\n而出之工而成之商而通之此寧有政教發徵\n期會哉人各任其能竭其力以得所欲故物賤\n樂其事若水之趣下日夜無休時不召而自來\n不末而民出之豈非道之所符而自然之驗邪",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-129:sentence:0003-split-07",
+        "simplified": "岂非道之所符，而自然之验邪？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-129:span:baina-ia-mirror:p0076",
+          "shiji-juan-129:span:baina-ia-mirror:p0077",
+          "shiji-juan-129:span:baina-ia-mirror:p0078"
+        ],
+        "traditional": "豈非道之所符，而自然之驗邪？",
+        "translation": "这难道不是符合规律而得以自然发展的证明吗？"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0075/page.webp",
+        "image_sha256": "d4efb5f34752517312b75985d9833560e8a3ee3859a6007683bc23742d1ac490",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0075",
+        "raw_text_sha256": "43c5af53e03fd37141f12a66da9f659453bfb5c19682d2aa7cdca47ae471eaa9",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0075/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:baina-ia-mirror:p0075",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0076/page.webp",
+        "image_sha256": "5a2d1f4141d5fec624068495c9e5f81843a0525cf14ab0c122e85195cfe9df02",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0076",
+        "raw_text_sha256": "3986f91242891d1c4e98380d5a574a38b8c774c585fcca0f48a46628763555d0",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0076/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:baina-ia-mirror:p0076",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0077/page.webp",
+        "image_sha256": "592e3104d2cd675d686239012d57d350cdbe5f3562412f2c30adc30b312973cf",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0077",
+        "raw_text_sha256": "a1a698da9a61d7fec3fbc828e6e8c15c459d266dd824351cf10b5b32b9f844b2",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0077/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:baina-ia-mirror:p0077",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0078/page.webp",
+        "image_sha256": "8c17b2ace1bb8a43922ad67b0b01fd86190a3124ac67ce1e496aa1199f137973",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0078",
+        "raw_text_sha256": "3791edacba1278a0f00f610a6d034753d15a05539b9b2ce9b9e21f40fb4bd25e",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0078/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:baina-ia-mirror:p0078",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0069/page.webp",
+        "image_sha256": "aeb2eb2b33f1f6c834d86cd630c75743d75778f44fb134ac0cc2849765131553",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0069",
+        "raw_text_sha256": "a7f0e2280262db0d46897ddb18aa8719cb0851442f9e1c8501e5f29e8d153a7d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0069/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0069",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0070/page.webp",
+        "image_sha256": "05db4d7b2644528050825e0480e8be804d3f441d3dd79f7e5597c55dde3555d4",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0070",
+        "raw_text_sha256": "87f9e639b23cdc7c138e4df5682378e79b116aa7928d1a2acc7c02695e1a97e9",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0070/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0070",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0071/page.webp",
+        "image_sha256": "73d2c7231c1d9775ad0cc921d7dfffe4b02344769a17f7acd816e727983ef630",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0071",
+        "raw_text_sha256": "07817143101661d1b51a8eae16dbfaec18afb7007b84e2f9f44ab805927e0bbf",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0071/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0071",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0072/page.webp",
+        "image_sha256": "742f692006dc5655e07fcc43fb32ec051b7e2c7c66bcd37d94c99b5c29d74bab",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0072",
+        "raw_text_sha256": "f3997a7cc69346bcf82252e0ee9ab23f58acdd76faa10e41cc3c06475684453c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0072/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0072",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0073/page.webp",
+        "image_sha256": "b90985307012b2ce8f01808b55f223bc32c82a9d248d7be9ecb501c9f2f82845",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0073",
+        "raw_text_sha256": "756c7f9788dcc11312ec985ce8d4907fec2117ebadd6246aa64a28b3f4b06fd3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0073/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0073",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0074/page.webp",
+        "image_sha256": "fcfa1acffba49c64df63a69aa5013e5d7713c4fd4870754bf9e1f105563db86e",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0074",
+        "raw_text_sha256": "91f3d0276df951b26a0103bcccc191fe4d6b2c8af0d82690a64ea4f3842d5b80",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0074/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0074",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0075/page.webp",
+        "image_sha256": "5c5633e7a33df6149f635c484fe16943a659eb041872f870fc55c9fd02ceaa47",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0075",
+        "raw_text_sha256": "945bf091822fcbfc8edcc269b3a4a5762294ad9884b025ae2104ff22076df83f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0075/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0075",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0076/page.webp",
+        "image_sha256": "8a164614eda816725b21bf27b3fcf9161192c1d5226c43f4253a492905c5fbfc",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0076",
+        "raw_text_sha256": "ce690b51dabbcc0c7c288c840ffef0ac506619a1e8efd762d77be5f84918744c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0076/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0076",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0077/page.webp",
+        "image_sha256": "72ef6f01c9244f88fe55c686c91d56413ee1994a5c0e9b6f9fe5d3e0faf4de66",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0077",
+        "raw_text_sha256": "ad59ea2a23367aa4c36bb58ea32556637521e9635a217bae9664724203bf395d",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0077/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0077",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0078/page.webp",
+        "image_sha256": "d91a9a6cf8b8c89967160efba4fdc314374f5f07758e861fb6dc49aba024def9",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0078",
+        "raw_text_sha256": "e9a393565dce57c194aadf3eaa4d31b1e3e1879ab3f752f3312d3ab95dd330f6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0078/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0078",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0079/page.webp",
+        "image_sha256": "7971a7556ab32f9a34a8ac7cfa9033f4b07746f8e4ddcf6f050549ef1c9430e5",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0079",
+        "raw_text_sha256": "2ed87c9e30d73a34ecb7a6a0c881cbfc6af6d6e84e403386cb17963f257ade3f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0079/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0079",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0080/page.webp",
+        "image_sha256": "67999614164a24873beafd226b4d373dfbbfac58a583299bd0f4271cb3cc9c0e",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0080",
+        "raw_text_sha256": "e8a9243c4a0a6e38adb88e0b24cf4936541dab08b510232478e6cb6575421d20",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0080/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0080",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0081/page.webp",
+        "image_sha256": "d77fdecc5d1938696ef536c7eff492a81e99eabb9e2db75fb66075e0fd7bf84b",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0081",
+        "raw_text_sha256": "115f12204d45b8259b39ecea5021ddf5af706a896f2624eb25b0cdb9a06e1056",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0081/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0081",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0082/page.webp",
+        "image_sha256": "45d9ac3eeb46477824327f50b855855063d0d862ccdd8a92b581a07b7b28465a",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e442ff257a1--p0082",
+        "raw_text_sha256": "e98d25a9c925aca474fad0e106160fa318cfdb2f9f16ef744e294e0785c598ec",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e442ff257a1/page-0082/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-129:span:siku-quanshu-ia-zju:p0082",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《貨殖列傳》序言：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "序言",
+    "title_traditional": "序言"
+  },
+  "chapter_id": "shiji-juan-129:chapter:001",
+  "chapter_sha256": "c7b5c79f718a976cd73a097afa919848555e9ba0979f2477cd090fd38c90cb25",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-ba20d6a7f57532b416b8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0075",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0076",
+        "shiji-juan-129:span:baina-ia-mirror:p0075",
+        "shiji-juan-129:span:baina-ia-mirror:p0076",
+        "volume-input-129-7113016dc79f2570"
+      ],
+      "summary": "依据冻结《史记》卷129实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-129:entity:0001",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-129:sentence:0002:mention:001"
+      ],
+      "sentence_id": "shiji-juan-129:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0075",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0076"
+      ],
+      "source_span_ids": [
+        "shiji-juan-129:span:baina-ia-mirror:p0075",
+        "shiji-juan-129:span:baina-ia-mirror:p0076"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-129:entity:0002",
+      "mention_count": 16,
+      "mention_ids": [
+        "shiji-juan-129:sentence:0002:mention:002",
+        "shiji-juan-129:sentence:0004:mention:001",
+        "shiji-juan-129:sentence:0004:mention:002",
+        "shiji-juan-129:sentence:0004:mention:004",
+        "shiji-juan-129:sentence:0006:mention:001",
+        "shiji-juan-129:sentence:0007:mention:001",
+        "shiji-juan-129:sentence:0013:mention:009",
+        "shiji-juan-129:sentence:0014:mention:002",
+        "shiji-juan-129:sentence:0014:mention:004",
+        "shiji-juan-129:sentence:0015:mention:001",
+        "shiji-juan-129:sentence:0019:mention:002",
+        "shiji-juan-129:sentence:0023:mention:003",
+        "shiji-juan-129:sentence:0025:mention:005",
+        "shiji-juan-129:sentence:0031:mention:001",
+        "shiji-juan-129:sentence:0032:mention:002",
+        "shiji-juan-129:sentence:0039:mention:001"
+      ],
+      "sentence_id": "shiji-juan-129:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0075",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0076",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0078",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0081",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0082",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0083",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0091",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0092",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0093",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0094",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0096",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0097",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0099",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0103",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0104",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0109",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0110",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0115"
+      ],
+      "source_span_ids": [
+        "shiji-juan-129:span:baina-ia-mirror:p0075",
+        "shiji-juan-129:span:baina-ia-mirror:p0076",
+        "shiji-juan-129:span:baina-ia-mirror:p0078",
+        "shiji-juan-129:span:baina-ia-mirror:p0079",
+        "shiji-juan-129:span:baina-ia-mirror:p0081",
+        "shiji-juan-129:span:baina-ia-mirror:p0082",
+        "shiji-juan-129:span:baina-ia-mirror:p0083",
+        "shiji-juan-129:span:baina-ia-mirror:p0084",
+        "shiji-juan-129:span:baina-ia-mirror:p0091",
+        "shiji-juan-129:span:baina-ia-mirror:p0092",
+        "shiji-juan-129:span:baina-ia-mirror:p0093",
+        "shiji-juan-129:span:baina-ia-mirror:p0094",
+        "shiji-juan-129:span:baina-ia-mirror:p0095",
+        "shiji-juan-129:span:baina-ia-mirror:p0096",
+        "shiji-juan-129:span:baina-ia-mirror:p0097",
+        "shiji-juan-129:span:baina-ia-mirror:p0099",
+        "shiji-juan-129:span:baina-ia-mirror:p0100",
+        "shiji-juan-129:span:baina-ia-mirror:p0103",
+        "shiji-juan-129:span:baina-ia-mirror:p0104",
+        "shiji-juan-129:span:baina-ia-mirror:p0105",
+        "shiji-juan-129:span:baina-ia-mirror:p0109",
+        "shiji-juan-129:span:baina-ia-mirror:p0110",
+        "shiji-juan-129:span:baina-ia-mirror:p0115",
+        "shiji-juan-129:span:baina-ia-mirror:p0116"
+      ],
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "e722f2d32a4f4b8ab83439c4b2951065bb14e40945aa4af26037886db70ba2fa",
+    "volume_runtime_sha256": "9df03da0df9e34d6af3a7b95a59d15c7f40bf8bba6c6d39bc39befa73d800d78"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-129:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "老子曰：「至治之极，邻国相望，鸡狗之声相闻，民各…",
+          "preview_traditional": "老子曰：「至治之極，鄰國相望，雞狗之聲相聞，民各…",
+          "title_simplified": "序言",
+          "title_traditional": "序言"
+        },
+        {
+          "chapter_id": "shiji-juan-129:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "周书》曰：「农不出则乏其食，工不出则乏其事，商不…",
+          "preview_traditional": "周書》曰：「農不出則乏其食，工不出則乏其事，商不…",
+          "title_simplified": "周朝",
+          "title_traditional": "周朝"
+        },
+        {
+          "chapter_id": "shiji-juan-129:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "汉兴，海内为一，开关梁，弛山泽之禁，是以富商大贾…",
+          "preview_traditional": "漢興，海內為一，開關梁，弛山澤之禁，是以富商大賈…",
+          "title_simplified": "汉朝",
+          "title_traditional": "漢朝"
+        },
+        {
+          "chapter_id": "shiji-juan-129:chapter:004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "由是观之，富无经业，则货无常主，能者辐凑，不肖者…",
+            "preview_traditional": "由是觀之，富無經業，則貨無常主，能者輻湊，不肖者…",
+            "sentence_ids": [
+              "shiji-juan-129:sentence:0038"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "货殖之利，工商是营。废居善积，倚巿邪赢。白圭富国…",
+          "preview_traditional": "貨殖之利，工商是營。廢居善積，倚巿邪贏。白圭富國…",
+          "title_simplified": "总结",
+          "title_traditional": "總結"
+        }
+      ],
+      "preview_simplified": "老子曰：「至治之极，邻国相望，鸡狗之声相闻，民各…",
+      "preview_traditional": "老子曰：「至治之極，鄰國相望，雞狗之聲相聞，民各…",
+      "volume_title_simplified": "货殖列传",
+      "volume_title_traditional": "貨殖列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 129,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "货殖列传",
+    "title_traditional": "貨殖列傳",
+    "volume_id": "shiji-juan-129",
+    "work_type": "biography"
+  }
+}

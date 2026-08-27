@@ -1,0 +1,56 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-092:chapter:001",
+      "chapter_sha256": "5d730a90ee4ca710879073a276e3701301d7c4ca2f50e7000e26890e044fdef5",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "索隐曰刘德曰秦末多失国言王。",
+        "preview_traditional": "索隱曰劉德曰秦末多失國言王。",
+        "sentence_ids": [
+          "shiji-juan-092:sentence:0013",
+          "shiji-juan-092:sentence:0022",
+          "shiji-juan-092:sentence:0053",
+          "shiji-juan-092:sentence:0086",
+          "shiji-juan-092:sentence:0091",
+          "shiji-juan-092:sentence:0100",
+          "shiji-juan-092:sentence:0113",
+          "shiji-juan-092:sentence:0141",
+          "shiji-juan-092:sentence:0203",
+          "shiji-juan-092:sentence:0234",
+          "shiji-juan-092:sentence:0236",
+          "shiji-juan-092:sentence:0248",
+          "shiji-juan-092:sentence:0284",
+          "shiji-juan-092:sentence:0302",
+          "shiji-juan-092:sentence:0369",
+          "shiji-juan-092:sentence:0395",
+          "shiji-juan-092:sentence:0424",
+          "shiji-juan-092:sentence:0440"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "淮阴侯韩信者，淮阴人也。",
+      "preview_traditional": "淮陰侯韓信者，淮陰人也。",
+      "runtime_path": "chapters/shiji-juan-092/shiji-juan-092%3Achapter%3A001.json",
+      "title_simplified": "淮阴侯列传第三十二",
+      "title_traditional": "淮陰侯列傳第三十二"
+    }
+  ],
+  "index_sha256": "ce7cc9c16365d67134aca2849b7251b1ee0d93d186f250aa8a980d28b8f42403",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "ec6dd3c813c6f0275a4e735beea96df7b5fa66927e9bdad7c7def9c257cad679"
+  },
+  "volume_id": "shiji-juan-092"
+}

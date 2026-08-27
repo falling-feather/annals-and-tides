@@ -1,0 +1,45 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-091:chapter:001",
+      "chapter_sha256": "b7285cc49ca1daef6f7c786c7b8336d8fd3a824ef8882c472dd3491f7515d59d",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "是乎故徐广云。",
+        "preview_traditional": "是乎故徐廣云。",
+        "sentence_ids": [
+          "shiji-juan-091:sentence:0011",
+          "shiji-juan-091:sentence:0045",
+          "shiji-juan-091:sentence:0114",
+          "shiji-juan-091:sentence:0138",
+          "shiji-juan-091:sentence:0145",
+          "shiji-juan-091:sentence:0164",
+          "shiji-juan-091:sentence:0176"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "黥布者，六人也，姓英氏。",
+      "preview_traditional": "黥布者，六人也，姓英氏。",
+      "runtime_path": "chapters/shiji-juan-091/shiji-juan-091%3Achapter%3A001.json",
+      "title_simplified": "黥布列传第三十一",
+      "title_traditional": "黥布列傳第三十一"
+    }
+  ],
+  "index_sha256": "08212b529de4f08c6027c3a00f66adacb778b7623af6bd6a68f52fcfc305e600",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "81e3946465b8e5f508ceac3bcd44476e6ed2979295d4210dab1e0dca509deb89"
+  },
+  "volume_id": "shiji-juan-091"
+}

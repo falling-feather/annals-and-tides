@@ -1,0 +1,714 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-018-c003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-018-c003:section:paratext-overview",
+          "preview_simplified": "圣贤影响，风云潜契。",
+          "preview_traditional": "聖賢影響，風雲潛契。",
+          "sentence_ids": [
+            "shiji-juan-018-c003-s001",
+            "shiji-juan-018-c003-s002",
+            "shiji-juan-018-c003-s003",
+            "shiji-juan-018-c003-s004",
+            "shiji-juan-018-c003-s005",
+            "shiji-juan-018-c003-s006",
+            "shiji-juan-018-c003-s007",
+            "shiji-juan-018-c003-s008"
+          ],
+          "source_span_ids": [
+            "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+          ],
+          "synthetic": true,
+          "title_simplified": "页封及篇题（未细分）",
+          "title_traditional": "页封及篇题（未细分）"
+        }
+      ],
+      "preview_simplified": "圣贤影响，风云潜契。",
+      "preview_traditional": "聖賢影響，風雲潛契。",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-018.json",
+        "sha256": "e2390797cbee9741603055f2a9f189f4d64b6aeff60eba44dc2815886e844598"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-744cb5a844d42ba9e305",
+        "keyword-person-a925592dbb102390808f"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-0b022ad5811136c1a941fda3",
+        "mention-571cac3e2819d2c785c77818"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [
+        "shiji-juan-018-c003-s001",
+        "shiji-juan-018-c003-s002",
+        "shiji-juan-018-c003-s003",
+        "shiji-juan-018-c003-s004",
+        "shiji-juan-018-c003-s005",
+        "shiji-juan-018-c003-s006",
+        "shiji-juan-018-c003-s007",
+        "shiji-juan-018-c003-s008"
+      ],
+      "sentences": [
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-018-c003-s001",
+          "simplified": "圣贤影响，风云潜契。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+          ],
+          "traditional": "聖賢影響，風雲潛契。",
+          "translation": "圣贤彼此感应，如影随形，又像风云暗中契合。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [
+            {
+              "end": 2,
+              "entity_id": "shiji-juan-018-person-9a6a83e8c3ae",
+              "mention_id": "shiji-juan-018-c003-s002-m001",
+              "start": 0,
+              "status": "candidate",
+              "surface": "高祖"
+            },
+            {
+              "end": 7,
+              "entity_id": "shiji-juan-018-concept-4459e4515894",
+              "mention_id": "shiji-juan-018-c003-s002-m002",
+              "start": 5,
+              "status": "candidate",
+              "surface": "功臣"
+            }
+          ],
+          "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-018-c003-s002",
+          "simplified": "高祖应箓，功臣命世。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+          ],
+          "traditional": "高祖應籙，功臣命世。",
+          "translation": "高祖顺应天命，功臣们也成为一代杰出人物。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-018-c003-s003",
+          "simplified": "起沛入秦，凭谋仗计。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+          ],
+          "traditional": "起沛入秦，憑謀仗計。",
+          "translation": "他们从沛县起兵进入秦地，依靠谋略和计策建功。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-018-c003-s004",
+          "simplified": "纪勋书爵，河盟山誓。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+          ],
+          "traditional": "紀勳書爵，河盟山誓。",
+          "translation": "史表记录功勋和爵位，也保存黄河如带、泰山如砺的封爵盟誓。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-018-c003-s005",
+          "simplified": "萧曹轻重，绛灌权势。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+          ],
+          "traditional": "蕭曹輕重，絳灌權勢。",
+          "translation": "萧何、曹参功业分量重大，绛侯周勃、灌婴也握有权势。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-018-c003-s006",
+          "simplified": "咸就封国，或萌罪戾。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+          ],
+          "traditional": "咸就封國，或萌罪戾。",
+          "translation": "他们都得到封国，但有些后代逐渐萌生罪过。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-018-c003-s007",
+          "simplified": "仁贤者祀，昏虐者替。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+          ],
+          "traditional": "仁賢者祀，昏虐者替。",
+          "translation": "仁厚贤能者的祭祀得以延续，昏乱暴虐者则被废除。"
+        },
+        {
+          "content_layer": "paratext",
+          "entity_mentions": [],
+          "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [],
+          "sentence_id": "shiji-juan-018-c003-s008",
+          "simplified": "永监前修，良惭固蒂。",
+          "source_layer": "paratext",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+          ],
+          "traditional": "永監前修，良慚固蒂。",
+          "translation": "后世应长久鉴戒前贤，确实要惭愧于未能巩固根本。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "圣贤影响，风云潜契。",
+        "preview_traditional": "聖賢影響，風雲潛契。",
+        "section_id": "shiji-juan-018-c003:section:paratext-overview",
+        "section_type": "页封及篇题（未细分）",
+        "sentence_ids": [
+          "shiji-juan-018-c003-s001",
+          "shiji-juan-018-c003-s002",
+          "shiji-juan-018-c003-s003",
+          "shiji-juan-018-c003-s004",
+          "shiji-juan-018-c003-s005",
+          "shiji-juan-018-c003-s006",
+          "shiji-juan-018-c003-s007",
+          "shiji-juan-018-c003-s008"
+        ],
+        "source_span_ids": [
+          "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+        ],
+        "synthetic": true,
+        "title_simplified": "页封及篇题（未细分）",
+        "title_traditional": "页封及篇题（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-018-c003-s001",
+        "simplified": "圣贤影响，风云潜契。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+        ],
+        "traditional": "聖賢影響，風雲潛契。",
+        "translation": "圣贤彼此感应，如影随形，又像风云暗中契合。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-018-person-9a6a83e8c3ae",
+            "mention_id": "shiji-juan-018-c003-s002-m001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "高祖"
+          },
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-018-concept-4459e4515894",
+            "mention_id": "shiji-juan-018-c003-s002-m002",
+            "start": 5,
+            "status": "candidate",
+            "surface": "功臣"
+          }
+        ],
+        "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-018-c003-s002",
+        "simplified": "高祖应箓，功臣命世。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+        ],
+        "traditional": "高祖應籙，功臣命世。",
+        "translation": "高祖顺应天命，功臣们也成为一代杰出人物。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-018-c003-s003",
+        "simplified": "起沛入秦，凭谋仗计。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+        ],
+        "traditional": "起沛入秦，憑謀仗計。",
+        "translation": "他们从沛县起兵进入秦地，依靠谋略和计策建功。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-018-c003-s004",
+        "simplified": "纪勋书爵，河盟山誓。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+        ],
+        "traditional": "紀勳書爵，河盟山誓。",
+        "translation": "史表记录功勋和爵位，也保存黄河如带、泰山如砺的封爵盟誓。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-018-c003-s005",
+        "simplified": "萧曹轻重，绛灌权势。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+        ],
+        "traditional": "蕭曹輕重，絳灌權勢。",
+        "translation": "萧何、曹参功业分量重大，绛侯周勃、灌婴也握有权势。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-018-c003-s006",
+        "simplified": "咸就封国，或萌罪戾。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+        ],
+        "traditional": "咸就封國，或萌罪戾。",
+        "translation": "他们都得到封国，但有些后代逐渐萌生罪过。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-018-c003-s007",
+        "simplified": "仁贤者祀，昏虐者替。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+        ],
+        "traditional": "仁賢者祀，昏虐者替。",
+        "translation": "仁厚贤能者的祭祀得以延续，昏乱暴虐者则被废除。"
+      },
+      {
+        "content_layer": "paratext",
+        "entity_mentions": [],
+        "raw_ocr": "重絳灌權勢咸就封國式盟罪戾仁賢者祀昏虐者\n替永鑒前修良固帶\n2\n事\nA\n3\n卒三\n史記\n次四事",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-018-c003-s008",
+        "simplified": "永监前修，良惭固蒂。",
+        "source_layer": "paratext",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+        ],
+        "traditional": "永監前修，良慚固蒂。",
+        "translation": "后世应长久鉴戒前贤，确实要惭愧于未能巩固根本。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/fad02b585e96/page-0127/page.webp",
+        "image_sha256": "5d81ed266a797f26a1c8cba3fdbecfccb0f2dbba732e27621f2c4f267e75430d",
+        "page_id": "shiji--siku-quanshu-ia-zju--fad02b585e96--p0127",
+        "raw_text_sha256": "27abd40b931433b326ec07c4eafea3d26e68a5761d6875c380191aa2ab63fbd5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/fad02b585e96/page-0127/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "韵语概括高祖功臣、封爵盟誓与后世兴替。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-018-c003",
+  "chapter_sha256": "7194c0e01c4f449fee0aba143822702bfa177b24e0175ca0a29a5eca23ee01fe",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-744cb5a844d42ba9e305",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "功臣",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji-juan-018-baina-ia-mirror-d8dc47e77eca--p0003",
+        "shiji-juan-018-baina-ia-mirror-d8dc47e77eca--p0004",
+        "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127",
+        "volume-input-018-855bfaff929e61f2"
+      ],
+      "summary": "依据冻结《史记》卷18实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-a925592dbb102390808f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "高祖",
+      "source_ref_count": 195,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0068",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0069",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0002",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0007",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0010",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0074"
+      ],
+      "summary": "依据冻结《史记》卷9实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "alias_group_id": "shiji-juan-018-person-han-gaozu",
+      "aliases": [
+        "刘邦",
+        "劉邦",
+        "汉高祖",
+        "漢高祖",
+        "高祖"
+      ],
+      "candidate_id": "shiji-juan-018-person-9a6a83e8c3ae",
+      "canonical_candidate_id": "shiji-juan-018-person-9a6a83e8c3ae",
+      "canonical_name_simplified": "汉高祖刘邦",
+      "canonical_name_traditional": "漢高祖劉邦",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-018-c001-s004",
+      "source_refs": [
+        "shiji-juan-018-baina-ia-mirror-d8dc47e77eca--p0003"
+      ],
+      "status": "candidate",
+      "surface": "高祖",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-018-concept-4459e4515894",
+      "confidence": 0.82,
+      "sentence_id": "shiji-juan-018-c003-s002",
+      "source_refs": [
+        "shiji-juan-018-siku-quanshu-ia-zju-fad02b585e96--p0127"
+      ],
+      "status": "candidate",
+      "surface": "功臣",
+      "type": "concept"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "e769ed9033455a387241a7bd5aa5ff05013a84637cf7423eb7b1dc06dd7dde65",
+    "volume_runtime_sha256": "dcfe6b12f4fbcda04340a1adf53cb43d1a5805099eb7624d1246a730bc9540c1"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "table",
+      "category_sort_order": 2,
+      "category_title_simplified": "表",
+      "category_title_traditional": "表",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-018-c001",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《书》曰「协和万国」，迁于夏商，或数千岁。",
+            "preview_traditional": "《書》曰「協和萬國」，遷于夏商，或數千歲。",
+            "sentence_ids": [
+              "shiji-juan-018-c001-s005"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：古者人臣功有五品，以德立宗庙定社稷曰勋…",
+          "preview_traditional": "太史公曰：古者人臣功有五品，以德立宗廟定社稷曰勳…",
+          "title_simplified": "高祖功臣侯者年表序",
+          "title_traditional": "高祖功臣侯者年表序"
+        },
+        {
+          "chapter_id": "shiji-juan-018-c002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "国名。：平阳。；侯功：以中涓从起沛，至霸上，侯。…",
+          "preview_traditional": "國名。：平陽。；侯功：以中涓從起沛，至霸上，侯。…",
+          "title_simplified": "高祖功臣侯者年表第六",
+          "title_traditional": "高祖功臣侯者年表第六"
+        },
+        {
+          "chapter_id": "shiji-juan-018-c003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "圣贤影响，风云潜契。",
+          "preview_traditional": "聖賢影響，風雲潛契。",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        },
+        {
+          "chapter_id": "shiji-juan-018-c004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "史记卷十八考证 按此表格式与 汉表不同此表以天子…",
+            "preview_traditional": "史記卷十八考證 按此表格式與 漢表不同此表以天子…",
+            "sentence_ids": [
+              "shiji-juan-018-c004-p0129",
+              "shiji-juan-018-c004-p0130",
+              "shiji-juan-018-c004-p0131",
+              "shiji-juan-018-c004-p0132",
+              "shiji-juan-018-c004-p0133",
+              "shiji-juan-018-c004-p0134",
+              "shiji-juan-018-c004-p0135",
+              "shiji-juan-018-c004-p0136",
+              "shiji-juan-018-c004-p0137",
+              "shiji-juan-018-c004-p0138"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "史记卷十八考证 按此表格式与 汉表不同此表以天子…",
+          "preview_traditional": "史記卷十八考證 按此表格式與 漢表不同此表以天子…",
+          "title_simplified": "四库本卷十八考证",
+          "title_traditional": "四庫本卷十八考證"
+        }
+      ],
+      "preview_simplified": "太史公曰：古者人臣功有五品，以德立宗庙定社稷曰勋…",
+      "preview_traditional": "太史公曰：古者人臣功有五品，以德立宗廟定社稷曰勳…",
+      "volume_title_simplified": "高祖功臣侯者年表第六",
+      "volume_title_traditional": "高祖功臣侯者年表第六"
+    },
+    "entity_alias_groups": [
+      {
+        "alias_group_id": "shiji-juan-018-person-han-gaozu",
+        "aliases": [
+          "刘邦",
+          "劉邦",
+          "汉高祖",
+          "漢高祖",
+          "高祖"
+        ],
+        "canonical_candidate_id": "shiji-juan-018-person-9a6a83e8c3ae",
+        "canonical_name_simplified": "汉高祖刘邦",
+        "canonical_name_traditional": "漢高祖劉邦",
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-018-person-alias-groups-001.json",
+        "member_candidate_ids": [
+          "shiji-juan-018-person-9a6a83e8c3ae",
+          "shiji-juan-018-person-0192bc9c9afb"
+        ],
+        "status": "explicit-merge-recorded"
+      }
+    ],
+    "juan_no": 18,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "高祖功臣侯者年表第六",
+    "title_traditional": "高祖功臣侯者年表第六",
+    "volume_id": "shiji-juan-018",
+    "work_type": "table"
+  }
+}

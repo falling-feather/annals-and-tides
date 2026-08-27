@@ -1,0 +1,65 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-106:chapter:001",
+      "chapter_sha256": "21c4e1a34bddc7dfdddf941afb285d922f4e1051b3e89b5a89b95635ae192aa2",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "之。胶西群臣或闻王谋，谏曰：「承一帝，至乐也。今…",
+        "preview_traditional": "之。膠西群臣或聞王謀，諫曰：「承一帝，至樂也。今…",
+        "sentence_ids": [
+          "shiji-juan-106:sentence:0006",
+          "shiji-juan-106:sentence:0017"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "吴王濞者，高帝兄刘仲之子也。",
+      "preview_traditional": "吳王濞者，高帝兄劉仲之子也。",
+      "runtime_path": "chapters/shiji-juan-106/shiji-juan-106%3Achapter%3A001.json",
+      "title_simplified": "刘濞",
+      "title_traditional": "劉濞"
+    },
+    {
+      "chapter_id": "shiji-juan-106:chapter:002",
+      "chapter_sha256": "978c7ee848cb07454c83d3eb150da5361bc144aa5edec7411284503fe8a6835c",
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "太史公曰：吴王之王，由父省也。",
+      "preview_traditional": "太史公曰：吳王之王，由父省也。",
+      "runtime_path": "chapters/shiji-juan-106/shiji-juan-106%3Achapter%3A002.json",
+      "title_simplified": "评论",
+      "title_traditional": "評論"
+    }
+  ],
+  "index_sha256": "fd636ee4263be81cbf5af6069b126e28e975ffda752750e142e85f4f4b17201d",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "e0674b06297fcb0770b8d05a2638a52216aea08b01630e7f103e11c90581b5b8"
+  },
+  "volume_id": "shiji-juan-106"
+}

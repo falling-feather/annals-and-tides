@@ -1,0 +1,834 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-126:chapter:005",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-126:chapter:005:section:body-overview",
+          "preview_simplified": "太史公曰：淳于髡仰天大笑，齐威王横行。",
+          "preview_traditional": "太史公曰：淳于髡仰天大笑，齊威王橫行。",
+          "sentence_ids": [
+            "shiji-juan-126:sentence:0013-split-01",
+            "shiji-juan-126:sentence:0013-split-02",
+            "shiji-juan-126:sentence:0013-split-03",
+            "shiji-juan-126:sentence:0013-split-04",
+            "shiji-juan-126:sentence:0013-split-05",
+            "shiji-juan-126:sentence:0013-split-06",
+            "shiji-juan-126:sentence:0013-split-07"
+          ],
+          "source_span_ids": [
+            "shiji-juan-126:span:baina-ia-mirror:p0142",
+            "shiji-juan-126:span:baina-ia-mirror:p0143"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "太史公曰：淳于髡仰天大笑，齐威王横行。",
+      "preview_traditional": "太史公曰：淳于髡仰天大笑，齊威王橫行。",
+      "title_simplified": "评论",
+      "title_traditional": "评论"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-126.json",
+        "sha256": "549a92afd72627fad02b1c41e9d8ce7efc34fd76b9536c53f8126b8e751c8035"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-c0d02c41f944d76eaec5",
+        "keyword-place-1ef7309a44f2d8e5c6c6"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-529a85fa03982661b54a9a7d",
+        "mention-91e3b478b4b00c683854f236",
+        "mention-dad971bb3a360a54d3c227a6"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：淳于髡仰天大笑，齐威王横行。",
+        "preview_traditional": "太史公曰：淳于髡仰天大笑，齊威王橫行。",
+        "section_id": "shiji-juan-126:chapter:005:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-126:sentence:0013-split-01",
+          "shiji-juan-126:sentence:0013-split-02",
+          "shiji-juan-126:sentence:0013-split-03",
+          "shiji-juan-126:sentence:0013-split-04",
+          "shiji-juan-126:sentence:0013-split-05",
+          "shiji-juan-126:sentence:0013-split-06",
+          "shiji-juan-126:sentence:0013-split-07"
+        ],
+        "source_span_ids": [
+          "shiji-juan-126:span:baina-ia-mirror:p0142",
+          "shiji-juan-126:span:baina-ia-mirror:p0143"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-126:entity:0003",
+            "mention_id": "shiji-juan-126:sentence:0013-split-01-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-126:entity:0004",
+            "mention_id": "shiji-juan-126:sentence:0013-split-01-person-link-0011",
+            "start": 13,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "大呼曰陛楯郎郎曰諾\n優械曰汝雖長何益幸兩立我雖短也幸休居\n於是始皇使陛楯者得半相代始皇甞議欲大\n正義曰今州雍\n於百姓秋費然佳哉深城蕩蕩寇來不能上即\n欲就之易為漆耳顧難為薩室於是二世笑之\n---\n校\n以其故上居無何二世殺死優旃歸漢數年而卒\n太中公曰淳于航仰天大笑齊威王横行優孟\n摇頭而歌身新者以封優旃臨槛疾呼陛措得\n以半更当不亦偉哉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-126:sentence:0013-split-01",
+        "simplified": "太史公曰：淳于髡仰天大笑，齐威王横行。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-126:span:baina-ia-mirror:p0142",
+          "shiji-juan-126:span:baina-ia-mirror:p0143"
+        ],
+        "traditional": "太史公曰：淳于髡仰天大笑，齊威王橫行。",
+        "translation": "太史公说：淳于髡仰天大笑，齐威王因而模行天下。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "大呼曰陛楯郎郎曰諾\n優械曰汝雖長何益幸兩立我雖短也幸休居\n於是始皇使陛楯者得半相代始皇甞議欲大\n正義曰今州雍\n於百姓秋費然佳哉深城蕩蕩寇來不能上即\n欲就之易為漆耳顧難為薩室於是二世笑之\n---\n校\n以其故上居無何二世殺死優旃歸漢數年而卒\n太中公曰淳于航仰天大笑齊威王横行優孟\n摇頭而歌身新者以封優旃臨槛疾呼陛措得\n以半更当不亦偉哉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-126:sentence:0013-split-02",
+        "simplified": "优孟摇头而歌，负薪者以封。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-126:span:baina-ia-mirror:p0142",
+          "shiji-juan-126:span:baina-ia-mirror:p0143"
+        ],
+        "traditional": "優孟搖頭而歌，負薪者以封。",
+        "translation": "优孟摇头歌唱，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "大呼曰陛楯郎郎曰諾\n優械曰汝雖長何益幸兩立我雖短也幸休居\n於是始皇使陛楯者得半相代始皇甞議欲大\n正義曰今州雍\n於百姓秋費然佳哉深城蕩蕩寇來不能上即\n欲就之易為漆耳顧難為薩室於是二世笑之\n---\n校\n以其故上居無何二世殺死優旃歸漢數年而卒\n太中公曰淳于航仰天大笑齊威王横行優孟\n摇頭而歌身新者以封優旃臨槛疾呼陛措得\n以半更当不亦偉哉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-126:sentence:0013-split-03",
+        "simplified": "优旃临槛疾呼，陛楯得以半更。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-126:span:baina-ia-mirror:p0142",
+          "shiji-juan-126:span:baina-ia-mirror:p0143"
+        ],
+        "traditional": "優旃臨檻疾呼，陛楯得以半更。",
+        "translation": "打柴为主的人因而受到封赏。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "大呼曰陛楯郎郎曰諾\n優械曰汝雖長何益幸兩立我雖短也幸休居\n於是始皇使陛楯者得半相代始皇甞議欲大\n正義曰今州雍\n於百姓秋費然佳哉深城蕩蕩寇來不能上即\n欲就之易為漆耳顧難為薩室於是二世笑之\n---\n校\n以其故上居無何二世殺死優旃歸漢數年而卒\n太中公曰淳于航仰天大笑齊威王横行優孟\n摇頭而歌身新者以封優旃臨槛疾呼陛措得\n以半更当不亦偉哉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-126:sentence:0013-split-04",
+        "simplified": "岂不亦伟哉！",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-126:span:baina-ia-mirror:p0142",
+          "shiji-juan-126:span:baina-ia-mirror:p0143"
+        ],
+        "traditional": "豈不亦偉哉！",
+        "translation": "优旃*近栏干大喊一声，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "大呼曰陛楯郎郎曰諾\n優械曰汝雖長何益幸兩立我雖短也幸休居\n於是始皇使陛楯者得半相代始皇甞議欲大\n正義曰今州雍\n於百姓秋費然佳哉深城蕩蕩寇來不能上即\n欲就之易為漆耳顧難為薩室於是二世笑之\n---\n校\n以其故上居無何二世殺死優旃歸漢數年而卒\n太中公曰淳于航仰天大笑齊威王横行優孟\n摇頭而歌身新者以封優旃臨槛疾呼陛措得\n以半更当不亦偉哉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-126:sentence:0013-split-05",
+        "simplified": "=褚先生补=褚先生曰：臣幸得以经术为郎，而好读外家传语。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-126:span:baina-ia-mirror:p0142",
+          "shiji-juan-126:span:baina-ia-mirror:p0143"
+        ],
+        "traditional": "=褚先生补=褚先生曰：臣幸得以經術為郎，而好讀外家傳語。",
+        "translation": "阶下卫士因而得以减半值勤，"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "大呼曰陛楯郎郎曰諾\n優械曰汝雖長何益幸兩立我雖短也幸休居\n於是始皇使陛楯者得半相代始皇甞議欲大\n正義曰今州雍\n於百姓秋費然佳哉深城蕩蕩寇來不能上即\n欲就之易為漆耳顧難為薩室於是二世笑之\n---\n校\n以其故上居無何二世殺死優旃歸漢數年而卒\n太中公曰淳于航仰天大笑齊威王横行優孟\n摇頭而歌身新者以封優旃臨槛疾呼陛措得\n以半更当不亦偉哉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-126:sentence:0013-split-06",
+        "simplified": "窃不逊让，复作故事滑稽之语六章，编之于左。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-126:span:baina-ia-mirror:p0142",
+          "shiji-juan-126:span:baina-ia-mirror:p0143"
+        ],
+        "traditional": "竊不遜讓，復作故事滑稽之語六章，編之於左。",
+        "translation": "轮流倒休。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 31,
+            "entity_id": "shiji-juan-126:entity:0003",
+            "mention_id": "shiji-juan-126:sentence:0013-split-07-person-link-0025",
+            "start": 28,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "大呼曰陛楯郎郎曰諾\n優械曰汝雖長何益幸兩立我雖短也幸休居\n於是始皇使陛楯者得半相代始皇甞議欲大\n正義曰今州雍\n於百姓秋費然佳哉深城蕩蕩寇來不能上即\n欲就之易為漆耳顧難為薩室於是二世笑之\n---\n校\n以其故上居無何二世殺死優旃歸漢數年而卒\n太中公曰淳于航仰天大笑齊威王横行優孟\n摇頭而歌身新者以封優旃臨槛疾呼陛措得\n以半更当不亦偉哉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-126:sentence:0013-split-07",
+        "simplified": "可以览观扬意，以示后世好事者读之，以游心骇耳，以附益上方太史公之三章。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-126:span:baina-ia-mirror:p0142",
+          "shiji-juan-126:span:baina-ia-mirror:p0143"
+        ],
+        "traditional": "可以覽觀揚意，以示後世好事者讀之，以游心駭耳，以附益上方太史公之三章。",
+        "translation": "这些难道不都是伟大而可颂扬的么！"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0142/page.webp",
+        "image_sha256": "3124bd8b30cbb9aabd61b5c0c0a132dddd11e3b3601dd3690033a87df293775c",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0142",
+        "raw_text_sha256": "c476f4c3cf7d2c1ee9816b92c9102ceedd6e6f8c98dafdcd892b82d279fb34a9",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0142/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-126:span:baina-ia-mirror:p0142",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0143/page.webp",
+        "image_sha256": "7c2bca467564447f4d8a2878dd66c30625ea23e98c7daf4182f1c9f1e15850a8",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0143",
+        "raw_text_sha256": "64d1ab85fc657d155e13607be928f47a1ff8b4df9928feea86eba4a79a6fe0a5",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0143/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-126:span:baina-ia-mirror:p0143",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0104/page.webp",
+        "image_sha256": "3da2dbc2aee4070257caf1d3d984dde35a8b5e7a578839b6bf65427474dba2e3",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0104",
+        "raw_text_sha256": "d97967f090eb6a82964b658d71b652b7ea2cd6b705609ff960557ff8a528f25b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0104/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-126:span:siku-quanshu-ia-zju:p0104",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0105/page.webp",
+        "image_sha256": "82f920a37c966de28f24959709f3690012d20f0d231dba8adb4f7104ff6d2a58",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0105",
+        "raw_text_sha256": "33afe67f364feee5840dd42f0dde12fbd9967c9205213edb436b35129eed4b06",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0105/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-126:span:siku-quanshu-ia-zju:p0105",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0106/page.webp",
+        "image_sha256": "83260201f5ba6ebfa2d8a961e55ef8de5c4726ffe4481afcd32c3a3364c5f01a",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0106",
+        "raw_text_sha256": "57c52fe486b1bd6fe642089be7340618baa1bde73649fa93e8af3fa2651a66e6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0106/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-126:span:siku-quanshu-ia-zju:p0106",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0107/page.webp",
+        "image_sha256": "67c462ec9b99580d255a3f84a5022ec475789c23c6c0b52f447bd2a6bbc439c8",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0107",
+        "raw_text_sha256": "f4febc80eebb984ccb7b4c52ed481a8ebe7d83c020de22e199ee74ac1638f2c4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0107/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-126:span:siku-quanshu-ia-zju:p0107",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《滑稽列傳》评论：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "评论",
+    "title_traditional": "评论"
+  },
+  "chapter_id": "shiji-juan-126:chapter:005",
+  "chapter_sha256": "fa80a3e511e6e1aac4235174da49bc4448dc17cf91884f17109caa1e90c9a495",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-c0d02c41f944d76eaec5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 7,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0134",
+        "shiji--baina-ia-mirror--a9a90d097805--p0144",
+        "shiji--baina-ia-mirror--a9a90d097805--p0145",
+        "shiji-juan-126:span:baina-ia-mirror:p0134",
+        "shiji-juan-126:span:baina-ia-mirror:p0142",
+        "shiji-juan-126:span:baina-ia-mirror:p0143",
+        "volume-input-126-6b4f04382a9e1b24"
+      ],
+      "summary": "依据冻结《史记》卷126实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-126:entity:0003",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-126:sentence:0001:mention:003",
+        "shiji-juan-126:sentence:0013:mention:001",
+        "shiji-juan-126:sentence:0013:mention:003"
+      ],
+      "sentence_id": "shiji-juan-126:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0134",
+        "shiji--baina-ia-mirror--a9a90d097805--p0144",
+        "shiji--baina-ia-mirror--a9a90d097805--p0145"
+      ],
+      "source_span_ids": [
+        "shiji-juan-126:span:baina-ia-mirror:p0134",
+        "shiji-juan-126:span:baina-ia-mirror:p0142",
+        "shiji-juan-126:span:baina-ia-mirror:p0143"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-126:entity:0004",
+      "mention_count": 18,
+      "mention_ids": [
+        "shiji-juan-126:sentence:0002:mention:001",
+        "shiji-juan-126:sentence:0002:mention:003",
+        "shiji-juan-126:sentence:0002:mention:007",
+        "shiji-juan-126:sentence:0003:mention:002",
+        "shiji-juan-126:sentence:0003:mention:003",
+        "shiji-juan-126:sentence:0003:mention:005",
+        "shiji-juan-126:sentence:0004:mention:001",
+        "shiji-juan-126:sentence:0006:mention:004",
+        "shiji-juan-126:sentence:0013:mention:002",
+        "shiji-juan-126:sentence:0015:mention:002",
+        "shiji-juan-126:sentence:0016:mention:008",
+        "shiji-juan-126:sentence:0017:mention:002",
+        "shiji-juan-126:sentence:0020:mention:003",
+        "shiji-juan-126:sentence:0020:mention:004",
+        "shiji-juan-126:sentence:0020:mention:005",
+        "shiji-juan-126:sentence:0021:mention:001",
+        "shiji-juan-126:sentence:0021:mention:004",
+        "shiji-juan-126:sentence:0021:mention:006"
+      ],
+      "sentence_id": "shiji-juan-126:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0135",
+        "shiji--baina-ia-mirror--a9a90d097805--p0136",
+        "shiji--baina-ia-mirror--a9a90d097805--p0137",
+        "shiji--baina-ia-mirror--a9a90d097805--p0138",
+        "shiji--baina-ia-mirror--a9a90d097805--p0139",
+        "shiji--baina-ia-mirror--a9a90d097805--p0140",
+        "shiji--baina-ia-mirror--a9a90d097805--p0144",
+        "shiji--baina-ia-mirror--a9a90d097805--p0145",
+        "shiji--baina-ia-mirror--a9a90d097805--p0147",
+        "shiji--baina-ia-mirror--a9a90d097805--p0148",
+        "shiji--baina-ia-mirror--a9a90d097805--p0149",
+        "shiji--baina-ia-mirror--a9a90d097805--p0150",
+        "shiji--baina-ia-mirror--a9a90d097805--p0151",
+        "shiji--baina-ia-mirror--a9a90d097805--p0152",
+        "shiji--baina-ia-mirror--a9a90d097805--p0153",
+        "shiji--baina-ia-mirror--a9a90d097805--p0155",
+        "shiji--baina-ia-mirror--a9a90d097805--p0156",
+        "shiji--baina-ia-mirror--a9a90d097805--p0157"
+      ],
+      "source_span_ids": [
+        "shiji-juan-126:span:baina-ia-mirror:p0134",
+        "shiji-juan-126:span:baina-ia-mirror:p0135",
+        "shiji-juan-126:span:baina-ia-mirror:p0136",
+        "shiji-juan-126:span:baina-ia-mirror:p0137",
+        "shiji-juan-126:span:baina-ia-mirror:p0138",
+        "shiji-juan-126:span:baina-ia-mirror:p0139",
+        "shiji-juan-126:span:baina-ia-mirror:p0142",
+        "shiji-juan-126:span:baina-ia-mirror:p0143",
+        "shiji-juan-126:span:baina-ia-mirror:p0145",
+        "shiji-juan-126:span:baina-ia-mirror:p0146",
+        "shiji-juan-126:span:baina-ia-mirror:p0147",
+        "shiji-juan-126:span:baina-ia-mirror:p0148",
+        "shiji-juan-126:span:baina-ia-mirror:p0149",
+        "shiji-juan-126:span:baina-ia-mirror:p0150",
+        "shiji-juan-126:span:baina-ia-mirror:p0151",
+        "shiji-juan-126:span:baina-ia-mirror:p0154",
+        "shiji-juan-126:span:baina-ia-mirror:p0155"
+      ],
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "c6c7a8bc5ab5da5ca5e2ac46db93cf1a1b83d7fb4f7a81c76d48573ee191cb53",
+    "volume_runtime_sha256": "e5a8ed47a1f6f374147e386a8b96830ef85af91766c2ea98feda3d6a853d9a9a"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-126:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孔子曰：「六艺于治一也。礼以节人，乐以发和，书以…",
+          "preview_traditional": "孔子曰：「六藝於治一也。禮以節人，樂以發和，書以…",
+          "title_simplified": "滑稽列传",
+          "title_traditional": "滑稽列傳"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "淳于髡者，齐之赘婿也。",
+          "preview_traditional": "淳于髡者，齊之贅婿也。",
+          "title_simplified": "淳于髡",
+          "title_traditional": "淳于髡"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "优孟，故楚之乐人也。长八尺，多辩，常以谈笑讽谏。…",
+          "preview_traditional": "優孟，故楚之樂人也。長八尺，多辯，常以談笑諷諫。…",
+          "title_simplified": "优孟",
+          "title_traditional": "優孟"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "优旃者，秦倡侏儒也。",
+          "preview_traditional": "優旃者，秦倡侏儒也。",
+          "title_simplified": "优旃",
+          "title_traditional": "優旃"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：淳于髡仰天大笑，齐威王横行。",
+          "preview_traditional": "太史公曰：淳于髡仰天大笑，齊威王橫行。",
+          "title_simplified": "评论",
+          "title_traditional": "评论"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武帝时有所幸倡郭舍人者，发言陈辞虽不合大道，然令…",
+          "preview_traditional": "武帝時有所幸倡郭舍人者，發言陳辭雖不合大道，然令…",
+          "title_simplified": "郭舍人",
+          "title_traditional": "郭舍人"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武帝时，齐人有东方生名朔，以好古传书，爱经术，多…",
+          "preview_traditional": "武帝時，齊人有東方生名朔，以好古傳書，愛經術，多…",
+          "title_simplified": "东方朔",
+          "title_traditional": "東方朔"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武帝时，大将军卫青者，卫后兄也，封为长平侯。",
+          "preview_traditional": "武帝時，大將軍衛青者，衛后兄也，封為長平侯。",
+          "title_simplified": "东郭先生",
+          "title_traditional": "東郭先生"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:009",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "昔者，齐王使淳于髡献鹄于楚。",
+          "preview_traditional": "昔者，齊王使淳于髡獻鵠於楚。",
+          "title_simplified": "淳于髡",
+          "title_traditional": "淳于髡"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:010",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "武帝时，征北海太守诣行在所。",
+          "preview_traditional": "武帝時，徵北海太守詣行在所。",
+          "title_simplified": "王先生",
+          "title_traditional": "王先生"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:011",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "魏文侯时，西门豹为邺令。",
+          "preview_traditional": "魏文侯時，西門豹為鄴令。",
+          "title_simplified": "西门豹",
+          "title_traditional": "西門豹"
+        },
+        {
+          "chapter_id": "shiji-juan-126:chapter:012",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "滑稽鸱夷，如脂如韦。敏捷之变，学不失词。淳于索绝…",
+          "preview_traditional": "滑稽鴟夷，如脂如韋。敏捷之變，學不失詞。淳于索絕…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "孔子曰：「六艺于治一也。礼以节人，乐以发和，书以…",
+      "preview_traditional": "孔子曰：「六藝於治一也。禮以節人，樂以發和，書以…",
+      "volume_title_simplified": "滑稽列传",
+      "volume_title_traditional": "滑稽列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 126,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "滑稽列传",
+    "title_traditional": "滑稽列傳",
+    "volume_id": "shiji-juan-126",
+    "work_type": "biography"
+  }
+}

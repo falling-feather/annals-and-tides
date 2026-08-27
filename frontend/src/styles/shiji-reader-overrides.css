@@ -1,0 +1,477 @@
+.shiji-reader-page {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  min-width: 320px;
+  overflow: hidden;
+}
+
+.shiji-reader-page .reader-app {
+  height: 100dvh;
+  overflow: hidden;
+}
+
+/* The generated mentor sheet uses a pure-white matte. Multiplying it into the
+ * paper surface removes the matte without a checkerboard or green halo. */
+.shiji-reader-page .mentor-sprite {
+  mix-blend-mode: multiply;
+}
+
+.shiji-reader-page .top-navigation a {
+  position: relative;
+  display: flex;
+  height: 100%;
+  min-width: 58px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.shiji-reader-page .top-navigation a::after {
+  position: absolute;
+  right: 12px;
+  bottom: 0;
+  left: 12px;
+  height: 2px;
+  background: transparent;
+  content: "";
+}
+
+.shiji-reader-page .top-navigation a:hover,
+.shiji-reader-page .top-navigation a.active {
+  color: var(--cinnabar);
+}
+
+.shiji-reader-page .top-navigation a.active::after {
+  background: var(--cinnabar);
+}
+
+.shiji-reader-page .shiji-reader-state {
+  display: grid;
+  height: calc(100dvh - var(--topbar-height));
+  place-content: center;
+  justify-items: center;
+  gap: 9px;
+  padding: 28px;
+  background: var(--surface);
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.shiji-reader-page .shiji-reader-state strong {
+  font-family: var(--font-serif);
+  font-size: 20px;
+}
+
+.shiji-reader-page .shiji-reader-state span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.shiji-reader-page .shiji-reader-state a {
+  margin-top: 9px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  color: var(--cinnabar);
+  text-decoration: none;
+}
+
+.shiji-reader-page .spin {
+  animation: shiji-spin 900ms linear infinite;
+}
+
+@keyframes shiji-spin {
+  to { transform: rotate(360deg); }
+}
+
+.shiji-reader-page .shiji-import-ledger {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin: 11px 12px 0;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface-soft);
+}
+
+.shiji-reader-page .shiji-import-ledger div {
+  display: grid;
+  gap: 2px;
+}
+
+.shiji-reader-page .shiji-import-ledger strong {
+  color: var(--cinnabar);
+  font-family: var(--font-serif);
+  font-size: 14px;
+}
+
+.shiji-reader-page .shiji-import-ledger span,
+.shiji-reader-page .shiji-import-ledger p {
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.shiji-reader-page .shiji-import-ledger p {
+  grid-column: 1 / -1;
+  margin: 3px 0 0;
+  padding-top: 6px;
+  border-top: 1px solid var(--line-soft);
+  line-height: 1.45;
+}
+
+.shiji-reader-page .catalog-group-copy {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+}
+
+.shiji-reader-page .catalog-group-copy small {
+  overflow: hidden;
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: 8px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shiji-reader-page .chapter-list a {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3px minmax(0, 1fr) auto;
+  width: 100%;
+  min-height: 35px;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 7px 7px 6px;
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  text-align: left;
+  text-decoration: none;
+}
+
+.shiji-reader-page .chapter-list a:hover {
+  background: var(--surface-soft);
+}
+
+.shiji-reader-page .chapter-list a.active {
+  background: var(--cinnabar-soft);
+  color: var(--cinnabar);
+}
+
+.shiji-reader-page .chapter-list a.active .chapter-marker {
+  background: var(--cinnabar);
+}
+
+.shiji-reader-page .chapter-list a > span:nth-child(2) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shiji-reader-page .shiji-catalog-footer {
+  padding: 0;
+}
+
+.shiji-reader-page .shiji-catalog-footer a {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  gap: 7px;
+  padding: 0 14px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.shiji-reader-page .shiji-catalog-footer span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shiji-reader-page .shiji-reading-status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+}
+
+.shiji-reader-page .shiji-reading-status strong,
+.shiji-reader-page .shiji-reading-status small {
+  padding: 4px 6px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 8px;
+  white-space: nowrap;
+}
+
+.shiji-reader-page .shiji-reading-status strong {
+  border-color: color-mix(in srgb, var(--cinnabar) 35%, var(--line));
+  color: var(--cinnabar);
+  font-weight: 700;
+}
+
+.shiji-reader-page .shiji-reading-status small {
+  font-size: 8px;
+}
+
+.shiji-reader-page .reading-unit-source {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: 8px;
+  letter-spacing: 0;
+}
+
+.shiji-reader-page .document-empty-state {
+  display: grid;
+  min-height: 0;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface-raised);
+  color: var(--muted);
+  text-align: center;
+}
+
+.shiji-reader-page .document-empty-state strong {
+  color: var(--ink);
+  font-family: var(--font-serif);
+}
+
+.shiji-reader-page .document-empty-state p {
+  max-width: 280px;
+  margin: 0;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.shiji-reader-page .scan-sheet-media {
+  min-width: 0;
+  min-height: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.shiji-reader-page .map-data-missing {
+  grid-template-rows: auto minmax(210px, 1fr) auto auto;
+}
+
+.shiji-reader-page .map-missing-state {
+  display: grid;
+  min-height: 0;
+  place-content: center;
+  justify-items: center;
+  gap: 7px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(135deg, transparent 49%, color-mix(in srgb, var(--line) 45%, transparent) 50%, transparent 51%) 0 0 / 24px 24px,
+    var(--surface-raised);
+  text-align: center;
+}
+
+.shiji-reader-page .map-missing-seal {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--cinnabar);
+}
+
+.shiji-reader-page .map-missing-state h2 {
+  margin: 1px 0;
+  font-family: var(--font-serif);
+  font-size: 18px;
+}
+
+.shiji-reader-page .map-missing-state > p:not(.eyebrow) {
+  max-width: 420px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 10px;
+  line-height: 1.75;
+}
+
+.shiji-reader-page .map-follow-placeholder {
+  display: flex;
+  max-width: 100%;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.shiji-reader-page .map-follow-placeholder strong {
+  color: var(--cinnabar);
+  font-weight: 600;
+}
+
+.shiji-reader-page .map-gap-ledger {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 8px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.shiji-reader-page .map-gap-ledger article {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px;
+  padding: 8px;
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.shiji-reader-page .map-gap-ledger div {
+  display: grid;
+  gap: 2px;
+}
+
+.shiji-reader-page .map-gap-ledger strong {
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 9px;
+}
+
+.shiji-reader-page .map-gap-ledger span {
+  font-size: 7px;
+  line-height: 1.4;
+}
+
+.shiji-reader-page .map-gap-ledger em {
+  padding: 3px 5px;
+  border-radius: 999px;
+  background: var(--cinnabar-soft);
+  color: var(--cinnabar);
+  font-size: 7px;
+  font-style: normal;
+}
+
+.shiji-reader-page .keyword-empty,
+.shiji-reader-page .function-empty-note {
+  margin: 12px;
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.shiji-reader-page .keyword-detail-empty {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.shiji-reader-page .keyword-detail-empty h2,
+.shiji-reader-page .keyword-detail-empty p {
+  margin: 0;
+}
+
+.shiji-reader-page .keyword-detail-empty p {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.shiji-reader-page .knowledge-facts {
+  display: grid;
+  grid-template-columns: minmax(70px, auto) minmax(0, 1fr);
+  margin: 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.shiji-reader-page .knowledge-facts dt,
+.shiji-reader-page .knowledge-facts dd {
+  margin: 0;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 10px;
+}
+
+.shiji-reader-page .knowledge-facts dt {
+  padding-right: 12px;
+  color: var(--muted);
+}
+
+.shiji-reader-page .knowledge-facts dd small {
+  margin-left: 6px;
+  color: var(--cinnabar);
+  font-size: 8px;
+}
+
+.shiji-reader-page .knowledge-sources > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 8px;
+  padding: 9px;
+  border: 1px solid var(--line);
+  background: var(--surface-raised);
+}
+
+.shiji-reader-page .knowledge-sources > div span {
+  font-size: 10px;
+}
+
+.shiji-reader-page .knowledge-sources > div small {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 8px;
+}
+
+@media (max-width: 1080px) {
+  .shiji-reader-page .shiji-import-ledger {
+    display: none;
+  }
+}
+
+@media (max-width: 780px) {
+  .shiji-reader-page .top-bar {
+    grid-template-columns: 1fr auto;
+  }
+
+  .shiji-reader-page .current-work,
+  .shiji-reader-page .top-navigation {
+    display: none;
+  }
+
+  .shiji-reader-page .reading-modebar {
+    flex-wrap: wrap;
+  }
+
+  .shiji-reader-page .shiji-reading-status {
+    order: 3;
+    width: 100%;
+    margin: 0;
+  }
+
+  .shiji-reader-page .map-gap-ledger {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiji-reader-page .spin {
+    animation: none;
+  }
+}

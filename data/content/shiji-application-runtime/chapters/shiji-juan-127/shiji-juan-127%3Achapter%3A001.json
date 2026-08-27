@@ -1,0 +1,459 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-127:chapter:001",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-127:chapter:001:section:001",
+          "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+          "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+          "sentence_ids": [
+            "shiji-juan-127:sentence:0001"
+          ],
+          "source_span_ids": [
+            "shiji-juan-127:span:baina-ia-mirror:p0003"
+          ],
+          "title_simplified": "序",
+          "title_traditional": "序"
+        }
+      ],
+      "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+      "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+      "title_simplified": "序",
+      "title_traditional": "序"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-127.json",
+        "sha256": "7f5593d35a58264296f341f3359a82193a3b13dfec73fba27bf548e44e718d34"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-place-015380448ea877187541",
+        "keyword-place-eff15aafb0644ea400af"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-6226a1c2815c6609569197d8",
+        "mention-b2c913a286fc28a53d1c6c75"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+        "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+        "section_id": "shiji-juan-127:chapter:001:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-127:sentence:0001"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0003"
+        ],
+        "title_simplified": "序",
+        "title_traditional": "序"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 31,
+            "entity_id": "shiji-juan-127:entity:0001",
+            "mention_id": "shiji-juan-127:sentence:0001:mention:001",
+            "start": 30,
+            "status": "candidate",
+            "surface": "秦"
+          },
+          {
+            "end": 51,
+            "entity_id": "shiji-juan-127:entity:0002",
+            "mention_id": "shiji-juan-127:sentence:0001:mention:002",
+            "start": 50,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "而反焉日者曰我\n曰日者以墨所以签占候時日通名日者\n天命哉其於周尤甚及秦可見代王之入任於\n之官此云由漢兴者謂\n後其一官更兴盛焉\n索隱曰按云楚人而",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 117,
+          "start": 46
+        },
+        "section_ids": [
+          "shiji-juan-127:chapter:001:section:001"
+        ],
+        "sentence_id": "shiji-juan-127:sentence:0001",
+        "simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其于周尤甚，及秦可见。代王之入，任于卜者。太卜之起，由汉兴而有。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0003"
+        ],
+        "traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其於周尤甚，及秦可見。代王之入，任於卜者。太卜之起，由漢興而有。",
+        "translation": "自古以来承受天命的人方能成为国君，而君王的兴起又何尝不是用卜筮来取决于天命呢！这种情形在周朝尤为盛行，到了秦代还可以看到。代王入朝继承王位，也是听任于占卜者。至于卜官的出现，早在汉兴以来就已经有了。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0003/page.webp",
+        "image_sha256": "0c7bcb4442f4e73cf41080cc4d9b29d614b7eef97f781484f896a775e06d5a75",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0003",
+        "raw_text_sha256": "d359dfde48713cfdc3f1a7b91bb23554c08ca66fa30a1e6d3557c549d0e11b45",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0003/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:baina-ia-mirror:p0003",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0132/page.webp",
+        "image_sha256": "d663e1a06450896bd867359c1413768de3e18ebf07c7e1eb477e532ddbb94753",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0132",
+        "raw_text_sha256": "558d5a5b649d2b56adf143d6c4bfb2afaec5161b98850b03b2020c74c7eea4e3",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0132/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0132",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0133/page.webp",
+        "image_sha256": "6d62cfa688e91f167e6faa7a6be11e2254d5493224a8cb27f223184b182c89dd",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0133",
+        "raw_text_sha256": "9c2534c1d2a17c26696dcdba87f67ee5555ba9cabd92354a529c711cf568d2a5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0133/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0133",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0134/page.webp",
+        "image_sha256": "96b16e2890b3d90b10c7fdbac6403f6f8ad42c6b4c73d3791a93a6d7e9ce8055",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0134",
+        "raw_text_sha256": "08ddfd53161e478992cf9c4250ee8ffb8ef337e61117bb1a11a48724794d7627",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0134/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0134",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0135/page.webp",
+        "image_sha256": "45cc3cb14907746545fa87c925ec772d3398033a31629f595e7aca1f585a99f9",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0135",
+        "raw_text_sha256": "3d8811a7ac17c4b35af7729a29aae010303e48e4058b2d93135e9eafb5eac83f",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0135/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0135",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《日者列傳》序：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "序",
+    "title_traditional": "序"
+  },
+  "chapter_id": "shiji-juan-127:chapter:001",
+  "chapter_sha256": "bbf34eab033a3ac1e20fbf35ea5ce7e3ca2e6b21f02acba8e080201119faa49a",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-015380448ea877187541",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "秦",
+      "source_ref_count": 552,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0034",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0035",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0036",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-127:entity:0001",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0001:mention:001"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0003"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0003"
+      ],
+      "status": "candidate",
+      "surface": "秦",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-127:entity:0002",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0001:mention:002"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0003"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0003"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "4b73e9c24b8240e6e76e72a6a90dec766aef5e39391d03a7862c9b74a1933ba9",
+    "volume_runtime_sha256": "d343bae911891d1c89b2925ab062a58f6f509c8bb5af569128fea9cc5ff46173"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-127:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+          "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "司马季主者，楚人也。卜于长安东市。",
+          "preview_traditional": "司馬季主者，楚人也。卜於長安東市。",
+          "title_simplified": "司马季主",
+          "title_traditional": "司馬季主"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：古者卜人所以不载者，多不见于篇。及至司…",
+          "preview_traditional": "太史公曰：古者卜人所以不載者，多不見于篇。及至司…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "褚先生曰：臣为郎时，游观长安中，见卜筮之贤大夫，…",
+            "preview_traditional": "褚先生曰：臣爲郎時，游觀長安中，見卜筮之賢大夫，…",
+            "sentence_ids": [
+              "shiji-juan-127:sentence:0020-split-01"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "见性好解妇来卜，对之颜色严振，未尝见齿而笑也。",
+          "preview_traditional": "見性好解婦來卜，對之顏色嚴振，未嘗見齒而笑也。",
+          "title_simplified": "褚先生曰",
+          "title_traditional": "褚先生曰"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "日者之名，有自来矣。吉凶占候，著于墨子。齐楚异法…",
+          "preview_traditional": "日者之名，有自來矣。吉凶占候，著於墨子。齊楚異法…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+      "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+      "volume_title_simplified": "日者列传",
+      "volume_title_traditional": "日者列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 127,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "日者列传",
+    "title_traditional": "日者列傳",
+    "volume_id": "shiji-juan-127",
+    "work_type": "biography"
+  }
+}

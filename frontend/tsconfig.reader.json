@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/env.d.ts",
+    "src/main-reader.ts",
+    "src/AppReader.vue",
+    "src/router/reader-only.ts"
+  ]
+}

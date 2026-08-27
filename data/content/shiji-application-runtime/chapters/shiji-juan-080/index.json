@@ -1,0 +1,46 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-080:chapter:001",
+      "chapter_sha256": "249cf4fae6af9aa3c1ddfe7108433859080c1e4d7cde45d7c56260190f03cbac",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "山索隐曰。",
+        "preview_traditional": "山索隱曰。",
+        "sentence_ids": [
+          "shiji-juan-080:sentence:0004",
+          "shiji-juan-080:sentence:0008",
+          "shiji-juan-080:sentence:0023",
+          "shiji-juan-080:sentence:0033",
+          "shiji-juan-080:sentence:0044",
+          "shiji-juan-080:sentence:0046",
+          "shiji-juan-080:sentence:0099",
+          "shiji-juan-080:sentence:0117"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "乐毅者，其先祖曰乐羊。",
+      "preview_traditional": "樂毅者，其先祖曰樂羊。",
+      "runtime_path": "chapters/shiji-juan-080/shiji-juan-080%3Achapter%3A001.json",
+      "title_simplified": "乐毅列传第二十",
+      "title_traditional": "樂毅列傳第二十"
+    }
+  ],
+  "index_sha256": "1f9cd3df3c86f5c9a786ea10499106c92ad796841959da92e7833189260d5dfc",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "e447a9d6f06bb2a5bd018ab26004b29b35c89bcf3a9a2e7318c88752ef1f5670"
+  },
+  "volume_id": "shiji-juan-080"
+}

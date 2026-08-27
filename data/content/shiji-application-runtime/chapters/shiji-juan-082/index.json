@@ -1,0 +1,43 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-082:chapter:001",
+      "chapter_sha256": "92d7429b77e6d61cac8da72fea33d9fdde70b40558bc6b49df5fd526a827079c",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "徐广曰今之东安平地在青州临县东十九里古纪之制。",
+        "preview_traditional": "徐廣曰今之東安平地在青州臨縣東十九里古紀之制。",
+        "sentence_ids": [
+          "shiji-juan-082:sentence:0006",
+          "shiji-juan-082:sentence:0036",
+          "shiji-juan-082:sentence:0038",
+          "shiji-juan-082:sentence:0067",
+          "shiji-juan-082:sentence:0083"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "田单者，齐诸田疏属也。",
+      "preview_traditional": "田單者，齊諸田疏屬也。",
+      "runtime_path": "chapters/shiji-juan-082/shiji-juan-082%3Achapter%3A001.json",
+      "title_simplified": "田单列传第二十二",
+      "title_traditional": "田單列傳第二十二"
+    }
+  ],
+  "index_sha256": "b51bc721dc71cb4e216d5d451c593f8ecdead371766fdc470d28d17b0612212a",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "e5f68bebb5327e77e18fb17163751de68467f2ec29951553df1e13b74d0835ab"
+  },
+  "volume_id": "shiji-juan-082"
+}

@@ -1,0 +1,51 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-093:chapter:001",
+      "chapter_sha256": "74722ae6f5722e409ebcc811a4d449c159d2f07b1b505cfcbf65f398abe53dc0",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "云信都索隐曰楚汉春。",
+        "preview_traditional": "云信都索隱曰楚漢春。",
+        "sentence_ids": [
+          "shiji-juan-093:sentence:0002",
+          "shiji-juan-093:sentence:0003",
+          "shiji-juan-093:sentence:0006",
+          "shiji-juan-093:sentence:0009",
+          "shiji-juan-093:sentence:0055",
+          "shiji-juan-093:sentence:0056",
+          "shiji-juan-093:sentence:0077",
+          "shiji-juan-093:sentence:0080",
+          "shiji-juan-093:sentence:0128",
+          "shiji-juan-093:sentence:0130",
+          "shiji-juan-093:sentence:0131",
+          "shiji-juan-093:sentence:0133",
+          "shiji-juan-093:sentence:0143"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "韩王信者，故韩襄王孼孙也，长八尺五寸。",
+      "preview_traditional": "韓王信者，故韓襄王孼孫也，長八尺五寸。",
+      "runtime_path": "chapters/shiji-juan-093/shiji-juan-093%3Achapter%3A001.json",
+      "title_simplified": "韩信卢绾列传第三十三",
+      "title_traditional": "韓信盧綰列傳第三十三"
+    }
+  ],
+  "index_sha256": "0ff45dd75995e8ce09752fd93e4a2385775604aae4bac5d6d34794fab83b4128",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "ce41b53df1d6a384ab0a610083aa0c5ed681858aa29a90d2faef7ee54da083f2"
+  },
+  "volume_id": "shiji-juan-093"
+}

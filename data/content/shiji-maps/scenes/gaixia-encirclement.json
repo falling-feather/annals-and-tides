@@ -1,0 +1,525 @@
+{
+  "schema_version": "shihai.shiji-map-scene.v1",
+  "scene_id": "shiji-map-gaixia-encirclement",
+  "title": "垓下之围",
+  "summary": "以《项羽本纪》原句呈现汉五年追击、诸军会垓下、数重包围与四面楚歌；地图只显示现代保护遗址语境点。",
+  "volume_refs": [
+    "shiji-juan-007"
+  ],
+  "publication": {
+    "ai_status": "AI初筛完成",
+    "human_status": "待检查",
+    "updated_at": "2026-08-25T00:00:00+08:00"
+  },
+  "render_ready": true,
+  "render_mode": "protected_site_context_only",
+  "readiness_reason": "Wikidata 固定修订提供 WGS 84 的现代垓下遗址点，固镇县政府页面提供遗址区位与保护语境；场景把遗址点与会战中心、战场范围、包围圈严格分开。",
+  "valid_time": {
+    "original_label": "漢五年",
+    "proleptic_year_start": null,
+    "proleptic_year_end": null,
+    "precision": "纪年原文；本批未强行换算公历年",
+    "confidence": "high",
+    "source_ids": [
+      "shiji-reader-packages-xiangyu-0006-0012"
+    ]
+  },
+  "source_ids": [
+    "shiji-reader-packages-xiangyu-0006-0012",
+    "tgaz-query-audit-2026-08-25",
+    "wikibase-coordinate-model",
+    "wikidata-Q109412796-gaixia-site",
+    "guzhen-gaixia-site"
+  ],
+  "text_anchors": [
+    {
+      "anchor_id": "gaixia-han-five-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0011.json",
+      "package_git_blob_oid": "71e7209dc007f2b7cc65c48564748b45d22b03b4",
+      "package_sha256": "b2592315676a4fad07bff40e53da445aa760cfaedd2f4ffc97799c0478b37eba",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "漢五年漢王乃追項王",
+      "excerpt_sha256": "6e5896a4b1ff94c589526402ba091b3c897c65d3d88f4b4341ce58cfd60ffe48",
+      "range": [
+        93,
+        102
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "gaixia-coalition-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0011.json",
+      "package_git_blob_oid": "71e7209dc007f2b7cc65c48564748b45d22b03b4",
+      "package_sha256": "b2592315676a4fad07bff40e53da445aa760cfaedd2f4ffc97799c0478b37eba",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "彭越皆會垓下詣項王",
+      "excerpt_sha256": "ecb89acfe05872d44ea348a2d0af68950e65072d2dd7f3fa21c8ffbbe9aabab8",
+      "range": [
+        321,
+        330
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "gaixia-coalition-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0011.json",
+      "package_git_blob_oid": "71e7209dc007f2b7cc65c48564748b45d22b03b4",
+      "package_sha256": "b2592315676a4fad07bff40e53da445aa760cfaedd2f4ffc97799c0478b37eba",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "彭越皆會垓下詣項王",
+      "excerpt_sha256": "ecb89acfe05872d44ea348a2d0af68950e65072d2dd7f3fa21c8ffbbe9aabab8",
+      "range": [
+        331,
+        340
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "gaixia-encircled-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0011.json",
+      "package_git_blob_oid": "71e7209dc007f2b7cc65c48564748b45d22b03b4",
+      "package_sha256": "b2592315676a4fad07bff40e53da445aa760cfaedd2f4ffc97799c0478b37eba",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "漢軍及諸侯兵圍之數重",
+      "excerpt_sha256": "7e1bba372c111946c33751f28b5ac89c3ff38634211b77bb3ec89749926bd68d",
+      "range": [
+        340,
+        350
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "gaixia-encircled-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0011.json",
+      "package_git_blob_oid": "71e7209dc007f2b7cc65c48564748b45d22b03b4",
+      "package_sha256": "b2592315676a4fad07bff40e53da445aa760cfaedd2f4ffc97799c0478b37eba",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "漢軍及諸侯兵圍之數重",
+      "excerpt_sha256": "7e1bba372c111946c33751f28b5ac89c3ff38634211b77bb3ec89749926bd68d",
+      "range": [
+        350,
+        360
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "gaixia-chu-songs-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0011.json",
+      "package_git_blob_oid": "71e7209dc007f2b7cc65c48564748b45d22b03b4",
+      "package_sha256": "b2592315676a4fad07bff40e53da445aa760cfaedd2f4ffc97799c0478b37eba",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "夜聞漢軍四面皆楚歌",
+      "excerpt_sha256": "1b422befc62ae70ec046aad1f1179dd6403494cf93e316a7d23043b1a157bf9c",
+      "range": [
+        350,
+        359
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "gaixia-chu-songs-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0011.json",
+      "package_git_blob_oid": "71e7209dc007f2b7cc65c48564748b45d22b03b4",
+      "package_sha256": "b2592315676a4fad07bff40e53da445aa760cfaedd2f4ffc97799c0478b37eba",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "夜聞漢軍四面皆楚歌",
+      "excerpt_sha256": "1b422befc62ae70ec046aad1f1179dd6403494cf93e316a7d23043b1a157bf9c",
+      "range": [
+        360,
+        369
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "gaixia-night-baina",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0011.json",
+      "package_git_blob_oid": "71e7209dc007f2b7cc65c48564748b45d22b03b4",
+      "package_sha256": "b2592315676a4fad07bff40e53da445aa760cfaedd2f4ffc97799c0478b37eba",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "baina-ia-mirror",
+      "excerpt": "項王乃夜起飲帳中",
+      "excerpt_sha256": "02363ce1c04680ba6b2553630790d2eb30d9b9954a769339580c366e8e527a06",
+      "range": [
+        378,
+        386
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    },
+    {
+      "anchor_id": "gaixia-night-siku",
+      "package_path": "data/content/reader-packages/shiji-xiangyu-0011.json",
+      "package_git_blob_oid": "71e7209dc007f2b7cc65c48564748b45d22b03b4",
+      "package_sha256": "b2592315676a4fad07bff40e53da445aa760cfaedd2f4ffc97799c0478b37eba",
+      "package_hash_basis": "git_blob_bytes",
+      "version_id": "siku-quanshu-ia-zju",
+      "excerpt": "項王則夜起飲帳中",
+      "excerpt_sha256": "9b17722c1f959201cdd4bdd18e7f34f41b2f8187cc0144ff8dc315516b284ee0",
+      "range": [
+        389,
+        397
+      ],
+      "offset_unit": "UTF-16 code units, [start,end)",
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ]
+    }
+  ],
+  "place_points": [
+    {
+      "point_id": "gaixia-protected-site-context",
+      "label": "垓下遗址（现代保护遗址语境）",
+      "historical_name": "垓下",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.551,
+          33.32644
+        ]
+      },
+      "crs": "EPSG:4326",
+      "geometry_role": "modern_protected_site_context",
+      "applicable_time": {
+        "original_label": "现代垓下保护遗址语境；政府页面另述汉代文化层",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "现代遗址点，不等同战场范围",
+        "confidence": "medium",
+        "source_ids": [
+          "wikidata-Q109412796-gaixia-site",
+          "guzhen-gaixia-site"
+        ]
+      },
+      "identity_source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012",
+        "wikidata-Q109412796-gaixia-site",
+        "guzhen-gaixia-site"
+      ],
+      "coordinate_source_ids": [
+        "wikidata-Q109412796-gaixia-site",
+        "wikibase-coordinate-model"
+      ],
+      "confidence": {
+        "identity": "medium",
+        "coordinate": "medium",
+        "historical_equivalence": "low"
+      },
+      "renderable": true,
+      "not_claims": [
+        "非会战中心精确点",
+        "非汉楚军营地、包围圈或兵力范围",
+        "遗址所含更早文化层与汉代文化层不能自动证明战场边界"
+      ]
+    }
+  ],
+  "historical_boundaries": [],
+  "routes": [],
+  "force_ranges": [],
+  "timeline": [
+    {
+      "event_id": "gaixia-han-pursues",
+      "order": 1,
+      "label": "汉五年，汉王追项王",
+      "time": {
+        "original_label": "漢五年",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "纪年原文",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "gaixia-han-five-baina"
+      ],
+      "place_point_ids": [],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "none"
+    },
+    {
+      "event_id": "gaixia-forces-converge",
+      "order": 2,
+      "label": "彭越等会垓下诣项王",
+      "time": {
+        "original_label": "漢五年正文次序",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "正文次序",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "gaixia-coalition-baina",
+        "gaixia-coalition-siku"
+      ],
+      "place_point_ids": [
+        "gaixia-protected-site-context"
+      ],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "focus_context_marker"
+    },
+    {
+      "event_id": "gaixia-encircled",
+      "order": 3,
+      "label": "汉军及诸侯兵围项王数重",
+      "time": {
+        "original_label": "垓下叙事内",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "正文次序",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "gaixia-encircled-baina",
+        "gaixia-encircled-siku"
+      ],
+      "place_point_ids": [],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "nonspatial_status"
+    },
+    {
+      "event_id": "gaixia-chu-songs",
+      "order": 4,
+      "label": "夜闻汉军四面皆楚歌",
+      "time": {
+        "original_label": "夜",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "昼夜相对时间",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "gaixia-chu-songs-baina",
+        "gaixia-chu-songs-siku"
+      ],
+      "place_point_ids": [],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "nonspatial_status"
+    },
+    {
+      "event_id": "gaixia-xiangyu-drinks",
+      "order": 5,
+      "label": "项王夜起饮帐中",
+      "time": {
+        "original_label": "夜",
+        "proleptic_year_start": null,
+        "proleptic_year_end": null,
+        "precision": "正文次序",
+        "confidence": "high",
+        "source_ids": [
+          "shiji-reader-packages-xiangyu-0006-0012"
+        ]
+      },
+      "anchor_ids": [
+        "gaixia-night-baina",
+        "gaixia-night-siku"
+      ],
+      "place_point_ids": [],
+      "source_ids": [
+        "shiji-reader-packages-xiangyu-0006-0012"
+      ],
+      "confidence": "high",
+      "spatial_effect": "nonspatial_status"
+    }
+  ],
+  "animation_keyframes": [
+    {
+      "keyframe_id": "gaixia-kf-001",
+      "at_ms": 0,
+      "duration_ms": 1800,
+      "effect": "focus_context_marker",
+      "target_id": "gaixia-protected-site-context",
+      "source_event_ids": [
+        "gaixia-forces-converge"
+      ],
+      "spatial_semantics": "只聚焦现代保护遗址语境点，不声明会战中心。"
+    },
+    {
+      "keyframe_id": "gaixia-kf-002",
+      "at_ms": 2000,
+      "duration_ms": 2200,
+      "effect": "show_nonspatial_status",
+      "target_id": "gaixia-encircled-status-card",
+      "source_event_ids": [
+        "gaixia-encircled"
+      ],
+      "spatial_semantics": "‘数重围之’只显示 UI 状态徽标；禁止画圆、半径、多边形或军力热区。"
+    },
+    {
+      "keyframe_id": "gaixia-kf-003",
+      "at_ms": 4400,
+      "duration_ms": 2200,
+      "effect": "show_nonspatial_status",
+      "target_id": "gaixia-chu-songs-status-card",
+      "source_event_ids": [
+        "gaixia-chu-songs"
+      ],
+      "spatial_semantics": "四面楚歌是叙事状态，不转译为声源方位。"
+    },
+    {
+      "keyframe_id": "gaixia-kf-004",
+      "at_ms": 6800,
+      "duration_ms": 2200,
+      "effect": "show_event_card",
+      "target_id": "gaixia-xiangyu-drinks",
+      "source_event_ids": [
+        "gaixia-xiangyu-drinks"
+      ],
+      "spatial_semantics": "只显示原句事件卡，不构造营帐平面。"
+    }
+  ],
+  "unresolved": [
+    {
+      "gap_id": "gaixia-site-battle-equivalence",
+      "question": "现代保护遗址点与汉五年会战空间的对应关系可精确到何种尺度？",
+      "impact": "当前只可显示保护遗址语境点，不能称为会战中心。",
+      "required_evidence": "需考古报告或历史地理专题研究明确证据、尺度、年代、许可与误差。",
+      "status": "open"
+    },
+    {
+      "gap_id": "gaixia-battle-extent",
+      "question": "垓下会战、军壁和数重包围的范围如何界定？",
+      "impact": "historical_boundaries 与 force_ranges 保持为空。",
+      "required_evidence": "需可复核的专题几何及逐层来源，不得由‘数重’绘制同心圆。",
+      "status": "open"
+    },
+    {
+      "gap_id": "gaixia-pursuit-route",
+      "question": "追击至垓下及其后东城、乌江路线能否逐节点复原？",
+      "impact": "本场景 routes 保持为空，关键帧不移动军队图标。",
+      "required_evidence": "需逐段原句、地名认定、年代、CRS、许可和路径不确定性。",
+      "status": "open"
+    }
+  ],
+  "chapter_refs": [
+    "shiji-juan-007-c007"
+  ],
+  "chapter_linkage": {
+    "source_commit": "4763446e97b1250dd0211a1fd7e9b165bee524ca",
+    "source_path": "data/content/shiji-editorial/volumes/T01/shiji-juan-007.json",
+    "source_git_blob_oid": "8aaf31a946795a34103d9024ac8a5071df09b695",
+    "source_content_sha256": "ff8436c4bc906256c1d7e7e691b3aa462b929cfef2567d27dd04950d8cf44d5a",
+    "text_field": "normalized_traditional",
+    "match_basis": "unicode_nfkc_drop_whitespace_and_punctuation_v1",
+    "selection_rule": "chapter_refs 仅取 text_anchors 摘录经标准化后在卷七全部章节中唯一命中的章节并集；未唯一命中的锚点不参与章级指派。",
+    "matched_anchor_ids": [
+      "gaixia-han-five-baina",
+      "gaixia-encircled-baina",
+      "gaixia-encircled-siku"
+    ],
+    "unmatched_anchor_ids": [
+      "gaixia-coalition-baina",
+      "gaixia-coalition-siku",
+      "gaixia-chu-songs-baina",
+      "gaixia-chu-songs-siku",
+      "gaixia-night-baina",
+      "gaixia-night-siku"
+    ],
+    "matches": [
+      {
+        "chapter_id": "shiji-juan-007-c007",
+        "chapter_sort_order": 7,
+        "chapter_normalized_sha256": "9ca397e8a89c69a43d5fd282f4475818c2a0f11dc42c3af8bd9a9e9da49c09af",
+        "chapter_normalized_length": 2074,
+        "anchor_matches": [
+          {
+            "anchor_id": "gaixia-han-five-baina",
+            "excerpt_sha256": "6e5896a4b1ff94c589526402ba091b3c897c65d3d88f4b4341ce58cfd60ffe48",
+            "normalized_excerpt_sha256": "6e5896a4b1ff94c589526402ba091b3c897c65d3d88f4b4341ce58cfd60ffe48",
+            "normalized_range": [
+              96,
+              105
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c007-p0061-s011"
+            ],
+            "occurrences_in_volume": 1
+          },
+          {
+            "anchor_id": "gaixia-encircled-baina",
+            "excerpt_sha256": "7e1bba372c111946c33751f28b5ac89c3ff38634211b77bb3ec89749926bd68d",
+            "normalized_excerpt_sha256": "7e1bba372c111946c33751f28b5ac89c3ff38634211b77bb3ec89749926bd68d",
+            "normalized_range": [
+              524,
+              534
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c007-p0064-s001"
+            ],
+            "occurrences_in_volume": 1
+          },
+          {
+            "anchor_id": "gaixia-encircled-siku",
+            "excerpt_sha256": "7e1bba372c111946c33751f28b5ac89c3ff38634211b77bb3ec89749926bd68d",
+            "normalized_excerpt_sha256": "7e1bba372c111946c33751f28b5ac89c3ff38634211b77bb3ec89749926bd68d",
+            "normalized_range": [
+              524,
+              534
+            ],
+            "offset_unit": "Unicode code points, [start,end)",
+            "sentence_ids": [
+              "shiji-juan-007-c007-p0064-s001"
+            ],
+            "occurrences_in_volume": 1
+          }
+        ]
+      }
+    ],
+    "source_ids": [
+      "shiji-frozen-editorial-T01-T06"
+    ]
+  }
+}

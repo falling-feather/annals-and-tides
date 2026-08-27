@@ -1,0 +1,488 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-127:chapter:005",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-127:chapter:005:section:001",
+          "preview_simplified": "日者之名，有自来矣。吉凶占候，著于墨子。齐楚异法…",
+          "preview_traditional": "日者之名，有自來矣。吉凶占候，著於墨子。齊楚異法…",
+          "sentence_ids": [
+            "shiji-juan-127:sentence:0022"
+          ],
+          "source_span_ids": [
+            "shiji-juan-127:span:baina-ia-mirror:p0016",
+            "shiji-juan-127:span:baina-ia-mirror:p0017"
+          ],
+          "title_simplified": "述赞",
+          "title_traditional": "述贊"
+        }
+      ],
+      "preview_simplified": "日者之名，有自来矣。吉凶占候，著于墨子。齐楚异法…",
+      "preview_traditional": "日者之名，有自來矣。吉凶占候，著於墨子。齊楚異法…",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-127.json",
+        "sha256": "7f5593d35a58264296f341f3359a82193a3b13dfec73fba27bf548e44e718d34"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-place-1ef7309a44f2d8e5c6c6",
+        "keyword-place-71c02a1d00e6578a2cec"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-4ddf2288918253c24e239eb3",
+        "mention-8b1982edfecd11bae2f6a31f"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "日者之名，有自来矣。吉凶占候，著于墨子。齐楚异法…",
+        "preview_traditional": "日者之名，有自來矣。吉凶占候，著於墨子。齊楚異法…",
+        "section_id": "shiji-juan-127:chapter:005:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-127:sentence:0022"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0016",
+          "shiji-juan-127:span:baina-ia-mirror:p0017"
+        ],
+        "title_simplified": "述赞",
+        "title_traditional": "述贊"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 21,
+            "entity_id": "shiji-juan-127:entity:0010",
+            "mention_id": "shiji-juan-127:sentence:0022:mention:001",
+            "start": 20,
+            "status": "candidate",
+            "surface": "齊"
+          },
+          {
+            "end": 22,
+            "entity_id": "shiji-juan-127:entity:0003",
+            "mention_id": "shiji-juan-127:sentence:0022:mention:002",
+            "start": 21,
+            "status": "candidate",
+            "surface": "楚"
+          }
+        ],
+        "raw_ocr": "者也\n索隠述賛曰\n有自來矣吉凶占候\n日者之名\n書云罕紀\n齊楚里法\n著於里子\n取免暴秦\n季主獨美\n後人斯繼",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 161,
+          "start": 109
+        },
+        "section_ids": [
+          "shiji-juan-127:chapter:005:section:001"
+        ],
+        "sentence_id": "shiji-juan-127:sentence:0022",
+        "simplified": "日者之名，有自来矣。吉凶占候，著于墨子。齐楚异法，书亡罕纪。后人斯继，季主独美。取免暴，",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0016",
+          "shiji-juan-127:span:baina-ia-mirror:p0017"
+        ],
+        "traditional": "日者之名，有自來矣。吉凶占候，著於墨子。齊楚異法，書亡罕紀。後人斯繼，季主獨美。取免暴，",
+        "translation": "日者之名由来已久。用占候判断吉凶，见于《墨子》。齐、楚占法不同，相关书籍散佚，很少有记载。后人承继此业，只有司马季主最为出色。借此避免暴……"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0016/page.webp",
+        "image_sha256": "5bd5121da5d7f3b10795714a1c76169096119b3db949bd62bd9b88b108dbef09",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0016",
+        "raw_text_sha256": "189e01437bc5a0dc839b65f016d28cd3012b447f00a588df3cd2242054e4f170",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0016/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:baina-ia-mirror:p0016",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0017/page.webp",
+        "image_sha256": "065ec41366ab47f2609603a1293a78851029ac215652d3fca28af5fff0b7bafe",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0017",
+        "raw_text_sha256": "d992e7adfbd9ef27baa0d24466d690896bd225c6f58370bf7f4597932db88ef4",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0017/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:baina-ia-mirror:p0017",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0148/page.webp",
+        "image_sha256": "bc82db3d206da5fa4ea2540127d0d9db53180d01d679a73dd12c57623fc4dc2c",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0148",
+        "raw_text_sha256": "b71c6f5b89036723ea4e155398b0d0aff54baf3f76201c576b96d810c1576683",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0148/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0148",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0149/page.webp",
+        "image_sha256": "5a442b7ef319399d3c8c837e279a184ab4322d7b7f631f09973216cca2e2f53f",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0149",
+        "raw_text_sha256": "cd097900d05abd819d89f5ab6e4366555b28719c59bb90bc6cb893b93f299d61",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0149/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0149",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0150/page.webp",
+        "image_sha256": "cd99f4bce1b24b2ca6b036a99df6d21f1079dac9eb1e8a35a1ba4f8be27a6173",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0150",
+        "raw_text_sha256": "07cd83643d840fb6b919b005a7d5b56dbb03ce0ce874e9c83fd8df7805372108",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0150/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0150",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0151/page.webp",
+        "image_sha256": "834a43f9652abb059cec70d953b42faec1b547120aef6b960bb040c32214666a",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0151",
+        "raw_text_sha256": "b7f6e3bdde2763d5c7ce9080f6b5d2fbed65c2efc73b4de43b824e955e25a66c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0151/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0151",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《日者列傳》索隱述贊：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-127:chapter:005",
+  "chapter_sha256": "cdb4d6082c0d3740b8e3f8e4b3f77aa19590cc96004acfb0e60a587f46a097ac",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-127:entity:0003",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0002:mention:001",
+        "shiji-juan-127:sentence:0020:mention:003",
+        "shiji-juan-127:sentence:0022:mention:002"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0003",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0004",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0014",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0015",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0016"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0003",
+        "shiji-juan-127:span:baina-ia-mirror:p0014",
+        "shiji-juan-127:span:baina-ia-mirror:p0015",
+        "shiji-juan-127:span:baina-ia-mirror:p0016",
+        "shiji-juan-127:span:baina-ia-mirror:p0017"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-127:entity:0010",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0020:mention:008",
+        "shiji-juan-127:sentence:0022:mention:001"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0020",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0014",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0015",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0016"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0014",
+        "shiji-juan-127:span:baina-ia-mirror:p0015",
+        "shiji-juan-127:span:baina-ia-mirror:p0016",
+        "shiji-juan-127:span:baina-ia-mirror:p0017"
+      ],
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "4b73e9c24b8240e6e76e72a6a90dec766aef5e39391d03a7862c9b74a1933ba9",
+    "volume_runtime_sha256": "d343bae911891d1c89b2925ab062a58f6f509c8bb5af569128fea9cc5ff46173"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-127:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+          "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "司马季主者，楚人也。卜于长安东市。",
+          "preview_traditional": "司馬季主者，楚人也。卜於長安東市。",
+          "title_simplified": "司马季主",
+          "title_traditional": "司馬季主"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：古者卜人所以不载者，多不见于篇。及至司…",
+          "preview_traditional": "太史公曰：古者卜人所以不載者，多不見于篇。及至司…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "褚先生曰：臣为郎时，游观长安中，见卜筮之贤大夫，…",
+            "preview_traditional": "褚先生曰：臣爲郎時，游觀長安中，見卜筮之賢大夫，…",
+            "sentence_ids": [
+              "shiji-juan-127:sentence:0020-split-01"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "见性好解妇来卜，对之颜色严振，未尝见齿而笑也。",
+          "preview_traditional": "見性好解婦來卜，對之顏色嚴振，未嘗見齒而笑也。",
+          "title_simplified": "褚先生曰",
+          "title_traditional": "褚先生曰"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "日者之名，有自来矣。吉凶占候，著于墨子。齐楚异法…",
+          "preview_traditional": "日者之名，有自來矣。吉凶占候，著於墨子。齊楚異法…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+      "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+      "volume_title_simplified": "日者列传",
+      "volume_title_traditional": "日者列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 127,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "日者列传",
+    "title_traditional": "日者列傳",
+    "volume_id": "shiji-juan-127",
+    "work_type": "biography"
+  }
+}

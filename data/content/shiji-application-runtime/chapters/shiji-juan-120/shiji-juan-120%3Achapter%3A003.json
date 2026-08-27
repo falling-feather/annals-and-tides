@@ -1,0 +1,499 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-120:chapter:003",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-120:sentence:0020"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [],
+          "raw_ocr": "索隱述賛曰河南橋制自古稱賢淮南卧理\n天子伏焉積新典歎伉直愈堅鄭莊推士天\n鄭當時\n---\n下翕然交道利建公馆梅",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-120:chapter:003:section:commentary-migrated-001"
+          ],
+          "sentence_id": "shiji-juan-120:sentence:0020",
+          "simplified": "夫！索隐述赞】河南矫制，自古称贤。淮南卧理，天子伏焉。积薪兴叹，伉直愈坚。郑庄推士，天下翕然。交道势，",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-120:span:baina-ia-mirror:p0165",
+            "shiji-juan-120:span:baina-ia-mirror:p0166"
+          ],
+          "traditional": "夫！索隱述贊】河南矯制，自古稱賢。淮南臥理，天子伏焉。積薪興歎，伉直愈堅。鄭莊推士，天下翕然。交道勢，",
+          "translation": "唉！篇末索隐述赞：河南王矫制行事，自古被称贤明。淮南王卧治其国，天子也为之屈服。积薪而发兴叹，刚直之性更加坚定。郑庄推举士人，天下一致称许。交游之道随势而变，……"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "夫！索隐述赞】河南矫制，自古称贤。淮南卧理，天子…",
+        "preview_traditional": "夫！索隱述贊】河南矯制，自古稱賢。淮南臥理，天子…",
+        "sentence_ids": [
+          "shiji-juan-120:sentence:0020"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-120:chapter:003:section:001",
+          "preview_simplified": "太史公曰：夫以汲、郑之贤，有势则宾客十倍，无势则…",
+          "preview_traditional": "太史公曰：夫以汲、鄭之賢，有勢則賓客十倍，無勢則…",
+          "sentence_ids": [
+            "shiji-juan-120:sentence:0019"
+          ],
+          "source_span_ids": [
+            "shiji-juan-120:span:baina-ia-mirror:p0165"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-120:chapter:003:section:commentary-migrated-001",
+          "preview_simplified": "夫！索隐述赞】河南矫制，自古称贤。淮南卧理，天子…",
+          "preview_traditional": "夫！索隱述贊】河南矯制，自古稱賢。淮南臥理，天子…",
+          "sentence_ids": [
+            "shiji-juan-120:sentence:0020"
+          ],
+          "source_span_ids": [
+            "shiji-juan-120:span:baina-ia-mirror:p0165",
+            "shiji-juan-120:span:baina-ia-mirror:p0166"
+          ],
+          "title_simplified": "注文（迁移）",
+          "title_traditional": "注文（遷移）"
+        }
+      ],
+      "preview_simplified": "太史公曰：夫以汲、郑之贤，有势则宾客十倍，无势则…",
+      "preview_traditional": "太史公曰：夫以汲、鄭之賢，有勢則賓客十倍，無勢則…",
+      "title_simplified": "赞",
+      "title_traditional": "贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-120.json",
+        "sha256": "3184a610ee836ce7adf4ad28a5ef5e79834a7f40e49c6e8bed4862ca4548d600"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-43e56b81738843e7db35"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-ee2949d0bcb08910e9fa70df"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：夫以汲、郑之贤，有势则宾客十倍，无势则…",
+        "preview_traditional": "太史公曰：夫以汲、鄭之賢，有勢則賓客十倍，無勢則…",
+        "section_id": "shiji-juan-120:chapter:003:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-120:sentence:0019"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0165"
+        ],
+        "title_simplified": "评论",
+        "title_traditional": "評論"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-120:sentence:0020"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-120:chapter:003:section:commentary-migrated-001",
+        "section_type": "注文",
+        "sentence_ids": [
+          "shiji-juan-120:sentence:0020"
+        ],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0165",
+          "shiji-juan-120:span:baina-ia-mirror:p0166"
+        ],
+        "title_simplified": "注文（迁移）",
+        "title_traditional": "注文（遷移）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-120:entity:0020",
+            "mention_id": "shiji-juan-120:sentence:0019:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "太史公曰夫以汲鄭之賢有勢則實客十倍無\n勢則否況衆人乎下邦翟公有言\n名始翟公爲廷尉賔客闐門及廢門外可\n京兆\n設崔羅翟公復為廷尉賞客欲往翟公分乃大署\n其門曰一死一生乃知交情一貧一富乃知交\n態一貴一賤交情乃見汲鄭亦云悲夫\n索隱述",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 134,
+          "start": 23
+        },
+        "section_ids": [
+          "shiji-juan-120:chapter:003:section:001"
+        ],
+        "sentence_id": "shiji-juan-120:sentence:0019",
+        "simplified": "太史公曰：夫以汲、郑之贤，有势则宾客十倍，无势则否，况众人乎！下邽翟公有言，始翟公为廷尉，宾客阗门；及废，门外可设雀罗。翟公复为廷尉，宾客欲往，翟公乃人署其门曰：「一死一生，乃知交情。一贫一富，乃知交态。一贵一贱，交情乃见。汲、郑亦云，悲！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0165"
+        ],
+        "traditional": "太史公曰：夫以汲、鄭之賢，有勢則賓客十倍，無勢則否，況眾人乎！下邽翟公有言，始翟公為廷尉，賓客闐門；及廢，門外可設雀羅。翟公復為廷尉，賓客欲往，翟公乃人署其門曰：「一死一生，乃知交情。一貧一富，乃知交態。一貴一賤，交情乃見。汲、鄭亦云，悲！",
+        "translation": "太史公说：凭着汲黯、郑当时为人那样贤德，有权势时宾客十倍，无权势时情形就全然相反，他们尚且如此，更何况一般人呢！下邽（ｇｕī，龟）县翟公曾说过，起初他做廷尉，家中宾客盈门；待到一丢官，门外便冷清得可以张罗捕雀。他复官后，宾客们又想往见，翟公就在大门上写道：“一死一生，乃知交情。一贫一富，乃知交态。一贵一贱，交情乃见。”汲黯、郑庄也有此不幸，可悲啊！"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [],
+        "raw_ocr": "索隱述賛曰河南橋制自古稱賢淮南卧理\n天子伏焉積新典歎伉直愈堅鄭莊推士天\n鄭當時\n---\n下翕然交道利建公馆梅",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-120:chapter:003:section:commentary-migrated-001"
+        ],
+        "sentence_id": "shiji-juan-120:sentence:0020",
+        "simplified": "夫！索隐述赞】河南矫制，自古称贤。淮南卧理，天子伏焉。积薪兴叹，伉直愈坚。郑庄推士，天下翕然。交道势，",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-120:span:baina-ia-mirror:p0165",
+          "shiji-juan-120:span:baina-ia-mirror:p0166"
+        ],
+        "traditional": "夫！索隱述贊】河南矯制，自古稱賢。淮南臥理，天子伏焉。積薪興歎，伉直愈堅。鄭莊推士，天下翕然。交道勢，",
+        "translation": "唉！篇末索隐述赞：河南王矫制行事，自古被称贤明。淮南王卧治其国，天子也为之屈服。积薪而发兴叹，刚直之性更加坚定。郑庄推举士人，天下一致称许。交游之道随势而变，……"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0165/page.webp",
+        "image_sha256": "797cb9f652550c50ba01381c8442fc916ef45052aa2bffc56137c8c37194f4a8",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0165",
+        "raw_text_sha256": "7ad10004893fe2c2a6368683480c1227950162a6bc6fd0713f51b4c34b168b04",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0165/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0165",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0166/page.webp",
+        "image_sha256": "3d22a995431628e8eb19fcac8ab58d1ea1c82f3ad2084e94aa98870bd6ad65d0",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0166",
+        "raw_text_sha256": "ec63979b89b5c7b3c0f1fe8e55114e32164950c2203600e6d30e006b5eb63abb",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0166/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:baina-ia-mirror:p0166",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0085/page.webp",
+        "image_sha256": "cb7cf88aaf5172c469c82fd3c992e9dce39e9f6607dc51a0879edebb9b979c02",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0085",
+        "raw_text_sha256": "4f0822ceacc6246ffc82394d898a138260d2a085be1e60cfab2de08ac6cfc9d9",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0085/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0085",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0086/page.webp",
+        "image_sha256": "35e26773f5355bc65658f67dadd797f4e8975fc9ebc6822223825ff338a8d252",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0086",
+        "raw_text_sha256": "b45bd6a3c72c7fc6fdc18117e84455307ada472abdead97aaf7b9d4fb2c4d6fc",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0086/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0086",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0087/page.webp",
+        "image_sha256": "0253aa33cf1f0802d9d9e1996c063be98580a592e7d0f7ecdd50ccc9eba1de57",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0087",
+        "raw_text_sha256": "6557e1bd91729216dea3b0aa259627e3af0dfb1a238d5f9cf860278c1c674476",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0087/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0087",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0088/page.webp",
+        "image_sha256": "4d1338381af0bd0b707cd0f6d820448daf09933a99346065b28d4b50d420adb9",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0088",
+        "raw_text_sha256": "5a1a0654d01bc44c21eb110134a381df43c4412dd9deacd367d8e711896eabff",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0088/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0088",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0089/page.webp",
+        "image_sha256": "9ce36fa841815905bc87abbfc0968b5eca5573a758d331344cf79da73aa6f90b",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0089",
+        "raw_text_sha256": "fd7176b0c31f03ff8741084cc0cc3cae0be8975e046456d7b6f00f30bbc3ad24",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0089/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0089",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0090/page.webp",
+        "image_sha256": "e4ff4fffb6ddd7610d577defe755f9378727026a783d01961ea6b35279b0691a",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0090",
+        "raw_text_sha256": "dc4fc7e710c6e88869d60c419d22ce65cedf4d00317b6bca7a47fd9489a85fbe",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0090/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0090",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0091/page.webp",
+        "image_sha256": "4008cca08dad8c597fd5255c434534372d2acc86477f16c836cff007ae3d4f2d",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0091",
+        "raw_text_sha256": "b9f3777804dea906c00e1d3ba6808746d41d60b9615e3b14369b83240c4b2592",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0091/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0091",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0092/page.webp",
+        "image_sha256": "5ebf1d79af7540d691dd7f9e61dc9634079f5d26186922e396b4a7ec0024cb53",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0092",
+        "raw_text_sha256": "c2f221361c8c60eb8d131a2e415fc9e809abc9754fceb8455db0075344ab71c8",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0092/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-120:span:siku-quanshu-ia-zju:p0092",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《汲鄭列傳》贊：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "赞",
+    "title_traditional": "贊"
+  },
+  "chapter_id": "shiji-juan-120:chapter:003",
+  "chapter_sha256": "ca6f310db18e3cac26188ebbd633a8c89b18c593becf4b0889211ee8a6b3b410",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-43e56b81738843e7db35",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0165",
+        "shiji-juan-120:span:baina-ia-mirror:p0165",
+        "volume-input-120-a5ce976ace37f2d5"
+      ],
+      "summary": "依据冻结《史记》卷120实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-120:entity:0020",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-120:sentence:0019:mention:001"
+      ],
+      "sentence_id": "shiji-juan-120:sentence:0019",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0165"
+      ],
+      "source_span_ids": [
+        "shiji-juan-120:span:baina-ia-mirror:p0165"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "21fc2b557145dae3f293113cf9a4a8d4e2514e0102cd90a0dcd2b1cb4621bbb2",
+    "volume_runtime_sha256": "b465aa357f89721a78f303d8ca5e50a9b23af8ea799b381b265d2fb3f2cdd920"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-120:chapter:001",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "于平生。淮南王谋反，惮黯，曰：「好直谏，守节死义…",
+            "preview_traditional": "於平生。淮南王謀反，憚黯，曰：「好直諫，守節死義…",
+            "sentence_ids": [
+              "shiji-juan-120:sentence:0009"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "汲黯字长孺，濮阳人也。",
+          "preview_traditional": "汲黯字長孺，濮陽人也。",
+          "title_simplified": "汲黯",
+          "title_traditional": "汲黯"
+        },
+        {
+          "chapter_id": "shiji-juan-120:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "郑当时者，字庄，陈人也。",
+          "preview_traditional": "鄭當時者，字莊，陳人也。",
+          "title_simplified": "郑当时",
+          "title_traditional": "鄭當時"
+        },
+        {
+          "chapter_id": "shiji-juan-120:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "夫！索隐述赞】河南矫制，自古称贤。淮南卧理，天子…",
+            "preview_traditional": "夫！索隱述贊】河南矯制，自古稱賢。淮南臥理，天子…",
+            "sentence_ids": [
+              "shiji-juan-120:sentence:0020"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：夫以汲、郑之贤，有势则宾客十倍，无势则…",
+          "preview_traditional": "太史公曰：夫以汲、鄭之賢，有勢則賓客十倍，無勢則…",
+          "title_simplified": "赞",
+          "title_traditional": "贊"
+        }
+      ],
+      "preview_simplified": "汲黯字长孺，濮阳人也。",
+      "preview_traditional": "汲黯字長孺，濮陽人也。",
+      "volume_title_simplified": "汲郑列传",
+      "volume_title_traditional": "汲鄭列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 120,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "汲郑列传",
+    "title_traditional": "汲鄭列傳",
+    "volume_id": "shiji-juan-120",
+    "work_type": "biography"
+  }
+}

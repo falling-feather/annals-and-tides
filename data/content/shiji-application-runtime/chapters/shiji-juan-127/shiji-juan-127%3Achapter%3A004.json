@@ -1,0 +1,1189 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-127:chapter:004",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-127:sentence:0020-split-01"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 14,
+              "entity_id": "shiji-juan-127:entity:0004",
+              "mention_id": "shiji-juan-127:sentence:0020-split-01-person-link-0010",
+              "start": 12,
+              "status": "candidate",
+              "surface": "長安"
+            },
+            {
+              "end": 23,
+              "entity_id": "shiji-juan-127:entity:0005",
+              "mention_id": "shiji-juan-127:sentence:0020-split-01-person-link-0018",
+              "start": 21,
+              "status": "candidate",
+              "surface": "大夫"
+            }
+          ],
+          "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-127:chapter:004:section:appendix-migrated-001"
+          ],
+          "sentence_id": "shiji-juan-127:sentence:0020-split-01",
+          "simplified": "褚先生曰：臣为郎时，游观长安中，见卜筮之贤大夫，观其起居行歩，坐起自动，誓正其衣冠而当鄕人也，有君子之风。",
+          "source_layer": "commentary",
+          "source_layers": [
+            "body"
+          ],
+          "source_span_ids": [
+            "shiji-juan-127:span:baina-ia-mirror:p0014",
+            "shiji-juan-127:span:baina-ia-mirror:p0015",
+            "shiji-juan-127:span:baina-ia-mirror:p0016"
+          ],
+          "traditional": "褚先生曰：臣爲郎時，游觀長安中，見卜筮之賢大夫，觀其起居行歩，坐起自動，誓正其衣冠而當鄕人也，有君子之風。",
+          "translation": "褚先生说：我做郎官时，曾在长安城中游览，见过从事卜筮职业的贤士大夫，观察他们的起居行走、行动都由自己，常常谨慎地整理好衣服帽子来接待乡野之民，有君子的风帆。"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "褚先生曰：臣为郎时，游观长安中，见卜筮之贤大夫，…",
+        "preview_traditional": "褚先生曰：臣爲郎時，游觀長安中，見卜筮之賢大夫，…",
+        "sentence_ids": [
+          "shiji-juan-127:sentence:0020-split-01"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-127:chapter:004:section:001",
+          "preview_simplified": "所，可谓贤人。臣为郎时，与太卜待诏为郎者同署，言…",
+          "preview_traditional": "所，可謂賢人。臣爲郎時，與太卜待詔爲郎者同署，言…",
+          "sentence_ids": [
+            "shiji-juan-127:sentence:0021"
+          ],
+          "source_span_ids": [
+            "shiji-juan-127:span:baina-ia-mirror:p0014",
+            "shiji-juan-127:span:baina-ia-mirror:p0015",
+            "shiji-juan-127:span:baina-ia-mirror:p0016"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-127:chapter:004:section:appendix-migrated-001",
+          "preview_simplified": "褚先生曰：臣为郎时，游观长安中，见卜筮之贤大夫，…",
+          "preview_traditional": "褚先生曰：臣爲郎時，游觀長安中，見卜筮之賢大夫，…",
+          "sentence_ids": [
+            "shiji-juan-127:sentence:0020-split-01"
+          ],
+          "source_span_ids": [
+            "shiji-juan-127:span:baina-ia-mirror:p0014",
+            "shiji-juan-127:span:baina-ia-mirror:p0015",
+            "shiji-juan-127:span:baina-ia-mirror:p0016"
+          ],
+          "title_simplified": "褚少孙补文（迁移）",
+          "title_traditional": "褚少孫補文（遷移）"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-127:chapter:004:section:body-overview",
+          "preview_simplified": "见性好解妇来卜，对之颜色严振，未尝见齿而笑也。",
+          "preview_traditional": "見性好解婦來卜，對之顏色嚴振，未嘗見齒而笑也。",
+          "sentence_ids": [
+            "shiji-juan-127:sentence:0020-split-02",
+            "shiji-juan-127:sentence:0020-split-03",
+            "shiji-juan-127:sentence:0020-split-04",
+            "shiji-juan-127:sentence:0020-split-05",
+            "shiji-juan-127:sentence:0020-split-06",
+            "shiji-juan-127:sentence:0020-split-07",
+            "shiji-juan-127:sentence:0020-split-08",
+            "shiji-juan-127:sentence:0020-split-09",
+            "shiji-juan-127:sentence:0020-split-10",
+            "shiji-juan-127:sentence:0020-split-11",
+            "shiji-juan-127:sentence:0020-split-12",
+            "shiji-juan-127:sentence:0020-split-13",
+            "shiji-juan-127:sentence:0020-split-14",
+            "shiji-juan-127:sentence:0020-split-15"
+          ],
+          "source_span_ids": [
+            "shiji-juan-127:span:baina-ia-mirror:p0014",
+            "shiji-juan-127:span:baina-ia-mirror:p0015",
+            "shiji-juan-127:span:baina-ia-mirror:p0016"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "见性好解妇来卜，对之颜色严振，未尝见齿而笑也。",
+      "preview_traditional": "見性好解婦來卜，對之顏色嚴振，未嘗見齒而笑也。",
+      "title_simplified": "褚先生曰",
+      "title_traditional": "褚先生曰"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-127.json",
+        "sha256": "7f5593d35a58264296f341f3359a82193a3b13dfec73fba27bf548e44e718d34"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-89ff7925011200de21bc",
+        "keyword-place-03404982ccb8b241e3e7",
+        "keyword-place-1ef7309a44f2d8e5c6c6",
+        "keyword-place-71c02a1d00e6578a2cec",
+        "shiji-office-dafu"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-1336a92250e05644e01ac174",
+        "mention-19592a18574b8026aa53c33f",
+        "mention-30bc00e50efaacbc93d6aa8a",
+        "mention-6ed47cf0a64763c0f3a6ca6b",
+        "mention-c7d7a5575691c334f1f997aa",
+        "mention-dd3a3488b6f9459761ca7b30",
+        "mention-dedf9c64c0dc08f4d777b7ae",
+        "mention-e2782c117777c6f94c04e740",
+        "mention-f21ed36bcfb14a22c19231ac"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "所，可谓贤人。臣为郎时，与太卜待诏为郎者同署，言…",
+        "preview_traditional": "所，可謂賢人。臣爲郎時，與太卜待詔爲郎者同署，言…",
+        "section_id": "shiji-juan-127:chapter:004:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-127:sentence:0021"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "title_simplified": "正文",
+        "title_traditional": "正文"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-127:sentence:0020-split-01"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "section_id": "shiji-juan-127:chapter:004:section:appendix-migrated-001",
+        "section_type": "附录",
+        "sentence_ids": [
+          "shiji-juan-127:sentence:0020-split-01"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "title_simplified": "褚少孙补文（迁移）",
+        "title_traditional": "褚少孫補文（遷移）"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "见性好解妇来卜，对之颜色严振，未尝见齿而笑也。",
+        "preview_traditional": "見性好解婦來卜，對之顏色嚴振，未嘗見齒而笑也。",
+        "section_id": "shiji-juan-127:chapter:004:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-127:sentence:0020-split-02",
+          "shiji-juan-127:sentence:0020-split-03",
+          "shiji-juan-127:sentence:0020-split-04",
+          "shiji-juan-127:sentence:0020-split-05",
+          "shiji-juan-127:sentence:0020-split-06",
+          "shiji-juan-127:sentence:0020-split-07",
+          "shiji-juan-127:sentence:0020-split-08",
+          "shiji-juan-127:sentence:0020-split-09",
+          "shiji-juan-127:sentence:0020-split-10",
+          "shiji-juan-127:sentence:0020-split-11",
+          "shiji-juan-127:sentence:0020-split-12",
+          "shiji-juan-127:sentence:0020-split-13",
+          "shiji-juan-127:sentence:0020-split-14",
+          "shiji-juan-127:sentence:0020-split-15"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 14,
+            "entity_id": "shiji-juan-127:entity:0004",
+            "mention_id": "shiji-juan-127:sentence:0020-split-01-person-link-0010",
+            "start": 12,
+            "status": "candidate",
+            "surface": "長安"
+          },
+          {
+            "end": 23,
+            "entity_id": "shiji-juan-127:entity:0005",
+            "mention_id": "shiji-juan-127:sentence:0020-split-01-person-link-0018",
+            "start": 21,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-127:chapter:004:section:appendix-migrated-001"
+        ],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-01",
+        "simplified": "褚先生曰：臣为郎时，游观长安中，见卜筮之贤大夫，观其起居行歩，坐起自动，誓正其衣冠而当鄕人也，有君子之风。",
+        "source_layer": "commentary",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "褚先生曰：臣爲郎時，游觀長安中，見卜筮之賢大夫，觀其起居行歩，坐起自動，誓正其衣冠而當鄕人也，有君子之風。",
+        "translation": "褚先生说：我做郎官时，曾在长安城中游览，见过从事卜筮职业的贤士大夫，观察他们的起居行走、行动都由自己，常常谨慎地整理好衣服帽子来接待乡野之民，有君子的风帆。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-02",
+        "simplified": "见性好解妇来卜，对之颜色严振，未尝见齿而笑也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "見性好解婦來卜，對之顏色嚴振，未嘗見齒而笑也。",
+        "translation": "遇到性情喜爱解疑、乐于卜筮的妇人来问卜，对待她们态度严肃，不曾露齿而笑。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-03",
+        "simplified": "从古以来，贤者避世，有居止舞泽者，有居民闲闭口不言，有隐居卜筮闲以全身者。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "從古以來，賢者避世，有居止舞澤者，有居民閒閉口不言，有隱居卜筮閒以全身者。",
+        "translation": "自古以来，贤者逃避世俗社会，有的栖息于荒芜的洼地，有的生活在民间而闭口不言，有的隐居在卜筮者中间以保全自己。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-127:entity:0003",
+            "mention_id": "shiji-juan-127:sentence:0020-split-04-person-link-0006",
+            "start": 7,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-127:entity:0005",
+            "mention_id": "shiji-juan-127:sentence:0020-split-04-person-link-0008",
+            "start": 9,
+            "status": "candidate",
+            "surface": "大夫"
+          },
+          {
+            "end": 16,
+            "entity_id": "shiji-juan-127:entity:0004",
+            "mention_id": "shiji-juan-127:sentence:0020-split-04-person-link-0012",
+            "start": 14,
+            "status": "candidate",
+            "surface": "長安"
+          }
+        ],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-04",
+        "simplified": "夫司马季主者，楚贤大夫，游学长安，通易经，术黄帝、老子，博闻远见。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "夫司馬季主者，楚賢大夫，游學長安，通易經，術黃帝、老子，博聞遠見。",
+        "translation": "司马季主是楚国的贤大夫，在长安游学，通晓《易经》，能够陈述黄帝、老子之道，知识广博，远见卓识。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-127:entity:0005",
+            "mention_id": "shiji-juan-127:sentence:0020-split-05-person-link-0004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-05",
+        "simplified": "观其对二大夫贵人之谈言，称引古明王圣人道，固非浅闻小数之能。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "觀其對二大夫貴人之談言，稱引古明王聖人道，固非淺聞小數之能。",
+        "translation": "看他对答二位大夫贵人的话语，引述古代明王圣人的道理，原本不是见识浅薄能力低下之辈。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-06",
+        "simplified": "及卜筮立名声千里者，各往往而在。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "及卜筮立名聲千里者，各往往而在。",
+        "translation": "至于以卜筮为业名扬千里之外的，往往到处都有。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-07",
+        "simplified": "传曰：「富为上，贵次之；既贵各各学一伎能立其身。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "傳曰：「富爲上，貴次之；既貴各各學一伎能立其身。",
+        "translation": "传记上说：“富为上，贵次之；已经显贵了，各自还须学会一技之长以立身于社会之中。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-127:entity:0005",
+            "mention_id": "shiji-juan-127:sentence:0020-split-08-person-link-0002",
+            "start": 3,
+            "status": "candidate",
+            "surface": "大夫"
+          }
+        ],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-08",
+        "simplified": "黄直，大夫也；陈君夫，妇人也：以相马立名天下。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "黃直，大夫也；陳君夫，婦人也：以相馬立名天下。",
+        "translation": "”黄直是位大夫，陈君夫是个妇女，以擅长相马而立名天下。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 1,
+            "entity_id": "shiji-juan-127:entity:0010",
+            "mention_id": "shiji-juan-127:sentence:0020-split-09-person-link-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-09",
+        "simplified": "齐张仲、曲成侯以善击刺学用剑，立名天下。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "齊張仲、曲成侯以善擊刺學用劍，立名天下。",
+        "translation": "齐国张仲和曲成侯以擅长用剑击刺而扬名天下。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-10",
+        "simplified": "留长孺以相彘立名。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "留長孺以相彘立名。",
+        "translation": "留长孺因善于相猪而出名。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-11",
+        "simplified": "荥阳褚氏以相牛立名。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "滎陽褚氏以相牛立名。",
+        "translation": "荥阳褚氏因善于相牛而成名。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-12",
+        "simplified": "能以伎能立名者甚多，皆有高世绝人之风，何可胜言。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "能以伎能立名者甚多，皆有高世絶人之風，何可勝言。",
+        "translation": "能够因技能立名的人很多，都有高于世俗和超过常人的风范，怎么能说得尽呢？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-13",
+        "simplified": "故曰：「非其地，树之不生；非其意，教之不成。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "故曰：「非其地，樹之不生；非其意，教之不成。",
+        "translation": "所以说：“不是适当之地，种什么也不生长；不合他的意向，教什么也难以成就。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-14",
+        "simplified": "夫家之教子孙，当视其所以好，好含茍生活之道，因而成之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "夫家之教子孫，當視其所以好，好含茍生活之道，因而成之。",
+        "translation": "”大凡家庭教育子女，应当看看他们喜好什么，爱好如果包容生活之道，就顺其爱好因势利导而造就他。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "褚先生曰臣為郎時游觀長安中見「筮之賢\n大夫觀其起居行歩坐起自動誓正其衣冠而\n當鄉人也有君子之風見性好解婦來上對之\n頻色嚴振未甞見齒而笑也從古以來賢者避\n世有居止舞澤者有居民間閉口不言有隱居\n十筮間以全身者夫司馬季主者楚賢大夫游\n學長安通易經術董帝老子博聞遠見觀其對\n司馬季主\n---\n大夫貴人之談言稱引古明王聖人道固非\n淺聞小數之能及筮立各聲千里者各往往\n而在傳曰富爲上貴次之貴各各學一伎能\n立其身董直丈夫也陳君夫婦人也以相馬立\n名天下齊張仲曲成侯以善擊刺學用劍立名\n天下留長孺以相立名榮陽褚氏以相牛立\n名能以伎能立名者甚多皆有高世絶人之風\n何可腾言故曰非其地樹之不生非其意教之\n不成夫家之教子孫當視其所以好好令苟生\n活之道因而成之故曰制宅命子足以觀士子\n1\n2\n---\n以支\n有處所可謂賢人臣為郎時與太待詔為郎",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-127:sentence:0020-split-15",
+        "simplified": "故曰：「制宅命子，足以观士；子有处，",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0014",
+          "shiji-juan-127:span:baina-ia-mirror:p0015",
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "故曰：「制宅命子，足以觀士；子有處，",
+        "translation": "所以说：“建造什么住宅，为子取用何名，足以看出士大夫的志趣所在；儿子有了安身之处，可以称得上是贤人了。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 30,
+            "entity_id": "shiji-juan-127:entity:0011",
+            "mention_id": "shiji-juan-127:sentence:0021:mention:001",
+            "start": 28,
+            "status": "candidate",
+            "surface": "武帝"
+          }
+        ],
+        "raw_ocr": "為郎時與太待詔為郎\n者同署言曰孝武帝時聚會占家問之其日可\n取婦乎五行家曰可堪重家曰不可建除家曰\n不士董辰家曰大凶歷家曰小凶天人家曰小\n吉太一家曰大吉辯訟不決以狀聞制曰避諸\n死忌以五行為主人取",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 106,
+          "start": 11
+        },
+        "section_ids": [
+          "shiji-juan-127:chapter:004:section:001"
+        ],
+        "sentence_id": "shiji-juan-127:sentence:0021",
+        "simplified": "所，可谓贤人。臣为郎时，与太卜待诏为郎者同署，言曰：「孝武帝时，聚会占家问之，某日可取妇乎？五行家曰可，堪舆家曰不可，建除家曰不吉，丛辰家曰大凶，历家曰小凶，天人家曰小吉，太一家曰大吉。辩讼不决，以状闻。制曰：『避诸死忌，以五行为主。人取",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-127:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "所，可謂賢人。臣爲郎時，與太卜待詔爲郎者同署，言曰：「孝武帝時，聚會占家問之，某日可取婦乎？五行家曰可，堪輿家曰不可，建除家曰不吉，叢辰家曰大凶，歷家曰小凶，天人家曰小吉，太一家曰大吉。辯訟不決，以狀聞。制曰：『避諸死忌，以五行爲主。人取",
+        "translation": "我做郎官的时候，与太卜待诏为郎官的同事在同一衙门办公，他们说：“孝武帝时，曾召集从事占卜的各类专家来询问，某日可以娶儿媳吗？五行家说可以，堪舆家说不可以，建除家说不吉利，丛辰家说是大凶，历家说是小凶，天人家说是小吉，太一家说是大吉。各家争议辩论，不能做出决定，只能将有关情况奏明皇上。皇上下令说：‘避开死凶忌讳，应以五行家的意见为依据。’”这就是人们采用五行家的意见的原因。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0014/page.webp",
+        "image_sha256": "1b833d3885455fc2160dcda1f729cd4cbff63cfb942c8558f50040a2543ff2ec",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0014",
+        "raw_text_sha256": "e0d71ea3b8299276a1bddc042517e5642bade0d5290360d08862955bf6bf7939",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0014/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:baina-ia-mirror:p0014",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0015/page.webp",
+        "image_sha256": "c336b981455bbbc0b75168ae8ad6938b4c8bea494493f7ff6752b0e3ff480480",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0015",
+        "raw_text_sha256": "39b6e031db4cace70030775817844836f335165ef2c024573cc5a02cd4db0488",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0015/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:baina-ia-mirror:p0015",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0016/page.webp",
+        "image_sha256": "5bd5121da5d7f3b10795714a1c76169096119b3db949bd62bd9b88b108dbef09",
+        "page_id": "shiji--baina-ia-mirror--e6d08e5e0744--p0016",
+        "raw_text_sha256": "189e01437bc5a0dc839b65f016d28cd3012b447f00a588df3cd2242054e4f170",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/e6d08e5e0744/page-0016/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:baina-ia-mirror:p0016",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0144/page.webp",
+        "image_sha256": "8e54d22d93098a3ce334a28a916ce81e9ecf343f929e8027bef5b01952528ef4",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0144",
+        "raw_text_sha256": "6e97794a9d8c3ae43378411bf559316252c7a808566a599e8e31431eaa762f51",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0144/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0144",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0145/page.webp",
+        "image_sha256": "d0874427ead8c5305447d2a4fb8339dfab259fcd63bf0e66d310b86675466647",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0145",
+        "raw_text_sha256": "1ac4351aab327e3b664ab58b973a024b59879779d30598cb0aa6471370d28428",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0145/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0145",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0146/page.webp",
+        "image_sha256": "eac158765202042446aa896b5fa0cb78c93c8d077c16e795ffc60edeb10d70a8",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0146",
+        "raw_text_sha256": "0d8558c0fac351ad279a18c02589f5b792c99badd3e7a699b478925987ace093",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0146/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0146",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0147/page.webp",
+        "image_sha256": "2c6cb16612080e46734472bd803731abdc4b98c6edb9601f6909309907c680be",
+        "page_id": "shiji--siku-quanshu-ia-zju--2dd700052158--p0147",
+        "raw_text_sha256": "f5a7184ab541f2525be55dcdece2c5c3712911d1494b5b1752d8774d010e41bd",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/2dd700052158/page-0147/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-127:span:siku-quanshu-ia-zju:p0147",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《日者列傳》褚先生曰：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "褚先生曰",
+    "title_traditional": "褚先生曰"
+  },
+  "chapter_id": "shiji-juan-127:chapter:004",
+  "chapter_sha256": "d0580d9ef2163bdd16d20d2418dbd3c093d94e23a0fb3191738146f8a451bd74",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-89ff7925011200de21bc",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "武帝",
+      "source_ref_count": 103,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0048",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0060",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0061",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0062",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0064",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0065",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0077",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0078"
+      ],
+      "summary": "依据冻结《史记》卷21实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-03404982ccb8b241e3e7",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "長安",
+      "source_ref_count": 242,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0050",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0068",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0069",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0070",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0075"
+      ],
+      "summary": "依据冻结《史记》卷22实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-office-dafu",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "大夫",
+      "source_ref_count": 489,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0005",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0021",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0024",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0025",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-127:entity:0003",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0002:mention:001",
+        "shiji-juan-127:sentence:0020:mention:003",
+        "shiji-juan-127:sentence:0022:mention:002"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0003",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0004",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0014",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0015",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0016"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0003",
+        "shiji-juan-127:span:baina-ia-mirror:p0014",
+        "shiji-juan-127:span:baina-ia-mirror:p0015",
+        "shiji-juan-127:span:baina-ia-mirror:p0016",
+        "shiji-juan-127:span:baina-ia-mirror:p0017"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-127:entity:0004",
+      "mention_count": 3,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0002:mention:002",
+        "shiji-juan-127:sentence:0020:mention:001",
+        "shiji-juan-127:sentence:0020:mention:005"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0003",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0004",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0014",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0015",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0016"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0003",
+        "shiji-juan-127:span:baina-ia-mirror:p0014",
+        "shiji-juan-127:span:baina-ia-mirror:p0015",
+        "shiji-juan-127:span:baina-ia-mirror:p0016"
+      ],
+      "status": "candidate",
+      "surface": "長安",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-127:entity:0005",
+      "mention_count": 8,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0003:mention:001",
+        "shiji-juan-127:sentence:0003:mention:003",
+        "shiji-juan-127:sentence:0003:mention:004",
+        "shiji-juan-127:sentence:0005:mention:001",
+        "shiji-juan-127:sentence:0020:mention:002",
+        "shiji-juan-127:sentence:0020:mention:004",
+        "shiji-juan-127:sentence:0020:mention:006",
+        "shiji-juan-127:sentence:0020:mention:007"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0004",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0005",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0014",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0015",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0016"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0003",
+        "shiji-juan-127:span:baina-ia-mirror:p0004",
+        "shiji-juan-127:span:baina-ia-mirror:p0005",
+        "shiji-juan-127:span:baina-ia-mirror:p0014",
+        "shiji-juan-127:span:baina-ia-mirror:p0015",
+        "shiji-juan-127:span:baina-ia-mirror:p0016"
+      ],
+      "status": "candidate",
+      "surface": "大夫",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-127:entity:0010",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0020:mention:008",
+        "shiji-juan-127:sentence:0022:mention:001"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0020",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0014",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0015",
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0016"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0014",
+        "shiji-juan-127:span:baina-ia-mirror:p0015",
+        "shiji-juan-127:span:baina-ia-mirror:p0016",
+        "shiji-juan-127:span:baina-ia-mirror:p0017"
+      ],
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-127:entity:0011",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-127:sentence:0021:mention:001"
+      ],
+      "sentence_id": "shiji-juan-127:sentence:0021",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--e6d08e5e0744--p0016"
+      ],
+      "source_span_ids": [
+        "shiji-juan-127:span:baina-ia-mirror:p0016"
+      ],
+      "status": "candidate",
+      "surface": "武帝",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "4b73e9c24b8240e6e76e72a6a90dec766aef5e39391d03a7862c9b74a1933ba9",
+    "volume_runtime_sha256": "d343bae911891d1c89b2925ab062a58f6f509c8bb5af569128fea9cc5ff46173"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-127:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+          "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "司马季主者，楚人也。卜于长安东市。",
+          "preview_traditional": "司馬季主者，楚人也。卜於長安東市。",
+          "title_simplified": "司马季主",
+          "title_traditional": "司馬季主"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：古者卜人所以不载者，多不见于篇。及至司…",
+          "preview_traditional": "太史公曰：古者卜人所以不載者，多不見于篇。及至司…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:004",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "褚先生曰：臣为郎时，游观长安中，见卜筮之贤大夫，…",
+            "preview_traditional": "褚先生曰：臣爲郎時，游觀長安中，見卜筮之賢大夫，…",
+            "sentence_ids": [
+              "shiji-juan-127:sentence:0020-split-01"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "见性好解妇来卜，对之颜色严振，未尝见齿而笑也。",
+          "preview_traditional": "見性好解婦來卜，對之顏色嚴振，未嘗見齒而笑也。",
+          "title_simplified": "褚先生曰",
+          "title_traditional": "褚先生曰"
+        },
+        {
+          "chapter_id": "shiji-juan-127:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "日者之名，有自来矣。吉凶占候，著于墨子。齐楚异法…",
+          "preview_traditional": "日者之名，有自來矣。吉凶占候，著於墨子。齊楚異法…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "自古受命而王，王者之兴何尝不以卜筮决于天命哉！其…",
+      "preview_traditional": "自古受命而王，王者之興何嘗不以卜筮決於天命哉！其…",
+      "volume_title_simplified": "日者列传",
+      "volume_title_traditional": "日者列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 127,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "日者列传",
+    "title_traditional": "日者列傳",
+    "volume_id": "shiji-juan-127",
+    "work_type": "biography"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-047-chapter-01",
+      "chapter_sha256": "5f4d9199b1ff43c8d830b90d861276aeb85d298a3fa546b2b0508c7581269317",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "《诗》有之：「高山仰止，景行行止。",
+        "preview_traditional": "《詩》有之：「高山仰止，景行行止。",
+        "sentence_ids": [
+          "shiji-juan-047-sentence-0583"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "孔子生鲁昌平乡陬邑。",
+      "preview_traditional": "孔子生魯昌平鄉陬邑。",
+      "runtime_path": "chapters/shiji-juan-047/shiji-juan-047-chapter-01.json",
+      "title_simplified": "孔子世家",
+      "title_traditional": "孔子世家"
+    }
+  ],
+  "index_sha256": "54ebb6b9623d008fcc40e264f4e020d20fa4a25e212f8a8eb759f02c0c354fce",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "43bf79d1ee75097f027bcfebe85c3c285e9aef1c09410871337f00fe853d941c"
+  },
+  "volume_id": "shiji-juan-047"
+}

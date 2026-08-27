@@ -1,0 +1,2528 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-061:chapter:001",
+    "commentary": {
+      "sentence_ids": [
+        "shiji-juan-061:sentence:0002",
+        "shiji-juan-061:sentence:0004",
+        "shiji-juan-061:sentence:0005",
+        "shiji-juan-061:sentence:0008",
+        "shiji-juan-061:sentence:0012"
+      ],
+      "sentences": [
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [],
+          "raw_ocr": "索隱本伯夷傳第一老子莊子韓非同傳第三\n素云一人教迹全乖不宜同轉先賢已有成\n周洞為博其韓米可踞商君牌末\n正義本鞋子莊子伯夷居例傳之道正義曰老\n子莊子開元二十三年奉教升為列傳道颜夷\n齊上然漢武帝之時佛教未典道数已設道則\n禁减致正理制邪人未有佛可故列\n老申韓之上今既佛道承典法",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-061:chapter:001:section:edition"
+          ],
+          "sentence_id": "shiji-juan-061:sentence:0002",
+          "simplified": "《索隐》曰：本伯夷传第一，老子、庄子、韩非同传第三；二人教迹全乖，不宜同传，先贤已有成说。今则不可依循，宜令老子、尹喜、庄周同为传，其韩非可附商君传末。《正义》曰：老子、庄子于开元二十三年奉敕升为列传首，处夷齐之上。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-061:span:0001"
+          ],
+          "traditional": "《索隱》曰：本伯夷傳第一，老子、莊子、韓非同傳第三；二人教迹全乖，不宜同傳，先賢已有成說。今則不可依循，宜令老子、尹喜、莊周同為傳，其韓非可附商君傳末。《正義》曰：老子、莊子於開元二十三年奉敕升為列傳首，處夷齊之上。",
+          "translation": "《索隐》说：原来伯夷传为第一，老子、庄子、韩非合传为第三；二人的教化事迹完全不同，不宜合传，前代贤者已经有定说。如今不可依循旧次，应当令老子、尹喜、庄周合传，韩非附在《商君传》的末尾。《正义》说：老子、庄子在开元二十三年奉敕升为列传之首，排在伯夷、叔齐之上。"
+        },
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [
+            {
+              "end": 12,
+              "entity_id": "shiji-juan-061:entity:0004:002",
+              "mention_id": "shiji-juan-061:sentence:0004--mention-001",
+              "start": 10,
+              "status": "AI初筛完成",
+              "surface": "陳國"
+            }
+          ],
+          "raw_ocr": "地理志曰苦縣屬陳圃素曰地理志\n曲仁里人也\n年立淮陽國陳縣苦縣肯属焉裴\n民所引不啊見苦縣在陳縣下因云若屬乐今臉地理志诺\n正義曰按年表云准陽國景帝三年\n至天漢峰史之時樊斯王地都彭城相近凝苦此時屬楚\n谷腸縣界有老子\n廟廟中有九井尚存在今亳州真源縣也属音大\n3\n素隱曰按玄云季氏女所生因母姓地汉云生而指李越\n因以爲姓許慎云耳曼也故名耳字融今作字伯陽来正",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-061:chapter:001:section:laozi"
+          ],
+          "sentence_id": "shiji-juan-061:sentence:0004",
+          "simplified": "《地理志》曰：苦县属陈国。《索隐》曰：曲仁里，老子所生之里也。《正义》曰：老子庙中有九井，尚存。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-061:span:0002"
+          ],
+          "traditional": "《地理志》曰：苦縣屬陳國。《索隱》曰：曲仁里，老子所生之里也。《正義》曰：老子廟中有九井，尚存。",
+          "translation": "《地理志》说：苦县属于陈国。《索隐》说：曲仁里是老子的出生地。《正义》说：老子庙中有九口井，至今还在。"
+        },
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [],
+          "raw_ocr": "索隱曰按藏室史乃调藏書室之史\n周字藏室之史也\n也又張湯傳老子為柱\n下史即藏室\n索隐\n曰大",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-061:chapter:001:section:laozi"
+          ],
+          "sentence_id": "shiji-juan-061:sentence:0005",
+          "simplified": "《索隐》曰：按藏室史，乃藏书室之史也。又《张汤传》云：老子为柱下史，即藏室史也。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-061:span:0003"
+          ],
+          "traditional": "《索隱》曰：按藏室史，乃藏書室之史也。又《張湯傳》云：老子為柱下史，即藏室史也。",
+          "translation": "“藏室史”就是掌管藏书室的史官；《张汤传》又说老子曾任柱下史。"
+        },
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [],
+          "raw_ocr": "其容貌謙退有若愚鲁之人然康高士缚亦載此語文\n去\n則小異云辰賈深藏外形若虚君子盛德容貌若不促也\n正義曰姿能之容色\n子之驕氣血多敬態色與淫志\n與涯欲之志肯無益",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-061:chapter:001:section:laozi"
+          ],
+          "sentence_id": "shiji-juan-061:sentence:0008",
+          "simplified": "《索隐》曰：良贾谓善货殖之人也。深藏，谓隐其宝不令人见，故云若虚；君子之人身有盛德，容貌谦退，有若愚鲁之人。《高士传》亦载此语，文句小异。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-061:span:0004"
+          ],
+          "traditional": "《索隱》曰：良賈謂善貨殖之人也。深藏，謂隱其寶不令人見，故云若虛；君子之人身有盛德，容貌謙退，有若愚魯之人。《高士傳》亦載此語，文句小異。",
+          "translation": "《索隐》说：善于经商的人把珍宝深藏，表面像空无所有；君子身有盛大德行，外貌谦退，像愚钝的人。《高士传》也记载这句话，只是文句略有不同。"
+        },
+        {
+          "content_layer": "commentary",
+          "entity_mentions": [],
+          "raw_ocr": "人當過候物色而\n正義曰太\n果乗青牛而過也",
+          "raw_ocr_available": true,
+          "raw_range": null,
+          "section_ids": [
+            "shiji-juan-061:chapter:001:section:laozi"
+          ],
+          "sentence_id": "shiji-juan-061:sentence:0012",
+          "simplified": "《正义》曰：关令尹喜者，周大夫也。善内学星宿，服精气。老子当过关，喜候物色而知之，果乘青牛而过也。",
+          "source_layer": "commentary",
+          "source_layers": [],
+          "source_span_ids": [
+            "shiji-juan-061:span:0005"
+          ],
+          "traditional": "《正義》曰：關令尹喜者，周大夫也。善內學星宿，服精氣。老子當過關，喜候物色而知之，果乘青牛而過也。",
+          "translation": "《正义》说：关令尹喜是周朝大夫，熟悉内学和星象，服食精气。老子经过关口时，尹喜观察他的行迹而知道他，果然乘青牛经过。"
+        }
+      ],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": true,
+        "preview_simplified": "《索隐》曰：本伯夷传第一，老子、庄子、韩非同传第…",
+        "preview_traditional": "《索隱》曰：本伯夷傳第一，老子、莊子、韓非同傳第…",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0002",
+          "shiji-juan-061:sentence:0004",
+          "shiji-juan-061:sentence:0005",
+          "shiji-juan-061:sentence:0008",
+          "shiji-juan-061:sentence:0012"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-061:chapter:001:section:edition",
+          "preview_simplified": "列传者，谓叙列人臣事迹，令可传于后世，故曰列传。…",
+          "preview_traditional": "列傳者，謂敘列人臣事蹟，令可傳於後世，故曰列傳。…",
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0001",
+            "shiji-juan-061:sentence:0002"
+          ],
+          "source_span_ids": [
+            "shiji-juan-061:span:0001"
+          ],
+          "title_simplified": "列傳卷界與合傳考證",
+          "title_traditional": "列傳卷界與合傳考證"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-061:chapter:001:section:laozi",
+          "preview_simplified": "老子者，楚苦县厉乡曲仁里人也。姓李氏，名耳，字聃…",
+          "preview_traditional": "老子者，楚苦縣厲鄉曲仁里人也。姓李氏，名耳，字聃…",
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0003",
+            "shiji-juan-061:sentence:0004",
+            "shiji-juan-061:sentence:0005",
+            "shiji-juan-061:sentence:0006",
+            "shiji-juan-061:sentence:0007",
+            "shiji-juan-061:sentence:0008",
+            "shiji-juan-061:sentence:0009",
+            "shiji-juan-061:sentence:0010",
+            "shiji-juan-061:sentence:0011",
+            "shiji-juan-061:sentence:0012",
+            "shiji-juan-061:sentence:0013",
+            "shiji-juan-061:sentence:0014",
+            "shiji-juan-061:sentence:0015",
+            "shiji-juan-061:sentence:0016",
+            "shiji-juan-061:sentence:0017"
+          ],
+          "source_span_ids": [
+            "shiji-juan-061:span:0002",
+            "shiji-juan-061:span:0003",
+            "shiji-juan-061:span:0004",
+            "shiji-juan-061:span:0005",
+            "shiji-juan-061:span:0006",
+            "shiji-juan-061:span:0007"
+          ],
+          "title_simplified": "老子異置正文與注文",
+          "title_traditional": "老子異置正文與注文"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-061:chapter:001:section:zhuangzi",
+          "preview_simplified": "庄子者，蒙人也，名周。尝为蒙漆园吏。与梁惠王、齐…",
+          "preview_traditional": "莊子者，蒙人也，名周。嘗為蒙漆園吏。與梁惠王、齊…",
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0018",
+            "shiji-juan-061:sentence:0019",
+            "shiji-juan-061:sentence:0020",
+            "shiji-juan-061:sentence:0021",
+            "shiji-juan-061:sentence:0022",
+            "shiji-juan-061:sentence:0023",
+            "shiji-juan-061:sentence:0024"
+          ],
+          "source_span_ids": [
+            "shiji-juan-061:span:0008",
+            "shiji-juan-061:span:0009",
+            "shiji-juan-061:span:0010"
+          ],
+          "title_simplified": "莊子異置正文與注文",
+          "title_traditional": "莊子異置正文與注文"
+        }
+      ],
+      "preview_simplified": "列传者，谓叙列人臣事迹，令可传于后世，故曰列传。…",
+      "preview_traditional": "列傳者，謂敘列人臣事蹟，令可傳於後世，故曰列傳。…",
+      "title_simplified": "卷首版本考证与老庄异置材料",
+      "title_traditional": "卷首版本考證與老莊異置材料"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-061.json",
+        "sha256": "5a2f36d4e61a0411ff0205c495bf08d3f2118b27089c8543bd6e47389cfc57ed"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-concept-31cbafc7e800a03eb178",
+        "keyword-concept-7ac6558ee33db60c44a0",
+        "keyword-person-19a5437699870e3bf0f5",
+        "keyword-person-4a9e7d05072a6feb5cc2",
+        "keyword-person-5ebd848ebe9b13f3249f",
+        "keyword-person-61ff1bf03229ae80674d",
+        "keyword-person-6afded9e55c0ad9edcb9",
+        "keyword-person-7b05e9d0af0cb90c78e7",
+        "keyword-person-8644b95fd548de0ba476",
+        "keyword-person-8c80ef9342b28d6116ac",
+        "keyword-person-b9d3ba9a527afdf492a2",
+        "keyword-person-f15351733a83f842d03e",
+        "keyword-person-f73cc1b27461c3507421",
+        "keyword-person-f8eb2eb7347cae5e56bc",
+        "keyword-place-1ef7309a44f2d8e5c6c6",
+        "keyword-place-2bd166543abc5b9099bc",
+        "person-laozi-v2",
+        "shiji-place-5c553ec3f6db54f0",
+        "shiji-place-chen"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-01b30d2f1d44af34e8d31516",
+        "mention-20e7ec2067ec5a80f91c8614",
+        "mention-253ecbf4a796c8b90fac363a",
+        "mention-27ba25d904b85683de6e0d0a",
+        "mention-39121fbe6573671b5efac4ed",
+        "mention-3a471c46c4cc2e34a1573a86",
+        "mention-4110bc931979a8b006f0733c",
+        "mention-439c1813574973f5fc864ec6",
+        "mention-466132e21b995a0a563eb378",
+        "mention-54bc9faf8ce9f7e3b290840e",
+        "mention-5f33309ffaca68fa20fe1dc8",
+        "mention-6afcfc58d87d087dcc36b1ac",
+        "mention-73adc81ba380505c5159a4fd",
+        "mention-7b81753b2ea78aca24c232dc",
+        "mention-7f4404548b26d2742c5011f6",
+        "mention-829f94725d94289c90099205",
+        "mention-8a1f81b6e785183548388b19",
+        "mention-8b90781064c81621fd48c6e4",
+        "mention-91efcf4a8770a6643672492a",
+        "mention-93b8ae748aed4281cca85b9e",
+        "mention-99823319e4b0185df800ebfb",
+        "mention-9e5a1d53789bf5a340a7a0e7",
+        "mention-9f4ed6aacf83d3bf30f75090",
+        "mention-a462acd214a70628869173d4",
+        "mention-af4e9dced81bd1174bfcf4a6",
+        "mention-afe9e09547ab3734b2eec25b",
+        "mention-b3960522477d5903a8683ae5",
+        "mention-b527df0650d4f4358b021be4",
+        "mention-b6eb90e331a7495bc132aba5",
+        "mention-c8ec56b60310bfd5db813b37",
+        "mention-cda53b3dfc72d8eb1e35be51",
+        "mention-d3d382dbbf5f64ae979ac867",
+        "mention-dca8cc344b69b6a04b299727",
+        "mention-e074d534d694a623a2a66c3e",
+        "mention-e8df91c731a8db1a18f22abf",
+        "mention-ee0cfe8ab28dec87bfcc72f7",
+        "mention-f1e372f2b44fd6e47d5a6c17"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0002"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "列传者，谓叙列人臣事迹，令可传于后世，故曰列传。…",
+        "preview_traditional": "列傳者，謂敘列人臣事蹟，令可傳於後世，故曰列傳。…",
+        "section_id": "shiji-juan-061:chapter:001:section:edition",
+        "section_type": "列傳卷界與合傳考證",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0001",
+          "shiji-juan-061:sentence:0002"
+        ],
+        "source_span_ids": [
+          "shiji-juan-061:span:0001"
+        ],
+        "title_simplified": "列傳卷界與合傳考證",
+        "title_traditional": "列傳卷界與合傳考證"
+      },
+      {
+        "commentary": {
+          "available": true,
+          "sentence_ids": [
+            "shiji-juan-061:sentence:0004",
+            "shiji-juan-061:sentence:0005",
+            "shiji-juan-061:sentence:0008",
+            "shiji-juan-061:sentence:0012"
+          ],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "老子者，楚苦县厉乡曲仁里人也。姓李氏，名耳，字聃…",
+        "preview_traditional": "老子者，楚苦縣厲鄉曲仁里人也。姓李氏，名耳，字聃…",
+        "section_id": "shiji-juan-061:chapter:001:section:laozi",
+        "section_type": "老子異置正文與注文",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0003",
+          "shiji-juan-061:sentence:0004",
+          "shiji-juan-061:sentence:0005",
+          "shiji-juan-061:sentence:0006",
+          "shiji-juan-061:sentence:0007",
+          "shiji-juan-061:sentence:0008",
+          "shiji-juan-061:sentence:0009",
+          "shiji-juan-061:sentence:0010",
+          "shiji-juan-061:sentence:0011",
+          "shiji-juan-061:sentence:0012",
+          "shiji-juan-061:sentence:0013",
+          "shiji-juan-061:sentence:0014",
+          "shiji-juan-061:sentence:0015",
+          "shiji-juan-061:sentence:0016",
+          "shiji-juan-061:sentence:0017"
+        ],
+        "source_span_ids": [
+          "shiji-juan-061:span:0002",
+          "shiji-juan-061:span:0003",
+          "shiji-juan-061:span:0004",
+          "shiji-juan-061:span:0005",
+          "shiji-juan-061:span:0006",
+          "shiji-juan-061:span:0007"
+        ],
+        "title_simplified": "老子異置正文與注文",
+        "title_traditional": "老子異置正文與注文"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "庄子者，蒙人也，名周。尝为蒙漆园吏。与梁惠王、齐…",
+        "preview_traditional": "莊子者，蒙人也，名周。嘗為蒙漆園吏。與梁惠王、齊…",
+        "section_id": "shiji-juan-061:chapter:001:section:zhuangzi",
+        "section_type": "莊子異置正文與注文",
+        "sentence_ids": [
+          "shiji-juan-061:sentence:0018",
+          "shiji-juan-061:sentence:0019",
+          "shiji-juan-061:sentence:0020",
+          "shiji-juan-061:sentence:0021",
+          "shiji-juan-061:sentence:0022",
+          "shiji-juan-061:sentence:0023",
+          "shiji-juan-061:sentence:0024"
+        ],
+        "source_span_ids": [
+          "shiji-juan-061:span:0008",
+          "shiji-juan-061:span:0009",
+          "shiji-juan-061:span:0010"
+        ],
+        "title_simplified": "莊子異置正文與注文",
+        "title_traditional": "莊子異置正文與注文"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 28,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0001-person-link-laozi-0026",
+            "start": 26,
+            "status": "candidate",
+            "surface": "老子"
+          },
+          {
+            "end": 31,
+            "entity_id": "shiji-juan-061-person-boyi",
+            "mention_id": "shiji-juan-061:sentence:0001-person-link-boyi-0029",
+            "start": 29,
+            "status": "candidate",
+            "surface": "伯夷"
+          }
+        ],
+        "raw_ocr": "老子伯夷列傳第\n索隱曰列博者謂叙例人事\n工正義曰其人行跡\n可序列故云列霉\n监本老子與伯夷同傅第",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:edition"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0001",
+        "simplified": "列传者，谓叙列人臣事迹，令可传于后世，故曰列传。监本老子与伯夷同传。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0001"
+        ],
+        "traditional": "列傳者，謂敘列人臣事蹟，令可傳於後世，故曰列傳。監本老子與伯夷同傳。",
+        "translation": "所谓“列传”，就是编次叙述人臣的事迹，使之能够流传后世，所以称作列传。监本把老子和伯夷合在同一篇传记中。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [],
+        "raw_ocr": "索隱本伯夷傳第一老子莊子韓非同傳第三\n素云一人教迹全乖不宜同轉先賢已有成\n周洞為博其韓米可踞商君牌末\n正義本鞋子莊子伯夷居例傳之道正義曰老\n子莊子開元二十三年奉教升為列傳道颜夷\n齊上然漢武帝之時佛教未典道数已設道則\n禁减致正理制邪人未有佛可故列\n老申韓之上今既佛道承典法",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:edition"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0002",
+        "simplified": "《索隐》曰：本伯夷传第一，老子、庄子、韩非同传第三；二人教迹全乖，不宜同传，先贤已有成说。今则不可依循，宜令老子、尹喜、庄周同为传，其韩非可附商君传末。《正义》曰：老子、庄子于开元二十三年奉敕升为列传首，处夷齐之上。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0001"
+        ],
+        "traditional": "《索隱》曰：本伯夷傳第一，老子、莊子、韓非同傳第三；二人教迹全乖，不宜同傳，先賢已有成說。今則不可依循，宜令老子、尹喜、莊周同為傳，其韓非可附商君傳末。《正義》曰：老子、莊子於開元二十三年奉敕升為列傳首，處夷齊之上。",
+        "translation": "《索隐》说：原来伯夷传为第一，老子、庄子、韩非合传为第三；二人的教化事迹完全不同，不宜合传，前代贤者已经有定说。如今不可依循旧次，应当令老子、尹喜、庄周合传，韩非附在《商君传》的末尾。《正义》说：老子、庄子在开元二十三年奉敕升为列传之首，排在伯夷、叔齐之上。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 7,
+            "entity_id": "shiji-juan-061:entity:0003:003",
+            "mention_id": "shiji-juan-061:sentence:0003--mention-001",
+            "start": 5,
+            "status": "AI初筛完成",
+            "surface": "苦縣"
+          },
+          {
+            "end": 21,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0003-person-link-laozi-0020",
+            "start": 20,
+            "status": "candidate",
+            "surface": "耳"
+          },
+          {
+            "end": 24,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0003-person-link-laozi-0023",
+            "start": 23,
+            "status": "candidate",
+            "surface": "聃"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0003-person-link-laozi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "老子"
+          }
+        ],
+        "raw_ocr": "人李母八\n八\n星\n（\n成聖季乃摩生萬物善化离物無遺也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0003",
+        "simplified": "老子者，楚苦县厉乡曲仁里人也。姓李氏，名耳，字聃，周守藏室之史也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0002"
+        ],
+        "traditional": "老子者，楚苦縣厲鄉曲仁里人也。姓李氏，名耳，字聃，周守藏室之史也。",
+        "translation": "老子是楚国苦县厉乡曲仁里人。姓李，名耳，字聃，是周朝掌管藏书室的史官。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [
+          {
+            "end": 12,
+            "entity_id": "shiji-juan-061:entity:0004:002",
+            "mention_id": "shiji-juan-061:sentence:0004--mention-001",
+            "start": 10,
+            "status": "AI初筛完成",
+            "surface": "陳國"
+          }
+        ],
+        "raw_ocr": "地理志曰苦縣屬陳圃素曰地理志\n曲仁里人也\n年立淮陽國陳縣苦縣肯属焉裴\n民所引不啊見苦縣在陳縣下因云若屬乐今臉地理志诺\n正義曰按年表云准陽國景帝三年\n至天漢峰史之時樊斯王地都彭城相近凝苦此時屬楚\n谷腸縣界有老子\n廟廟中有九井尚存在今亳州真源縣也属音大\n3\n素隱曰按玄云季氏女所生因母姓地汉云生而指李越\n因以爲姓許慎云耳曼也故名耳字融今作字伯陽来正",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0004",
+        "simplified": "《地理志》曰：苦县属陈国。《索隐》曰：曲仁里，老子所生之里也。《正义》曰：老子庙中有九井，尚存。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0002"
+        ],
+        "traditional": "《地理志》曰：苦縣屬陳國。《索隱》曰：曲仁里，老子所生之里也。《正義》曰：老子廟中有九井，尚存。",
+        "translation": "《地理志》说：苦县属于陈国。《索隐》说：曲仁里是老子的出生地。《正义》说：老子庙中有九口井，至今还在。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [],
+        "raw_ocr": "索隱曰按藏室史乃调藏書室之史\n周字藏室之史也\n也又張湯傳老子為柱\n下史即藏室\n索隐\n曰大",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0005",
+        "simplified": "《索隐》曰：按藏室史，乃藏书室之史也。又《张汤传》云：老子为柱下史，即藏室史也。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0003"
+        ],
+        "traditional": "《索隱》曰：按藏室史，乃藏書室之史也。又《張湯傳》云：老子為柱下史，即藏室史也。",
+        "translation": "“藏室史”就是掌管藏书室的史官；《张汤传》又说老子曾任柱下史。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0006-person-link-laozi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "老子"
+          }
+        ],
+        "raw_ocr": "老子曰子所言者其人與骨皆已朽矣獨\n云然\n其言在耳且君子得其時則駕不得其則蓬\n隨地以言若得明君則駕車服冕不遭則自覆蓋相携髓\n明主則駕車而事不遭時则若達轉移而行可止則止地\n達其狀若腾高細葉蔓生机沙幕中風吹則根斷隨風轉移",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0006",
+        "simplified": "老子曰：「子所言者，其人与骨皆已朽矣，独其言在耳。且君子得其时则驾，不得其时则蓬累而行。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0003"
+        ],
+        "traditional": "老子曰：「子所言者，其人與骨皆已朽矣，獨其言在耳。且君子得其時則駕，不得其時則蓬累而行。」",
+        "translation": "老子说：“您所说的那些人，身躯和骨骸都已经腐朽了，只有他们的话还留存着。况且君子遇到时机就驾车出仕，遇不到时机就像蓬草一样随风转徙。”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0007-person-link-laozi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "老子"
+          }
+        ],
+        "raw_ocr": "吾聞之良賈深藏若虛君子盛德容\n索隱曰良賈謂善貨質之人賈立古深藏謂隱其\n脱若愚\n寶不令人見故云若虚而君子之人身有盛德\n/",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0007",
+        "simplified": "老子曰：「吾闻之，良贾深藏若虚，君子盛德，容貌若愚。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0003"
+        ],
+        "traditional": "老子曰：「吾聞之，良賈深藏若虛，君子盛德，容貌若愚。」",
+        "translation": "老子说：“我听说，善于经商的人把珍宝深藏起来，仿佛什么也没有；德行盛厚的君子，容貌却像愚人。”"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [],
+        "raw_ocr": "其容貌謙退有若愚鲁之人然康高士缚亦載此語文\n去\n則小異云辰賈深藏外形若虚君子盛德容貌若不促也\n正義曰姿能之容色\n子之驕氣血多敬態色與淫志\n與涯欲之志肯無益",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0008",
+        "simplified": "《索隐》曰：良贾谓善货殖之人也。深藏，谓隐其宝不令人见，故云若虚；君子之人身有盛德，容貌谦退，有若愚鲁之人。《高士传》亦载此语，文句小异。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0004"
+        ],
+        "traditional": "《索隱》曰：良賈謂善貨殖之人也。深藏，謂隱其寶不令人見，故云若虛；君子之人身有盛德，容貌謙退，有若愚魯之人。《高士傳》亦載此語，文句小異。",
+        "translation": "《索隐》说：善于经商的人把珍宝深藏，表面像空无所有；君子身有盛大德行，外貌谦退，像愚钝的人。《高士传》也记载这句话，只是文句略有不同。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 58,
+            "entity_id": "shiji-juan-061:entity:0009:003",
+            "mention_id": "shiji-juan-061:sentence:0009--mention-001",
+            "start": 57,
+            "status": "AI初筛完成",
+            "surface": "龍"
+          },
+          {
+            "end": 77,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0009-person-link-laozi-0075",
+            "start": 75,
+            "status": "candidate",
+            "surface": "老子"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-confucius",
+            "mention_id": "shiji-juan-061:sentence:0009-person-link-confucius-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "孔子"
+          }
+        ],
+        "raw_ocr": "而已孔子去謂第子曰鳥吾知其能飛魚吾知\n其能游吾知其能走走者可以為罔游者可\n1\n以為飛者可以為增至於能吾不能知其栗",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0009",
+        "simplified": "孔子去，谓弟子曰：「鸟，吾知其能飞；鱼，吾知其能游；兽，吾知其能走。走者可以为罔，游者可以为纶，飞者可以为矰。至于龙，吾不能知其乘风云而上天。吾今日见老子，其犹龙邪！」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0004"
+        ],
+        "traditional": "孔子去，謂弟子曰：「鳥，吾知其能飛；魚，吾知其能游；獸，吾知其能走。走者可以為罔，游者可以為綸，飛者可以為矰。至於龍，吾不能知其乘風雲而上天。吾今日見老子，其猶龍邪！」",
+        "translation": "孔子离去后，对弟子说：“鸟，我知道它能飞；鱼，我知道它能游；兽，我知道它能奔走。会走的可以用网捕捉，会游的可以用丝线钓取，会飞的可以用箭射下。至于龙，我不知道它乘着风云升上天空。我今天见到老子，他大概就像龙吧！”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-061:entity:0010:002",
+            "mention_id": "shiji-juan-061:sentence:0010--mention-001",
+            "start": 17,
+            "status": "AI初筛完成",
+            "surface": "周"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0010-person-link-laozi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "老子"
+          }
+        ],
+        "raw_ocr": "風要而上天吾今日見老子其猶龍邪老子脩\n道德其學以自隱無名為務居周之見周之\n衰遂去至關\n喜散為喜著道德經卷謂之老",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0010",
+        "simplified": "老子修道德，其学以自隐无名为务。居周久之，见周之衰，遂去，至关。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0004"
+        ],
+        "traditional": "老子脩道德，其學以自隱無名為務。居周久之，見周之衰，遂去，至關。",
+        "translation": "老子修习道德之学，把隐退自守、不求声名作为要务。在周朝居住很久，见周室衰微，便离开，到了关口。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 23,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0011-person-link-laozi-0021",
+            "start": 21,
+            "status": "candidate",
+            "surface": "老子"
+          },
+          {
+            "end": 4,
+            "entity_id": "shiji-juan-061-person-yin-xi",
+            "mention_id": "shiji-juan-061:sentence:0011-person-link-xi-0002",
+            "start": 2,
+            "status": "candidate",
+            "surface": "尹喜"
+          }
+        ],
+        "raw_ocr": "尹喜曰子將隱矣彊為我著書\n解路云尹喜要老\n子留作二篇而皓以伊喜又為散關\n於是老子迺著\n冷是也。正義曰強其两反為于為反\n書上下篇言道德之意五千餘言而去莫知其\n到仙傳曰關令尹喜者周大夫地善內學星宿服精\n所终",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0011",
+        "simplified": "关令尹喜曰：「子将隐矣，彊为我著书。」于是老子迺著书上下篇，言道德之意五千余言而去，莫知其所终。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0005"
+        ],
+        "traditional": "關令尹喜曰：「子將隱矣，彊為我著書。」於是老子迺著書上下篇，言道德之意五千餘言而去，莫知其所終。",
+        "translation": "关令尹喜说：“您将要隐遁了，请勉为其难替我写一部书。”于是老子写成上下两篇，写下五千多字，讲述道德的旨趣，然后离去，没有人知道他的最终去向。"
+      },
+      {
+        "content_layer": "commentary",
+        "entity_mentions": [],
+        "raw_ocr": "人當過候物色而\n正義曰太\n果乗青牛而過也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0012",
+        "simplified": "《正义》曰：关令尹喜者，周大夫也。善内学星宿，服精气。老子当过关，喜候物色而知之，果乘青牛而过也。",
+        "source_layer": "commentary",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0005"
+        ],
+        "traditional": "《正義》曰：關令尹喜者，周大夫也。善內學星宿，服精氣。老子當過關，喜候物色而知之，果乘青牛而過也。",
+        "translation": "《正义》说：关令尹喜是周朝大夫，熟悉内学和星象，服食精气。老子经过关口时，尹喜观察他的行迹而知道他，果然乘青牛经过。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 26,
+            "entity_id": "shiji-juan-061-person-confucius",
+            "mention_id": "shiji-juan-061:sentence:0013-person-link-confucius-0024",
+            "start": 24,
+            "status": "candidate",
+            "surface": "孔子"
+          },
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-061-person-laolai",
+            "mention_id": "shiji-juan-061:sentence:0013-person-link-laolai-0003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "老萊子"
+          }
+        ],
+        "raw_ocr": "耕於蒙之陽崇藏為墙蓬高為室杖木為淋書艾為席\n著書\n江南而止曰鳥獸之解毛可精而衣其遺粒足食也\n十五篇言道家之用與孔子同時云盖老子百",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0013",
+        "simplified": "或曰：老莱子亦楚人也，著书十五篇，言道家之用，与孔子同时云。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0005"
+        ],
+        "traditional": "或曰：老萊子亦楚人也，著書十五篇，言道家之用，與孔子同時云。",
+        "translation": "有人说，老莱子也是楚国人，著有十五篇书，讲述道家学说的作用，与孔子处在同一时代。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0014-person-link-laozi-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "老子"
+          }
+        ],
+        "raw_ocr": "索隱曰此前古好事者\n有六十餘歳或言二百餘城\n一王此傳云詹即老子地秦獻公與烈王同時去平王口\n一王說者不一不可知也故葛仙公序云老子體于自然生\n天地终始不可稱载",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0014",
+        "simplified": "盖老子百有六十余岁，或言二百余岁，以其修道而养寿也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0006"
+        ],
+        "traditional": "蓋老子百有六十餘歲，或言二百餘歲，以其脩道而養壽也。",
+        "translation": "老子大概活了一百六十多岁，也有人说活了二百多岁；据说这是因为他修道而能保养寿命。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 16,
+            "entity_id": "shiji-juan-061:entity:0015:004",
+            "mention_id": "shiji-juan-061:sentence:0015--mention-001",
+            "start": 15,
+            "status": "AI初筛完成",
+            "surface": "周"
+          },
+          {
+            "end": 57,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0015-person-link-laozi-0055",
+            "start": 55,
+            "status": "candidate",
+            "surface": "老子"
+          },
+          {
+            "end": 72,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0015-person-link-laozi-0070",
+            "start": 70,
+            "status": "candidate",
+            "surface": "老子"
+          },
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-061-person-confucius",
+            "mention_id": "shiji-juan-061:sentence:0015-person-link-confucius-0001",
+            "start": 1,
+            "status": "candidate",
+            "surface": "孔子"
+          },
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-061-person-taishi-dan",
+            "mention_id": "shiji-juan-061:sentence:0015-person-link-dan-0018",
+            "start": 18,
+            "status": "candidate",
+            "surface": "儋"
+          },
+          {
+            "end": 54,
+            "entity_id": "shiji-juan-061-person-taishi-dan",
+            "mention_id": "shiji-juan-061:sentence:0015-person-link-dan-0053",
+            "start": 53,
+            "status": "candidate",
+            "surface": "儋"
+          },
+          {
+            "end": 23,
+            "entity_id": "shiji-juan-061-person-qin-xian-gong",
+            "mention_id": "shiji-juan-061:sentence:0015-person-link-gong-0020",
+            "start": 20,
+            "status": "candidate",
+            "surface": "秦獻公"
+          }
+        ],
+        "raw_ocr": "史詹見秦獻公曰始秦與周合而離雕五百歲\n索隱曰周秦二\n而復合合七十歳而霸王者出焉\n本紀並云始周\n與秦國合合而別五百載又合合七十城而霸\n或曰信\n王者出然與此博雕合正反尋其意義亦並不達\n即老子或曰非也世莫知其狱否老子隐君子",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0015",
+        "simplified": "自孔子死之后百二十九年，而史记周太史儋见秦献公曰：「始秦与周合，合五百岁而离，离七十岁而霸王者出焉。」或曰儋即老子，或曰非也，世莫知其然否。老子，隐君子也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0006"
+        ],
+        "traditional": "自孔子死之後百二十九年，而史記周太史儋見秦獻公曰：「始秦與周合，合五百歲而離，離七十歲而霸王者出焉。」或曰儋即老子，或曰非也，世莫知其然否。老子，隱君子也。",
+        "translation": "孔子去世一百二十九年后，周太史儋拜见秦献公，说：“起初秦国与周朝相合，五百年后分离；分离七十年后，将有称王称霸的人出现。”有人说儋就是老子，也有人说不是，世人没人知道究竟是不是。老子，是一位隐逸的君子。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 55,
+            "entity_id": "shiji-juan-061:entity:0016:006",
+            "mention_id": "shiji-juan-061:sentence:0016--mention-001",
+            "start": 54,
+            "status": "AI初筛完成",
+            "surface": "齊"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-laozi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "老子"
+          },
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-061-person-zong",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-zong-0005",
+            "start": 5,
+            "status": "candidate",
+            "surface": "宗"
+          },
+          {
+            "end": 8,
+            "entity_id": "shiji-juan-061-person-zong",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-zong-0007",
+            "start": 7,
+            "status": "candidate",
+            "surface": "宗"
+          },
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-061-person-zong",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-zong-0017",
+            "start": 17,
+            "status": "candidate",
+            "surface": "宗"
+          },
+          {
+            "end": 20,
+            "entity_id": "shiji-juan-061-person-zhu",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-zhu-0019",
+            "start": 19,
+            "status": "candidate",
+            "surface": "注"
+          },
+          {
+            "end": 22,
+            "entity_id": "shiji-juan-061-person-zhu",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-zhu-0021",
+            "start": 21,
+            "status": "candidate",
+            "surface": "注"
+          },
+          {
+            "end": 24,
+            "entity_id": "shiji-juan-061-person-gong",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-gong-0023",
+            "start": 23,
+            "status": "candidate",
+            "surface": "宮"
+          },
+          {
+            "end": 26,
+            "entity_id": "shiji-juan-061-person-gong",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-gong-0025",
+            "start": 25,
+            "status": "candidate",
+            "surface": "宮"
+          },
+          {
+            "end": 29,
+            "entity_id": "shiji-juan-061-person-jia",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-jia-0028",
+            "start": 28,
+            "status": "candidate",
+            "surface": "假"
+          },
+          {
+            "end": 31,
+            "entity_id": "shiji-juan-061-person-jia",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-jia-0030",
+            "start": 30,
+            "status": "candidate",
+            "surface": "假"
+          },
+          {
+            "end": 40,
+            "entity_id": "shiji-juan-061-person-jia",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-jia-0039",
+            "start": 39,
+            "status": "candidate",
+            "surface": "假"
+          },
+          {
+            "end": 43,
+            "entity_id": "shiji-juan-061-person-jie",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-jie-0042",
+            "start": 42,
+            "status": "candidate",
+            "surface": "解"
+          },
+          {
+            "end": 37,
+            "entity_id": "shiji-juan-061-person-han-wen-di",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-di-0033",
+            "start": 33,
+            "status": "candidate",
+            "surface": "漢孝文帝"
+          },
+          {
+            "end": 48,
+            "entity_id": "shiji-juan-061-person-jiaoxi-ang",
+            "mention_id": "shiji-juan-061:sentence:0016-person-link-ang-0044",
+            "start": 44,
+            "status": "candidate",
+            "surface": "膠西王卬"
+          }
+        ],
+        "raw_ocr": "也老子之子名宗宗為魏將封於干\n閔干践干\n應魏邑名也而魏世家有干木假干子田完世家有假\n我凝此山人是姓干地本盖因邑為姓左傳所謂邑亦\n索隱\n宗子注\n日音\n反\n正議\n曰作瑕音霞",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0016",
+        "simplified": "老子之子名宗，宗为魏将，封于段干。宗子注，注子宫，宫玄孙假，假仕于汉孝文帝。而假之子解为胶西王卬太傅，因家于齐焉。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0007"
+        ],
+        "traditional": "老子之子名宗，宗為魏將，封於段干。宗子注，注子宮，宮玄孫假，假仕於漢孝文帝。而假之子解為膠西王卬太傅，因家於齊焉。",
+        "translation": "老子的儿子名宗，宗做过魏国将领，封于段干。宗的儿子名注，注的儿子名宫，宫的玄孙名假。假在汉文帝时出仕；假的儿子解，担任胶西王卬的太傅，于是便在齐地安家。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-061:entity:0017:002",
+            "mention_id": "shiji-juan-061:sentence:0017--mention-001",
+            "start": 8,
+            "status": "AI初筛完成",
+            "surface": "儒學"
+          },
+          {
+            "end": 5,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0017-person-link-laozi-0003",
+            "start": 3,
+            "status": "candidate",
+            "surface": "老子"
+          },
+          {
+            "end": 17,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0017-person-link-laozi-0015",
+            "start": 15,
+            "status": "candidate",
+            "surface": "老子"
+          }
+        ],
+        "raw_ocr": "於漢孝文帝而假之子解為膠西王印太傅因\n索隱曰按\n家于齊焉世之學子則細儒學練\n自請不撓\n而民自歸正也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:laozi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0017",
+        "simplified": "世之学老子者则绌儒学，儒学亦绌老子。道不同，不相为谋。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0007"
+        ],
+        "traditional": "世之學老子者則絀儒學，儒學亦絀老子。道不同，不相為謀。",
+        "translation": "世上学习老子的人便排斥儒学，学习儒学的人也排斥老子。道路不同，彼此不能谋划共事。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 44,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0018-person-link-laozi-0042",
+            "start": 42,
+            "status": "candidate",
+            "surface": "老子"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-zhuangzi",
+            "mention_id": "shiji-juan-061:sentence:0018-person-link-zhuangzi-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "莊子"
+          },
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-061-person-zhuangzi",
+            "mention_id": "shiji-juan-061:sentence:0018-person-link-zhuangzi-0009",
+            "start": 9,
+            "status": "candidate",
+            "surface": "周"
+          },
+          {
+            "end": 22,
+            "entity_id": "shiji-juan-061-person-liang-hui-wang",
+            "mention_id": "shiji-juan-061:sentence:0018-person-link-wang-0019",
+            "start": 19,
+            "status": "candidate",
+            "surface": "梁惠王"
+          },
+          {
+            "end": 26,
+            "entity_id": "shiji-juan-061-person-qi-xuan-wang",
+            "mention_id": "shiji-juan-061:sentence:0018-person-link-wang-0023",
+            "start": 23,
+            "status": "candidate",
+            "surface": "齊宣王"
+          }
+        ],
+        "raw_ocr": "理志蒙縣屬梁國素隱曰劉向\n莊子者蒙人也\n蒙名周甞為蒙園吏\n志云国故\n周之本邑也\n與梁惠王齊宣王\n周為漆国吏即此按其城古蜀蒙縣\n同時其學無所不關然其要本歸於老子之言",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:zhuangzi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0018",
+        "simplified": "庄子者，蒙人也，名周。尝为蒙漆园吏。与梁惠王、齐宣王同时。其学无所不窥，然其要本归于老子之言。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0008"
+        ],
+        "traditional": "莊子者，蒙人也，名周。嘗為蒙漆園吏。與梁惠王、齊宣王同時。其學無所不窺，然其要本歸於老子之言。",
+        "translation": "庄子是蒙地人，名周。曾任蒙地漆园吏，和梁惠王、齐宣王是同时代人。他的学问无所不涉猎，但根本旨趣归于老子的学说。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 42,
+            "entity_id": "shiji-juan-061-person-laozi",
+            "mention_id": "shiji-juan-061:sentence:0019-person-link-laozi-0040",
+            "start": 40,
+            "status": "candidate",
+            "surface": "老子"
+          },
+          {
+            "end": 35,
+            "entity_id": "shiji-juan-061-person-confucius",
+            "mention_id": "shiji-juan-061:sentence:0019-person-link-confucius-0033",
+            "start": 33,
+            "status": "candidate",
+            "surface": "孔子"
+          },
+          {
+            "end": 24,
+            "entity_id": "shiji-juan-061-person-dao-zhi",
+            "mention_id": "shiji-juan-061:sentence:0019-person-link-zhi-0022",
+            "start": 22,
+            "status": "candidate",
+            "surface": "盜跖"
+          }
+        ],
+        "raw_ocr": "索隱曰大\n故其著書十餘萬言大抵率寓言也\n德言大略其\n書十餘万言率皆立主客使之相對語故云偶言又音寓寓寄\n地故别録云又作人姓名使相與語是爵於其人故子\n有寓三篇正義曰率音律\n索隱\n作漁父盗跖胀篋\n寓音遇率猶類也寓寄也\n口\n魚反音苦頻反脏開也箱類也此莊子三篇名皆证",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:zhuangzi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0019",
+        "simplified": "故其著书十余万言，大抵率寓言也。作《渔父》《盗跖》《胠箧》，以诋訿孔子之徒，以明老子之术。畏累虚、亢桑子之属，皆空语无事实。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0008"
+        ],
+        "traditional": "故其著書十餘萬言，大抵率寓言也。作《漁父》《盜跖》《胠篋》，以詆訿孔子之徒，以明老子之術。畏累虛、亢桑子之屬，皆空語無事實。",
+        "translation": "所以他著书十多万字，大多是寓言。写了《渔父》《盗跖》《胠箧》等篇，用来诋毁孔门弟子，阐明老子的学说。《畏累虚》《亢桑子》之类，都是空说，没有事实。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "索扫按莊子畏界虚端名也\n之蜀皆空語無事實\n即老第子畏累鄒氏畏音於\n元音庚元桑子王劭本作庚桑司馬彪云庚桑楚人姓名\n正義曰莊子云庚桑楚者老子第子此居畏累之山城莫云\n山在魯亦云在深州此篇寄庚桑以明至人之德衞生之\n指事類情用票剥儒\n速隱曰光洋音汪洋二字又音晃\n言光洋自恣以通已\n養又作賽正義曰洋音翔已音",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:zhuangzi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0020",
+        "simplified": "然善属书离辞，指事类情，用剽剥儒、墨。虽当世宿学不能自解免也。其言洸洋自恣以适己，故自王公大人不能器之。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0009"
+        ],
+        "traditional": "然善屬書離辭，指事類情，用剽剝儒、墨。雖當世宿學不能自解免也。其言洸洋自恣以適己，故自王公大人不能器之。",
+        "translation": "然而，他善于缀辑文章、剖析辞句，指陈事物、类比情状，借此攻击、剖析儒家和墨家。即使当世学问深厚的人，也不能自行解脱、免受他的剽剥。他的言论浩瀚放纵、任意自适，所以连王公大人也不能把他当作可以器重任用的人才。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-061-person-zhuangzi",
+            "mention_id": "shiji-juan-061:sentence:0021-person-link-zhuangzi-0004",
+            "start": 4,
+            "status": "candidate",
+            "surface": "莊周"
+          },
+          {
+            "end": 22,
+            "entity_id": "shiji-juan-061-person-zhuangzi",
+            "mention_id": "shiji-juan-061:sentence:0021-person-link-zhuangzi-0020",
+            "start": 20,
+            "status": "candidate",
+            "surface": "莊周"
+          },
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-061-person-chu-wei-wang",
+            "mention_id": "shiji-juan-061:sentence:0021-person-link-wang-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "楚威王"
+          }
+        ],
+        "raw_ocr": "紀故自王公大人不能器之楚威王聞莊周賢\n使使厚幣迎之許以爲相莊周笑\n周顯王三十年\n謂楚使者曰千金重利脚相尊位也子獨不見",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:zhuangzi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0021",
+        "simplified": "楚威王闻庄周贤，使使厚币迎之，许以为相。庄周笑谓楚使者曰：「千金，重利；卿相，尊位也。子独不见郊祭之牺牛乎？」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0009"
+        ],
+        "traditional": "楚威王聞莊周賢，使使厚幣迎之，許以為相。莊周笑謂楚使者曰：「千金，重利；卿相，尊位也。子獨不見郊祭之犧牛乎？」",
+        "translation": "楚威王听说庄周贤能，派使者带着厚礼迎请，许诺任用他为相。庄周笑着对楚国使者说：“千金，是厚重的利益；卿相，是尊贵的职位。您难道没见过郊祭用的牺牛吗？”"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "郊祭之犧牛平養食之數歲衣以文繡以入太\n索曰孤小\n廟當是之時雖欲為孤服豈可得乎\n也特也願為\n素隱曰音棘\n猪臨時願为孤小豚不可得也\n素隱曰于\n無污我\n烏故反\n污清音",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:zhuangzi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0022",
+        "simplified": "养食之数岁，衣以文绣，以入太庙。当是之时，虽欲为孤豚，岂可得乎？子亟去，无污我。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0010"
+        ],
+        "traditional": "養食之數歲，衣以文繡，以入太廟。當是之時，雖欲為孤豚，豈可得乎？子亟去，無污我。",
+        "translation": "养了几年，给它穿上锦绣衣服，牵进太庙。到了那个时候，即使想做一头小猪，难道还办得到吗？您赶快离开，别玷污我。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "無為有國者所羈終身不仕以快吾志\n之小集\n正義曰脏子云桩仔勃价联冰之上樊王使大庆准\n焉",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:zhuangzi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0023",
+        "simplified": "我宁游戏污渎之中自快，无为有国者所羁，终身不仕，以快吾志焉。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0010"
+        ],
+        "traditional": "我寧遊戲污瀆之中自快，無為有國者所羈，終身不仕，以快吾志焉。",
+        "translation": "我宁愿在污泥沟渠中自得游荡，也不愿被掌握国政的人拘束；终身不做官，借此使我的志意畅快。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 24,
+            "entity_id": "shiji-juan-061-person-zhuangzi",
+            "mention_id": "shiji-juan-061:sentence:0024-person-link-zhuangzi-0022",
+            "start": 22,
+            "status": "candidate",
+            "surface": "莊子"
+          },
+          {
+            "end": 94,
+            "entity_id": "shiji-juan-061-person-zhuangzi",
+            "mention_id": "shiji-juan-061:sentence:0024-person-link-zhuangzi-0092",
+            "start": 92,
+            "status": "candidate",
+            "surface": "莊子"
+          },
+          {
+            "end": 2,
+            "entity_id": "shiji-juan-061-person-chu-wei-wang",
+            "mention_id": "shiji-juan-061:sentence:0024-person-link-wang-0000",
+            "start": 0,
+            "status": "candidate",
+            "surface": "楚王"
+          }
+        ],
+        "raw_ocr": "願以境累莊子特竿不顧曰吾聞楚有神龜死一千\n城矣中等藏之廟堂之上一寧典爲留骨而貴乎寧生",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-061:chapter:001:section:zhuangzi"
+        ],
+        "sentence_id": "shiji-juan-061:sentence:0024",
+        "simplified": "楚王使大夫二人往先焉，曰：「愿以境内累矣。」庄子持竿不顾曰：「吾闻楚有神龟，死已三千岁矣。王巾笥而藏之庙堂之上。此龟者，宁死留骨而贵乎？宁生曳尾于涂中乎？」二大夫曰：「宁生曳尾涂中。」庄子曰：「往矣，吾将曳尾于涂中。」",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-061:span:0010"
+        ],
+        "traditional": "楚王使大夫二人往先焉，曰：「願以境內累矣。」莊子持竿不顧曰：「吾聞楚有神龜，死已三千歲矣。王巾笥而藏之廟堂之上。此龜者，寧死留骨而貴乎？寧生曳尾於塗中乎？」二大夫曰：「寧生曳尾塗中。」莊子曰：「往矣，吾將曳尾於塗中。」",
+        "translation": "楚王派两位大夫先去招请庄周，说：“愿意把国中的政事劳烦先生。”庄子手持钓竿，头也不回，说：“我听说楚国有一只神龟，死了已经三千年。君王用巾包裹它、装入竹箱，收藏在宗庙之上。这只龟，是宁愿死后留下骨骸而显贵，还是宁愿活着拖着尾巴在泥水里？”两位大夫说：“宁愿活着拖着尾巴在泥水中。”庄子说：“走吧，我将拖着尾巴在泥水中。”"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "b3f6d2e5a2d63d63a7699b1b8d4efffb23735f8ab7a0a56706b81b651c2ed96f",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0002",
+        "raw_text_sha256": "a1bb4ac97621e2bc11950d1e5cd0b7b3ea1c289eaa92f8b7521d234ff11233f4",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000238-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0001",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "0595fad1da2382f148367eaf304be45645c04a504b940894e60b0b5e78ed75d7",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0003",
+        "raw_text_sha256": "a212e49cb9483430af726b4a6f0cacd350f7743bd0a4f032df2784a86426a6b2",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000238-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0002",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "4d121ea66e9478146a9ac625d74fa8d056e693a688e73de982edc8d56bbd3c57",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0004",
+        "raw_text_sha256": "4ce57b0f61bc1053ce9b1cd52bbf789698c0636fef0d575dfe3d439a886d3ce1",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000238-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0003",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "d89707913640b95ae4a3094b96189fd1b06a558e3dc8625f1ac2c50c18cec008",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "raw_text_sha256": "02e1e0d7faf9ab8de526bccfe331ae896d71ff4cf3388a42c05fb3ea9a027157",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000238-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0004",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "fdb7f26ea0f533b483e35599288753238d1a390e9f2152150b0c996bb1ec5f03",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "raw_text_sha256": "ba86094859d2f006ba62c6abc0a919fcdf090910f28bec9fdc067bd9c58e640c",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000238-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0005",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "333f4d0d12eb49a8c3b65c25e2f5c70221f443e0a7c730f93e4f552ace80c631",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0007",
+        "raw_text_sha256": "8a9011f2fcd0573df18d78658d86603bdbaa03c3f09cfda07fbf42299969ed02",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000238-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0006",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "cbc5b867b56ca20da97529e503a778c6704b4dbdde6b191c8c3776328201d574",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0008",
+        "raw_text_sha256": "5aa9720746c2781baa6115a411339f5c24474e259dd8024f45365040062662d1",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000238-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0007",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "9e318197497353cd3dc8d2c7cb6bf646881fd37a8afcc5ec39917623a430ba66",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "raw_text_sha256": "2448ea8449d3c967216daee482380e3779f656cf59987446652020ef187402da",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000238-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0008",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "f5c8c0715bcd8dacf781a77591691a687f842714f9f6dc53776499a713444dc0",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0010",
+        "raw_text_sha256": "257fd5f62a1b4f5e25a36536fc3ffc6373563a55951a2607578b91130d886b5a",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000239-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0009",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/reader-inbox-v2/shiji/page.webp",
+        "image_sha256": "b3a0254ea3875b458ad69d09534efc0aa541e81a3e9938751014673a6771ead7",
+        "page_id": "shiji--baina-ia-mirror--ce8fddd23d1b--p0011",
+        "raw_text_sha256": "7f567e1f29e96c4f208b622449e8ba4456258397b383615e77a1c637eaa65d04",
+        "record_ref": "data/processed/reader-inbox-v2/shiji/ocr-shiji-baina-ia-mirror-000239-web-staged-v2.json",
+        "region": null,
+        "source_span_id": "shiji-juan-061:span:0010",
+        "version_id": "baina-ia-mirror"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "语义分句与正文/注文分层的人工可读初筛单元；不是最终人类定稿。",
+    "title_simplified": "卷首版本考证与老庄异置材料",
+    "title_traditional": "卷首版本考證與老莊異置材料"
+  },
+  "chapter_id": "shiji-juan-061:chapter:001",
+  "chapter_sha256": "fe2dba2ce830082dd8e05649599356b732865df8ad6b737e9c8d815093766abb",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-31cbafc7e800a03eb178",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "儒學",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0008",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-concept-7ac6558ee33db60c44a0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "龍",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-19a5437699870e3bf0f5",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孔子",
+      "source_ref_count": 144,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0047",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0013",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0014",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0021",
+        "shiji--baina-ia-mirror--ddb01f191323--p0002"
+      ],
+      "summary": "依据冻结《史记》卷13实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-4a9e7d05072a6feb5cc2",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "莊周",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0010",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-5ebd848ebe9b13f3249f",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "膠西王卬",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0008",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-61ff1bf03229ae80674d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "梁惠王",
+      "source_ref_count": 5,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "volume-input-061-c83d739caf0a9dc0",
+        "volume-input-068-394a7d9da9b25d4f",
+        "volume-input-074-8fd96545f670e25f",
+        "volume-input-075-3f467508fa568d2b"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-6afded9e55c0ad9edcb9",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚威王",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0010",
+        "volume-input-014-edf9d05b8b901b64",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷14实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-7b05e9d0af0cb90c78e7",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "莊子",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-8644b95fd548de0ba476",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊宣王",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "volume-input-061-c83d739caf0a9dc0",
+        "volume-input-069-f5fa39db66fd5284"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-8c80ef9342b28d6116ac",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "秦獻公",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0007",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-b9d3ba9a527afdf492a2",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "史儋",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0007",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-f15351733a83f842d03e",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "宗",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0008",
+        "volume-input-061-c83d739caf0a9dc0",
+        "volume-input-095-6ac24292acee34ba"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-f73cc1b27461c3507421",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "老萊子",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-f8eb2eb7347cae5e56bc",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "尹喜",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-2bd166543abc5b9099bc",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "苦縣",
+      "source_ref_count": 2,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0003",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷61实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "person-laozi-v2",
+      "fact_count": 1,
+      "facts": [
+        {
+          "confidence": 0.98,
+          "field": "identity_or_candidate_mapping",
+          "note": "Directly opened the Chinese Wikipedia canonical page and verified fixed revision metadata; this remains an AI-screened record and is not human confirmation.",
+          "source_ref_ids": [
+            "source-wiki-49afe1691bed0a87395c"
+          ],
+          "status": "confirmed_candidate",
+          "value": "The surface is used as a specific historical name in the frozen text and matches the directly verified page."
+        }
+      ],
+      "human_status": "人类待检查",
+      "name": "老子",
+      "source_ref_count": 17,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0003",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0004",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0006",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0007",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0008",
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0009",
+        "shiji--baina-ia-mirror--ddb01f191323--p0005"
+      ],
+      "summary": "The surface is used as a specific historical name in the frozen text and matches the directly verified page.",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-5c553ec3f6db54f0",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "周",
+      "source_ref_count": 127,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0009",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0059",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0074",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0088",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0096",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0112",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0114",
+        "shiji--baina-ia-mirror--5f10f3f42bcd--p0115"
+      ],
+      "summary": "依据冻结《史记》卷40实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "shiji-place-chen",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "陳國",
+      "source_ref_count": 4,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0003",
+        "shiji-span-031-baina-ia-mirror-02bfdc9ca3f32f92",
+        "volume-input-031-2cc3392f8927b8c2",
+        "volume-input-061-c83d739caf0a9dc0"
+      ],
+      "summary": "依据冻结《史记》卷31实体候选建立；未补写无来源外部史实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-061:entity:0003:003",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "本句作国家、地域、山名或政权空间指称，按 place 保留。",
+        "sentence_context": "0003",
+        "status": "human-review-required",
+        "type": "place"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 7,
+      "normalized_offset_start": 5,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0003"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "苦縣",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0004:002",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "本句作国家、地域、山名或政权空间指称，按 place 保留。",
+        "sentence_context": "0004",
+        "status": "human-review-required",
+        "type": "place"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 12,
+      "normalized_offset_start": 10,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0004",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0003"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "陳國",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0009:003",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "比喻/抽象称谓语境，按 concept 保留，不作为人物链接。",
+        "sentence_context": "0009",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 58,
+      "normalized_offset_start": 57,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0009",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "龍",
+      "type": "concept"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0010:002",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "本句作国家、地域、山名或政权空间指称，按 place 保留。",
+        "sentence_context": "0010",
+        "status": "human-review-required",
+        "type": "place"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 18,
+      "normalized_offset_start": 17,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0010",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0005"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "周",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0015:004",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "本句作国家、地域、山名或政权空间指称，按 place 保留。",
+        "sentence_context": "0015",
+        "status": "human-review-required",
+        "type": "place"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 16,
+      "normalized_offset_start": 15,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0015",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0007"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "周",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0016:006",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "本句作国家、地域、山名或政权空间指称，按 place 保留。",
+        "sentence_context": "0016",
+        "status": "human-review-required",
+        "type": "place"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 55,
+      "normalized_offset_start": 54,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0016",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0008"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-061:entity:0017:002",
+      "context_type_review": {
+        "decision": "retain-current-type",
+        "rationale": "典籍、篇名或学术概念语境，按 concept 保留。",
+        "sentence_context": "0017",
+        "status": "human-review-required",
+        "type": "concept"
+      },
+      "human_status": "人类待检查",
+      "normalized_offset_end": 10,
+      "normalized_offset_start": 8,
+      "offset_basis": "exact normalized_traditional surface match",
+      "offset_status": "AI初筛完成",
+      "sentence_id": "shiji-juan-061:sentence:0017",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--ce8fddd23d1b--p0008"
+      ],
+      "source_version_id": "baina-ia-mirror",
+      "status": "candidate",
+      "surface": "儒學",
+      "type": "concept"
+    },
+    {
+      "aliases": [
+        "李耳",
+        "老子",
+        "老聃",
+        "耳",
+        "聃"
+      ],
+      "candidate_id": "shiji-juan-061-person-laozi",
+      "entity_id": "shiji-juan-061-person-laozi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0002"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0003",
+      "status": "candidate",
+      "surface": "老子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "仲尼",
+        "夫子",
+        "子",
+        "孔子"
+      ],
+      "candidate_id": "shiji-juan-061-person-confucius",
+      "entity_id": "shiji-juan-061-person-confucius",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0004"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0009",
+      "status": "candidate",
+      "surface": "孔子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "尹喜"
+      ],
+      "candidate_id": "shiji-juan-061-person-yin-xi",
+      "entity_id": "shiji-juan-061-person-yin-xi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0005"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0011",
+      "status": "candidate",
+      "surface": "尹喜",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "老萊子"
+      ],
+      "candidate_id": "shiji-juan-061-person-laolai",
+      "entity_id": "shiji-juan-061-person-laolai",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0005"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0013",
+      "status": "candidate",
+      "surface": "老萊子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "儋",
+        "太史儋"
+      ],
+      "candidate_id": "shiji-juan-061-person-taishi-dan",
+      "entity_id": "shiji-juan-061-person-taishi-dan",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0006"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0015",
+      "status": "candidate",
+      "surface": "太史儋",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "秦獻公"
+      ],
+      "candidate_id": "shiji-juan-061-person-qin-xian-gong",
+      "entity_id": "shiji-juan-061-person-qin-xian-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0006"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0015",
+      "status": "candidate",
+      "surface": "秦獻公",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "宗"
+      ],
+      "candidate_id": "shiji-juan-061-person-zong",
+      "entity_id": "shiji-juan-061-person-zong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0007"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0016",
+      "status": "candidate",
+      "surface": "宗",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "注"
+      ],
+      "candidate_id": "shiji-juan-061-person-zhu",
+      "entity_id": "shiji-juan-061-person-zhu",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0007"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0016",
+      "status": "candidate",
+      "surface": "注",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "宮"
+      ],
+      "candidate_id": "shiji-juan-061-person-gong",
+      "entity_id": "shiji-juan-061-person-gong",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0007"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0016",
+      "status": "candidate",
+      "surface": "宮",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "假"
+      ],
+      "candidate_id": "shiji-juan-061-person-jia",
+      "entity_id": "shiji-juan-061-person-jia",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0007"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0016",
+      "status": "candidate",
+      "surface": "假",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "解"
+      ],
+      "candidate_id": "shiji-juan-061-person-jie",
+      "entity_id": "shiji-juan-061-person-jie",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0007"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0016",
+      "status": "candidate",
+      "surface": "解",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "孝文帝",
+        "文帝",
+        "漢孝文帝"
+      ],
+      "candidate_id": "shiji-juan-061-person-han-wen-di",
+      "entity_id": "shiji-juan-061-person-han-wen-di",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0007"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0016",
+      "status": "candidate",
+      "surface": "漢孝文帝",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "卬",
+        "膠西王卬"
+      ],
+      "candidate_id": "shiji-juan-061-person-jiaoxi-ang",
+      "entity_id": "shiji-juan-061-person-jiaoxi-ang",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0007"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0016",
+      "status": "candidate",
+      "surface": "膠西王卬",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "周",
+        "莊周",
+        "莊子"
+      ],
+      "candidate_id": "shiji-juan-061-person-zhuangzi",
+      "entity_id": "shiji-juan-061-person-zhuangzi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0008"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0018",
+      "status": "candidate",
+      "surface": "莊子",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "梁惠王"
+      ],
+      "candidate_id": "shiji-juan-061-person-liang-hui-wang",
+      "entity_id": "shiji-juan-061-person-liang-hui-wang",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0008"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0018",
+      "status": "candidate",
+      "surface": "梁惠王",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "齊宣王"
+      ],
+      "candidate_id": "shiji-juan-061-person-qi-xuan-wang",
+      "entity_id": "shiji-juan-061-person-qi-xuan-wang",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0008"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0018",
+      "status": "candidate",
+      "surface": "齊宣王",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "楚威王",
+        "楚王"
+      ],
+      "candidate_id": "shiji-juan-061-person-chu-wei-wang",
+      "entity_id": "shiji-juan-061-person-chu-wei-wang",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0009"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0021",
+      "status": "candidate",
+      "surface": "楚威王",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "伯夷"
+      ],
+      "candidate_id": "shiji-juan-061-person-boyi",
+      "entity_id": "shiji-juan-061-person-boyi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0013"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0029",
+      "status": "candidate",
+      "surface": "伯夷",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    },
+    {
+      "aliases": [
+        "盜跖",
+        "盜蹠"
+      ],
+      "candidate_id": "shiji-juan-061-person-dao-zhi",
+      "entity_id": "shiji-juan-061-person-dao-zhi",
+      "facts": [],
+      "provenance": {
+        "ledger": "data/reference/shiji-text-review/volumes/shiji-juan-061-person-candidates-001.json",
+        "source_span_ids": [
+          "shiji-juan-061:span:0016"
+        ],
+        "source_url": "https://zh.wikisource.org/wiki/史記三家註/卷061"
+      },
+      "relation_to_volume": "本卷正文人物提及候选；别名由本账本显式登记",
+      "resolution_status": "uncertain",
+      "sentence_id": "shiji-juan-061:sentence:0039",
+      "status": "candidate",
+      "surface": "盜跖",
+      "type": "person",
+      "unresolved": "未做跨卷同名消歧；不写生卒年、年龄或任官时间。"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "7ec7953e454a0fb24b0e2f4cf4cb1b12ca31b2af5d8ac9bbccf798cca098889c",
+    "volume_runtime_sha256": "227903e80c4df7f51120bf7234cb158782811e3982211c220373fdadb5c48863"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-061:chapter:001",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《索隐》曰：本伯夷传第一，老子、庄子、韩非同传第…",
+            "preview_traditional": "《索隱》曰：本伯夷傳第一，老子、莊子、韓非同傳第…",
+            "sentence_ids": [
+              "shiji-juan-061:sentence:0002",
+              "shiji-juan-061:sentence:0004",
+              "shiji-juan-061:sentence:0005",
+              "shiji-juan-061:sentence:0008",
+              "shiji-juan-061:sentence:0012"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "列传者，谓叙列人臣事迹，令可传于后世，故曰列传。…",
+          "preview_traditional": "列傳者，謂敘列人臣事蹟，令可傳於後世，故曰列傳。…",
+          "title_simplified": "卷首版本考证与老庄异置材料",
+          "title_traditional": "卷首版本考證與老莊異置材料"
+        },
+        {
+          "chapter_id": "shiji-juan-061:chapter:002",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "曰：悲其兄弟相让，又义不食周粟而饿死；「我安适归…",
+            "preview_traditional": "曰：悲其兄弟相讓，又義不食周粟而餓死；「我安適歸…",
+            "sentence_ids": [
+              "shiji-juan-061:sentence:0030"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "夫学者载籍极博，犹考信于六艺。诗书虽缺，然虞夏之…",
+          "preview_traditional": "夫學者載籍極博，猶考信於六藝。詩書雖缺，然虞夏之…",
+          "title_simplified": "伯夷列传正文（上）：古圣贤与伯夷叔齐",
+          "title_traditional": "伯夷列傳正文（上）：古聖賢與伯夷叔齊"
+        },
+        {
+          "chapter_id": "shiji-juan-061:chapter:003",
+          "commentary": {
+            "available": true,
+            "preview_simplified": "《索隐》曰：圣人起而居位，则万物之情皆得覩见。此…",
+            "preview_traditional": "《索隱》曰：聖人起而居位，則萬物之情皆得覩見。此…",
+            "sentence_ids": [
+              "shiji-juan-061:sentence:0049",
+              "shiji-juan-061:sentence:0050",
+              "shiji-juan-061:sentence:0052"
+            ],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "或曰：「天道无亲，常与善人。」若伯夷、叔齐，可谓…",
+          "preview_traditional": "或曰：「天道無親，常與善人。」若伯夷、叔齊，可謂…",
+          "title_simplified": "伯夷列传正文（下）：天道疑问与太史公述作",
+          "title_traditional": "伯夷列傳正文（下）：天道疑問與太史公述作"
+        }
+      ],
+      "preview_simplified": "列传者，谓叙列人臣事迹，令可传于后世，故曰列传。…",
+      "preview_traditional": "列傳者，謂敘列人臣事蹟，令可傳於後世，故曰列傳。…",
+      "volume_title_simplified": "伯夷列传",
+      "volume_title_traditional": "伯夷列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 61,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "伯夷列传",
+    "title_traditional": "伯夷列傳",
+    "volume_id": "shiji-juan-061",
+    "work_type": "biography"
+  }
+}

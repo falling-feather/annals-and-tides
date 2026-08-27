@@ -1,0 +1,37 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-115:chapter:001",
+      "chapter_sha256": "b08f792e39ef30e53d4e1960fe59291ec2ed1211c79c88c48f801bc98c5b8ac1",
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "朝鲜王满者，故燕人也。",
+      "preview_traditional": "朝鮮王滿者，故燕人也。",
+      "runtime_path": "chapters/shiji-juan-115/shiji-juan-115%3Achapter%3A001.json",
+      "title_simplified": "朝鲜列传",
+      "title_traditional": "朝鮮列傳"
+    }
+  ],
+  "index_sha256": "68835e886b499a26edfc2bb17bbce53399b8e4dee251bfe16f79171db7ef48bb",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "647483f9e170e9c65ffb40dd98f985fccef7ed1095c2339b250844ecbeb1e128"
+  },
+  "volume_id": "shiji-juan-115"
+}

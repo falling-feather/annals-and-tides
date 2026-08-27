@@ -1,0 +1,404 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-103:chapter:004",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-103:chapter:004:section:001",
+          "preview_simplified": "太史公曰：仲尼有言曰「君子欲讷于言而敏于行」，其…",
+          "preview_traditional": "太史公曰：仲尼有言曰「君子欲訥於言而敏於行」，其…",
+          "sentence_ids": [
+            "shiji-juan-103:sentence:0024"
+          ],
+          "source_span_ids": [
+            "shiji-juan-103:span:baina-ia-mirror:p0066"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "preview_simplified": "太史公曰：仲尼有言曰「君子欲讷于言而敏于行」，其…",
+      "preview_traditional": "太史公曰：仲尼有言曰「君子欲訥於言而敏於行」，其…",
+      "title_simplified": "赞",
+      "title_traditional": "贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-103.json",
+        "sha256": "5fa15205761a9f2cef2778ff6b5f673a1e5323cc47a848fef867c7a482ea6ab1"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-235374870a935519215d"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-c020dfc14251b6db5d4b8b6c"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：仲尼有言曰「君子欲讷于言而敏于行」，其…",
+        "preview_traditional": "太史公曰：仲尼有言曰「君子欲訥於言而敏於行」，其…",
+        "section_id": "shiji-juan-103:chapter:004:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-103:sentence:0024"
+        ],
+        "source_span_ids": [
+          "shiji-juan-103:span:baina-ia-mirror:p0066"
+        ],
+        "title_simplified": "评论",
+        "title_traditional": "評論"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-103:entity:0018",
+            "mention_id": "shiji-juan-103:sentence:0024:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          }
+        ],
+        "raw_ocr": "以其教不肃而成不嚴而治塞侯微巧\n凝亭老子\n索曰案\n立名稱稱為長者是微巧也\n直不疑以\n子違ん君子議之其近於然斯可\n其近於度池\n謂篤行君子矣",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 73,
+          "start": 5
+        },
+        "section_ids": [
+          "shiji-juan-103:chapter:004:section:001"
+        ],
+        "sentence_id": "shiji-juan-103:sentence:0024",
+        "simplified": "太史公曰：仲尼有言曰「君子欲讷于言而敏于行」，其万石、建陵、张叔之谓邪？是以其教不肃而成，不严而治。塞侯微巧，而周文处讇君子讥之，为其近于佞也。然斯可谓笃行君子矣！",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-103:span:baina-ia-mirror:p0066"
+        ],
+        "traditional": "太史公曰：仲尼有言曰「君子欲訥於言而敏於行」，其萬石、建陵、張叔之謂邪？是以其教不肅而成，不嚴而治。塞侯微巧，而周文處讇君子譏之，爲其近於佞也。然斯可謂篤行君子矣！",
+        "translation": "太史公说：孔子曾经有过这样一句话：“君子要言语迟钝而做事敏捷”，这句话说的是万石君、建陵侯和张叔吧！因此他们做事不峻急却能使事情成功，措施不严厉而能使社会安定。塞侯直不疑过于巧诈，而周文失于卑恭谄媚，君子讥讽他们，因为他们形近谄佞。但他们也可算是行为敦厚的君子了。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0066/page.webp",
+        "image_sha256": "3e04fd4161f81c88eed1c8625f9245d24f53a622bc267be9e60ef44000889b0e",
+        "page_id": "shiji--baina-ia-mirror--13fdf697eea5--p0066",
+        "raw_text_sha256": "e8b6941fdc4b883d0e8cc94bf7176423e64f575cf9c5a3f30110ccd871f6c852",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/13fdf697eea5/page-0066/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:baina-ia-mirror:p0066",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0105/page.webp",
+        "image_sha256": "ebc70a5d9b6d068e5e76245332466e1083e85d506abd803d24b36b046e12ea83",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0105",
+        "raw_text_sha256": "30b4adb94fd4a251735a2d14162d242099f723662300586baa8e1d0b4bddd508",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0105/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:siku-quanshu-ia-zju:p0105",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0106/page.webp",
+        "image_sha256": "da5638cb0b1f3036d963e0435b3a47e9d1d16fbe318ea48bf118b711fd1b3f41",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0106",
+        "raw_text_sha256": "99b29acdbeba541f829abf33753984b2df231c3190de2574499a8c04fc9fbd19",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0106/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:siku-quanshu-ia-zju:p0106",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0107/page.webp",
+        "image_sha256": "f0ca8af36dd818486d85a8e30717d4375aadf82a1daa1a1bf0c4b1554ba29f89",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0107",
+        "raw_text_sha256": "9482c0dd8422e4279321244429803fb01c0a9a510dfe28405b802c8f4028fa18",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0107/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:siku-quanshu-ia-zju:p0107",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0108/page.webp",
+        "image_sha256": "0ce732664815a4a70582da754b925551bd4be4acdfa36375754147bb1e790a2d",
+        "page_id": "shiji--siku-quanshu-ia-zju--d31ffb4c30e2--p0108",
+        "raw_text_sha256": "6bd973b1f0b66865697255867e7dc963fc21a7d28031a05c85009644ab250981",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/d31ffb4c30e2/page-0108/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-103:span:siku-quanshu-ia-zju:p0108",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《萬石張叔列傳》贊：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "赞",
+    "title_traditional": "贊"
+  },
+  "chapter_id": "shiji-juan-103:chapter:004",
+  "chapter_sha256": "f0a82221e056a02357c46714e63ea8e81e563f33cfa8caa356ea6ee638ceaa96",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-235374870a935519215d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 3,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0066",
+        "shiji-juan-103:span:baina-ia-mirror:p0066",
+        "volume-input-103-1bbd7030cc964c1e"
+      ],
+      "summary": "依据冻结《史记》卷103实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-103:entity:0018",
+      "mention_count": 1,
+      "mention_ids": [
+        "shiji-juan-103:sentence:0024:mention:001"
+      ],
+      "sentence_id": "shiji-juan-103:sentence:0024",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0066"
+      ],
+      "source_span_ids": [
+        "shiji-juan-103:span:baina-ia-mirror:p0066"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "0ae6004cf1b2558a47abb9ccab6ec03d979a9c947bba4097f36a88da16eba43b",
+    "volume_runtime_sha256": "22c86bed6217f3795706786f9d9f9fb40f5d2378cb5929083196bfbd75c75369"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-103:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "万石君名奋，其父赵人也，姓石氏。",
+          "preview_traditional": "萬石君名奮，其父趙人也，姓石氏。",
+          "title_simplified": "万石君",
+          "title_traditional": "萬石君"
+        },
+        {
+          "chapter_id": "shiji-juan-103:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "建陵侯衞绾者，代大陵人也。绾以戏车为郎，事文帝，…",
+          "preview_traditional": "建陵侯衞綰者，代大陵人也。綰以戲車爲郎，事文帝，…",
+          "title_simplified": "建陵侯",
+          "title_traditional": "建陵侯"
+        },
+        {
+          "chapter_id": "shiji-juan-103:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "御史大夫张叔者，",
+          "preview_traditional": "御史大夫張叔者，",
+          "title_simplified": "张叔",
+          "title_traditional": "張叔"
+        },
+        {
+          "chapter_id": "shiji-juan-103:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：仲尼有言曰「君子欲讷于言而敏于行」，其…",
+          "preview_traditional": "太史公曰：仲尼有言曰「君子欲訥於言而敏於行」，其…",
+          "title_simplified": "赞",
+          "title_traditional": "贊"
+        },
+        {
+          "chapter_id": "shiji-juan-103:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "万石孝谨，自家形国。郎中数马，内史匍匐。绾无他肠…",
+          "preview_traditional": "萬石孝謹，自家形國。郎中數馬，内史匍匐。綰無他腸…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "万石君名奋，其父赵人也，姓石氏。",
+      "preview_traditional": "萬石君名奮，其父趙人也，姓石氏。",
+      "volume_title_simplified": "万石张叔列传",
+      "volume_title_traditional": "萬石張叔列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 103,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "万石张叔列传",
+    "title_traditional": "萬石張叔列傳",
+    "volume_id": "shiji-juan-103",
+    "work_type": "biography"
+  }
+}

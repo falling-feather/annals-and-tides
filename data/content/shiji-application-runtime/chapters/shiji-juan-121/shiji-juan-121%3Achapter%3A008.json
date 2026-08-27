@@ -1,0 +1,505 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-121:chapter:008",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-121:chapter:008:section:001",
+          "preview_simplified": "孔氏之衰，经书绪乱。言诸六学，始自炎汉。著令立官…",
+          "preview_traditional": "孔氏之衰，經書緒亂。言諸六學，始自炎漢。著令立官…",
+          "sentence_ids": [
+            "shiji-juan-121:sentence:0024"
+          ],
+          "source_span_ids": [
+            "shiji-juan-121:span:baina-ia-mirror:p0025"
+          ],
+          "title_simplified": "述赞",
+          "title_traditional": "述贊"
+        }
+      ],
+      "preview_simplified": "孔氏之衰，经书绪乱。言诸六学，始自炎汉。著令立官…",
+      "preview_traditional": "孔氏之衰，經書緒亂。言諸六學，始自炎漢。著令立官…",
+      "title_simplified": "索隐述赞",
+      "title_traditional": "索隱述贊"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-121.json",
+        "sha256": "26440491140bd77ee4199e993503f280321ae77e7f748a1b238229554bf29e5a"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-place-eff15aafb0644ea400af"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-a23fd69773debc50125308f2"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "孔氏之衰，经书绪乱。言诸六学，始自炎汉。著令立官…",
+        "preview_traditional": "孔氏之衰，經書緒亂。言諸六學，始自炎漢。著令立官…",
+        "section_id": "shiji-juan-121:chapter:008:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-121:sentence:0024"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0025"
+        ],
+        "title_simplified": "述赞",
+        "title_traditional": "述贊"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 19,
+            "entity_id": "shiji-juan-121:entity:0011",
+            "mention_id": "shiji-juan-121:sentence:0024:mention:001",
+            "start": 18,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "孔氏之衰經書縮亂言諸六學\n始自炎漢著今云官四方抚腕曲壹壤壁書\n禮之冠傳易言詩雲基務散典化致理鴻\n献克",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 105,
+          "start": 55
+        },
+        "section_ids": [
+          "shiji-juan-121:chapter:008:section:001"
+        ],
+        "sentence_id": "shiji-juan-121:sentence:0024",
+        "simplified": "孔氏之衰，经书绪乱。言诸六学，始自炎汉。著令立官，四方鸧腕。曲台坏壁，书礼之冠。传易言诗，云蒸雾散。兴化致理，鸿猷克赞。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0025"
+        ],
+        "traditional": "孔氏之衰，經書緒亂。言諸六學，始自炎漢。著令立官，四方鶬腕。曲台壞壁，書禮之冠。傳易言詩，雲蒸霧散。興化致理，鴻猷克贊。",
+        "translation": "孔氏学说衰微，经典传承紊乱。谈论六学，始于炎汉。制定法令、设置官职，四方人才汇聚。曲台、坏壁之学，成为经书礼学的冠冕。传习《易》、讲说《诗》，如云气蒸腾、雾气散开。兴起教化、达到治理，宏大的谋略足以辅助。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0025/page.webp",
+        "image_sha256": "6b310e238d67adbce23e1511cee7cedfe2663f0c3fce7bb3a62c10d46c8c2942",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0025",
+        "raw_text_sha256": "981cebe7de48708a16df5cc4f72a49edd95d90a1679f4eaa3e3d10f4cd444cf7",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0025/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:baina-ia-mirror:p0025",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0121/page.webp",
+        "image_sha256": "2f3545c58c805940448d5cfde1b9aa872630d5000dd115630e3913c2b29d9afd",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0121",
+        "raw_text_sha256": "7af229733c682d2255092ba9db846e1a51a00dcd74736c20b89040c978e5e3b6",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0121/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0121",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0122/page.webp",
+        "image_sha256": "8d98dd78d7be2faa0c15df9f2865498a024f99642213c939856254b1092b0f6a",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0122",
+        "raw_text_sha256": "8af63ceb45daa194f31cec83855c81a597b2f2dab14a33dd0e645535f488b2ec",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0122/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0122",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0123/page.webp",
+        "image_sha256": "17c9533498b67622e5b1714719b3140c53b7962e251e052ddf1720f9a8843274",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0123",
+        "raw_text_sha256": "9768cb959f2f43c9fc3fe5c3ec45ad7bed167793cbd17aee6be504ffde9cb992",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0123/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0123",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0124/page.webp",
+        "image_sha256": "285bd6d8ea6bd0dd555e2b064579f9b01dfca11fe1b47d25e454bbdf85eb9191",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0124",
+        "raw_text_sha256": "f7de3dc7fbb360bae5fe91b10a2826224a3609454f8a8e37724929be810b3fd0",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0124/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0124",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《儒林列傳》索隱述贊：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "索隐述赞",
+    "title_traditional": "索隱述贊"
+  },
+  "chapter_id": "shiji-juan-121:chapter:008",
+  "chapter_sha256": "5c60a28b15c74de6d43e4cb105bcaaee3396013e72d8e2b3f3ecebad315c0b1e",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-121:entity:0011",
+      "mention_count": 8,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0004:mention:003",
+        "shiji-juan-121:sentence:0004:mention:004",
+        "shiji-juan-121:sentence:0013:mention:005",
+        "shiji-juan-121:sentence:0017:mention:003",
+        "shiji-juan-121:sentence:0017:mention:005",
+        "shiji-juan-121:sentence:0018:mention:004",
+        "shiji-juan-121:sentence:0020:mention:003",
+        "shiji-juan-121:sentence:0024:mention:001"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0004",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0006",
+        "shiji--baina-ia-mirror--a9a90d097805--p0017",
+        "shiji--baina-ia-mirror--a9a90d097805--p0018",
+        "shiji--baina-ia-mirror--a9a90d097805--p0020",
+        "shiji--baina-ia-mirror--a9a90d097805--p0021",
+        "shiji--baina-ia-mirror--a9a90d097805--p0023",
+        "shiji--baina-ia-mirror--a9a90d097805--p0024",
+        "shiji--baina-ia-mirror--a9a90d097805--p0025"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0005",
+        "shiji-juan-121:span:baina-ia-mirror:p0006",
+        "shiji-juan-121:span:baina-ia-mirror:p0007",
+        "shiji-juan-121:span:baina-ia-mirror:p0017",
+        "shiji-juan-121:span:baina-ia-mirror:p0018",
+        "shiji-juan-121:span:baina-ia-mirror:p0020",
+        "shiji-juan-121:span:baina-ia-mirror:p0021",
+        "shiji-juan-121:span:baina-ia-mirror:p0023",
+        "shiji-juan-121:span:baina-ia-mirror:p0024",
+        "shiji-juan-121:span:baina-ia-mirror:p0025"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "ce9366db9fb36b4b778c6f77c4256bd5f24c4ebfd314ef7ddc3cf2bd9fc13dea",
+    "volume_runtime_sha256": "d732017161c01824fb9c01a787d7238cb6636e1802e404c9b1b7af60eb9d00be"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-121:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：余读功令，至于广厉学官之路，未尝不废书…",
+          "preview_traditional": "太史公曰：余讀功令，至於廣厲學官之路，未嘗不廢書…",
+          "title_simplified": "儒林列传",
+          "title_traditional": "儒林列傳"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "申公者，鲁人也。",
+          "preview_traditional": "申公者，魯人也。",
+          "title_simplified": "申公",
+          "title_traditional": "申公"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "清河王太傅辕固生者，齐人也。",
+          "preview_traditional": "清河王太傅轅固生者，齊人也。",
+          "title_simplified": "辕固生",
+          "title_traditional": "轅固生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "韩生者，燕人也。孝文帝时为博士，景帝时为常山王太…",
+          "preview_traditional": "韓生者，燕人也。孝文帝時為博士，景帝時為常山王太…",
+          "title_simplified": "韩生",
+          "title_traditional": "韓生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "伏生者，济南人也。",
+          "preview_traditional": "伏生者，濟南人也。",
+          "title_simplified": "伏生",
+          "title_traditional": "伏生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "董仲舒，广川人也。",
+          "preview_traditional": "董仲舒，廣川人也。",
+          "title_simplified": "董仲舒",
+          "title_traditional": "董仲舒"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "胡毋生，齐人也。孝景时为博士，以老归教授。齐之言…",
+          "preview_traditional": "胡毋生，齊人也。孝景時為博士，以老歸教授。齊之言…",
+          "title_simplified": "胡毋生",
+          "title_traditional": "胡毋生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孔氏之衰，经书绪乱。言诸六学，始自炎汉。著令立官…",
+          "preview_traditional": "孔氏之衰，經書緒亂。言諸六學，始自炎漢。著令立官…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "太史公曰：余读功令，至于广厉学官之路，未尝不废书…",
+      "preview_traditional": "太史公曰：余讀功令，至於廣厲學官之路，未嘗不廢書…",
+      "volume_title_simplified": "儒林列传",
+      "volume_title_traditional": "儒林列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 121,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "儒林列传",
+    "title_traditional": "儒林列傳",
+    "volume_id": "shiji-juan-121",
+    "work_type": "biography"
+  }
+}

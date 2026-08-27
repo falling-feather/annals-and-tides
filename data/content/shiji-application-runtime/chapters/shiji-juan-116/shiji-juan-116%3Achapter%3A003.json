@@ -1,0 +1,547 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-116:chapter:003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-116:chapter:003:section:001",
+          "preview_simplified": "楚之先岂有天禄哉？在周为文王师，封楚。及周之衰，…",
+          "preview_traditional": "楚之先豈有天祿哉？在周為文王師，封楚。及周之衰，…",
+          "sentence_ids": [
+            "shiji-juan-116:sentence:0011"
+          ],
+          "source_span_ids": [
+            "shiji-juan-116:span:baina-ia-mirror:p0128"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "preview_simplified": "楚之先岂有天禄哉？在周为文王师，封楚。及周之衰，…",
+      "preview_traditional": "楚之先豈有天祿哉？在周為文王師，封楚。及周之衰，…",
+      "title_simplified": "太史公曰",
+      "title_traditional": "太史公曰"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-116.json",
+        "sha256": "5f5ba6b9ad4cc09712e5f6004b27395e7ffdaa2226ed766b34c30e756956b7d6"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-place-015380448ea877187541",
+        "keyword-place-71c02a1d00e6578a2cec",
+        "keyword-place-eff15aafb0644ea400af"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-03aa95bcf17908bc132db533",
+        "mention-3a8207a0b03a200bda7b7eb5",
+        "mention-94e38d7ebe1c36e61cccf37b",
+        "mention-ae5892c6d747be985a465d9b",
+        "mention-fceceb37be15b8af089e94f6"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "楚之先岂有天禄哉？在周为文王师，封楚。及周之衰，…",
+        "preview_traditional": "楚之先豈有天祿哉？在周為文王師，封楚。及周之衰，…",
+        "section_id": "shiji-juan-116:chapter:003:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-116:sentence:0011"
+        ],
+        "source_span_ids": [
+          "shiji-juan-116:span:baina-ia-mirror:p0128"
+        ],
+        "title_simplified": "评论",
+        "title_traditional": "評論"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 1,
+            "entity_id": "shiji-juan-116:entity:0002",
+            "mention_id": "shiji-juan-116:sentence:0011:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 18,
+            "entity_id": "shiji-juan-116:entity:0002",
+            "mention_id": "shiji-juan-116:sentence:0011:mention:002",
+            "start": 17,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 31,
+            "entity_id": "shiji-juan-116:entity:0004",
+            "mention_id": "shiji-juan-116:sentence:0011:mention:003",
+            "start": 30,
+            "status": "candidate",
+            "surface": "秦"
+          },
+          {
+            "end": 37,
+            "entity_id": "shiji-juan-116:entity:0002",
+            "mention_id": "shiji-juan-116:sentence:0011:mention:004",
+            "start": 36,
+            "status": "candidate",
+            "surface": "楚"
+          },
+          {
+            "end": 45,
+            "entity_id": "shiji-juan-116:entity:0005",
+            "mention_id": "shiji-juan-116:sentence:0011:mention:005",
+            "start": 44,
+            "status": "candidate",
+            "surface": "漢"
+          }
+        ],
+        "raw_ocr": "裔商尚有滇王漢誅西南夷國多滅矣唯滇復為\n寵王然南夷之端見构醬番禺大夏杖印竹西\n史記音義曰音剪索曰输謂被\n夷後摘票分二方\n分也票音正嫩反言西夷後被撇\n徐廣曰為柯越蕉\n割遂酬居西南二方\n卒為七郡",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 95,
+          "start": 0
+        },
+        "section_ids": [
+          "shiji-juan-116:chapter:003:section:001"
+        ],
+        "sentence_id": "shiji-juan-116:sentence:0011",
+        "simplified": "楚之先岂有天禄哉？在周为文王师，封楚。及周之衰，地称五千里。秦灭诸候，唯楚苗裔尚有滇王。汉诛西南夷，国多灭矣，唯滇复为宠王。然南夷之端，见枸酱番禺，大夏杖、邛竹。西夷后揃，剽分二方，卒为七郡。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-116:span:baina-ia-mirror:p0128"
+        ],
+        "traditional": "楚之先豈有天祿哉？在周為文王師，封楚。及周之衰，地稱五千里。秦滅諸候，唯楚苗裔尚有滇王。漢誅西南夷，國多滅矣，唯滇復為寵王。然南夷之端，見枸醬番禺，大夏杖、邛竹。西夷后揃，剽分二方，卒為七郡。",
+        "translation": "太史公说：楚国的祖先难道有上天赐给的禄位吗？在周朝时，他们的先祖鬻熊当了周文王的老师，后来的熊绎又被周成王封到楚蛮之地而立国。等到周朝衰微之时，楚国领土号称五千里。秦国灭亡诸侯，唯独楚国的后代子孙还有滇王存在。汉朝诛杀西南夷，那里的国家多半被消灭，只有滇王又受到汉天子的宠爱。但是平定南夷的开始，是在番禺见到了枸酱，在大夏看到了邛竹杖。西夷后来被分割，分成西、南两方，最后被汉王分设为七个郡。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/3719efec2d54/page-0128/page.webp",
+        "image_sha256": "c22e59ea1b15ae7593f3e0cac5a6183e9c26ec7d0aacd7f3141467788ee9f2a4",
+        "page_id": "shiji--baina-ia-mirror--3719efec2d54--p0128",
+        "raw_text_sha256": "1261bf66c71c7a9c2d9c65720f58b887e090cbf2cbe6eada69d4ec045a60db5b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/3719efec2d54/page-0128/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-116:span:baina-ia-mirror:p0128",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e82cdda2bc1/page-0159/page.webp",
+        "image_sha256": "647ff56049c7aec2f007f558f0e83ad1c313e36ec3baf39f30f2291e1fda8b3d",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e82cdda2bc1--p0159",
+        "raw_text_sha256": "d81531887626c2fde160028b7ab2057ba9e767195d0570415cd03e191c6bdff1",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e82cdda2bc1/page-0159/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-116:span:siku-quanshu-ia-zju:p0159",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e82cdda2bc1/page-0160/page.webp",
+        "image_sha256": "a05adeafa6ad72fb59aa5fe2cfcf01a30f8a451cfb6f6256808bbb7bd29451b2",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e82cdda2bc1--p0160",
+        "raw_text_sha256": "92f6f772e640bc47d86c0143ce2aaedc2eea479a1953c5b678adadc916a2a42c",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e82cdda2bc1/page-0160/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-116:span:siku-quanshu-ia-zju:p0160",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e82cdda2bc1/page-0161/page.webp",
+        "image_sha256": "cbb914dcd5ea3c267624303a2cebad68d77043ba38161738253a3a3d2605fbce",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e82cdda2bc1--p0161",
+        "raw_text_sha256": "bfea976acafb5fb093e03d361d84a8636a355c5d986c9cb71e768f20df14db15",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e82cdda2bc1/page-0161/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-116:span:siku-quanshu-ia-zju:p0161",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e82cdda2bc1/page-0162/page.webp",
+        "image_sha256": "c1c03f6b51426c27ffdb2b8eb453497653d4fda6c3142ca7cb90096803237937",
+        "page_id": "shiji--siku-quanshu-ia-zju--3e82cdda2bc1--p0162",
+        "raw_text_sha256": "0c21a1bfa1759f61ba8ab3305b1cbc7ed9cd4c77f2b4b772a99c66adb0dbc26b",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/3e82cdda2bc1/page-0162/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-116:span:siku-quanshu-ia-zju:p0162",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《西南夷列傳》太史公曰：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "太史公曰",
+    "title_traditional": "太史公曰"
+  },
+  "chapter_id": "shiji-juan-116:chapter:003",
+  "chapter_sha256": "1a82b24a8cd71baffd96db05137a095cef6718a923f60cb741df320e213b82eb",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-015380448ea877187541",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "秦",
+      "source_ref_count": 552,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0034",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0035",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0036",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-eff15aafb0644ea400af",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "漢",
+      "source_ref_count": 662,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0012",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0018"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-116:entity:0002",
+      "mention_count": 7,
+      "mention_ids": [
+        "shiji-juan-116:sentence:0002:mention:001",
+        "shiji-juan-116:sentence:0002:mention:003",
+        "shiji-juan-116:sentence:0002:mention:004",
+        "shiji-juan-116:sentence:0002:mention:006",
+        "shiji-juan-116:sentence:0011:mention:001",
+        "shiji-juan-116:sentence:0011:mention:002",
+        "shiji-juan-116:sentence:0011:mention:004"
+      ],
+      "sentence_id": "shiji-juan-116:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0119",
+        "shiji--baina-ia-mirror--3719efec2d54--p0120",
+        "shiji--baina-ia-mirror--3719efec2d54--p0128"
+      ],
+      "source_span_ids": [
+        "shiji-juan-116:span:baina-ia-mirror:p0118",
+        "shiji-juan-116:span:baina-ia-mirror:p0119",
+        "shiji-juan-116:span:baina-ia-mirror:p0128"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-116:entity:0004",
+      "mention_count": 4,
+      "mention_ids": [
+        "shiji-juan-116:sentence:0002:mention:005",
+        "shiji-juan-116:sentence:0003:mention:001",
+        "shiji-juan-116:sentence:0003:mention:002",
+        "shiji-juan-116:sentence:0011:mention:003"
+      ],
+      "sentence_id": "shiji-juan-116:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0119",
+        "shiji--baina-ia-mirror--3719efec2d54--p0120",
+        "shiji--baina-ia-mirror--3719efec2d54--p0121",
+        "shiji--baina-ia-mirror--3719efec2d54--p0128"
+      ],
+      "source_span_ids": [
+        "shiji-juan-116:span:baina-ia-mirror:p0118",
+        "shiji-juan-116:span:baina-ia-mirror:p0119",
+        "shiji-juan-116:span:baina-ia-mirror:p0128"
+      ],
+      "status": "candidate",
+      "surface": "秦",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-116:entity:0005",
+      "mention_count": 14,
+      "mention_ids": [
+        "shiji-juan-116:sentence:0003:mention:003",
+        "shiji-juan-116:sentence:0004:mention:010",
+        "shiji-juan-116:sentence:0004:mention:011",
+        "shiji-juan-116:sentence:0004:mention:012",
+        "shiji-juan-116:sentence:0005:mention:008",
+        "shiji-juan-116:sentence:0006:mention:001",
+        "shiji-juan-116:sentence:0006:mention:002",
+        "shiji-juan-116:sentence:0006:mention:003",
+        "shiji-juan-116:sentence:0007:mention:003",
+        "shiji-juan-116:sentence:0007:mention:006",
+        "shiji-juan-116:sentence:0008:mention:002",
+        "shiji-juan-116:sentence:0008:mention:003",
+        "shiji-juan-116:sentence:0011:mention:005",
+        "shiji-juan-116:sentence:0012:mention:001"
+      ],
+      "sentence_id": "shiji-juan-116:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0120",
+        "shiji--baina-ia-mirror--3719efec2d54--p0121",
+        "shiji--baina-ia-mirror--3719efec2d54--p0122",
+        "shiji--baina-ia-mirror--3719efec2d54--p0123",
+        "shiji--baina-ia-mirror--3719efec2d54--p0124",
+        "shiji--baina-ia-mirror--3719efec2d54--p0125",
+        "shiji--baina-ia-mirror--3719efec2d54--p0126",
+        "shiji--baina-ia-mirror--3719efec2d54--p0128"
+      ],
+      "source_span_ids": [
+        "shiji-juan-116:span:baina-ia-mirror:p0119",
+        "shiji-juan-116:span:baina-ia-mirror:p0120",
+        "shiji-juan-116:span:baina-ia-mirror:p0121",
+        "shiji-juan-116:span:baina-ia-mirror:p0122",
+        "shiji-juan-116:span:baina-ia-mirror:p0123",
+        "shiji-juan-116:span:baina-ia-mirror:p0124",
+        "shiji-juan-116:span:baina-ia-mirror:p0125",
+        "shiji-juan-116:span:baina-ia-mirror:p0126",
+        "shiji-juan-116:span:baina-ia-mirror:p0127",
+        "shiji-juan-116:span:baina-ia-mirror:p0128",
+        "shiji-juan-116:span:baina-ia-mirror:p0129"
+      ],
+      "status": "candidate",
+      "surface": "漢",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "a5b9d496f9a7e74a9e86c2195880162aec22b024483198b587c383f960e11aca",
+    "volume_runtime_sha256": "b925cd610869d6beaed7fe3fef1fa863d11ea7daa71873cfdfbc08dc5100c7aa"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-116:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "西南夷君长以什数，夜郎最大；其西靡莫之属以什数，…",
+          "preview_traditional": "西南夷君長以什數，夜郎最大；其西靡莫之屬以什數，…",
+          "title_simplified": "西南夷列传",
+          "title_traditional": "西南夷列傳"
+        },
+        {
+          "chapter_id": "shiji-juan-116:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "大行王恢击东越，东越杀王郢以报。",
+          "preview_traditional": "大行王恢擊東越，東越殺王郢以報。",
+          "title_simplified": "汉武帝",
+          "title_traditional": "漢武帝"
+        },
+        {
+          "chapter_id": "shiji-juan-116:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "楚之先岂有天禄哉？在周为文王师，封楚。及周之衰，…",
+          "preview_traditional": "楚之先豈有天祿哉？在周為文王師，封楚。及周之衰，…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        },
+        {
+          "chapter_id": "shiji-juan-116:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "西南外徼，庄𫏋首通。汉因大夏，乃命唐蒙。劳洸、靡…",
+          "preview_traditional": "西南外徼，莊蹻首通。漢因大夏，乃命唐蒙。勞洸、靡…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "西南夷君长以什数，夜郎最大；其西靡莫之属以什数，…",
+      "preview_traditional": "西南夷君長以什數，夜郎最大；其西靡莫之屬以什數，…",
+      "volume_title_simplified": "西南夷列传",
+      "volume_title_traditional": "西南夷列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 116,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "西南夷列传",
+    "title_traditional": "西南夷列傳",
+    "volume_id": "shiji-juan-116",
+    "work_type": "biography"
+  }
+}

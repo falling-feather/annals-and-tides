@@ -1,0 +1,45 @@
+{
+  "artifact_type": "shiji_application_chapter_index",
+  "book_id": "shiji",
+  "chapters": [
+    {
+      "chapter_id": "shiji-juan-046-c001",
+      "chapter_sha256": "dbadb6116b42670e1483c60d617144b092ad0ae0b2acac14ce2a2b70662c3cd1",
+      "commentary": {
+        "available": true,
+        "preview_simplified": "正义按：敬仲既奔齐，不欲称本故国号，故改陈为田。",
+        "preview_traditional": "正義按：敬仲既奔齊，不欲稱本故國號，故改陳為田。",
+        "sentence_ids": [
+          "shiji-juan-046-s0012",
+          "shiji-juan-046-s0042",
+          "shiji-juan-046-s0066",
+          "shiji-juan-046-s0092",
+          "shiji-juan-046-s0127",
+          "shiji-juan-046-s0128",
+          "shiji-juan-046-s0129"
+        ],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "preview_simplified": "史记四十六《田敬仲完世家》第十六。",
+      "preview_traditional": "史記四十六《田敬仲完世家》第十六。",
+      "runtime_path": "chapters/shiji-juan-046/shiji-juan-046-c001.json",
+      "title_simplified": "田敬仲完世家",
+      "title_traditional": "田敬仲完世家"
+    }
+  ],
+  "index_sha256": "d53d995ae0d8a8548507b48bffbc40ff3586af5c4934164a41b42f297a4caecc",
+  "schema_version": 1,
+  "source": {
+    "volume_runtime_sha256": "7e05ef81bd307c6cc6c5ded8ac5ebe3d9e1deaa2d697146ca76737ef6a91a945"
+  },
+  "volume_id": "shiji-juan-046"
+}

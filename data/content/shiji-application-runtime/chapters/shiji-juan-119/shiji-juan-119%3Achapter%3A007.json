@@ -1,0 +1,516 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-119:chapter:007",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-119:chapter:007:section:001",
+          "preview_simplified": "太史公曰：孙叔敖出一言，郢市复。子产病死，郑民号…",
+          "preview_traditional": "太史公曰：孫叔敖出一言，郢市復。子産病死，鄭民號…",
+          "sentence_ids": [
+            "shiji-juan-119:sentence:0013"
+          ],
+          "source_span_ids": [
+            "shiji-juan-119:span:baina-ia-mirror:p0148",
+            "shiji-juan-119:span:baina-ia-mirror:p0149"
+          ],
+          "title_simplified": "评论",
+          "title_traditional": "評論"
+        }
+      ],
+      "preview_simplified": "太史公曰：孙叔敖出一言，郢市复。子产病死，郑民号…",
+      "preview_traditional": "太史公曰：孫叔敖出一言，郢市復。子産病死，鄭民號…",
+      "title_simplified": "太史公曰",
+      "title_traditional": "太史公曰"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-119.json",
+        "sha256": "5b6a9d6fc8d029c5039749f657e995b9f5a8a514e1b211ba5d8a40eaf648c196"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-person-7beac8460c85615e8a5b",
+        "keyword-place-71c02a1d00e6578a2cec"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-049f9f1caee1deacf0362cd7",
+        "mention-c5e8d9a4b293dd6f82a6c3b9"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "太史公曰：孙叔敖出一言，郢市复。子产病死，郑民号…",
+        "preview_traditional": "太史公曰：孫叔敖出一言，郢市復。子産病死，鄭民號…",
+        "section_id": "shiji-juan-119:chapter:007:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-119:sentence:0013"
+        ],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0148",
+          "shiji-juan-119:span:baina-ia-mirror:p0149"
+        ],
+        "title_simplified": "评论",
+        "title_traditional": "評論"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 3,
+            "entity_id": "shiji-juan-119:entity:0001",
+            "mention_id": "shiji-juan-119:sentence:0013:mention:001",
+            "start": 0,
+            "status": "candidate",
+            "surface": "太史公"
+          },
+          {
+            "end": 45,
+            "entity_id": "shiji-juan-119:entity:0002",
+            "mention_id": "shiji-juan-119:sentence:0013:mention:002",
+            "start": 44,
+            "status": "candidate",
+            "surface": "楚"
+          }
+        ],
+        "raw_ocr": "太史公曰孫叔敖出一言郢市復子産病死鄭\n民號哭公儀子見好市而家婦逐石奢縱父而\n:\n死楚昭名立季離過殺而伏晉文以正",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 117,
+          "start": 62
+        },
+        "section_ids": [
+          "shiji-juan-119:chapter:007:section:001"
+        ],
+        "sentence_id": "shiji-juan-119:sentence:0013",
+        "simplified": "太史公曰：孙叔敖出一言，郢市复。子产病死，郑民号哭。公仪子见好布而家妇逐。石奢纵父而死，楚昭名立。李离过杀而伏剑，晋文以正",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-119:span:baina-ia-mirror:p0148",
+          "shiji-juan-119:span:baina-ia-mirror:p0149"
+        ],
+        "traditional": "太史公曰：孫叔敖出一言，郢市復。子産病死，鄭民號哭。公儀子見好布而家婦逐。石奢縱父而死，楚昭名立。李離過殺而伏劍，晉文以正",
+        "translation": "太史公说：孙叔敖说一句话，郢都市场就恢复了。子产病死，郑国百姓号哭。公仪休因为看见妻子织好布，便把家中的妇人逐出。石奢纵容父亲而死，楚昭王因此树立名声。李离误杀人而伏剑，晋文公因此端正政道。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0148/page.webp",
+        "image_sha256": "61a963c398a7b12efdd12e8efe6b0e20c0356acef5565763969d59c156efd2af",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0148",
+        "raw_text_sha256": "35853f98d8fa90acbc0b5744e11f2374446deb8cfb5b561c30d22c28d0e4de37",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0148/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:baina-ia-mirror:p0148",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0149/page.webp",
+        "image_sha256": "733117781fe207fbd376245e35241497f91f1c789b05ef0edfceb6087fd8db9b",
+        "page_id": "shiji--baina-ia-mirror--676ec47041f1--p0149",
+        "raw_text_sha256": "b7683f247459cbcbc5257d0f8d8e5fd50b054a13f205071c22671f3eca1830d8",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/676ec47041f1/page-0149/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:baina-ia-mirror:p0149",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0069/page.webp",
+        "image_sha256": "41f5c8a4e51d39be7a33347d56a49a43237eae41e571e830af0ff78dd7905bfb",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0069",
+        "raw_text_sha256": "179c98cbc6b2532e9286a1a0d29cb516ae73f67055e8b61a31af426fdc66856a",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0069/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:siku-quanshu-ia-zju:p0069",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0070/page.webp",
+        "image_sha256": "82456e03fc977f4a6dec192027f9b43efd5cb071cead2cdbc564b44e34805c9a",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0070",
+        "raw_text_sha256": "cccbed18502c4e1475feb83ee34b46f2bea8c84df3aad8334698bb2b3bf154ba",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0070/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-119:span:siku-quanshu-ia-zju:p0070",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《循吏列傳》太史公曰：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "太史公曰",
+    "title_traditional": "太史公曰"
+  },
+  "chapter_id": "shiji-juan-119:chapter:007",
+  "chapter_sha256": "2dd5e6cedfad92266939f7a53254f9ff80fe3387c19baae3dd28c7c0eb582fcb",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-7beac8460c85615e8a5b",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "太史公",
+      "source_ref_count": 6,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0142",
+        "shiji--baina-ia-mirror--676ec47041f1--p0148",
+        "shiji-juan-119:span:baina-ia-mirror:p0142",
+        "shiji-juan-119:span:baina-ia-mirror:p0148",
+        "shiji-juan-119:span:baina-ia-mirror:p0149",
+        "volume-input-119-47ec4448df4816fa"
+      ],
+      "summary": "依据冻结《史记》卷119实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-71c02a1d00e6578a2cec",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "楚",
+      "source_ref_count": 659,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0002",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0003",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0006",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0007",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-119:entity:0001",
+      "mention_count": 2,
+      "mention_ids": [
+        "shiji-juan-119:sentence:0001:mention:001",
+        "shiji-juan-119:sentence:0013:mention:001"
+      ],
+      "sentence_id": "shiji-juan-119:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0142",
+        "shiji--baina-ia-mirror--676ec47041f1--p0148"
+      ],
+      "source_span_ids": [
+        "shiji-juan-119:span:baina-ia-mirror:p0142",
+        "shiji-juan-119:span:baina-ia-mirror:p0148",
+        "shiji-juan-119:span:baina-ia-mirror:p0149"
+      ],
+      "status": "candidate",
+      "surface": "太史公",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-119:entity:0002",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-119:sentence:0002:mention:001",
+        "shiji-juan-119:sentence:0002:mention:002",
+        "shiji-juan-119:sentence:0002:mention:003",
+        "shiji-juan-119:sentence:0004:mention:001",
+        "shiji-juan-119:sentence:0011:mention:001",
+        "shiji-juan-119:sentence:0013:mention:002"
+      ],
+      "sentence_id": "shiji-juan-119:sentence:0002",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--676ec47041f1--p0142",
+        "shiji--baina-ia-mirror--676ec47041f1--p0143",
+        "shiji--baina-ia-mirror--676ec47041f1--p0144",
+        "shiji--baina-ia-mirror--676ec47041f1--p0146",
+        "shiji--baina-ia-mirror--676ec47041f1--p0147",
+        "shiji--baina-ia-mirror--676ec47041f1--p0148"
+      ],
+      "source_span_ids": [
+        "shiji-juan-119:span:baina-ia-mirror:p0142",
+        "shiji-juan-119:span:baina-ia-mirror:p0143",
+        "shiji-juan-119:span:baina-ia-mirror:p0144",
+        "shiji-juan-119:span:baina-ia-mirror:p0146",
+        "shiji-juan-119:span:baina-ia-mirror:p0147",
+        "shiji-juan-119:span:baina-ia-mirror:p0148",
+        "shiji-juan-119:span:baina-ia-mirror:p0149"
+      ],
+      "status": "candidate",
+      "surface": "楚",
+      "type": "place"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "e4ca8229bc3bd9490ef986877745582010ab1adf96cd6d934e5031fb6afc52c2",
+    "volume_runtime_sha256": "5e9f79b9864b16f4b0bcd9207f785a817c931fc77142e546411311e9c5220aac"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-119:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：法令所以导民也，刑罚所以禁奸也。文武不…",
+          "preview_traditional": "太史公曰：法令所以導民也，刑罰所以禁姦也。文武不…",
+          "title_simplified": "序",
+          "title_traditional": "序"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孙叔敖者，楚之处士也。虞丘相进之于楚庄王，以自代…",
+          "preview_traditional": "孫叔敖者，楚之處士也。虞丘相進之於楚莊王，以自代…",
+          "title_simplified": "孙叔敖",
+          "title_traditional": "孫叔敖"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "子产者，郑之列大夫也。郑昭君之时，以所爱徐贽为相…",
+          "preview_traditional": "子産者，鄭之列大夫也。鄭昭君之時，以所愛徐贄爲相…",
+          "title_simplified": "子产",
+          "title_traditional": "子産"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "公仪休者，鲁博士也。以髙弟为鲁相。奉法循理，无所…",
+          "preview_traditional": "公儀休者，魯博士也。以髙弟爲魯相。奉法循理，無所…",
+          "title_simplified": "公仪休",
+          "title_traditional": "公儀休"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "石奢者，楚昭王相也。",
+          "preview_traditional": "石奢者，楚昭王相也。",
+          "title_simplified": "石奢",
+          "title_traditional": "石奢"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "李离者，晋文公之理也。",
+          "preview_traditional": "李離者，晉文公之理也。",
+          "title_simplified": "李离",
+          "title_traditional": "李離"
+        },
+        {
+          "chapter_id": "shiji-juan-119:chapter:007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：孙叔敖出一言，郢市复。子产病死，郑民号…",
+          "preview_traditional": "太史公曰：孫叔敖出一言，郢市復。子産病死，鄭民號…",
+          "title_simplified": "太史公曰",
+          "title_traditional": "太史公曰"
+        }
+      ],
+      "preview_simplified": "太史公曰：法令所以导民也，刑罚所以禁奸也。文武不…",
+      "preview_traditional": "太史公曰：法令所以導民也，刑罰所以禁姦也。文武不…",
+      "volume_title_simplified": "循吏列传",
+      "volume_title_traditional": "循吏列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 119,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "循吏列传",
+    "title_traditional": "循吏列傳",
+    "volume_id": "shiji-juan-119",
+    "work_type": "biography"
+  }
+}

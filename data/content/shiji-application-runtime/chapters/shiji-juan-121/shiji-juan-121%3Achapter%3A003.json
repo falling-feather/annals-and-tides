@@ -1,0 +1,1438 @@
+{
+  "artifact_type": "shiji_application_chapter_runtime",
+  "book_id": "shiji",
+  "chapter": {
+    "annotation_warnings": {},
+    "chapter_id": "shiji-juan-121:chapter:003",
+    "commentary": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "注文",
+      "title_traditional": "注文"
+    },
+    "directory": {
+      "commentary": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "注文",
+        "title_traditional": "注文"
+      },
+      "kind": "content_page",
+      "mixed": {
+        "available": false,
+        "preview_simplified": "",
+        "preview_traditional": "",
+        "sentence_ids": [],
+        "title_simplified": "正文／注文待拆分",
+        "title_traditional": "正文／注文待拆分"
+      },
+      "pages": [
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-121:chapter:003:section:001",
+          "preview_simplified": "今上初即位，复以贤良征固。诸谀儒多疾毁固，曰「固…",
+          "preview_traditional": "今上初即位，復以賢良徵固。諸諛儒多疾毀固，曰「固…",
+          "sentence_ids": [
+            "shiji-juan-121:sentence:0011"
+          ],
+          "source_span_ids": [
+            "shiji-juan-121:span:baina-ia-mirror:p0014",
+            "shiji-juan-121:span:baina-ia-mirror:p0015",
+            "shiji-juan-121:span:baina-ia-mirror:p0016",
+            "shiji-juan-121:span:baina-ia-mirror:p0017"
+          ],
+          "title_simplified": "正文",
+          "title_traditional": "正文"
+        },
+        {
+          "kind": "content_page",
+          "page_id": "shiji-juan-121:chapter:003:section:body-overview",
+          "preview_simplified": "清河王太傅辕固生者，齐人也。",
+          "preview_traditional": "清河王太傅轅固生者，齊人也。",
+          "sentence_ids": [
+            "shiji-juan-121:sentence:0009-split-01",
+            "shiji-juan-121:sentence:0009-split-02",
+            "shiji-juan-121:sentence:0009-split-03",
+            "shiji-juan-121:sentence:0009-split-04",
+            "shiji-juan-121:sentence:0009-split-05",
+            "shiji-juan-121:sentence:0009-split-06",
+            "shiji-juan-121:sentence:0009-split-07",
+            "shiji-juan-121:sentence:0009-split-08",
+            "shiji-juan-121:sentence:0009-split-09",
+            "shiji-juan-121:sentence:0009-split-10",
+            "shiji-juan-121:sentence:0009-split-11",
+            "shiji-juan-121:sentence:0009-split-12",
+            "shiji-juan-121:sentence:0009-split-13",
+            "shiji-juan-121:sentence:0009-split-14",
+            "shiji-juan-121:sentence:0010-split-01",
+            "shiji-juan-121:sentence:0010-split-02",
+            "shiji-juan-121:sentence:0010-split-03",
+            "shiji-juan-121:sentence:0010-split-04",
+            "shiji-juan-121:sentence:0010-split-05",
+            "shiji-juan-121:sentence:0010-split-06",
+            "shiji-juan-121:sentence:0010-split-07",
+            "shiji-juan-121:sentence:0010-split-08"
+          ],
+          "source_span_ids": [
+            "shiji-juan-121:span:baina-ia-mirror:p0014",
+            "shiji-juan-121:span:baina-ia-mirror:p0015",
+            "shiji-juan-121:span:baina-ia-mirror:p0016"
+          ],
+          "synthetic": true,
+          "title_simplified": "正文（未细分）",
+          "title_traditional": "正文（未细分）"
+        }
+      ],
+      "preview_simplified": "清河王太傅辕固生者，齐人也。",
+      "preview_traditional": "清河王太傅轅固生者，齊人也。",
+      "title_simplified": "辕固生",
+      "title_traditional": "轅固生"
+    },
+    "historical_map": {
+      "availability": "candidate_only",
+      "chapter_candidate_count": 1,
+      "coverage_state": "frozen_input_available",
+      "curated_scenes": [],
+      "missing_state": {
+        "curation_states": [
+          "unreviewed_candidate"
+        ],
+        "reasons": []
+      },
+      "volume_index": {
+        "path": "data/content/shiji-maps/indexes/volumes/juan-121.json",
+        "sha256": "26440491140bd77ee4199e993503f280321ae77e7f748a1b238229554bf29e5a"
+      },
+      "warning": "当前章已有地图候选，但尚未完成坐标与来源核定。"
+    },
+    "knowledge": {
+      "ai_status": "AI初筛完成",
+      "availability": "available",
+      "dictionary": {
+        "path": "shiji-knowledge/dictionaries/8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1.json",
+        "sha256": "8c0e24183dc9947482e8fe72717fa79fc6ca4b5a7eeb9c906cf749629ad5bbb1"
+      },
+      "entity_ids": [
+        "keyword-office-7827107527bf7235781d",
+        "keyword-person-1aee893da400581542dd",
+        "keyword-person-6555defbc21c0d6a41d8",
+        "keyword-place-015380448ea877187541",
+        "keyword-place-1ef7309a44f2d8e5c6c6"
+      ],
+      "human_status": "人类待检查",
+      "mention_ids": [
+        "mention-12c483eced0f28e25ec5b922",
+        "mention-21eb6ecc29d07e4e9ae26cb7",
+        "mention-46ce8f73942e75a2379905e9",
+        "mention-5582c6b3e39c092169102a3a",
+        "mention-5c1bd0aca10fd13228bb3d77",
+        "mention-afdf8310a387f38df9697954",
+        "mention-c9d8651221f71f246aefcaf1"
+      ],
+      "unresolved_mention_count": 0,
+      "warning": null
+    },
+    "mixed": {
+      "sentence_ids": [],
+      "sentences": [],
+      "title_simplified": "正文／注文待拆分",
+      "title_traditional": "正文／注文待拆分"
+    },
+    "paratext": {
+      "sentence_ids": [],
+      "sentences": []
+    },
+    "sections": [
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "今上初即位，复以贤良征固。诸谀儒多疾毁固，曰「固…",
+        "preview_traditional": "今上初即位，復以賢良徵固。諸諛儒多疾毀固，曰「固…",
+        "section_id": "shiji-juan-121:chapter:003:section:001",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-121:sentence:0011"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016",
+          "shiji-juan-121:span:baina-ia-mirror:p0017"
+        ],
+        "title_simplified": "正文",
+        "title_traditional": "正文"
+      },
+      {
+        "commentary": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "注文",
+          "title_traditional": "注文"
+        },
+        "mixed": {
+          "available": false,
+          "sentence_ids": [],
+          "title_simplified": "正文／注文待拆分",
+          "title_traditional": "正文／注文待拆分"
+        },
+        "preview_simplified": "清河王太傅辕固生者，齐人也。",
+        "preview_traditional": "清河王太傅轅固生者，齊人也。",
+        "section_id": "shiji-juan-121:chapter:003:section:body-overview",
+        "section_type": "正文",
+        "sentence_ids": [
+          "shiji-juan-121:sentence:0009-split-01",
+          "shiji-juan-121:sentence:0009-split-02",
+          "shiji-juan-121:sentence:0009-split-03",
+          "shiji-juan-121:sentence:0009-split-04",
+          "shiji-juan-121:sentence:0009-split-05",
+          "shiji-juan-121:sentence:0009-split-06",
+          "shiji-juan-121:sentence:0009-split-07",
+          "shiji-juan-121:sentence:0009-split-08",
+          "shiji-juan-121:sentence:0009-split-09",
+          "shiji-juan-121:sentence:0009-split-10",
+          "shiji-juan-121:sentence:0009-split-11",
+          "shiji-juan-121:sentence:0009-split-12",
+          "shiji-juan-121:sentence:0009-split-13",
+          "shiji-juan-121:sentence:0009-split-14",
+          "shiji-juan-121:sentence:0010-split-01",
+          "shiji-juan-121:sentence:0010-split-02",
+          "shiji-juan-121:sentence:0010-split-03",
+          "shiji-juan-121:sentence:0010-split-04",
+          "shiji-juan-121:sentence:0010-split-05",
+          "shiji-juan-121:sentence:0010-split-06",
+          "shiji-juan-121:sentence:0010-split-07",
+          "shiji-juan-121:sentence:0010-split-08"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "synthetic": true,
+        "title_simplified": "正文（未细分）",
+        "title_traditional": "正文（未细分）"
+      }
+    ],
+    "sentences": [
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 11,
+            "entity_id": "shiji-juan-121:entity:0004",
+            "mention_id": "shiji-juan-121:sentence:0009-split-01-person-link-0009",
+            "start": 10,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-01",
+        "simplified": "清河王太傅辕固生者，齐人也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "清河王太傅轅固生者，齊人也。",
+        "translation": "清河王刘承的太傅辕固生，是齐国人。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 6,
+            "entity_id": "shiji-juan-121:entity:0014",
+            "mention_id": "shiji-juan-121:sentence:0009-split-02-person-link-0003",
+            "start": 4,
+            "status": "candidate",
+            "surface": "孝景"
+          },
+          {
+            "end": 10,
+            "entity_id": "shiji-juan-121:entity:0010",
+            "mention_id": "shiji-juan-121:sentence:0009-split-02-person-link-0007",
+            "start": 8,
+            "status": "candidate",
+            "surface": "博士"
+          }
+        ],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-02",
+        "simplified": "以治诗，孝景时为博士。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "以治詩，孝景時為博士。",
+        "translation": "因为研究《诗经》，孝景帝时拜为博士。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-03",
+        "simplified": "与黄生争论景帝前。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "與黃生爭論景帝前。",
+        "translation": "他和黄生在景帝面前争论。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-04",
+        "simplified": "黄生曰：「汤武非受命，乃弑也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "黃生曰：「湯武非受命，乃弒也。",
+        "translation": "黄生说：“汤王、武王并不是秉承天命继位天子，而是弑君篡位。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-05",
+        "simplified": "辕固生曰：「不然。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "轅固生曰：「不然。",
+        "translation": "”辕固生反驳说：“不对。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-06",
+        "simplified": "夫桀纣虐乱，天下之心皆归汤武，汤武与天下之心而诛桀纣，桀纣之民不为之使而归汤武，汤武不得已而立，非受命为何？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "夫桀紂虐亂，天下之心皆歸湯武，湯武與天下之心而誅桀紂，桀紂之民不為之使而歸湯武，湯武不得已而立，非受命為何？",
+        "translation": "那夏桀、殷纣暴虐昏乱，天下人的心都归顺商汤、周武，商汤、周武赞同天下人的心愿而杀死桀、纣，桀、纣的百姓不肯为他们效命而心向汤、武，汤、武迫不得已才立为天子，这不是秉承天命又是什么？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-07",
+        "simplified": "黄生曰：「冠虽敝，必加于首；履虽新，必关于足。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "黃生曰：「冠雖敝，必加於首；履雖新，必關於足。",
+        "translation": "”黄生说：“帽子虽然破旧，但是一定戴在头上；鞋虽然新，但是必定穿在脚下。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-08",
+        "simplified": "何者，上下之分也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "何者，上下之分也。",
+        "translation": "为什么呢？这正是上下有别的道理。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-09",
+        "simplified": "今桀纣虽失道，然君上也；汤武虽圣，臣下也。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "今桀紂雖失道，然君上也；湯武雖聖，臣下也。",
+        "translation": "桀、纣虽然无道，但是身为君主而在上位；汤、武虽然圣明，却是身为臣子而居下位。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-10",
+        "simplified": "夫主有失行，臣下不能正言匡过以尊天子，反因过而诛之，代立践南面，非弑而何也？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "夫主有失行，臣下不能正言匡過以尊天子，反因過而誅之，代立踐南面，非弒而何也？",
+        "translation": "君主有了过错，臣子不能直言劝谏纠正它来保持天子的尊严，反而借其有过而诛杀君主，取代他自登南面称王之位，这不是弑君篡位又是什么？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 16,
+            "entity_id": "shiji-juan-121:entity:0009",
+            "mention_id": "shiji-juan-121:sentence:0009-split-11-person-link-0012",
+            "start": 15,
+            "status": "candidate",
+            "surface": "秦"
+          }
+        ],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-11",
+        "simplified": "辕固生曰：「必若所云，是高帝代秦即天子之位，非邪？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "轅固生曰：「必若所云，是高帝代秦即天子之位，非邪？",
+        "translation": "”辕固生答道：“如果非按你的说法来断是非，那么这高皇帝取代秦朝即天子之位，也不对吗？"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-12",
+        "simplified": "于是景帝曰：「食肉不食马肝，不为不知味；言学者无言汤武受命，不为愚。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "於是景帝曰：「食肉不食馬肝，不為不知味；言學者無言湯武受命，不為愚。",
+        "translation": "”于是景帝说：“吃肉不吃马肝，不算不知肉的美味；谈学问的人不谈汤、武是否受天命继位，不算愚笨。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-13",
+        "simplified": "遂罢。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "遂罷。",
+        "translation": "”于是争论止息。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "精河王太傅轅固生者齊人也以治詩孝景時\n爲博士與黃生爭論景帝前黃生曰湯武非受\n命乃截也轅固生曰不然主桀紂唐亂天下之\n皆歸場武武典天下之心而誅樂約樂紂\n之不為之使而歸湯武湯武不得已而立非\n受命為何董生曰冠雖敝必加於首履雖新必\n---\n關资足何者上下之分也今樂紂難失道然君\n也陽武雖聖臣下也夫主有失行臣下不能\n面非载而何也轅固生曰必所云是高帝代\n秦即天子之位非邪於是景帝曰食肉不食馬\n不為不知味\n言學者無言湯武受命不為愚遂能是後學者\n莫敢明受命放殺者管大后好老子書召轅固",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0009-split-14",
+        "simplified": "是后学者莫敢明受命放杀者。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0014",
+          "shiji-juan-121:span:baina-ia-mirror:p0015",
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "是後學者莫敢明受命放殺者。",
+        "translation": "此后学者再无人胆敢争辩汤、武是受天命而立还是放逐桀纣篡夺君权的问题了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "書\n司空城旦書乎\n音義曰通家以儒法為急此之律令\n乃使固入圈刺家景帝知太后怒而固直言無\n罪乃假固利兵下圈刺家正中其心一刺象應\n手而倒太后默然無以復罪罷之居頃之景帝\n免今上初即位復以賢良",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 105,
+          "start": 14
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0010-split-01",
+        "simplified": "窦太后好老子书，召辕固生问老子书。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "竇太后好老子書，召轅固生問老子書。",
+        "translation": "窦太后喜欢《老子》这本书，召来辕固生问他读此书的体会。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "書\n司空城旦書乎\n音義曰通家以儒法為急此之律令\n乃使固入圈刺家景帝知太后怒而固直言無\n罪乃假固利兵下圈刺家正中其心一刺象應\n手而倒太后默然無以復罪罷之居頃之景帝\n免今上初即位復以賢良",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 105,
+          "start": 14
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0010-split-02",
+        "simplified": "固曰：「此是家人言耳。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "固曰：「此是家人言耳。",
+        "translation": "辕固生说：“这不过是普通人的言论罢了。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "書\n司空城旦書乎\n音義曰通家以儒法為急此之律令\n乃使固入圈刺家景帝知太后怒而固直言無\n罪乃假固利兵下圈刺家正中其心一刺象應\n手而倒太后默然無以復罪罷之居頃之景帝\n免今上初即位復以賢良",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 105,
+          "start": 14
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0010-split-03",
+        "simplified": "太后怒曰：「安得司空城旦书乎？",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "太后怒曰：「安得司空城旦書乎？",
+        "translation": "”窦太后恼怒道：“它怎么能比得上管制犯人似的儒家诗书呢！"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "書\n司空城旦書乎\n音義曰通家以儒法為急此之律令\n乃使固入圈刺家景帝知太后怒而固直言無\n罪乃假固利兵下圈刺家正中其心一刺象應\n手而倒太后默然無以復罪罷之居頃之景帝\n免今上初即位復以賢良",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 105,
+          "start": 14
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0010-split-04",
+        "simplified": "乃使固入圈刺豕。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "乃使固入圈刺豕。",
+        "translation": "”于是让辕固入兽圈刺杀野猪。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "書\n司空城旦書乎\n音義曰通家以儒法為急此之律令\n乃使固入圈刺家景帝知太后怒而固直言無\n罪乃假固利兵下圈刺家正中其心一刺象應\n手而倒太后默然無以復罪罷之居頃之景帝\n免今上初即位復以賢良",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 105,
+          "start": 14
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0010-split-05",
+        "simplified": "景帝知太后怒而固直言无罪，乃假固利兵，下圈刺豕，正中其心，一刺，豕应手而倒。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "景帝知太后怒而固直言無罪，乃假固利兵，下圈刺豕，正中其心，一刺，豕應手而倒。",
+        "translation": "景帝知道太后发怒了而辕固直言并无罪过，就借给他锋利的兵器。他下到兽圈内去刺杀野猪，正中其心，一刺，野猪便应手倒地。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "書\n司空城旦書乎\n音義曰通家以儒法為急此之律令\n乃使固入圈刺家景帝知太后怒而固直言無\n罪乃假固利兵下圈刺家正中其心一刺象應\n手而倒太后默然無以復罪罷之居頃之景帝\n免今上初即位復以賢良",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 105,
+          "start": 14
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0010-split-06",
+        "simplified": "太后默然，无以复罪，罢之。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "太后默然，無以復罪，罷之。",
+        "translation": "太后无语，没理由再治他的罪，只得作罢。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "書\n司空城旦書乎\n音義曰通家以儒法為急此之律令\n乃使固入圈刺家景帝知太后怒而固直言無\n罪乃假固利兵下圈刺家正中其心一刺象應\n手而倒太后默然無以復罪罷之居頃之景帝\n免今上初即位復以賢良",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 105,
+          "start": 14
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0010-split-07",
+        "simplified": "居顷之，景帝以固为廉直，拜为清河王太傅。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "居頃之，景帝以固為廉直，拜為清河王太傅。",
+        "translation": "过不久，景帝认为辕固廉洁正直，拜他为清河王刘承的太傅。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [],
+        "raw_ocr": "書\n司空城旦書乎\n音義曰通家以儒法為急此之律令\n乃使固入圈刺家景帝知太后怒而固直言無\n罪乃假固利兵下圈刺家正中其心一刺象應\n手而倒太后默然無以復罪罷之居頃之景帝\n免今上初即位復以賢良",
+        "raw_ocr_available": true,
+        "raw_range": {
+          "end": 105,
+          "start": 14
+        },
+        "section_ids": [],
+        "sentence_id": "shiji-juan-121:sentence:0010-split-08",
+        "simplified": "久之，病免。",
+        "source_layer": "body",
+        "source_layers": [
+          "body"
+        ],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0016"
+        ],
+        "traditional": "久之，病免。",
+        "translation": "很久之后，他因病免官。"
+      },
+      {
+        "content_layer": "body",
+        "entity_mentions": [
+          {
+            "end": 49,
+            "entity_id": "shiji-juan-121:entity:0018",
+            "mention_id": "shiji-juan-121:sentence:0011:mention:001",
+            "start": 46,
+            "status": "candidate",
+            "surface": "公孫弘"
+          },
+          {
+            "end": 85,
+            "entity_id": "shiji-juan-121:entity:0004",
+            "mention_id": "shiji-juan-121:sentence:0011:mention:002",
+            "start": 84,
+            "status": "candidate",
+            "surface": "齊"
+          },
+          {
+            "end": 96,
+            "entity_id": "shiji-juan-121:entity:0004",
+            "mention_id": "shiji-juan-121:sentence:0011:mention:003",
+            "start": 95,
+            "status": "candidate",
+            "surface": "齊"
+          }
+        ],
+        "raw_ocr": "免今上初即位復以賢良微固諸儒多疾毁\n固曰固老罷歸之時固已九十餘矣固之徵也\n徐廣曰萨\n薛人公孫弘亦徴\n侧目而視固固曰\n縣在书\n公孫子務正學以言無曲學以阿世自是之後\n事言詩皆本轅固生也諸齊人以詩顯貴皆固\n---\n之子也",
+        "raw_ocr_available": true,
+        "raw_range": null,
+        "section_ids": [
+          "shiji-juan-121:chapter:003:section:001"
+        ],
+        "sentence_id": "shiji-juan-121:sentence:0011",
+        "simplified": "今上初即位，复以贤良征固。诸谀儒多疾毁固，曰「固老」，罢归之。时固已九十余矣。固之征也，薛人公孙弘亦征，侧目而视固。固曰：「公孙子，务正学以言，无曲学以阿世！自是之后，齐言诗皆本辕固生也。诸齐人以诗显贵，皆固之弟子也。",
+        "source_layer": "body",
+        "source_layers": [],
+        "source_span_ids": [
+          "shiji-juan-121:span:baina-ia-mirror:p0016",
+          "shiji-juan-121:span:baina-ia-mirror:p0017"
+        ],
+        "traditional": "今上初即位，復以賢良徵固。諸諛儒多疾毀固，曰「固老」，罷歸之。時固已九十餘矣。固之徵也，薛人公孫弘亦徵，側目而視固。固曰：「公孫子，務正學以言，無曲學以阿世！自是之後，齊言詩皆本轅固生也。諸齊人以詩顯貴，皆固之弟子也。",
+        "translation": "当今皇上刚即位，又以品德贤良征召辕固入朝。那些喜好阿谀逢迎的儒生们多有嫉妒诋毁辕固之语，说“辕固老了”，于是他被罢官遣归。这时辕固已经九十多岁了。他被征召时，薛邑人公孙弘也被征召，却不敢正视辕固。辕固对他说：“公孙先生，务必以正直的学问论事，不要用邪曲之说去迎合世俗。”自此之后，齐人讲《诗》都依据辕固生的见解。一些齐人因研究《诗经》有成绩而仕途显贵，他们都是辕固的弟子。"
+      }
+    ],
+    "source_anchors": [
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0014/page.webp",
+        "image_sha256": "064d2e1778a5bbf5dbfd95a3a2630332558ba29f4c5bfab591dbd255a3b365ad",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "raw_text_sha256": "59e1357bf0b05870b2bab171a3db992a17857fcaec924f2000d2d87112f8f5ab",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0014/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0015/page.webp",
+        "image_sha256": "8f53e16e4971607ad4afdac5a3c71d16ea168152708583cd4e2532b7581a817d",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0015",
+        "raw_text_sha256": "3ccf39565339adb928c2b9a61e78b78d31f56ecd05b1f04f1e729aa597cd591c",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0015/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:baina-ia-mirror:p0015",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0016/page.webp",
+        "image_sha256": "f44433bd710c9d44cef375123e7acc04df424487f9741a71681fab69da439018",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0016",
+        "raw_text_sha256": "4722ea5cfb1c90062769cc5535f381d323b09902df792ea72309f6921a90271b",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0016/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:baina-ia-mirror:p0016",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0017/page.webp",
+        "image_sha256": "16b35ebdc327e09cb0f1187ea1ad49dfdac3800ddecb556ac6e91082ba153458",
+        "page_id": "shiji--baina-ia-mirror--a9a90d097805--p0017",
+        "raw_text_sha256": "cca3a27a0f21a7d9fdff23e401b2c91734d08f61f7b8a6f8dd4d337ab5aced32",
+        "record_ref": "data/processed/ocr/pages/shiji/baina-ia-mirror/a9a90d097805/page-0017/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:baina-ia-mirror:p0017",
+        "version_id": "baina-ia-mirror"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0101/page.webp",
+        "image_sha256": "260ddc1ab8db21a56f325e96755e9462710efd02024830efbe9e74bf5026d3ed",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0101",
+        "raw_text_sha256": "c009d219ee7071acdb67d6256aa993efa450162cfdf55aea3cc25855050ef691",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0101/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0101",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0102/page.webp",
+        "image_sha256": "72d484ca059ff933c6c7d00c312dd9fda8f34e5ef33d665f2c60fdc0d30300f3",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0102",
+        "raw_text_sha256": "43c2425a95d51f5694345ff31c147f97fff8cab8db1c55647d6ee37d98fa87a4",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0102/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0102",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0103/page.webp",
+        "image_sha256": "d8e2e4c1accd6ab8c90bf0e5d8e77af1e75f86023d0c95c9c67be44a04983c3a",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0103",
+        "raw_text_sha256": "62fc4f2a48b150e40e49d331a4e6efebfa83ae02317d945a9ee78bab80575ff8",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0103/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0103",
+        "version_id": "siku-quanshu-ia-zju"
+      },
+      {
+        "image_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0104/page.webp",
+        "image_sha256": "f496e60daf19bdb36755cb82e522fe2735979d74b2a958841a7cd7e0f24fdc48",
+        "page_id": "shiji--siku-quanshu-ia-zju--7b7902a4e50c--p0104",
+        "raw_text_sha256": "297ac57ea6946388b25aa9363b8183ecc46662b286c09de2904f50cc0d3ea5a5",
+        "record_ref": "data/processed/ocr/pages/shiji/siku-quanshu-ia-zju/7b7902a4e50c/page-0104/page.json",
+        "region": null,
+        "source_span_id": "shiji-juan-121:span:siku-quanshu-ia-zju:p0104",
+        "version_id": "siku-quanshu-ia-zju"
+      }
+    ],
+    "source_warnings": {},
+    "theme": "《儒林列傳》轅固生：按冻结页级 raw OCR 建立传统原文、句读、简体、逐句译文与结构候选。",
+    "title_simplified": "辕固生",
+    "title_traditional": "轅固生"
+  },
+  "chapter_id": "shiji-juan-121:chapter:003",
+  "chapter_sha256": "0b8ff472c2e332ecd7d3f08b26608de82a1aaef01db5840c61cd37f63ba2e0ec",
+  "entities": [
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-office-7827107527bf7235781d",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "博士",
+      "source_ref_count": 105,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--3719efec2d54--p0044",
+        "shiji--baina-ia-mirror--3719efec2d54--p0045",
+        "shiji--baina-ia-mirror--676ec47041f1--p0146",
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0006"
+      ],
+      "summary": "依据冻结《史记》卷95实体候选建立；未补写无来源外部史实。",
+      "type": "concept"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-1aee893da400581542dd",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "公孫弘",
+      "source_ref_count": 74,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--3719efec2d54--p0044",
+        "shiji--baina-ia-mirror--3719efec2d54--p0045",
+        "shiji--baina-ia-mirror--3719efec2d54--p0068",
+        "shiji--baina-ia-mirror--3719efec2d54--p0069",
+        "shiji--baina-ia-mirror--3719efec2d54--p0070",
+        "shiji--baina-ia-mirror--3719efec2d54--p0071",
+        "shiji--baina-ia-mirror--3719efec2d54--p0072",
+        "shiji--baina-ia-mirror--3719efec2d54--p0073"
+      ],
+      "summary": "仅据本卷冻结文本建立候选;未写入无来源生卒年、年龄或人工状态。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-person-6555defbc21c0d6a41d8",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "孝景",
+      "source_ref_count": 163,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0022",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0023",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0051",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0052",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0058",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0059",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0060",
+        "shiji--baina-ia-mirror--3719efec2d54--p0082"
+      ],
+      "summary": "依据冻结《史记》卷19实体候选建立；未补写无来源外部史实。",
+      "type": "person"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-015380448ea877187541",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "秦",
+      "source_ref_count": 552,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0004",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0027",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0028",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0034",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0035",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0036",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0045",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0046"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    },
+    {
+      "ai_status": "AI初筛完成",
+      "entity_id": "keyword-place-1ef7309a44f2d8e5c6c6",
+      "fact_count": 0,
+      "facts": [],
+      "human_status": "人类待检查",
+      "name": "齊",
+      "source_ref_count": 630,
+      "source_ref_ids": [
+        "shiji--baina-ia-mirror--13fdf697eea5--p0008",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0009",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0010",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0011",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0020",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0043",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0044",
+        "shiji--baina-ia-mirror--13fdf697eea5--p0049"
+      ],
+      "summary": "仅据本卷冻结文本建立的实体候选;未写入无来源生卒年、年龄或外部事实。",
+      "type": "place"
+    }
+  ],
+  "entity_candidates": [
+    {
+      "candidate_id": "shiji-juan-121:entity:0004",
+      "mention_count": 15,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0001:mention:004",
+        "shiji-juan-121:sentence:0002:mention:005",
+        "shiji-juan-121:sentence:0002:mention:007",
+        "shiji-juan-121:sentence:0004:mention:002",
+        "shiji-juan-121:sentence:0005:mention:002",
+        "shiji-juan-121:sentence:0005:mention:005",
+        "shiji-juan-121:sentence:0009:mention:001",
+        "shiji-juan-121:sentence:0011:mention:002",
+        "shiji-juan-121:sentence:0011:mention:003",
+        "shiji-juan-121:sentence:0012:mention:004",
+        "shiji-juan-121:sentence:0013:mention:006",
+        "shiji-juan-121:sentence:0018:mention:003",
+        "shiji-juan-121:sentence:0018:mention:006",
+        "shiji-juan-121:sentence:0021:mention:001",
+        "shiji-juan-121:sentence:0021:mention:004"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0001",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0002",
+        "shiji--baina-ia-mirror--a9a90d097805--p0003",
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0006",
+        "shiji--baina-ia-mirror--a9a90d097805--p0007",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0015",
+        "shiji--baina-ia-mirror--a9a90d097805--p0016",
+        "shiji--baina-ia-mirror--a9a90d097805--p0017",
+        "shiji--baina-ia-mirror--a9a90d097805--p0018",
+        "shiji--baina-ia-mirror--a9a90d097805--p0021",
+        "shiji--baina-ia-mirror--a9a90d097805--p0024"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0002",
+        "shiji-juan-121:span:baina-ia-mirror:p0003",
+        "shiji-juan-121:span:baina-ia-mirror:p0004",
+        "shiji-juan-121:span:baina-ia-mirror:p0005",
+        "shiji-juan-121:span:baina-ia-mirror:p0006",
+        "shiji-juan-121:span:baina-ia-mirror:p0007",
+        "shiji-juan-121:span:baina-ia-mirror:p0008",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0015",
+        "shiji-juan-121:span:baina-ia-mirror:p0016",
+        "shiji-juan-121:span:baina-ia-mirror:p0017",
+        "shiji-juan-121:span:baina-ia-mirror:p0018",
+        "shiji-juan-121:span:baina-ia-mirror:p0020",
+        "shiji-juan-121:span:baina-ia-mirror:p0021",
+        "shiji-juan-121:span:baina-ia-mirror:p0024"
+      ],
+      "status": "candidate",
+      "surface": "齊",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0009",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0003:mention:001",
+        "shiji-juan-121:sentence:0003:mention:005",
+        "shiji-juan-121:sentence:0009:mention:004",
+        "shiji-juan-121:sentence:0013:mention:001",
+        "shiji-juan-121:sentence:0013:mention:004",
+        "shiji-juan-121:sentence:0016:mention:002"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0015",
+        "shiji--baina-ia-mirror--a9a90d097805--p0017",
+        "shiji--baina-ia-mirror--a9a90d097805--p0018",
+        "shiji--baina-ia-mirror--a9a90d097805--p0020"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0004",
+        "shiji-juan-121:span:baina-ia-mirror:p0005",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0015",
+        "shiji-juan-121:span:baina-ia-mirror:p0016",
+        "shiji-juan-121:span:baina-ia-mirror:p0017",
+        "shiji-juan-121:span:baina-ia-mirror:p0018",
+        "shiji-juan-121:span:baina-ia-mirror:p0020"
+      ],
+      "status": "candidate",
+      "surface": "秦",
+      "type": "place"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0010",
+      "mention_count": 15,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0003:mention:002",
+        "shiji-juan-121:sentence:0004:mention:008",
+        "shiji-juan-121:sentence:0006:mention:003",
+        "shiji-juan-121:sentence:0006:mention:004",
+        "shiji-juan-121:sentence:0006:mention:005",
+        "shiji-juan-121:sentence:0006:mention:006",
+        "shiji-juan-121:sentence:0008:mention:009",
+        "shiji-juan-121:sentence:0009:mention:003",
+        "shiji-juan-121:sentence:0012:mention:003",
+        "shiji-juan-121:sentence:0012:mention:007",
+        "shiji-juan-121:sentence:0013:mention:002",
+        "shiji-juan-121:sentence:0014:mention:001",
+        "shiji-juan-121:sentence:0014:mention:006",
+        "shiji-juan-121:sentence:0019:mention:003",
+        "shiji-juan-121:sentence:0021:mention:003"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0003",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0004",
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0006",
+        "shiji--baina-ia-mirror--a9a90d097805--p0008",
+        "shiji--baina-ia-mirror--a9a90d097805--p0009",
+        "shiji--baina-ia-mirror--a9a90d097805--p0010",
+        "shiji--baina-ia-mirror--a9a90d097805--p0011",
+        "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0015",
+        "shiji--baina-ia-mirror--a9a90d097805--p0017",
+        "shiji--baina-ia-mirror--a9a90d097805--p0018",
+        "shiji--baina-ia-mirror--a9a90d097805--p0019",
+        "shiji--baina-ia-mirror--a9a90d097805--p0022",
+        "shiji--baina-ia-mirror--a9a90d097805--p0023",
+        "shiji--baina-ia-mirror--a9a90d097805--p0024"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0004",
+        "shiji-juan-121:span:baina-ia-mirror:p0005",
+        "shiji-juan-121:span:baina-ia-mirror:p0006",
+        "shiji-juan-121:span:baina-ia-mirror:p0007",
+        "shiji-juan-121:span:baina-ia-mirror:p0008",
+        "shiji-juan-121:span:baina-ia-mirror:p0009",
+        "shiji-juan-121:span:baina-ia-mirror:p0010",
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0015",
+        "shiji-juan-121:span:baina-ia-mirror:p0016",
+        "shiji-juan-121:span:baina-ia-mirror:p0017",
+        "shiji-juan-121:span:baina-ia-mirror:p0018",
+        "shiji-juan-121:span:baina-ia-mirror:p0019",
+        "shiji-juan-121:span:baina-ia-mirror:p0021",
+        "shiji-juan-121:span:baina-ia-mirror:p0022",
+        "shiji-juan-121:span:baina-ia-mirror:p0023",
+        "shiji-juan-121:span:baina-ia-mirror:p0024"
+      ],
+      "status": "candidate",
+      "surface": "博士",
+      "type": "office"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0014",
+      "mention_count": 5,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0004:mention:007",
+        "shiji-juan-121:sentence:0008:mention:001",
+        "shiji-juan-121:sentence:0009:mention:002",
+        "shiji-juan-121:sentence:0019:mention:002",
+        "shiji-juan-121:sentence:0021:mention:002"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0004",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0005",
+        "shiji--baina-ia-mirror--a9a90d097805--p0006",
+        "shiji--baina-ia-mirror--a9a90d097805--p0012",
+        "shiji--baina-ia-mirror--a9a90d097805--p0013",
+        "shiji--baina-ia-mirror--a9a90d097805--p0014",
+        "shiji--baina-ia-mirror--a9a90d097805--p0015",
+        "shiji--baina-ia-mirror--a9a90d097805--p0022",
+        "shiji--baina-ia-mirror--a9a90d097805--p0023",
+        "shiji--baina-ia-mirror--a9a90d097805--p0024"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0005",
+        "shiji-juan-121:span:baina-ia-mirror:p0006",
+        "shiji-juan-121:span:baina-ia-mirror:p0007",
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0012",
+        "shiji-juan-121:span:baina-ia-mirror:p0013",
+        "shiji-juan-121:span:baina-ia-mirror:p0014",
+        "shiji-juan-121:span:baina-ia-mirror:p0015",
+        "shiji-juan-121:span:baina-ia-mirror:p0016",
+        "shiji-juan-121:span:baina-ia-mirror:p0021",
+        "shiji-juan-121:span:baina-ia-mirror:p0022",
+        "shiji-juan-121:span:baina-ia-mirror:p0023",
+        "shiji-juan-121:span:baina-ia-mirror:p0024"
+      ],
+      "status": "candidate",
+      "surface": "孝景",
+      "type": "person"
+    },
+    {
+      "candidate_id": "shiji-juan-121:entity:0018",
+      "mention_count": 6,
+      "mention_ids": [
+        "shiji-juan-121:sentence:0005:mention:008",
+        "shiji-juan-121:sentence:0006:mention:001",
+        "shiji-juan-121:sentence:0011:mention:001",
+        "shiji-juan-121:sentence:0020:mention:001",
+        "shiji-juan-121:sentence:0021:mention:006",
+        "shiji-juan-121:sentence:0022:mention:002"
+      ],
+      "sentence_id": "shiji-juan-121:sentence:0005",
+      "source_page_ids": [
+        "shiji--baina-ia-mirror--a9a90d097805--p0007",
+        "shiji--baina-ia-mirror--a9a90d097805--p0008",
+        "shiji--baina-ia-mirror--a9a90d097805--p0009",
+        "shiji--baina-ia-mirror--a9a90d097805--p0010",
+        "shiji--baina-ia-mirror--a9a90d097805--p0011",
+        "shiji--baina-ia-mirror--a9a90d097805--p0016",
+        "shiji--baina-ia-mirror--a9a90d097805--p0017",
+        "shiji--baina-ia-mirror--a9a90d097805--p0023",
+        "shiji--baina-ia-mirror--a9a90d097805--p0024"
+      ],
+      "source_span_ids": [
+        "shiji-juan-121:span:baina-ia-mirror:p0007",
+        "shiji-juan-121:span:baina-ia-mirror:p0008",
+        "shiji-juan-121:span:baina-ia-mirror:p0009",
+        "shiji-juan-121:span:baina-ia-mirror:p0010",
+        "shiji-juan-121:span:baina-ia-mirror:p0011",
+        "shiji-juan-121:span:baina-ia-mirror:p0016",
+        "shiji-juan-121:span:baina-ia-mirror:p0017",
+        "shiji-juan-121:span:baina-ia-mirror:p0023",
+        "shiji-juan-121:span:baina-ia-mirror:p0024"
+      ],
+      "status": "candidate",
+      "surface": "公孫弘",
+      "type": "person"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "editorial_sha256": "ce9366db9fb36b4b778c6f77c4256bd5f24c4ebfd314ef7ddc3cf2bd9fc13dea",
+    "volume_runtime_sha256": "d732017161c01824fb9c01a787d7238cb6636e1802e404c9b1b7af60eb9d00be"
+  },
+  "volume": {
+    "directory": {
+      "book_id": "shiji",
+      "category_id": "biography",
+      "category_sort_order": 5,
+      "category_title_simplified": "列传",
+      "category_title_traditional": "列傳",
+      "chapters": [
+        {
+          "chapter_id": "shiji-juan-121:chapter:001",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "太史公曰：余读功令，至于广厉学官之路，未尝不废书…",
+          "preview_traditional": "太史公曰：余讀功令，至於廣厲學官之路，未嘗不廢書…",
+          "title_simplified": "儒林列传",
+          "title_traditional": "儒林列傳"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:002",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "申公者，鲁人也。",
+          "preview_traditional": "申公者，魯人也。",
+          "title_simplified": "申公",
+          "title_traditional": "申公"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:003",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "清河王太傅辕固生者，齐人也。",
+          "preview_traditional": "清河王太傅轅固生者，齊人也。",
+          "title_simplified": "辕固生",
+          "title_traditional": "轅固生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:004",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "韩生者，燕人也。孝文帝时为博士，景帝时为常山王太…",
+          "preview_traditional": "韓生者，燕人也。孝文帝時為博士，景帝時為常山王太…",
+          "title_simplified": "韩生",
+          "title_traditional": "韓生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:005",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "伏生者，济南人也。",
+          "preview_traditional": "伏生者，濟南人也。",
+          "title_simplified": "伏生",
+          "title_traditional": "伏生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:006",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "董仲舒，广川人也。",
+          "preview_traditional": "董仲舒，廣川人也。",
+          "title_simplified": "董仲舒",
+          "title_traditional": "董仲舒"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:007",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "胡毋生，齐人也。孝景时为博士，以老归教授。齐之言…",
+          "preview_traditional": "胡毋生，齊人也。孝景時為博士，以老歸教授。齊之言…",
+          "title_simplified": "胡毋生",
+          "title_traditional": "胡毋生"
+        },
+        {
+          "chapter_id": "shiji-juan-121:chapter:008",
+          "commentary": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "注文",
+            "title_traditional": "注文"
+          },
+          "kind": "content_page",
+          "mixed": {
+            "available": false,
+            "preview_simplified": "",
+            "preview_traditional": "",
+            "sentence_ids": [],
+            "title_simplified": "正文／注文待拆分",
+            "title_traditional": "正文／注文待拆分"
+          },
+          "preview_simplified": "孔氏之衰，经书绪乱。言诸六学，始自炎汉。著令立官…",
+          "preview_traditional": "孔氏之衰，經書緒亂。言諸六學，始自炎漢。著令立官…",
+          "title_simplified": "索隐述赞",
+          "title_traditional": "索隱述贊"
+        }
+      ],
+      "preview_simplified": "太史公曰：余读功令，至于广厉学官之路，未尝不废书…",
+      "preview_traditional": "太史公曰：余讀功令，至於廣厲學官之路，未嘗不廢書…",
+      "volume_title_simplified": "儒林列传",
+      "volume_title_traditional": "儒林列傳"
+    },
+    "entity_alias_groups": [],
+    "juan_no": 121,
+    "publication": {
+      "ai_status": "AI初筛完成",
+      "human_status": "人类待检查",
+      "state": "application_ready"
+    },
+    "title_simplified": "儒林列传",
+    "title_traditional": "儒林列傳",
+    "volume_id": "shiji-juan-121",
+    "work_type": "biography"
+  }
+}
